@@ -9,4 +9,4 @@ This edition includes the full paper in English and Spanish (PDF, Markdown, and 
 
 The proof archive records the original independently matched Lean/NanoDa/con-ron targets and their historical logs, and the official GitHub Actions freeze runs a new Lean build, classical-axiom audit, source checksum comparison and arithmetic replays. The universal unique positive contact is proved in the mathematical manuscript, while the corresponding Lean statements are certified for ranks 3 and 4.
 
-**Availability:** This GitHub repository is private when the release is created. Making it public and activating the reserved DOI on Zenodo are separate author-controlled actions. The GitHub release must not be confused with a Zenodo deposit.
+**Availability:** The GitHub release provides the permanent distribution assets. Repository visibility and activation of the reserved DOI on Zenodo are separate author-controlled actions. The GitHub release must not be confused with a Zenodo deposit.

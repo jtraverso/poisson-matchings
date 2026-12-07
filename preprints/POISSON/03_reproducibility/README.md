@@ -1,6 +1,6 @@
 # Reproducibility · Preprint 1.0
 
-The full mathematical proof sources are in [formalization/](../../../formalization/). The `poisson-matchings-proof.zip` asset contains that project's files at its root, preserving `Poisson/`, `Specification/`, `certificates/`, `scripts/`, `supplements/`, the pinned `lake-manifest.json` and `lean-toolchain`, and recorded audit outputs.
+The full mathematical proof sources are in [formalization/](https://github.com/jtraverso/poisson-matchings/tree/v1.0/formalization). The `poisson-matchings-proof.zip` asset contains that project's files at its root, preserving `Poisson/`, `Specification/`, `certificates/`, `scripts/`, `supplements/`, the pinned `lake-manifest.json` and `lean-toolchain`, and recorded audit outputs.
 
 To reproduce the Lean proof from an extracted `poisson-matchings-proof.zip`:
 

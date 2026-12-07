@@ -27,7 +27,7 @@ Este complemento identifica los resultados con demostración en Lean y los disti
 
 ## Reproducción
 
-El proyecto Lean con versiones fijadas está en [formalization/](../../../../formalization/) y también se distribuye como archivo adicional `poisson-matchings-proof.zip`. Desde su raíz se ejecutan `lake exe cache get`, `lake build`, `lake env lean AppendixAudit.lean` y `lake env lean Audit.lean`. El registro original está en `formalization/verification/appendix-axioms.txt` y se incluye una copia junto a este complemento. GitHub Actions ejecuta la compilación y las comprobaciones racionales independientes. Los replays históricos de NanoDa y con-ron están documentados por separado y no se presentan como ejecuciones nuevas.
+El proyecto Lean con versiones fijadas está en [formalization/](https://github.com/jtraverso/poisson-matchings/tree/v1.0/formalization) y también se distribuye como archivo adicional `poisson-matchings-proof.zip`. Desde su raíz se ejecutan `lake exe cache get`, `lake build`, `lake env lean AppendixAudit.lean` y `lake env lean Audit.lean`. El registro original está en `formalization/verification/appendix-axioms.txt` y se incluye una copia junto a este complemento. GitHub Actions ejecuta la compilación y las comprobaciones racionales independientes. Los replays históricos de NanoDa y con-ron están documentados por separado y no se presentan como ejecuciones nuevas.
 
 ## Atribución y trabajos relacionados
 

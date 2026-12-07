@@ -11,4 +11,4 @@
 - **Hermite–Lindemann adaptation:** Mathlib PR #28013 at `5c8ad56960976888c5b34594e3854b60b45f7f8c` (not a new axiom).
 - **Related work, not imports:** the author's Baranyai and Edmonds formalizations. 
 
-For fresh release checks, refer to the [Lean CI workflow](../.github/workflows/lean-freeze.yml) and the release audit; the old comparator/NanoDa/con-ron reports are historical.
+For fresh release checks, refer to the [Lean CI workflow](https://github.com/jtraverso/poisson-matchings/blob/v1.0/.github/workflows/lean-freeze.yml) and the release audit; the old comparator/NanoDa/con-ron reports are historical.

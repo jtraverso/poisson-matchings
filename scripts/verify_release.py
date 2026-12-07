@@ -41,7 +41,7 @@ def verify():
     check(proof.is_file() and proof.stat().st_size>100000,'self-contained proof archive')
     with ZipFile(proof) as z:
         names=set(z.namelist())
-        check(z.testzip() is None and len(names)>=140,'proof ZIP integrity and source count')
+        check(z.testzip() is None and len(names)==150 and len(z.namelist())==150,'proof ZIP integrity and source count')
         for name in ('lean-toolchain','lake-manifest.json','Poisson.lean','Poisson/LindemannBasic.lean',
                      'Poisson/AsymptoticOrder.lean','verification/appendix-axioms.txt',
                      'supplements/k6/verify.py','supplements/common-mean/bisect.py',
@@ -72,7 +72,17 @@ def verify():
                     for w in page.get_text('words'):
                         if min(w[0],w[1]) < -0.6 or w[2]>page.rect.width+0.6 or w[3]>page.rect.height+0.6:
                             raise AssertionError(stem+' PDF text outside page')
+    check((P/'02_validation/README.md').is_file(),'validation record included')
+    for p in sorted(R.rglob('*.md')):
+        if any(part in {'.git','.github','.lake','formalization','archives','__pycache__'} for part in p.relative_to(R).parts):
+            continue
+        for target in re.findall(r'!?\[[^\]\n]+\]\(([^)\n]+)\)',p.read_text()):
+            if target.startswith(('https://','http://','mailto:','#')):
+                continue
+            dest=(p.parent/target.split('#',1)[0]).resolve()
+            check(dest.is_relative_to(R) and dest.exists(),f'local link {p.relative_to(R)} -> {target}')
     manifest=P/'04_integrity/manifest_sha256.txt'
+    check(manifest.is_file(),'release integrity manifest present')
     if manifest.is_file():
         rows=[line.split('  ',1) for line in manifest.read_text().splitlines() if line.strip()]
         for sha,path in rows:
@@ -82,6 +92,6 @@ def verify():
                 and 'formalization' not in f.parts and 'archives' not in f.parts
                 and '.github' not in f.parts and '.lake' not in f.parts
                 and '.git' not in f.parts and '__pycache__' not in f.parts}
-        check({name for _,name in rows}==actual,'complete manifest coverage')
+        check(len(rows)==len(actual) and {name for _,name in rows}==actual,'complete manifest coverage')
     print('PASS: Release 1.0 preflight complete')
 if __name__=='__main__': verify()

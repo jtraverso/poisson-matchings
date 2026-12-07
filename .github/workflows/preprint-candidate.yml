@@ -1,4 +1,4 @@
-name: Prepare audited bilingual Preprint 1.0
+name: Verify and publish bilingual Preprint 1.0
 
 on:
   push:
@@ -7,6 +7,10 @@ on:
 
 permissions:
   contents: read
+
+concurrency:
+  group: poisson-preprint-v1.0
+  cancel-in-progress: false
 
 jobs:
   package:
@@ -72,7 +76,7 @@ jobs:
           manifest.parent.mkdir(parents=True,exist_ok=True)
           files=sorted(p for p in Path('.').rglob('*') if p.is_file() and p!=manifest
                        and 'formalization' not in p.parts and '.github' not in p.parts
-                       and '.git' not in p.parts and '.lake' not in p.parts
+                       and 'archives' not in p.parts and '.git' not in p.parts and '.lake' not in p.parts
                        and '__pycache__' not in p.parts)
           manifest.write_text(''.join(hashlib.sha256(p.read_bytes()).hexdigest()+'  '+p.as_posix()+'\n' for p in files))
           print('RELEASE MANIFEST',len(files))
@@ -101,8 +105,20 @@ jobs:
           print('PASS DISTRIBUTION ZIP',len(files),'SHA-256',digest)
           PY
           sha256sum --check poisson-matchings-preprint-v1.0.zip.sha256
+          (
+            cd preprints/POISSON/05_formalization
+            sha256sum poisson-matchings-proof.zip > poisson-matchings-proof.zip.sha256
+          )
+      - name: Independently verify extracted distribution
+        shell: bash
+        run: |
+          set -euo pipefail
+          tmp=$(mktemp -d)
+          trap 'rm -rf "$tmp"' EXIT
+          python3 -m zipfile -e poisson-matchings-preprint-v1.0.zip "$tmp"
+          (cd "$tmp/poisson-matchings-preprint-1.0"; python3 scripts/verify_release.py)
       - uses: actions/upload-artifact@v4
-        if: always()
+        if: success()
         with:
           name: poisson-matchings-preprint-v1.0-candidate
           path: |
@@ -111,5 +127,49 @@ jobs:
             preprints/POISSON/01_manuscript/*.pdf
             preprints/POISSON/05_formalization/*.pdf
             preprints/POISSON/05_formalization/poisson-matchings-proof.zip
-          if-no-files-found: warn
+            preprints/POISSON/05_formalization/poisson-matchings-proof.zip.sha256
+          if-no-files-found: error
           retention-days: 30
+
+  publish:
+    needs: package
+    if: github.ref == 'refs/heads/release/v1.0'
+    runs-on: ubuntu-latest
+    permissions:
+      contents: write
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/download-artifact@v4
+        with:
+          name: poisson-matchings-preprint-v1.0-candidate
+          path: release-assets
+      - name: Publish permanent v1.0 assets after successful verification
+        shell: bash
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          set -euo pipefail
+          if gh release view v1.0 >/dev/null 2>&1; then
+            echo "Release v1.0 already exists; refusing to overwrite it"
+            exit 1
+          fi
+          if git ls-remote --exit-code --tags origin refs/tags/v1.0 >/dev/null 2>&1; then
+            echo "Tag v1.0 already exists; refusing to overwrite it"
+            exit 1
+          fi
+          (
+            cd release-assets
+            sha256sum -c poisson-matchings-preprint-v1.0.zip.sha256
+            cd preprints/POISSON/05_formalization
+            sha256sum -c poisson-matchings-proof.zip.sha256
+          )
+          gh release create v1.0 \
+            --target "$GITHUB_SHA" \
+            --title "Poisson bounds for marked matchings — Preprint 1.0" \
+            --notes-file publication/RELEASE_NOTES.md \
+            release-assets/poisson-matchings-preprint-v1.0.zip \
+            release-assets/poisson-matchings-preprint-v1.0.zip.sha256 \
+            release-assets/preprints/POISSON/01_manuscript/*.pdf \
+            release-assets/preprints/POISSON/05_formalization/*.pdf \
+            release-assets/preprints/POISSON/05_formalization/poisson-matchings-proof.zip \
+            release-assets/preprints/POISSON/05_formalization/poisson-matchings-proof.zip.sha256

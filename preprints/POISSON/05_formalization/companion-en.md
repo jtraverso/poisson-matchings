@@ -27,7 +27,7 @@ This companion identifies the mathematical claims with Lean proofs and distingui
 
 ## Reproducibility
 
-The pinned Lean project is at [formalization/](../../../../formalization/) and is also distributed as the release asset `poisson-matchings-proof.zip`. From its root run `lake exe cache get`, `lake build`, `lake env lean AppendixAudit.lean`, and `lake env lean Audit.lean`. The original record is at `formalization/verification/appendix-axioms.txt`; a copy is alongside this companion. GitHub Actions runs the build and independent rational checks. Historical NanoDa and con-ron replays are documented separately and are not represented as fresh executions.
+The pinned Lean project is at [formalization/](https://github.com/jtraverso/poisson-matchings/tree/v1.0/formalization) and is also distributed as the release asset `poisson-matchings-proof.zip`. From its root run `lake exe cache get`, `lake build`, `lake env lean AppendixAudit.lean`, and `lake env lean Audit.lean`. The original record is at `formalization/verification/appendix-axioms.txt`; a copy is alongside this companion. GitHub Actions runs the build and independent rational checks. Historical NanoDa and con-ron replays are documented separately and are not represented as fresh executions.
 
 ## Attribution and related work
 
