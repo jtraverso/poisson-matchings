@@ -1,0 +1,610 @@
+{
+  "schema": 5,
+  "kind": "farkas",
+  "solver_free": true,
+  "note_key": "cert.note.farkas",
+  "note_args": {},
+  "note": "Non-negative rational multipliers whose combination cancels every monomial and closes the system. Verified by multiplying and adding in Fraction: no solver, no search. This is what linarith emits; with nonlinear=true the extra rows are products and squares of the hypotheses, which is what nlinarith adds.",
+  "provenance": {
+    "certo_version": "0.40.0",
+    "created": "2026-12-07T13:03:38+00:00",
+    "spec_path": "specs/profile_secant.py",
+    "spec_sha256": "3d46f5d724637ed74d6e4827f4e58d14ee615eb5ef76568c477506f6006538ac"
+  },
+  "payload": {
+    "rows": [
+      {
+        "name": "rank_nonneg",
+        "poly": {
+          "s": "-1"
+        },
+        "rel": "<="
+      },
+      {
+        "name": "step_nonneg",
+        "poly": {
+          "i": "-1"
+        },
+        "rel": "<="
+      },
+      {
+        "name": "first_order_threshold",
+        "poly": {
+          "b0 s": "1",
+          "b1 s": "-1",
+          "b0": "-1"
+        },
+        "rel": "<="
+      },
+      {
+        "name": "secant_from_discrete_convexity",
+        "poly": {
+          "b0": "1",
+          "bi": "-1",
+          "b0 i": "-1",
+          "b1 i": "1"
+        },
+        "rel": "<="
+      },
+      {
+        "name": "__goal__",
+        "poly": {
+          "b0 s": "-1",
+          "b0 i": "1",
+          "bi s": "1"
+        },
+        "rel": "<"
+      },
+      {
+        "name": "rank_nonneg*step_nonneg",
+        "poly": {
+          "i s": "-1"
+        },
+        "rel": "<="
+      },
+      {
+        "name": "rank_nonneg*first_order_threshold",
+        "poly": {
+          "b0 s s": "1",
+          "b1 s s": "-1",
+          "b0 s": "-1"
+        },
+        "rel": "<="
+      },
+      {
+        "name": "rank_nonneg*secant_from_discrete_convexity",
+        "poly": {
+          "b0 s": "1",
+          "bi s": "-1",
+          "b0 i s": "-1",
+          "b1 i s": "1"
+        },
+        "rel": "<="
+      },
+      {
+        "name": "rank_nonneg*__goal__",
+        "poly": {
+          "b0 s s": "-1",
+          "b0 i s": "1",
+          "bi s s": "1"
+        },
+        "rel": "<="
+      },
+      {
+        "name": "step_nonneg*first_order_threshold",
+        "poly": {
+          "b0 i s": "1",
+          "b1 i s": "-1",
+          "b0 i": "-1"
+        },
+        "rel": "<="
+      },
+      {
+        "name": "step_nonneg*secant_from_discrete_convexity",
+        "poly": {
+          "b0 i": "1",
+          "bi i": "-1",
+          "b0 i i": "-1",
+          "b1 i i": "1"
+        },
+        "rel": "<="
+      },
+      {
+        "name": "step_nonneg*__goal__",
+        "poly": {
+          "b0 i s": "-1",
+          "b0 i i": "1",
+          "bi i s": "1"
+        },
+        "rel": "<="
+      },
+      {
+        "name": "first_order_threshold*secant_from_discrete_convexity",
+        "poly": {
+          "b0 b0 s": "-1",
+          "b0 bi s": "1",
+          "b0 b0 i s": "1",
+          "b0 b1 i s": "-2",
+          "b0 b1 s": "1",
+          "b1 bi s": "-1",
+          "b1 b1 i s": "1",
+          "b0 b0": "1",
+          "b0 bi": "-1",
+          "b0 b0 i": "-1",
+          "b0 b1 i": "1"
+        },
+        "rel": "<="
+      },
+      {
+        "name": "first_order_threshold*__goal__",
+        "poly": {
+          "b0 b0 s s": "1",
+          "b0 b0 i s": "-1",
+          "b0 bi s s": "-1",
+          "b0 b1 s s": "-1",
+          "b0 b1 i s": "1",
+          "b1 bi s s": "1",
+          "b0 b0 s": "-1",
+          "b0 b0 i": "1",
+          "b0 bi s": "1"
+        },
+        "rel": "<="
+      },
+      {
+        "name": "secant_from_discrete_convexity*__goal__",
+        "poly": {
+          "b0 b0 s": "1",
+          "b0 b0 i": "-1",
+          "b0 bi s": "-2",
+          "b0 bi i": "1",
+          "bi bi s": "1",
+          "b0 b0 i s": "-1",
+          "b0 b0 i i": "1",
+          "b0 bi i s": "1",
+          "b0 b1 i s": "1",
+          "b0 b1 i i": "-1",
+          "b1 bi i s": "-1"
+        },
+        "rel": "<="
+      },
+      {
+        "name": "rank_nonneg^2",
+        "poly": {
+          "s s": "-1"
+        },
+        "rel": "<="
+      },
+      {
+        "name": "step_nonneg^2",
+        "poly": {
+          "i i": "-1"
+        },
+        "rel": "<="
+      },
+      {
+        "name": "first_order_threshold^2",
+        "poly": {
+          "b0 b0 s s": "-1",
+          "b0 b1 s s": "2",
+          "b0 b0 s": "2",
+          "b1 b1 s s": "-1",
+          "b0 b1 s": "-2",
+          "b0 b0": "-1"
+        },
+        "rel": "<="
+      },
+      {
+        "name": "secant_from_discrete_convexity^2",
+        "poly": {
+          "b0 b0": "-1",
+          "b0 bi": "2",
+          "b0 b0 i": "2",
+          "b0 b1 i": "-2",
+          "bi bi": "-1",
+          "b0 bi i": "-2",
+          "b1 bi i": "2",
+          "b0 b0 i i": "-1",
+          "b0 b1 i i": "2",
+          "b1 b1 i i": "-1"
+        },
+        "rel": "<="
+      },
+      {
+        "name": "__goal__^2",
+        "poly": {
+          "b0 b0 s s": "-1",
+          "b0 b0 i s": "2",
+          "b0 bi s s": "2",
+          "b0 b0 i i": "-1",
+          "b0 bi i s": "-2",
+          "bi bi s s": "-1"
+        },
+        "rel": "<="
+      },
+      {
+        "name": "sq_b0",
+        "poly": {
+          "b0 b0": "-1"
+        },
+        "rel": "<="
+      },
+      {
+        "name": "sq_b1",
+        "poly": {
+          "b1 b1": "-1"
+        },
+        "rel": "<="
+      },
+      {
+        "name": "sq_bi",
+        "poly": {
+          "bi bi": "-1"
+        },
+        "rel": "<="
+      },
+      {
+        "name": "sq_i",
+        "poly": {
+          "i i": "-1"
+        },
+        "rel": "<="
+      },
+      {
+        "name": "sq_s",
+        "poly": {
+          "s s": "-1"
+        },
+        "rel": "<="
+      },
+      {
+        "name": "sq_b0_b1",
+        "poly": {
+          "b0 b0": "-1",
+          "b0 b1": "2",
+          "b1 b1": "-1"
+        },
+        "rel": "<="
+      },
+      {
+        "name": "sq_b0_bi",
+        "poly": {
+          "b0 b0": "-1",
+          "b0 bi": "2",
+          "bi bi": "-1"
+        },
+        "rel": "<="
+      },
+      {
+        "name": "sq_b0_i",
+        "poly": {
+          "b0 b0": "-1",
+          "b0 i": "2",
+          "i i": "-1"
+        },
+        "rel": "<="
+      },
+      {
+        "name": "sq_b0_s",
+        "poly": {
+          "b0 b0": "-1",
+          "b0 s": "2",
+          "s s": "-1"
+        },
+        "rel": "<="
+      },
+      {
+        "name": "sq_b1_bi",
+        "poly": {
+          "b1 b1": "-1",
+          "b1 bi": "2",
+          "bi bi": "-1"
+        },
+        "rel": "<="
+      },
+      {
+        "name": "sq_b1_i",
+        "poly": {
+          "b1 b1": "-1",
+          "b1 i": "2",
+          "i i": "-1"
+        },
+        "rel": "<="
+      },
+      {
+        "name": "sq_b1_s",
+        "poly": {
+          "b1 b1": "-1",
+          "b1 s": "2",
+          "s s": "-1"
+        },
+        "rel": "<="
+      },
+      {
+        "name": "sq_bi_i",
+        "poly": {
+          "bi bi": "-1",
+          "bi i": "2",
+          "i i": "-1"
+        },
+        "rel": "<="
+      },
+      {
+        "name": "sq_bi_s",
+        "poly": {
+          "bi bi": "-1",
+          "bi s": "2",
+          "s s": "-1"
+        },
+        "rel": "<="
+      },
+      {
+        "name": "sq_i_s",
+        "poly": {
+          "i i": "-1",
+          "i s": "2",
+          "s s": "-1"
+        },
+        "rel": "<="
+      }
+    ],
+    "multipliers": [
+      "0",
+      "0",
+      "0",
+      "0",
+      "1",
+      "0",
+      "0",
+      "1",
+      "0",
+      "1",
+      "0",
+      "0",
+      "0",
+      "0",
+      "0",
+      "0",
+      "0",
+      "0",
+      "0",
+      "0",
+      "0",
+      "0",
+      "0",
+      "0",
+      "0",
+      "0",
+      "0",
+      "0",
+      "0",
+      "0",
+      "0",
+      "0",
+      "0",
+      "0",
+      "0"
+    ],
+    "constant": "0",
+    "strict": true,
+    "nonlinear": true,
+    "base_rows": 5,
+    "sorts": {
+      "b0": "Real",
+      "b1": "Real",
+      "bi": "Real",
+      "i": "Real",
+      "s": "Real"
+    },
+    "vacuous": false,
+    "derived": {
+      "rank_nonneg*step_nonneg": {
+        "kind": "product",
+        "of": [
+          "rank_nonneg",
+          "step_nonneg"
+        ]
+      },
+      "rank_nonneg*first_order_threshold": {
+        "kind": "product",
+        "of": [
+          "rank_nonneg",
+          "first_order_threshold"
+        ]
+      },
+      "rank_nonneg*secant_from_discrete_convexity": {
+        "kind": "product",
+        "of": [
+          "rank_nonneg",
+          "secant_from_discrete_convexity"
+        ]
+      },
+      "rank_nonneg*__goal__": {
+        "kind": "product",
+        "of": [
+          "rank_nonneg",
+          "__goal__"
+        ]
+      },
+      "step_nonneg*first_order_threshold": {
+        "kind": "product",
+        "of": [
+          "step_nonneg",
+          "first_order_threshold"
+        ]
+      },
+      "step_nonneg*secant_from_discrete_convexity": {
+        "kind": "product",
+        "of": [
+          "step_nonneg",
+          "secant_from_discrete_convexity"
+        ]
+      },
+      "step_nonneg*__goal__": {
+        "kind": "product",
+        "of": [
+          "step_nonneg",
+          "__goal__"
+        ]
+      },
+      "first_order_threshold*secant_from_discrete_convexity": {
+        "kind": "product",
+        "of": [
+          "first_order_threshold",
+          "secant_from_discrete_convexity"
+        ]
+      },
+      "first_order_threshold*__goal__": {
+        "kind": "product",
+        "of": [
+          "first_order_threshold",
+          "__goal__"
+        ]
+      },
+      "secant_from_discrete_convexity*__goal__": {
+        "kind": "product",
+        "of": [
+          "secant_from_discrete_convexity",
+          "__goal__"
+        ]
+      },
+      "rank_nonneg^2": {
+        "kind": "square",
+        "of": {
+          "s": "-1"
+        }
+      },
+      "step_nonneg^2": {
+        "kind": "square",
+        "of": {
+          "i": "-1"
+        }
+      },
+      "first_order_threshold^2": {
+        "kind": "square",
+        "of": {
+          "b0 s": "1",
+          "b1 s": "-1",
+          "b0": "-1"
+        }
+      },
+      "secant_from_discrete_convexity^2": {
+        "kind": "square",
+        "of": {
+          "b0": "1",
+          "bi": "-1",
+          "b0 i": "-1",
+          "b1 i": "1"
+        }
+      },
+      "__goal__^2": {
+        "kind": "square",
+        "of": {
+          "b0 s": "-1",
+          "b0 i": "1",
+          "bi s": "1"
+        }
+      },
+      "sq_b0": {
+        "kind": "square",
+        "of": {
+          "b0": "1"
+        }
+      },
+      "sq_b1": {
+        "kind": "square",
+        "of": {
+          "b1": "1"
+        }
+      },
+      "sq_bi": {
+        "kind": "square",
+        "of": {
+          "bi": "1"
+        }
+      },
+      "sq_i": {
+        "kind": "square",
+        "of": {
+          "i": "1"
+        }
+      },
+      "sq_s": {
+        "kind": "square",
+        "of": {
+          "s": "1"
+        }
+      },
+      "sq_b0_b1": {
+        "kind": "square",
+        "of": {
+          "b0": "1",
+          "b1": "-1"
+        }
+      },
+      "sq_b0_bi": {
+        "kind": "square",
+        "of": {
+          "b0": "1",
+          "bi": "-1"
+        }
+      },
+      "sq_b0_i": {
+        "kind": "square",
+        "of": {
+          "b0": "1",
+          "i": "-1"
+        }
+      },
+      "sq_b0_s": {
+        "kind": "square",
+        "of": {
+          "b0": "1",
+          "s": "-1"
+        }
+      },
+      "sq_b1_bi": {
+        "kind": "square",
+        "of": {
+          "b1": "1",
+          "bi": "-1"
+        }
+      },
+      "sq_b1_i": {
+        "kind": "square",
+        "of": {
+          "b1": "1",
+          "i": "-1"
+        }
+      },
+      "sq_b1_s": {
+        "kind": "square",
+        "of": {
+          "b1": "1",
+          "s": "-1"
+        }
+      },
+      "sq_bi_i": {
+        "kind": "square",
+        "of": {
+          "bi": "1",
+          "i": "-1"
+        }
+      },
+      "sq_bi_s": {
+        "kind": "square",
+        "of": {
+          "bi": "1",
+          "s": "-1"
+        }
+      },
+      "sq_i_s": {
+        "kind": "square",
+        "of": {
+          "i": "1",
+          "s": "-1"
+        }
+      }
+    },
+    "spec_path": "specs/profile_secant.py"
+  }
+}

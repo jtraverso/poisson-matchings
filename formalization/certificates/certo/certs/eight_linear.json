@@ -1,0 +1,48 @@
+{
+  "schema": 5,
+  "kind": "farkas",
+  "solver_free": true,
+  "note_key": "cert.note.farkas",
+  "note_args": {},
+  "note": "Non-negative rational multipliers whose combination cancels every monomial and closes the system. Verified by multiplying and adding in Fraction: no solver, no search. This is what linarith emits; with nonlinear=true the extra rows are products and squares of the hypotheses, which is what nlinarith adds.",
+  "provenance": {
+    "certo_version": "0.40.0",
+    "created": "2026-12-07T13:03:39+00:00",
+    "spec_path": "specs/eight_obstruction.py",
+    "spec_sha256": "0c39bd761130e3954518878d16a2f15211ea50e3b87a794911e50e2467a23fef"
+  },
+  "payload": {
+    "rows": [
+      {
+        "name": "second_factorial_by_partition_count",
+        "poly": {
+          "b": "-35",
+          "1": "12"
+        },
+        "rel": "<="
+      },
+      {
+        "name": "__goal__",
+        "poly": {
+          "1": "-12/35",
+          "b": "1"
+        },
+        "rel": "<"
+      }
+    ],
+    "multipliers": [
+      "1/35",
+      "1"
+    ],
+    "constant": "0",
+    "strict": true,
+    "nonlinear": false,
+    "base_rows": 2,
+    "sorts": {
+      "b": "Real"
+    },
+    "vacuous": false,
+    "derived": {},
+    "spec_path": "specs/eight_obstruction.py"
+  }
+}

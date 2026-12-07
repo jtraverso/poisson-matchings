@@ -1,0 +1,48 @@
+{
+  "schema": 5,
+  "kind": "farkas",
+  "solver_free": true,
+  "note_key": "cert.note.farkas",
+  "note_args": {},
+  "note": "Non-negative rational multipliers whose combination cancels every monomial and closes the system. Verified by multiplying and adding in Fraction: no solver, no search. This is what linarith emits; with nonlinear=true the extra rows are products and squares of the hypotheses, which is what nlinarith adds.",
+  "provenance": {
+    "certo_version": "0.40.0",
+    "created": "2026-12-07T15:59:27+00:00",
+    "spec_path": "specs/eight_two_secant_high.py",
+    "spec_sha256": "71b49bd159ef4f0e34772e09059c9ada53372e4f186195e8bf306f39c9ad0aff"
+  },
+  "payload": {
+    "rows": [
+      {
+        "name": "deficit_cap",
+        "poly": {
+          "1": "-1079/2000",
+          "D": "1"
+        },
+        "rel": "<="
+      },
+      {
+        "name": "__goal__",
+        "poly": {
+          "1": "8006184326120932990329954165614848511811368371/36015000000000000000000000000000000000000000000",
+          "D": "-7420004009379919360824795334212093152744549/18007500000000000000000000000000000000000000"
+        },
+        "rel": "<"
+      }
+    ],
+    "multipliers": [
+      "7420004009379919360824795334212093152744549/18007500000000000000000000000000000000000000",
+      "1"
+    ],
+    "constant": "0",
+    "strict": true,
+    "nonlinear": false,
+    "base_rows": 2,
+    "sorts": {
+      "D": "Real"
+    },
+    "vacuous": false,
+    "derived": {},
+    "spec_path": "specs/eight_two_secant_high.py"
+  }
+}

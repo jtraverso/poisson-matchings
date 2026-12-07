@@ -1,0 +1,2 @@
+PASS: 105 perfect tests; exact degree-14 Taylor bounds.
+At mass 3.460241 and activity 25/12, the gap exceeds 4/10^7.

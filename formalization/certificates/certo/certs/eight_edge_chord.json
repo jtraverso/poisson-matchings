@@ -1,0 +1,70 @@
+{
+  "schema": 5,
+  "kind": "farkas",
+  "solver_free": true,
+  "note_key": "cert.note.farkas",
+  "note_args": {},
+  "note": "Non-negative rational multipliers whose combination cancels every monomial and closes the system. Verified by multiplying and adding in Fraction: no solver, no search. This is what linarith emits; with nonlinear=true the extra rows are products and squares of the hypotheses, which is what nlinarith adds.",
+  "provenance": {
+    "certo_version": "0.40.0",
+    "created": "2026-12-07T14:39:12+00:00",
+    "spec_path": "specs/eight_edge_chord.py",
+    "spec_sha256": "255078a1a35064809d3981c248d4f62c06d7c6d84a93d5b1fcb5e17cd33908d1"
+  },
+  "payload": {
+    "rows": [
+      {
+        "name": "deficit_cap",
+        "poly": {
+          "1": "-66/125",
+          "D": "1"
+        },
+        "rel": "<="
+      },
+      {
+        "name": "square_chord",
+        "poly": {
+          "Q": "1",
+          "D": "-39948244017/25000000000"
+        },
+        "rel": "<="
+      },
+      {
+        "name": "fourth_chord",
+        "poly": {
+          "R": "1",
+          "D": "-52663452601378617777537/39062500000000000000000"
+        },
+        "rel": "<="
+      },
+      {
+        "name": "__goal__",
+        "poly": {
+          "1": "82026112195399749563817779038451/546875000000000000000000000000000",
+          "D": "-2417417053/10500000000",
+          "Q": "-33597/1000000",
+          "R": "-3733/32000000"
+        },
+        "rel": "<"
+      }
+    ],
+    "multipliers": [
+      "7456919290490886323983434458041/26250000000000000000000000000000",
+      "33597/1000000",
+      "3733/32000000",
+      "1"
+    ],
+    "constant": "0",
+    "strict": true,
+    "nonlinear": false,
+    "base_rows": 4,
+    "sorts": {
+      "D": "Real",
+      "Q": "Real",
+      "R": "Real"
+    },
+    "vacuous": false,
+    "derived": {},
+    "spec_path": "specs/eight_edge_chord.py"
+  }
+}

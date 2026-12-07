@@ -1,0 +1,10 @@
+Preprint 1.0, local verification, 7 December 2026.
+Local command: lake build
+Lean 4.35.0-rc3 (470d5ce1400764999581fd26d5d72b00d990b0f4)
+Mathlib c55e6e786f49471c72fbddbec5415808896aec1e
+Build completed successfully (9052 jobs). Exit status 0.
+84 proof modules under Poisson/. No proof-module linter warnings. No proof placeholders.
+The statement-only Challenge.lean has 89 intended placeholders for its 89 registered claims.
+The published scope of the independent multi-kernel replays is recorded in comparator.txt.
+All 32 manuscript table declarations were audited with lake env lean AppendixAudit.lean.
+The full line-by-line output is in appendix-axioms.txt. Audit.lean also checks 140 declarations, comprising the 112 baseline declarations and all 28 public theorems from the eight new modules.

@@ -1,0 +1,41 @@
+PASS fixed-size matchings: 3894
+PASS partitions into equal blocks: 1254
+PASS multipartite transversals: 3248
+PASS exact parameter checks: 8396
+PASS direct counts n=6, q=3, all s=1..2: 10 partitions
+PASS direct counts n=9, q=3, all s=1..3: 280 partitions
+PASS direct counts n=12, q=3, all s=1..4: 15400 partitions
+PASS direct counts n=8, q=4, all s=1..2: 35 partitions
+PASS direct counts n=12, q=4, all s=1..3: 5775 partitions
+PASS direct counts n=8, q=2, all s=1..4: 105 partitions
+PASS direct counts n=10, q=2, all s=1..5: 945 partitions
+PASS directly enumerated partitions: 22550
+PASS 105 perfect matchings × 28 edges = 2940 witnesses
+PASS all 764 partial matchings are subsets of perfect matchings
+PASS K8: 105 perfect tests x 105 outcomes; histogram (60, 32, 12, 0, 1); excess 4/245
+PASS retained law: 525 outcomes, 764 disjoint inclusions, 105 complete rays, mass 521/160, p=521/4480
+PASS retained ray: 35 positive Bernstein coefficients and 7 positive tail coefficients
+PASS B=(8,6,6,2): all 16 inclusions, all secants, strict local failure at i=2
+PASS exact deficit margin 38945493/941192000000 at D=99/200, Q=D^2
+PASS rank thresholds: 4464 transversal and 558 triple-block cases
+PASS rational mass certificates, layer bound, mixture counterexample and width 1/26580199
+PASS activity 21/10, rational exponential bounds, admissible mass <346741/100000
+PASS exact negative profile, including equality and activities above one
+PASS 105 perfect tests, all 28 marginal probabilities, and exact score identities
+PASS two positive-root enclosures, Bernstein signs, both Taylor comparisons, width 1/10^12
+PASS four-edge Laplace profile over 105 perfect tests and both residual mass margins
+PASS contact: 18 Bernstein coefficients, 3 root intervals, strict small-root comparison, 64 rational bisections, opposite large-root comparisons at the 2 mass endpoints
+PASS switch: 50 forced-edge laws on n=2,4,6,8, 3184 switch images, 472 conditioned fibers
+PASS residual: activity 25/12, 2 rational endpoints, 210 perfect-test evaluations, both margins exceed 4/10^7
+PASS exterior: 764 partial matchings, 12+48 perfect tests, 28 edge incidences, exact exterior bound 652500/191419
+PASS stability ledger: 224 signed two-cycle decompositions at n=6,8,10
+PASS scalar Newton on [1.581,1.582]: increasing convex profile, quadratic error factor < 4, mass slope < 1/40
+PASS uniqueness on the Lean box: infinity norm of I-A*JF < 1/10
+3256263243110708124369221482629113026424322478723144660593560541472726247568580844636942391508742977761046/10^105 < theta < 3256263243110708124369221482629113026424322478723144660593560541472726247568580844636942391508742977761047/10^105
+1581109654157750614150658525788967852457624032567870317892261551229180158326647702234421127520456103104917/10^105 < t < 1581109654157750614150658525788967852457624032567870317892261551229180158326647702234421127520456103104918/10^105
+lower = 10926206356505772423/3355443200000000000
+upper = 109262063565057724231/33554432000000000000
+width = 1/33554432000000000000
+PASS 0 steps: exact width and enclosure of the 105-place certificate
+PASS 25 steps: exact width and enclosure of the 105-place certificate
+PASS 100 steps: exact width and enclosure of the 105-place certificate

@@ -1,0 +1,87 @@
+name: Lean proof freeze (Preprint 1.0)
+
+on:
+  push:
+    branches: [main]
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+jobs:
+  lean-freeze:
+    runs-on: ubuntu-latest
+    timeout-minutes: 180
+    steps:
+      - uses: actions/checkout@v4
+
+      - name: Compile pinned Lean and Mathlib
+        uses: leanprover/lean-action@v1
+        with:
+          lake-package-directory: formalization
+          auto-config: "false"
+          build: "true"
+          test: "false"
+
+      - name: Audit published theorems and all recorded axioms
+        shell: bash
+        run: |
+          set -euo pipefail
+          cd formalization
+          lake env lean AppendixAudit.lean > ../freeze-appendix-axioms.txt
+          diff -u verification/appendix-axioms.txt ../freeze-appendix-axioms.txt
+          lake env lean Audit.lean > ../freeze-axioms.txt
+          diff -u verification/axioms.txt ../freeze-axioms.txt
+          sha256sum --check verification/sources.sha256
+
+      - name: Replay independent arithmetic and finite checks
+        shell: bash
+        run: |
+          set -euo pipefail
+          cd formalization
+          python3 supplements/k6/verify.py
+          python3 supplements/common-mean/bisect.py --steps 8
+          python3 supplements/common-mean/verify.py
+          python3 scripts/check_sealed.py
+          python3 supplements/capped/verify.py
+          python3 -m pip install --user certo-math==0.40.0
+          python3 certificates/certo/replay.py
+
+      - name: Build deterministic full proof archive
+        shell: bash
+        run: |
+          set -euo pipefail
+          python3 - <<'PY'
+          from pathlib import Path
+          from zipfile import ZipFile, ZipInfo, ZIP_DEFLATED
+          import hashlib
+          root=Path("formalization")
+          out=Path("dist")
+          out.mkdir(exist_ok=True)
+          target=out/"poisson-matchings-proof.zip"
+          paths=sorted(p for p in root.rglob("*") if p.is_file() and ".lake" not in p.parts and "__pycache__" not in p.parts and ".git" not in p.parts)
+          with ZipFile(target,"w",compression=ZIP_DEFLATED,compresslevel=9) as z:
+              for p in paths:
+                  name=p.relative_to(root).as_posix()
+                  info=ZipInfo(name,date_time=(2026,12,7,0,0,0))
+                  info.compress_type=ZIP_DEFLATED
+                  info.external_attr=(0o100755 if p.stat().st_mode & 0o111 else 0o100644)<<16
+                  z.writestr(info,p.read_bytes(),compress_type=ZIP_DEFLATED,compresslevel=9)
+              assert z.testzip() is None
+          digest=hashlib.sha256(target.read_bytes()).hexdigest()
+          (out/"poisson-matchings-proof.zip.sha256").write_text(f"{digest}  poisson-matchings-proof.zip\n")
+          print(len(paths),"proof-source files; SHA-256",digest)
+          PY
+          cp freeze-appendix-axioms.txt dist/
+          cp freeze-axioms.txt dist/
+
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with:
+          name: poisson-matchings-proof-freeze
+          path: |
+            dist/
+            freeze-appendix-axioms.txt
+            freeze-axioms.txt
+          if-no-files-found: warn
+          retention-days: 30

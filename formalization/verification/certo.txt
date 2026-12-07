@@ -1,0 +1,23 @@
+certo 0.40.0  (commit df0ec25, clean tree, built 2026-11-12, certificate schema 5)
+valid	complete	farkas	617876cad2239a53	certificates/certo/certs/eight_residual_tuned.json	2 rows combined; pure exact arithmetic
+regenerated eight_residual_tuned: 617876cad2239a53
+exact Lean export matched: certo_eight_residual_tuned
+valid	complete	farkas	0e6323ef251fc5f1	certificates/certo/certs/profile_secant.json	35 rows combined; pure exact arithmetic
+regenerated profile_secant: 0e6323ef251fc5f1
+valid	complete	farkas	3940f138ec151d75	certificates/certo/certs/eight_edge_chord.json	4 rows combined; pure exact arithmetic
+regenerated eight_edge_chord: 3940f138ec151d75
+exact Lean export matched: certo_eight_edge_chord
+valid	complete	farkas	b818e95705eebd6c	certificates/certo/certs/eight_two_secant_low.json	2 rows combined; pure exact arithmetic
+regenerated eight_two_secant_low: b818e95705eebd6c
+exact Lean export matched: certo_eight_two_secant_low
+valid	complete	farkas	2e0c0d2583e5e8c4	certificates/certo/certs/eight_two_secant_high.json	2 rows combined; pure exact arithmetic
+regenerated eight_two_secant_high: 2e0c0d2583e5e8c4
+exact Lean export matched: certo_eight_two_secant_high
+valid	complete	farkas	2d5ee3bb46d4954d	certificates/certo/certs/three_classes.json	12 rows combined; pure exact arithmetic
+regenerated three_classes: 2d5ee3bb46d4954d
+valid	complete	farkas	9c79ae46e7692426	certificates/certo/certs/eight_linear.json	2 rows combined; pure exact arithmetic
+regenerated eight_obstruction: 9c79ae46e7692426
+exact Lean export matched: certo_eight_obstruction
+valid	complete	farkas	390a0cd67622a239	certificates/certo/certs/eight_deficit_margin.json	3 rows combined; pure exact arithmetic
+regenerated eight_deficit_margin: 390a0cd67622a239
+exact Lean export matched: certo_eight_deficit_margin

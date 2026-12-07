@@ -1,0 +1,236 @@
+{
+  "schema": 5,
+  "kind": "farkas",
+  "solver_free": true,
+  "note_key": "cert.note.farkas",
+  "note_args": {},
+  "note": "Non-negative rational multipliers whose combination cancels every monomial and closes the system. Verified by multiplying and adding in Fraction: no solver, no search. This is what linarith emits; with nonlinear=true the extra rows are products and squares of the hypotheses, which is what nlinarith adds.",
+  "provenance": {
+    "certo_version": "0.40.0",
+    "created": "2026-12-07T13:03:39+00:00",
+    "spec_path": "specs/three_classes.py",
+    "spec_sha256": "e93c160fbbc9d3e59f3c3517d9185caf75b581ec2ef5c0e2c60b109ec14f5fb3"
+  },
+  "payload": {
+    "rows": [
+      {
+        "name": "at_least_two_vertices_per_class",
+        "poly": {
+          "n": "-1",
+          "1": "2"
+        },
+        "rel": "<="
+      },
+      {
+        "name": "integer_threshold_failure",
+        "poly": {
+          "s": "-2",
+          "n": "1",
+          "1": "1"
+        },
+        "rel": "<="
+      },
+      {
+        "name": "__goal__",
+        "poly": {
+          "n n": "-2",
+          "n s": "4",
+          "s": "-2",
+          "n": "-1",
+          "1": "1"
+        },
+        "rel": "<"
+      },
+      {
+        "name": "at_least_two_vertices_per_class*integer_threshold_failure",
+        "poly": {
+          "n s": "-2",
+          "n n": "1",
+          "n": "-1",
+          "s": "4",
+          "1": "-2"
+        },
+        "rel": "<="
+      },
+      {
+        "name": "at_least_two_vertices_per_class*__goal__",
+        "poly": {
+          "n n n": "-2",
+          "n n s": "4",
+          "n s": "-10",
+          "n n": "3",
+          "n": "3",
+          "s": "4",
+          "1": "-2"
+        },
+        "rel": "<="
+      },
+      {
+        "name": "integer_threshold_failure*__goal__",
+        "poly": {
+          "n n s": "-8",
+          "n s s": "8",
+          "s s": "-4",
+          "s": "4",
+          "n n n": "2",
+          "n n": "3",
+          "n s": "-4",
+          "1": "-1"
+        },
+        "rel": "<="
+      },
+      {
+        "name": "at_least_two_vertices_per_class^2",
+        "poly": {
+          "n n": "-1",
+          "n": "4",
+          "1": "-4"
+        },
+        "rel": "<="
+      },
+      {
+        "name": "integer_threshold_failure^2",
+        "poly": {
+          "s s": "-4",
+          "n s": "4",
+          "s": "4",
+          "n n": "-1",
+          "n": "-2",
+          "1": "-1"
+        },
+        "rel": "<="
+      },
+      {
+        "name": "__goal__^2",
+        "poly": {
+          "n n n n": "-4",
+          "n n n s": "16",
+          "n n n": "-4",
+          "n n": "3",
+          "n n s s": "-16",
+          "n s s": "16",
+          "n s": "-12",
+          "s s": "-4",
+          "s": "4",
+          "n": "2",
+          "1": "-1"
+        },
+        "rel": "<="
+      },
+      {
+        "name": "sq_n",
+        "poly": {
+          "n n": "-1"
+        },
+        "rel": "<="
+      },
+      {
+        "name": "sq_s",
+        "poly": {
+          "s s": "-1"
+        },
+        "rel": "<="
+      },
+      {
+        "name": "sq_n_s",
+        "poly": {
+          "n n": "-1",
+          "n s": "2",
+          "s s": "-1"
+        },
+        "rel": "<="
+      }
+    ],
+    "multipliers": [
+      "0",
+      "3",
+      "1",
+      "2",
+      "0",
+      "0",
+      "0",
+      "0",
+      "0",
+      "0",
+      "0",
+      "0"
+    ],
+    "constant": "0",
+    "strict": true,
+    "nonlinear": true,
+    "base_rows": 3,
+    "sorts": {
+      "n": "Real",
+      "s": "Real"
+    },
+    "vacuous": false,
+    "derived": {
+      "at_least_two_vertices_per_class*integer_threshold_failure": {
+        "kind": "product",
+        "of": [
+          "at_least_two_vertices_per_class",
+          "integer_threshold_failure"
+        ]
+      },
+      "at_least_two_vertices_per_class*__goal__": {
+        "kind": "product",
+        "of": [
+          "at_least_two_vertices_per_class",
+          "__goal__"
+        ]
+      },
+      "integer_threshold_failure*__goal__": {
+        "kind": "product",
+        "of": [
+          "integer_threshold_failure",
+          "__goal__"
+        ]
+      },
+      "at_least_two_vertices_per_class^2": {
+        "kind": "square",
+        "of": {
+          "n": "-1",
+          "1": "2"
+        }
+      },
+      "integer_threshold_failure^2": {
+        "kind": "square",
+        "of": {
+          "s": "-2",
+          "n": "1",
+          "1": "1"
+        }
+      },
+      "__goal__^2": {
+        "kind": "square",
+        "of": {
+          "n n": "-2",
+          "n s": "4",
+          "s": "-2",
+          "n": "-1",
+          "1": "1"
+        }
+      },
+      "sq_n": {
+        "kind": "square",
+        "of": {
+          "n": "1"
+        }
+      },
+      "sq_s": {
+        "kind": "square",
+        "of": {
+          "s": "1"
+        }
+      },
+      "sq_n_s": {
+        "kind": "square",
+        "of": {
+          "n": "1",
+          "s": "-1"
+        }
+      }
+    },
+    "spec_path": "specs/three_classes.py"
+  }
+}

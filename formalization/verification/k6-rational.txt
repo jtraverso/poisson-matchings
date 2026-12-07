@@ -1,0 +1,6 @@
+Hit coefficients agree for all 76 matchings and all four degrees.
+Stationary quadratic has signs (-,+,-) at (0,1/2,3/5) throughout [2.264,2.265].
+Both endpoint comparisons have a certified rational margin greater than 10^(-40).
+2.264506882751159879826397660778600671 < theta_3 < 2.264506882751159879826397660778600672
+0.567078289836022917756530768538 < t_* < 0.567078289836022917756530768539
+2.279240779943873556000368818522 < quadratic_bound < 2.279240779943873556000368818523

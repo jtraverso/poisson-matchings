@@ -1,0 +1,48 @@
+{
+  "schema": 5,
+  "kind": "farkas",
+  "solver_free": true,
+  "note_key": "cert.note.farkas",
+  "note_args": {},
+  "note": "Non-negative rational multipliers whose combination cancels every monomial and closes the system. Verified by multiplying and adding in Fraction: no solver, no search. This is what linarith emits; with nonlinear=true the extra rows are products and squares of the hypotheses, which is what nlinarith adds.",
+  "provenance": {
+    "certo_version": "0.40.0",
+    "created": "2026-12-07T16:53:49+00:00",
+    "spec_path": "specs/eight_residual_tuned.py",
+    "spec_sha256": "d44f3d5baf5d88c594f11d36edae6cce7af880453ec45684db01342cd0eadb5c"
+  },
+  "payload": {
+    "rows": [
+      {
+        "name": "deficit_cap",
+        "poly": {
+          "1": "-539759/1000000",
+          "D": "1"
+        },
+        "rel": "<="
+      },
+      {
+        "name": "__goal__",
+        "poly": {
+          "D": "-1",
+          "1": "1013423640124878095048899654961158462164209495787060041223865457/1877548274458800923051097508309470331941418668197707254471500000"
+        },
+        "rel": "<"
+      }
+    ],
+    "multipliers": [
+      "1",
+      "1"
+    ],
+    "constant": "122102540335247524629947094130531682593718667542515166177/3755096548917601846102195016618940663882837336395414508943000000",
+    "strict": true,
+    "nonlinear": false,
+    "base_rows": 2,
+    "sorts": {
+      "D": "Real"
+    },
+    "vacuous": false,
+    "derived": {},
+    "spec_path": "specs/eight_residual_tuned.py"
+  }
+}

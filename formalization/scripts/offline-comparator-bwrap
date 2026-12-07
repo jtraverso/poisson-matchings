@@ -1,0 +1,21 @@
+#!/usr/bin/python3
+"""Use a separate empty network namespace for each offline Comparator stage."""
+import os
+import sys
+
+switches = sys.argv[1:]
+end = switches.index("--")
+options = switches[:end]
+if "--unshare-all" not in options:
+    raise SystemExit("expected Comparator's complete namespace isolation")
+if "--share-net" in options:
+    os.execv("/usr/bin/bwrap", ["bwrap", *switches])
+# unshare creates the offline namespace without initiating loopback configuration.
+# Bubblewrap inherits this empty namespace and applies all its standard restrictions.
+index = options.index("--unshare-all") + 1
+adapted = switches[:index] + ["--share-net"] + switches[index:]
+os.execv("/usr/bin/unshare", ["unshare", "--map-root-user", "--net", "--",
+                            "/bin/sh", "-ec",
+                            'test "$(wc -l </proc/self/net/route)" -le 1; '
+                            'test "$(awk -F: \'NR>2 {gsub(/ /,"",$1); print $1}\' /proc/self/net/dev)" = lo; '
+                            'exec "$@"', "verify-offline-netns", "/usr/bin/bwrap", *adapted])
