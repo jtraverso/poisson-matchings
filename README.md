@@ -4,6 +4,8 @@
 
 [![Release v1.0](https://img.shields.io/badge/Release-v1.0-blue)](https://github.com/jtraverso/poisson-matchings/releases/tag/v1.0) [![Lean 4](https://img.shields.io/badge/Lean-4.35.0--rc3-blue)](https://github.com/jtraverso/poisson-matchings/tree/v1.0/formalization) [![Verification](https://img.shields.io/badge/Verification-PASS-brightgreen)](https://github.com/jtraverso/poisson-matchings/actions/runs/47945449664)
 
+**Preprint on alphaXiv / Preprint en alphaXiv:** [Read the paper / Leer el artículo](https://www.alphaxiv.org/abs/2612.poisson-bounds-marked-matchings-retained-mass)
+
 **DOI (reserved / reservado):** [10.5281/zenodo.24954502](https://doi.org/10.5281/zenodo.24954502). Zenodo deposit activation is separate from the GitHub release.
 
 This paper characterizes when a uniform perfect matching admits a scale-one Poisson comparison on a prescribed set of marked edges. It then determines the optimal expected size of a partial matching under the full Poisson comparison and a common perfect-test mean. The mathematical manuscript and the separate formal companion are available in English and Spanish.
