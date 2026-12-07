@@ -1,13 +1,15 @@
-# Preprint 1.0 — release gate
+# Release gate · Preprint 1.0
 
-- [x] All 150 source blobs imported into the official repository match the original mathematical freeze, SHA-identically.
-- [x] Bilingual complete manuscripts committed as LaTeX and Markdown.
-- [x] Bilingual formal companion source committed and scope clarified.
-- [x] DOI 10.5281/zenodo.24954502 and official repository URL appear in manuscript metadata.
-- [ ] Fresh GitHub Actions freeze passed.
-- [ ] The proof source ZIP is included in the distribution and the GitHub release.
-- [ ] Both manuscript and companion PDFs were compiled and audited.
-- [ ] The SHA-256 release manifest and distribution ZIP were verified.
-- [ ] GitHub release v1.0 was created.
+- [x] Complete original Lean/Mathlib source freeze imported into official repository.
+- [x] Fresh [Lean kernel and axiom freeze PASS](https://github.com/jtraverso/poisson-matchings/actions/runs/47933993839).
+- [x] Eight Certo-Math certificates and the five named exact-arithmetic scripts replayed.
+- [x] Full bilingual EN/ES manuscript and companion in Markdown, TeX and PDF, audited.
+- [x] Complete proof ZIP with 150 frozen source files, scripts and certificates.
+- [x] Standalone extracted-distribution verification and internal 129-file SHA-256 source checks.
+- [x] Official repository and reserved DOI metadata.
+- [x] Claude Opus 5.5 and ChatGPT/Codex disclosure, author responsibility, upstream Mathlib attribution.
+- [x] Deterministic full edition ZIP and SHA-256 generated.
+- [ ] GitHub **Release** entry and immutable `v1.0` tag created (requires a separate authorized publication action).
+- [ ] Zenodo deposit activated (DOI `10.5281/zenodo.24954502` reserved).
 
-The workflow sets the final gate status after verification. A GitHub release in a private repository is visible only to authorized users. Zenodo publication/DOI activation remains separate.
+**Technical decision: PASS. Public/official release entry: NOT YET COMPLETED.** The repository remains private.

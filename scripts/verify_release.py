@@ -2,7 +2,7 @@
 """Release gate for the bilingual Poisson preprint; requires the proof ZIP."""
 from pathlib import Path
 from zipfile import ZipFile
-import hashlib, re, subprocess, sys
+import hashlib, re, subprocess, sys, tempfile
 R=Path(__file__).resolve().parents[1]
 P=R/'preprints/POISSON'
 DOI='10.5281/zenodo.24954502'
@@ -49,8 +49,18 @@ def verify():
                      'scripts/check_sealed.py','certificates/certo/replay.py'):
             check(name in names,'proof archive contains '+name)
         check(z.read('verification/appendix-axioms.txt')==ax,'proof archive matches axiom audit')
-    # The GitHub tree has the same complete frozen source under formalization/.
-    check((source/'Poisson/AsymptoticOrder.lean').is_file(),'complete Lean sources in repository')
+        checks=[line.split('  ',1) for line in z.read('verification/sources.sha256').decode('utf8').splitlines() if line.strip()]
+        check(all(name in names and hashlib.sha256(z.read(name)).hexdigest()==digest for digest,name in checks),
+              f'proof ZIP: {len(checks)} pinned source SHA-256 checks')
+        if source.exists():
+            check((source/'Poisson/AsymptoticOrder.lean').is_file(),'complete Lean sources in repository')
+            check(all((source/name).is_file() and hashlib.sha256((source/name).read_bytes()).hexdigest()==digest
+                      for digest,name in checks),'repository matches proof source checksum manifest')
+        with tempfile.TemporaryDirectory(prefix='poisson-capped-') as tmp:
+            script=Path(tmp)/'verify.py'
+            script.write_bytes(z.read('supplements/capped/verify.py'))
+            proc=subprocess.run([sys.executable,str(script)],capture_output=True,text=True,timeout=120)
+            check(proc.returncode==0,'strict capped-mass rational certificate (from proof ZIP)')
     check((R/'CITATION.cff').is_file() and REPO in (R/'CITATION.cff').read_text(),'official repository in CITATION.cff')
     import fitz
     for lang in ('en','es'):
@@ -62,9 +72,6 @@ def verify():
                     for w in page.get_text('words'):
                         if min(w[0],w[1]) < -0.6 or w[2]>page.rect.width+0.6 or w[3]>page.rect.height+0.6:
                             raise AssertionError(stem+' PDF text outside page')
-    # Independent rational verifier is included both in the proof ZIP and in this checkout.
-    q=subprocess.run([sys.executable,str(source/'supplements/capped/verify.py')],capture_output=True,text=True,timeout=120)
-    check(q.returncode==0,'strict capped-mass rational certificate')
     manifest=P/'04_integrity/manifest_sha256.txt'
     if manifest.is_file():
         rows=[line.split('  ',1) for line in manifest.read_text().splitlines() if line.strip()]
