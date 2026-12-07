@@ -31,4 +31,4 @@ The pinned Lean project is at [formalization/](../../../../formalization/) and i
 
 ## Attribution and related work
 
-The adaptation of Hermite–Lindemann comes from Mathlib PR #28013 at upstream commit `5c8ad56960976888c5b34594e3854b60b45f7f8c`, with compatible lemmas for pinned Mathlib `c55e6e786f49471c72fbddbec5415808896aec1e` and Lean `4.35.0-rc3`. The author's Baranyai theorem and Edmonds matching-polytope formalizations are related work, not imports or proof dependencies. Eight Certo-Math 0.40.0 certificates are an independent exact-arithmetic check of selected inequalities.
+The adaptation of Hermite–Lindemann comes from Mathlib PR #28013 at upstream commit `5c8ad5696097`, with compatible lemmas for pinned Mathlib `c55e6e786f49471c72fbddbec5415808896aec1e` and Lean `4.35.0-rc3`. The author's Baranyai theorem and Edmonds matching-polytope formalizations are related work, not imports or proof dependencies. Eight Certo-Math 0.40.0 certificates are an independent exact-arithmetic check of selected inequalities.
