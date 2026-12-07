@@ -31,4 +31,4 @@ El proyecto Lean con versiones fijadas está en [formalization/](../../../../for
 
 ## Atribución y trabajos relacionados
 
-La adaptación de Hermite–Lindemann procede del PR #28013 de Mathlib, commit upstream `5c8ad56960976888c5b34594e3854b60b45f7f8c`, con lemas de compatibilidad para Mathlib `c55e6e786f49471c72fbddbec5415808896aec1e` y Lean `4.35.0-rc3`. Las formalizaciones del autor sobre Baranyai y el politopo de emparejamientos de Edmonds son trabajos relacionados, no importaciones ni dependencias de prueba. Ocho certificados de Certo-Math 0.40.0 constituyen una comprobación aritmética exacta adicional.
+La adaptación de Hermite–Lindemann procede del PR #28013 de Mathlib, commit upstream `5c8ad5696097`, con lemas de compatibilidad para Mathlib `c55e6e786f49471c72fbddbec5415808896aec1e` y Lean `4.35.0-rc3`. Las formalizaciones del autor sobre Baranyai y el politopo de emparejamientos de Edmonds son trabajos relacionados, no importaciones ni dependencias de prueba. Ocho certificados de Certo-Math 0.40.0 constituyen una comprobación aritmética exacta adicional.
