@@ -73,7 +73,8 @@ def verify():
             check(f.is_file() and hashlib.sha256(f.read_bytes()).hexdigest()==sha,'SHA-256 '+path)
         actual={str(f.relative_to(R)) for f in R.rglob('*') if f.is_file() and f!=manifest
                 and 'formalization' not in f.parts and 'archives' not in f.parts
-                and '.github' not in f.parts and '.lake' not in f.parts}
+                and '.github' not in f.parts and '.lake' not in f.parts
+                and '.git' not in f.parts and '__pycache__' not in f.parts}
         check({name for _,name in rows}==actual,'complete manifest coverage')
     print('PASS: Release 1.0 preflight complete')
 if __name__=='__main__': verify()
