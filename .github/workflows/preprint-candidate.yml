@@ -1,0 +1,115 @@
+name: Prepare audited bilingual Preprint 1.0
+
+on:
+  push:
+    branches: [release/v1.0]
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+jobs:
+  package:
+    runs-on: ubuntu-latest
+    timeout-minutes: 120
+    steps:
+      - uses: actions/checkout@v4
+      - name: Install PDF build tools
+        run: |
+          sudo apt-get update -qq
+          sudo apt-get install -y -qq texlive-xetex texlive-latex-extra texlive-fonts-recommended texlive-lang-spanish fonts-lmodern pandoc
+          python3 -m pip install --user pymupdf
+      - name: Build manuscripts and formal companions
+        shell: bash
+        run: |
+          set -euo pipefail
+          d=preprints/POISSON/01_manuscript
+          cp preprints/POISSON/03_reproducibility/series_en.tex "$d/series_en.tex"
+          cp preprints/POISSON/03_reproducibility/series_es.tex "$d/series_es.tex"
+          for lang in en es; do
+            (cd "$d"; xelatex -halt-on-error -interaction=nonstopmode "poisson-matchings-$lang.tex"; xelatex -halt-on-error -interaction=nonstopmode "poisson-matchings-$lang.tex")
+          done
+          rm "$d/series_en.tex" "$d/series_es.tex"
+          d=preprints/POISSON/05_formalization
+          for lang in en es; do
+            pandoc -s "$d/companion-$lang.md" -o "$d/companion-$lang.tex" -V documentclass=article -V papersize=a4 -V fontsize=10pt -V geometry:margin=0.8in -V mainfont=lmroman10-regular.otf -V monofont=lmmono10-regular.otf -V lang="$([ "$lang" = en ] && echo en-US || echo es-CL)"
+            (cd "$d"; xelatex -halt-on-error -interaction=nonstopmode "companion-$lang.tex"; xelatex -halt-on-error -interaction=nonstopmode "companion-$lang.tex")
+          done
+          find preprints/POISSON -maxdepth 3 -type f \( -name '*.aux' -o -name '*.log' -o -name '*.out' \) -delete
+      - name: Produce full self-contained proof source archive
+        shell: bash
+        run: |
+          set -euo pipefail
+          (cd formalization && sha256sum --check verification/sources.sha256)
+          python3 - <<'PY'
+          from pathlib import Path
+          from zipfile import ZipFile, ZipInfo, ZIP_DEFLATED
+          root=Path('formalization')
+          out=Path('preprints/POISSON/05_formalization/poisson-matchings-proof.zip')
+          paths=sorted(p for p in root.rglob('*') if p.is_file() and '.lake' not in p.parts and '__pycache__' not in p.parts)
+          with ZipFile(out,'w',ZIP_DEFLATED,compresslevel=9) as z:
+              for p in paths:
+                  info=ZipInfo(p.relative_to(root).as_posix(),date_time=(2026,12,7,0,0,0))
+                  info.compress_type=ZIP_DEFLATED
+                  info.external_attr=(0o100644)<<16
+                  z.writestr(info,p.read_bytes())
+              assert z.testzip() is None
+          print('PROOF SOURCE FILES',len(paths),out.stat().st_size)
+          PY
+      - name: Write local audit manifest and test exact arithmetic
+        shell: bash
+        run: |
+          set -euo pipefail
+          python3 formalization/supplements/k6/verify.py
+          python3 formalization/supplements/common-mean/bisect.py --steps 8
+          python3 formalization/supplements/common-mean/verify.py
+          python3 formalization/scripts/check_sealed.py
+          python3 formalization/supplements/capped/verify.py
+          python3 - <<'PY'
+          from pathlib import Path
+          import hashlib
+          manifest=Path('preprints/POISSON/04_integrity/manifest_sha256.txt')
+          manifest.parent.mkdir(parents=True,exist_ok=True)
+          files=sorted(p for p in Path('.').rglob('*') if p.is_file() and p!=manifest
+                       and 'formalization' not in p.parts and '.github' not in p.parts
+                       and '.git' not in p.parts and '.lake' not in p.parts
+                       and '__pycache__' not in p.parts)
+          manifest.write_text(''.join(hashlib.sha256(p.read_bytes()).hexdigest()+'  '+p.as_posix()+'\n' for p in files))
+          print('RELEASE MANIFEST',len(files))
+          PY
+          python3 scripts/verify_release.py
+      - name: Assemble distribution ZIP
+        shell: bash
+        run: |
+          set -euo pipefail
+          python3 - <<'PY'
+          from pathlib import Path
+          from zipfile import ZipFile,ZipInfo,ZIP_DEFLATED
+          import hashlib
+          archive=Path('poisson-matchings-preprint-v1.0.zip')
+          roots=[Path(s) for s in ('README.md','CITATION.cff','LICENSE.md','NOTICE.md')]
+          files=roots+sorted(p for d in ('preprints/POISSON','publication','scripts') for p in Path(d).rglob('*') if p.is_file() and '__pycache__' not in p.parts)
+          with ZipFile(archive,'w',ZIP_DEFLATED,compresslevel=9) as z:
+              for p in files:
+                  zi=ZipInfo('poisson-matchings-preprint-1.0/'+p.as_posix(),date_time=(2026,12,7,0,0,0))
+                  zi.compress_type=ZIP_DEFLATED
+                  zi.external_attr=(0o100644)<<16
+                  z.writestr(zi,p.read_bytes())
+              assert z.testzip() is None
+          digest=hashlib.sha256(archive.read_bytes()).hexdigest()
+          Path(str(archive)+'.sha256').write_text(digest+'  '+archive.name+'\n')
+          print('PASS DISTRIBUTION ZIP',len(files),'SHA-256',digest)
+          PY
+          sha256sum --check poisson-matchings-preprint-v1.0.zip.sha256
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with:
+          name: poisson-matchings-preprint-v1.0-candidate
+          path: |
+            poisson-matchings-preprint-v1.0.zip
+            poisson-matchings-preprint-v1.0.zip.sha256
+            preprints/POISSON/01_manuscript/*.pdf
+            preprints/POISSON/05_formalization/*.pdf
+            preprints/POISSON/05_formalization/poisson-matchings-proof.zip
+          if-no-files-found: warn
+          retention-days: 30
