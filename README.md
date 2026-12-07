@@ -6,10 +6,14 @@
 
 ## Bilingual editions
 
+The full edition has been audited in PDF, Markdown and LaTeX for both languages. **Compiled PDFs, the two formal-companion TeX sources, the complete proof ZIP, and the final distribution archive are available in the [verified GitHub Actions artifact](https://github.com/jtraverso/poisson-matchings/actions/runs/47937165638/artifacts/16112636373)**. The GitHub release asset upload remains a separate publication step. The complete source versions available directly in this repository are:
+
 | Document | English | Español |
 |---|---|---|
-| Manuscript | [PDF](preprints/POISSON/01_manuscript/poisson-matchings-en.pdf) · [MD](preprints/POISSON/01_manuscript/poisson-matchings-en.md) · [TeX](preprints/POISSON/01_manuscript/poisson-matchings-en.tex) | [PDF](preprints/POISSON/01_manuscript/poisson-matchings-es.pdf) · [MD](preprints/POISSON/01_manuscript/poisson-matchings-es.md) · [TeX](preprints/POISSON/01_manuscript/poisson-matchings-es.tex) |
-| Formal companion | [PDF](preprints/POISSON/05_formalization/companion-en.pdf) · [MD](preprints/POISSON/05_formalization/companion-en.md) · [TeX](preprints/POISSON/05_formalization/companion-en.tex) | [PDF](preprints/POISSON/05_formalization/companion-es.pdf) · [MD](preprints/POISSON/05_formalization/companion-es.md) · [TeX](preprints/POISSON/05_formalization/companion-es.tex) |
+| Manuscript | [Markdown](preprints/POISSON/01_manuscript/poisson-matchings-en.md) · [LaTeX](preprints/POISSON/01_manuscript/poisson-matchings-en.tex) | [Markdown](preprints/POISSON/01_manuscript/poisson-matchings-es.md) · [LaTeX](preprints/POISSON/01_manuscript/poisson-matchings-es.tex) |
+| Formal companion | [Markdown](preprints/POISSON/05_formalization/companion-en.md) | [Markdown](preprints/POISSON/05_formalization/companion-es.md) |
+
+**Verification:** [Fresh Lean freeze — PASS](https://github.com/jtraverso/poisson-matchings/actions/runs/47933993839) · [Bilingual distribution — PASS](https://github.com/jtraverso/poisson-matchings/actions/runs/47937165638).
 
 ## Mathematical contribution
 
