@@ -23,3 +23,7 @@ The third candidate removes that source of generated proof names from eight addi
 ## Third replay: arithmetic tactic repair
 
 Run [47957173040](https://github.com/jtraverso/poisson-matchings/actions/runs/47957173040) passed the static gate but failed the Lean build before Comparator. The six reported failures were in GeneralContactAlgebra (four arithmetic tactics after unfolding new explicit natural casts), FixedEight (one numerical definitional equality), and NoteBisection (one cast-normalization mismatch). The next registry-only candidate adds local numeral normalization at those proof steps, without changing the statement contract, source formulas, or permitted axioms. The original v1.0 is unchanged. Fresh full build and comparison are required; no PASS is claimed yet.
+
+## Fourth replay: two remaining downstream arithmetic failures
+
+Run [47959772558](https://github.com/jtraverso/poisson-matchings/actions/runs/47959772558) reached QuarterLower and AsymptoticUpper after the preceding six failures were removed. The two errors were at QuarterLower.lean:200 and AsymptoticUpper.lean:117: linarith/nlinarith treated an explicit cast of 32 or 2 as distinct from the numeral. This candidate adds local norm_num normalization at both sites, without changing formulas or target statements. Fresh build and full 93-target comparison still required. No PASS claimed for this candidate. The original v1.0 is unchanged.

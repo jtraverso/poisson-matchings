@@ -114,6 +114,7 @@ theorem general_common_mean_excess_upper {r : ℕ} (hr : 5 ≤ r) {m : ℝ}
     have dh : d^2 ≤ 1/4 := by nlinarith [mul_nonneg (by linarith : 0 ≤ 1/2-d) (by linarith : 0 ≤ 1/2+d)]
     change layerSign r d 1 < 0 at hg
     unfold layerSign at hg
+    norm_num at hg
     nlinarith [mul_nonneg (by linarith : 0 ≤ 2*(r:ℝ)-3) (sub_nonneg.mpr dh)]
   let v := Real.sqrt (r:ℝ)
   let s := (r:ℝ)-2*v

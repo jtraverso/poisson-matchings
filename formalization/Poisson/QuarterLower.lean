@@ -197,7 +197,7 @@ theorem quarter_gain_admitted {r : ℕ} (hr : 2 ≤ r) :
     have hp := Real.sqrt_pos.mpr (Real.sqrt_pos.mpr hR)
     unfold quarterGain
     apply div_le_div_of_nonneg_left zero_le_one (by positivity)
-    nlinarith [mul_nonneg hp.le (sub_nonneg.mpr h2),Real.sq_sqrt (Real.sqrt_nonneg (r:ℝ))]
+    norm_num <;> nlinarith [mul_nonneg hp.le (sub_nonneg.mpr h2),Real.sq_sqrt (Real.sqrt_nonneg (r:ℝ))]
 
 /-- Explicit combined lower bounds for the global optimum over all
 matching laws with common perfect-test means. -/
