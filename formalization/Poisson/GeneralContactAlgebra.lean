@@ -8,11 +8,11 @@ namespace PoissonRoute
 
 /-- The sign of consecutive normalized coefficients of the two-layer law. -/
 def layerSign (r d j : ℝ) : ℝ :=
-  r - (2*r-1)*d^2 - d + j*d*(2*d-1)
+  r - (((2 : ℕ) : ℝ)*r-1)*d^(2 : ℕ) - d + j*d*(((2 : ℕ) : ℝ)*d-1)
 
 /-- The disjoint-edge factor before taking account of the possible deletion. -/
 noncomputable def layerBase (r : ℕ) (j : ℕ) : ℝ :=
-  ∏ i ∈ Finset.range j, ((r:ℝ)-i)/(2*r-1-2*i)
+  ∏ i ∈ Finset.range j, ((r:ℝ)-i)/(((2 : ℕ) : ℝ)*(r:ℝ)-1-((2 : ℕ) : ℝ)*(i:ℝ))
 
 /-- The jth factorial coefficient on a perfect test, with deletion probability d. -/
 noncomputable def layerMoment (r : ℕ) (d : ℝ) (j : ℕ) : ℝ :=

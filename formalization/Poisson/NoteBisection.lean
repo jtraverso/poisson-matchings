@@ -11,17 +11,17 @@ namespace PoissonRoute
 /-- The stationary cubic obtained by removing the zero at the origin from
 the derivative of the exponentially normalized hitting polynomial. -/
 noncomputable def eightStationaryCubic (m t : ℝ) : ℝ :=
-  let k := m/7
-  let a := (3*m-6)/35
-  let b := (3*m-8)/105
-  let c := (m-3)/105
-  (2*a-k^2)+(3*b-k*a)*t+(4*c-k*b)*t^2+(-k*c)*t^3
+  let k := m/((7 : ℕ) : ℝ)
+  let a := (((3 : ℕ) : ℝ)*m-((6 : ℕ) : ℝ))/((35 : ℕ) : ℝ)
+  let b := (((3 : ℕ) : ℝ)*m-((8 : ℕ) : ℝ))/((105 : ℕ) : ℝ)
+  let c := (m-((3 : ℕ) : ℝ))/((105 : ℕ) : ℝ)
+  (((2 : ℕ) : ℝ)*a-k^(2 : ℕ))+(((3 : ℕ) : ℝ)*b-k*a)*t+(((4 : ℕ) : ℝ)*c-k*b)*t^(2 : ℕ)+(-k*c)*t^(3 : ℕ)
 
 /-- Test at the isolated outer stationary point. The interval is fixed
 throughout the bisection and contains exactly one root of the cubic. -/
 def eightOuterTest (m : ℝ) : Prop :=
-  ∀ t ∈ Icc (1581109654113/10^12 : ℝ) (1581109654177/10^12),
-    eightStationaryCubic m t = 0 → eightLayerRay m t ≤ Real.exp (m*t/7)
+  ∀ t ∈ Icc (((1581109654113 : ℕ) : ℝ)/((10 : ℕ) : ℝ)^(12 : ℕ)) (((1581109654177 : ℕ) : ℝ)/((10 : ℕ) : ℝ)^(12 : ℕ)),
+    eightStationaryCubic m t = 0 → eightLayerRay m t ≤ Real.exp (m*t/((7 : ℕ) : ℝ))
 
 theorem eight_outer_root_unique {m : ℝ}
     (hm : m ∈ Icc (3256263243110/10^12 : ℝ) (3256263243111/10^12)) :

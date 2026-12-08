@@ -13,7 +13,7 @@ theorem eight_edge_rows : ∀ e ∈ eightEdges,
     (eightOutcomes.filter (fun f => e ∈ f)).card = 15 := by decide
 
 noncomputable def uniformEight (m : Finset EdgeCode) : ℝ :=
-  if m ∈ eightOutcomes then 1/105 else 0
+  if m ∈ eightOutcomes then 1/((105 : ℕ) : ℝ) else 0
 
 private theorem partial_sum_uniform (v : Finset EdgeCode → ℝ) :
     (∑ m ∈ eightPartials, uniformEight m * v m) =

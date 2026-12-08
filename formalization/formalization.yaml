@@ -879,3 +879,5 @@ review:
   notes: See verification/build.txt, verification/appendix-axioms.txt, verification/axioms.txt
     and verification/comparator.txt for the local build, the manuscript and baseline axiom audits,
     and the exact scopes of the independent registry replays. Human review is pending.
+
+# Registry-only follow-up: diagnostics in run 47955085195 confirmed proof-cache names in numeral instance arguments. Normalize the eight additional affected public definitions with explicit Nat-to-Real casts on both sides; no target removed. Replay pending.

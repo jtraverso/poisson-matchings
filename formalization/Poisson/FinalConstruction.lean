@@ -11,7 +11,7 @@ namespace PoissonRoute
 sizes three and four, expressed through expected size rather than the
 probability of retaining the perfect matching. -/
 noncomputable def eightLayerRay (μ u : ℝ) : ℝ :=
-  1 + μ*u/7 + (3*μ-6)*u^2/35 + (3*μ-8)*u^3/105 + (μ-3)*u^4/105
+  1 + μ*u/((7 : ℕ) : ℝ) + (((3 : ℕ) : ℝ)*μ-((6 : ℕ) : ℝ))*u^(2 : ℕ)/((35 : ℕ) : ℝ) + (((3 : ℕ) : ℝ)*μ-((8 : ℕ) : ℝ))*u^(3 : ℕ)/((105 : ℕ) : ℝ) + (μ-((3 : ℕ) : ℝ))*u^(4 : ℕ)/((105 : ℕ) : ℝ)
 
 private theorem layer_ray_row (S : Finset EightBlock) (hS : pairCompatible blockDisjoint S)
     (u : ℝ) (hu : 0 ≤ u) :

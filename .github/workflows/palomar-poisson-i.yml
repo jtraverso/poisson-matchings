@@ -56,7 +56,7 @@ jobs:
             {
               printf 'module\nimport %s\n' "$mod"
               printf 'set_option pp.all true\nset_option pp.proofs true\n'
-              for name in eightLayerRay eightStationaryCubic eightOuterTest eightMassBracket layerSign layerBase layerMoment layerProfile sixStationary quarterGain optimalCommonMass; do
+              for name in eightLayerRay eightStationaryCubic eightOuterTest eightMassBracket layerSign layerBase layerMoment layerProfile sixStationary sixLayerRay uniformEight generalLayerRay quarterGain optimalCommonMass; do
                 printf '#print PoissonRoute.%s\n' "$name"
               done
             } > "$tmp/$mod.lean"

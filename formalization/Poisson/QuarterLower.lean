@@ -11,7 +11,7 @@ open scoped BigOperators
 namespace PoissonRoute
 
 /-- The lower bound for the excess retained mass. -/
-noncomputable def quarterGain (r : ℕ) : ℝ := 1/(32*Real.sqrt (Real.sqrt r))
+noncomputable def quarterGain (r : ℕ) : ℝ := 1/(((32 : ℕ) : ℝ)*Real.sqrt (Real.sqrt r))
 
 private theorem quarterGain_range {r : ℕ} (hr : 512 ≤ r) :
     0 ≤ quarterGain r ∧ quarterGain r ≤ 1/10 := by

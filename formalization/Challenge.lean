@@ -20,7 +20,7 @@ section InlineSpec0
 namespace PoissonRoute
 
 noncomputable def eightLayerRay (μ u : ℝ) : ℝ :=
-  1 + μ*u/7 + (3*μ-6)*u^2/35 + (3*μ-8)*u^3/105 + (μ-3)*u^4/105
+  1 + μ*u/((7 : ℕ) : ℝ) + (((3 : ℕ) : ℝ)*μ-((6 : ℕ) : ℝ))*u^(2 : ℕ)/((35 : ℕ) : ℝ) + (((3 : ℕ) : ℝ)*μ-((8 : ℕ) : ℝ))*u^(3 : ℕ)/((105 : ℕ) : ℝ) + (μ-((3 : ℕ) : ℝ))*u^(4 : ℕ)/((105 : ℕ) : ℝ)
 
 end PoissonRoute
 end InlineSpec0
@@ -31,15 +31,15 @@ open scoped Topology
 namespace PoissonRoute
 
 noncomputable def eightStationaryCubic (m t : ℝ) : ℝ :=
-  let k := m/7
-  let a := (3*m-6)/35
-  let b := (3*m-8)/105
-  let c := (m-3)/105
-  (2*a-k^2)+(3*b-k*a)*t+(4*c-k*b)*t^2+(-k*c)*t^3
+  let k := m/((7 : ℕ) : ℝ)
+  let a := (((3 : ℕ) : ℝ)*m-((6 : ℕ) : ℝ))/((35 : ℕ) : ℝ)
+  let b := (((3 : ℕ) : ℝ)*m-((8 : ℕ) : ℝ))/((105 : ℕ) : ℝ)
+  let c := (m-((3 : ℕ) : ℝ))/((105 : ℕ) : ℝ)
+  (((2 : ℕ) : ℝ)*a-k^(2 : ℕ))+(((3 : ℕ) : ℝ)*b-k*a)*t+(((4 : ℕ) : ℝ)*c-k*b)*t^(2 : ℕ)+(-k*c)*t^(3 : ℕ)
 
 def eightOuterTest (m : ℝ) : Prop :=
-  ∀ t ∈ Icc (1581109654113/10^12 : ℝ) (1581109654177/10^12),
-    eightStationaryCubic m t = 0 → eightLayerRay m t ≤ Real.exp (m*t/7)
+  ∀ t ∈ Icc (((1581109654113 : ℕ) : ℝ)/((10 : ℕ) : ℝ)^(12 : ℕ)) (((1581109654177 : ℕ) : ℝ)/((10 : ℕ) : ℝ)^(12 : ℕ)),
+    eightStationaryCubic m t = 0 → eightLayerRay m t ≤ Real.exp (m*t/((7 : ℕ) : ℝ))
 
 noncomputable def eightMassBracket : ℕ → ℚ × ℚ
   | 0 => (3256263243110/10^12, 3256263243111/10^12)
@@ -57,10 +57,10 @@ open scoped BigOperators
 namespace PoissonRoute
 
 def layerSign (r d j : ℝ) : ℝ :=
-  r - (2*r-1)*d^2 - d + j*d*(2*d-1)
+  r - (((2 : ℕ) : ℝ)*r-1)*d^(2 : ℕ) - d + j*d*(((2 : ℕ) : ℝ)*d-1)
 
 noncomputable def layerBase (r : ℕ) (j : ℕ) : ℝ :=
-  ∏ i ∈ Finset.range j, ((r:ℝ)-i)/(2*r-1-2*i)
+  ∏ i ∈ Finset.range j, ((r:ℝ)-i)/(((2 : ℕ) : ℝ)*(r:ℝ)-1-((2 : ℕ) : ℝ)*(i:ℝ))
 
 noncomputable def layerMoment (r : ℕ) (d : ℝ) (j : ℕ) : ℝ :=
   layerBase r j * (1 - j*d/r)
@@ -204,7 +204,7 @@ def cyclicRoundPerm {V : Type*} [AddCommGroup V] (i : V) : Equiv.Perm V where
   right_inv x := sub_sub_cancel (i + i) x
 
 noncomputable def uniformEight (m : Finset EdgeCode) : ℝ :=
-  if m ∈ eightOutcomes then 1/105 else 0
+  if m ∈ eightOutcomes then 1/((105 : ℕ) : ℝ) else 0
 
 def PairwiseIncident {V : Type*} (H : Finset (Finset V)) : Prop :=
   ∀ e ∈ H, ∀ f ∈ H, ∃ x, x ∈ e ∧ x ∈ f
@@ -865,7 +865,7 @@ theorem eight_rational_stationary_separation (m : ℚ) {t : ℝ}
     eightLayerRay m t ≠ Real.exp (m*t/7) := by sorry
 
 noncomputable def sixLayerRay (m t : ℝ) : ℝ :=
-  1+(m/5)*t+((2*m-3)/15)*t^2+((m-2)/15)*t^3
+  1+(m/((5 : ℕ) : ℝ))*t+((((2 : ℕ) : ℝ)*m-((3 : ℕ) : ℝ))/((15 : ℕ) : ℝ))*t^(2 : ℕ)+((m-((2 : ℕ) : ℝ))/((15 : ℕ) : ℝ))*t^(3 : ℕ)
 
 abbrev SixBlock := Block 3 2
 
@@ -949,7 +949,7 @@ end PoissonRoute
 namespace PoissonRoute
 open Asymptotics Filter
 open scoped Asymptotics
-noncomputable def quarterGain (r : ℕ) : ℝ := 1/(32*Real.sqrt (Real.sqrt r))
+noncomputable def quarterGain (r : ℕ) : ℝ := 1/(((32 : ℕ) : ℝ)*Real.sqrt (Real.sqrt r))
 noncomputable def optimalCommonMass (r : ℕ) : ℝ := sSup {m : ℝ | GeneralAdmitsMass r m}
 
 theorem six_threshold_contact_precision :
