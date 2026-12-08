@@ -10,10 +10,10 @@ namespace PoissonRoute
 /-- After removing the positive factors from the derivative of the normalized
 ray, the remaining polynomial has degree two. -/
 noncomputable def sixStationary (m t : ℝ) : ℝ :=
-  let k := m/5
-  let a := (2*m-3)/15
-  let b := (m-2)/15
-  (2*a-k^2)+(3*b-k*a)*t-k*b*t^2
+  let k := m/((5 : ℕ) : ℝ)
+  let a := (((2 : ℕ) : ℝ)*m-((3 : ℕ) : ℝ))/((15 : ℕ) : ℝ)
+  let b := (m-((2 : ℕ) : ℝ))/((15 : ℕ) : ℝ)
+  (((2 : ℕ) : ℝ)*a-k^(2 : ℕ))+(((3 : ℕ) : ℝ)*b-k*a)*t-k*b*t^(2 : ℕ)
 
 private noncomputable abbrev sixGood (m : ℝ) :=
   ∀ t : ℝ, 0 ≤ t → sixLayerRay m t ≤ Real.exp ((m/5)*t)

@@ -9,3 +9,7 @@ Candidate branch only; no changes to v1.0 or the public manuscript. The current 
 - Root LICENSE mirrors the original Apache-2.0 formalization license; LICENSE.md separately records CC BY 4.0 for the manuscripts.
 - Submission: repository jtraverso/poisson-matchings; project directory formalization; config formalization/comparator.json; metadata formalization/formalization.yaml; commit must be the full reviewed SHA and repository public.
 - Do not claim registration until Palomar actually verifies, reviews and publishes an entry.
+
+## First standalone comparison and repair
+
+Run [47952838231](https://github.com/jtraverso/poisson-matchings/actions/runs/47952838231) passed the static gate, build (including the independent Challenge) and Appendix axiom comparison. Comparator rejected `PoissonRoute.sixStationary` at structural constant comparison. This is not a proof failure, but it is a registration gate failure. The source bodies were textually identical. The working hypothesis is elaboration of numeral/typeclass proof terms in different module contexts; the precise term-level difference has not yet been confirmed. The next candidate uses explicit Nat-to-Real casts and natural exponents in this definition on both sides, leaves the mathematical expression and all theorem types unchanged, and adds side-by-side pretty-print diagnostics for the inlined definitions. The frozen v1.0 tag is not changed. All 93 targets remain selected. Status: new replay required.

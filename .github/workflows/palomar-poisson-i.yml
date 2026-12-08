@@ -45,6 +45,24 @@ jobs:
           cd formalization
           lake env lean AppendixAudit.lean > /tmp/poisson-appendix.txt
           diff -u verification/appendix-axioms.txt /tmp/poisson-appendix.txt
+      - name: Diagnose elaborated specification definitions
+        shell: bash
+        run: |
+          set -euo pipefail
+          cd formalization
+          tmp=$(mktemp -d)
+          trap 'rm -rf "$tmp"' EXIT
+          for mod in Challenge Solution; do
+            {
+              printf 'module\nimport %s\n' "$mod"
+              printf 'set_option pp.all true\nset_option pp.proofs true\n'
+              for name in eightLayerRay eightStationaryCubic eightOuterTest eightMassBracket layerSign layerBase layerMoment layerProfile sixStationary quarterGain optimalCommonMass; do
+                printf '#print PoissonRoute.%s\n' "$name"
+              done
+            } > "$tmp/$mod.lean"
+            lake env lean "$tmp/$mod.lean" > "$tmp/$mod.txt" 2>&1 || { cat "$tmp/$mod.txt"; exit 1; }
+          done
+          diff -u "$tmp/Challenge.txt" "$tmp/Solution.txt" || true
       - name: Independent Comparator replay (93 targets)
         run: |
           cd formalization
