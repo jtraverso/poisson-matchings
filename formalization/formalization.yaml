@@ -1,6 +1,6 @@
 version: v0.4
 project:
-  name: Sharp Poisson bounds for intersections with uniform matchings and set partitions
+  name: Poisson bounds for marked matchings and the optimal retained mass
   description: Finite upper exponential comparisons for marked blocks in equipartitions and in uniform
     multipartite matchings. The intended applications treat independent thinning in odd complete
     graphs and an obstruction to concentration for all maximum-mass laws on the complete graph on
@@ -22,11 +22,14 @@ classification:
   - 05A18
   - 60C05
 sources:
-- title: Sharp Poisson upper-transform thresholds for marked equipartitions
+- title: Poisson bounds for marked matchings and the optimal retained mass
+  authors:
+  - Juan Pablo Traverso Gianini
+  id: https://www.alphaxiv.org/abs/2612.poisson-bounds-marked-matchings-retained-mass
   type: original-proof
   relationship: other
-  location: LEDGER.md
-  note: Candidate results documented in this development. Priority remains under review.
+  location: Preprint 1.0 and LEDGER.md
+  note: Original mathematical research; priority remains under review. The positive-contact uniqueness and transcendence proof for all ranks is in the manuscript; specific Lean statements cover ranks 3 and 4.
 - title: An extension of Maclaurin's inequality
   authors:
   - Vladimir Nikiforov
@@ -818,6 +821,38 @@ status:
     - propext
     - Classical.choice
     - Quot.sound
+  - declaration: PoissonRoute.six_threshold_contact_precision
+    file: Poisson/SixContact.lean
+    sorry_count: 0
+    comparator_config: comparator.json
+    axioms:
+    - propext
+    - Classical.choice
+    - Quot.sound
+  - declaration: PoissonRoute.general_common_mean_optimum
+    file: Poisson/GeneralMassOptimum.lean
+    sorry_count: 0
+    comparator_config: comparator.json
+    axioms:
+    - propext
+    - Classical.choice
+    - Quot.sound
+  - declaration: PoissonRoute.common_mean_gain_bounds
+    file: Poisson/AsymptoticOrder.lean
+    sorry_count: 0
+    comparator_config: comparator.json
+    axioms:
+    - propext
+    - Classical.choice
+    - Quot.sound
+  - declaration: PoissonRoute.common_mean_gain_order
+    file: Poisson/AsymptoticOrder.lean
+    sorry_count: 0
+    comparator_config: comparator.json
+    axioms:
+    - propext
+    - Classical.choice
+    - Quot.sound
 automation:
   methods:
   - method: agent
@@ -833,7 +868,7 @@ automation:
       hardware: hosted authoring environment
     prompting_notes: The author requested an independent mathematical ledger before formalization.
   spend_usd: not tracked
-  notes: Automated assistance documented in the ledger and verification checkpoint.
+  notes: Automated assistance documented in the ledger and verification checkpoint. ChatGPT/Codex assisted with mathematical development, formalization and writing; Claude Opus 5.5 assisted with mathematical and editorial review. No human peer review claimed. The 2026-12-07 registry preparation inlines the four statement-side specifications, adds four main-paper declarations to Comparator, and keeps the Solution proof sources unchanged; fresh comparison pending.
 fidelity:
   divergences: Equipartitions are modeled by the pushforward of a uniform permutation, with equality
     to the uniform unordered partition law proved. Perfect matchings on eight labels are encoded

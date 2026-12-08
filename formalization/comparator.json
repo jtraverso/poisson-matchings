@@ -90,7 +90,11 @@
     "PoissonRoute.four_layer_optimal_mass",
     "PoissonRoute.general_common_mean_ray",
     "PoissonRoute.general_common_mean_mass_iff",
-    "PoissonRoute.generalLayerRay_eq_layerProfile"
+    "PoissonRoute.generalLayerRay_eq_layerProfile",
+    "PoissonRoute.six_threshold_contact_precision",
+    "PoissonRoute.general_common_mean_optimum",
+    "PoissonRoute.common_mean_gain_bounds",
+    "PoissonRoute.common_mean_gain_order"
   ],
   "definition_names": [],
   "permitted_axioms": [

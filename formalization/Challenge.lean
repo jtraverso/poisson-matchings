@@ -1,7 +1,4 @@
 module
-public import Specification.Bisection
-public import Specification.LayerProfile
-public import Specification.SixStationary
 public import Mathlib.RingTheory.Algebraic.Defs
 public import Mathlib.Analysis.SpecialFunctions.Log.Basic
 public import Mathlib.Analysis.Complex.Exponential
@@ -14,8 +11,79 @@ public import Mathlib.Data.Finset.Lattice.Fold
 public import Mathlib.SetTheory.Cardinal.NatCard
 public import Mathlib.Data.Nat.Choose.Basic
 public import Mathlib.Analysis.Convex.Function
+public import Mathlib.Analysis.Asymptotics.Defs
 
 @[expose] public section
+
+-- Inline specification definitions for a Mathlib-only Challenge (identical bodies).
+section InlineSpec0
+namespace PoissonRoute
+
+noncomputable def eightLayerRay (μ u : ℝ) : ℝ :=
+  1 + μ*u/7 + (3*μ-6)*u^2/35 + (3*μ-8)*u^3/105 + (μ-3)*u^4/105
+
+end PoissonRoute
+end InlineSpec0
+
+section InlineSpec1
+open Set Filter
+open scoped Topology
+namespace PoissonRoute
+
+noncomputable def eightStationaryCubic (m t : ℝ) : ℝ :=
+  let k := m/7
+  let a := (3*m-6)/35
+  let b := (3*m-8)/105
+  let c := (m-3)/105
+  (2*a-k^2)+(3*b-k*a)*t+(4*c-k*b)*t^2+(-k*c)*t^3
+
+def eightOuterTest (m : ℝ) : Prop :=
+  ∀ t ∈ Icc (1581109654113/10^12 : ℝ) (1581109654177/10^12),
+    eightStationaryCubic m t = 0 → eightLayerRay m t ≤ Real.exp (m*t/7)
+
+noncomputable def eightMassBracket : ℕ → ℚ × ℚ
+  | 0 => (3256263243110/10^12, 3256263243111/10^12)
+  | n+1 => by
+    classical
+    let p := eightMassBracket n
+    let q := (p.1+p.2)/2
+    exact if eightOuterTest q then (q,p.2) else (p.1,q)
+
+end PoissonRoute
+end InlineSpec1
+
+section InlineSpec2
+open scoped BigOperators
+namespace PoissonRoute
+
+def layerSign (r d j : ℝ) : ℝ :=
+  r - (2*r-1)*d^2 - d + j*d*(2*d-1)
+
+noncomputable def layerBase (r : ℕ) (j : ℕ) : ℝ :=
+  ∏ i ∈ Finset.range j, ((r:ℝ)-i)/(2*r-1-2*i)
+
+noncomputable def layerMoment (r : ℕ) (d : ℝ) (j : ℕ) : ℝ :=
+  layerBase r j * (1 - j*d/r)
+
+noncomputable def layerProfile (r : ℕ) (d t : ℝ) : ℝ :=
+  ∑ j ∈ Finset.range (r+1), layerMoment r d j * t^j / j.factorial
+
+end PoissonRoute
+end InlineSpec2
+
+section InlineSpec3
+open scoped BigOperators
+namespace PoissonRoute
+
+noncomputable def sixStationary (m t : ℝ) : ℝ :=
+  let k := m/5
+  let a := (2*m-3)/15
+  let b := (m-2)/15
+  (2*a-k^2)+(3*b-k*a)*t-k*b*t^2
+
+end PoissonRoute
+end InlineSpec3
+
 open scoped BigOperators
 
 namespace PoissonMatching
@@ -262,8 +330,6 @@ theorem weighted_positive_test {E Ω : Type*} [DecidableEq E] [Fintype Ω]
     (∑ ω, w ω * Real.exp (∑ e ∈ H, if e ∈ M ω then l*v e else 0)) ≤
       Real.exp ((p * ∑ e ∈ H, v e) * (Real.exp l - 1)) := by sorry
 
-
-
 theorem equipartition_poisson_iff_all {q m : ℕ} (H K : Finset (Block m q))
     (hKH : K ⊆ H) (hK : pairCompatible blockDisjoint K)
     (hrank : ∀ T ⊆ H, pairCompatible blockDisjoint T → T.card ≤ K.card) :
@@ -387,8 +453,6 @@ theorem eight_retained_explicit_law :
       (∑ ω, w ω * ((M ω).card : ℝ)) = 521/160 ∧
       (∀ a : Block 4 2 → ℝ, (∀ e, 0 ≤ a e) →
         transform w M Finset.univ a ≤ Real.exp ((521/4480) * ∑ e, a e)) := by sorry
-
-
 
 theorem partition_hit_score_minimax {m q : ℕ} (hq : 0 < q)
     (φ : ℕ → ℝ) (G : Finset (Block m q)) (hG : IsUnorderedPartition G)
@@ -800,7 +864,6 @@ theorem eight_rational_stationary_separation (m : ℚ) {t : ℝ}
     (hm : 3 < (m : ℝ)) (ht : 0 < t) (hq : eightStationaryCubic m t = 0) :
     eightLayerRay m t ≠ Real.exp (m*t/7) := by sorry
 
-
 noncomputable def sixLayerRay (m t : ℝ) : ℝ :=
   1+(m/5)*t+((2*m-3)/15)*t^2+((m-2)/15)*t^3
 
@@ -881,4 +944,32 @@ theorem general_common_mean_mass_iff {r : ℕ} (hr : 2 ≤ r) {μ : ℝ} (h2 : (
 theorem generalLayerRay_eq_layerProfile (r : ℕ) (m t : ℝ) :
     generalLayerRay r m t = layerProfile r ((r:ℝ)-m) t := by sorry
 
+end PoissonRoute
+
+namespace PoissonRoute
+open Asymptotics Filter
+open scoped Asymptotics
+noncomputable def quarterGain (r : ℕ) : ℝ := 1/(32*Real.sqrt (Real.sqrt r))
+noncomputable def optimalCommonMass (r : ℕ) : ℝ := sSup {m : ℝ | GeneralAdmitsMass r m}
+
+theorem six_threshold_contact_precision :
+    ∃ θ t : ℝ, 226450688275115987982639766077860/10^32 < θ ∧ θ < 226450688275115987982639766077861/10^32 ∧
+      56707828983602291775653076853799/10^32 < t ∧ t < 56707828983602291775653076853862/10^32 ∧
+      Transcendental ℚ θ ∧ Transcendental ℚ t ∧
+      (∀ m : ℝ, 2 ≤ m → m ≤ 3 →
+        ((∀ u : ℝ, 0 ≤ u → sixLayerRay m u ≤ Real.exp ((m/5)*u)) ↔ m ≤ θ)) ∧
+      (∀ u : ℝ, 0 < u → (sixLayerRay θ u = Real.exp ((θ/5)*u) ↔ u=t)) ∧
+      sixStationary θ t=0  := by sorry
+
+theorem general_common_mean_optimum {r : ℕ} (hr : 2 ≤ r) :
+    ∃ θ ∈ Set.Ioo ((r:ℝ)-1) (r:ℝ), IsGreatest {m : ℝ | GeneralAdmitsMass r m} θ  := by sorry
+
+theorem common_mean_gain_bounds {r : ℕ} (hr : 2 ≤ r) :
+    max (1/(6*Real.sqrt r)) (quarterGain r) ≤ optimalCommonMass r-((r:ℝ)-1) ∧
+    (5 ≤ r → optimalCommonMass r-((r:ℝ)-1) ≤
+        (4/3)*Real.sqrt ((4*Real.sqrt r+1)/((r:ℝ)+1)))  := by sorry
+
+theorem common_mean_gain_order :
+    (fun r : ℕ => optimalCommonMass r-((r:ℝ)-1)) =Θ[atTop]
+      (fun r : ℕ => 1/Real.sqrt (Real.sqrt (r:ℝ)))  := by sorry
 end PoissonRoute

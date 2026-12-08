@@ -1,0 +1,51 @@
+name: Poisson I — Palomar submission preflight
+on:
+  push:
+    branches: ['palomar/poisson-i']
+  workflow_dispatch:
+permissions:
+  contents: read
+jobs:
+  compare:
+    runs-on: ubuntu-latest
+    timeout-minutes: 180
+    steps:
+      - uses: actions/checkout@v4
+      - name: Static Palomar statement gate
+        run: |
+          python3 - <<'PY'
+          from pathlib import Path
+          import re,json
+          p=Path('formalization/Challenge.lean')
+          c=p.read_text()
+          assert len(c.splitlines())<=1000 and p.stat().st_size<=102400
+          assert all(s.startswith('Mathlib') for s in re.findall(r'^(?:public )?import (\S+)',c,re.M))
+          cfg=json.loads(Path('formalization/comparator.json').read_text())
+          assert len(cfg['theorem_names'])==93 and len(set(cfg['theorem_names']))==93
+          print('Challenge lines:',len(c.splitlines()),'bytes:',p.stat().st_size,'targets:',len(cfg['theorem_names']))
+          for f in Path('.').rglob('*.lean'):
+              if '.git' in f.parts or '.lake' in f.parts: continue
+              body=f.read_text()
+              assert len(body.splitlines())<=10000, f
+              if f.name!='lakefile.lean':
+                  assert re.search(r'^module\s*$',body,re.M), f
+          PY
+          (cd formalization && sha256sum -c verification/sources.sha256)
+      - name: Install Comparator sandbox dependency
+        run: sudo apt-get update -qq && sudo apt-get install -y bubblewrap
+      - name: Build unchanged Solution and new Challenge
+        uses: leanprover/lean-action@v1
+        with:
+          lake-package-directory: formalization
+          auto-config: "false"
+          build: "true"
+          test: "false"
+      - name: Replay Appendix axiom audit
+        run: |
+          cd formalization
+          lake env lean AppendixAudit.lean > /tmp/poisson-appendix.txt
+          diff -u verification/appendix-axioms.txt /tmp/poisson-appendix.txt
+      - name: Independent Comparator replay (93 targets)
+        run: |
+          cd formalization
+          bash scripts/verify-comparator.sh
