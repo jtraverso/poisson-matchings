@@ -139,7 +139,8 @@ theorem k8_hit_transform_minimax (t : ℝ) :
     rw [mass_four_reduce uniformEight hw hn hm (fun m => t^((f ∩ m).card))]
     calc
       _ = ∑ m ∈ eightOutcomes, (1/105 : ℝ)*t^((m ∩ f).card) :=
-        Finset.sum_congr rfl fun m hm' => by rw [uniformEight, ite_eq_left hm', Finset.inter_comm]
+        Finset.sum_congr rfl fun m hm' => by
+          rw [uniformEight, ite_eq_left hm', Finset.inter_comm] <;> norm_num
       _ = _ := by rw [← Finset.mul_sum, hrow f hf]; dsimp [P]; ring
 
 /-- The test activity u=1 has an exact minimax value and strictly exceeds

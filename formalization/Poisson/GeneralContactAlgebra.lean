@@ -63,12 +63,13 @@ theorem layer_sign_strictMono {r d : ℝ} (hd : 1/2 < d) :
     apply mul_pos (sub_pos.mpr hij)
     exact mul_pos (by linarith) (by linarith)
   unfold layerSign
-  linarith
+  norm_num <;> linarith
 
 theorem layer_quadratic_boundary {r d : ℝ} (hr : 2 ≤ r) (hd : 0 ≤ d)
     (h : layerSign r d 1 = 0) : 1/2 < d ∧ d < 1 := by
   have he : r-2*d-(2*r-3)*d^2 = 0 := by
     unfold layerSign at h
+    norm_num at h
     linarith
   constructor
   · by_contra! hle
@@ -87,7 +88,7 @@ private theorem layerBase_pos {r j : ℕ} (hj : j ≤ r) : 0 < layerBase r j := 
   have hi' : (i:ℝ)+1 ≤ r := by
     have : i+1 ≤ r := by have := Finset.mem_range.mp hi; omega
     exact_mod_cast this
-  exact div_pos (by linarith) (by linarith)
+  exact div_pos (by linarith) (by norm_num <;> linarith)
 
 private theorem layerMoment_nonneg {r j : ℕ} (hr : 0 < r) (hj : j ≤ r)
     {d : ℝ} (hd : d ≤ 1) : 0 ≤ layerMoment r d j := by
@@ -233,6 +234,7 @@ theorem layer_mass_lt_quadratic_bound {r : ℕ} (hr : 3 ≤ r) {d : ℝ}
   have hs : Real.sqrt (((r:ℝ)-1)*(2*r-1)) < (2*r-3)*d+1 := by
     apply (Real.sqrt_lt' (by linarith [mul_nonneg hD.le hd])).2
     unfold layerSign at hprod
+    norm_num at hprod
     nlinarith
   have hroot : (Real.sqrt (((r:ℝ)-1)*(2*r-1))-1)/(2*r-3) < d :=
     (div_lt_iff₀ hD).2 (by linarith [mul_comm d (2*(r:ℝ)-3)])

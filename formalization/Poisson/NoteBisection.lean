@@ -55,7 +55,9 @@ theorem eight_outer_test_iff {m : ℝ}
     intro t ht he
     rcases tests t ht he with rfl | rfl
     · exact (small_strict hm' hy).le
-    · simpa only [rel,div_mul_eq_mul_div] using h t hz he
+    · have htest := h t hz he
+      norm_num at htest
+      first | simpa only [rel,div_mul_eq_mul_div] using htest | simpa [rel,div_mul_eq_mul_div] using htest
   · intro h t ht _
     exact h t ((by norm_num [xc] : (0:ℝ) ≤ xc).trans ht.1)
 
