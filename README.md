@@ -60,13 +60,13 @@ The [frozen Lean project](https://github.com/jtraverso/poisson-matchings/tree/v1
 | [`formalization`](https://github.com/jtraverso/poisson-matchings/tree/v1.0/formalization) | Frozen Lean project, certificates and verification scripts |
 | [`archives`](archives/README.md) | Permanent release archives and checksums |
 
-Extract the proof ZIP, then from its root run:
+Extract the proof ZIP, then from its root run the commands below. In the repository the two audit drivers are stored as `formalization/AppendixAudit.lean.txt` and `formalization/Audit.lean.txt` (in the v1.0 ZIP they are `.lean` files).
 
 ```sh
 lake exe cache get
 lake build
-lake env lean AppendixAudit.lean
-lake env lean Audit.lean
+lake env lean AppendixAudit.lean.txt
+lake env lean Audit.lean.txt
 sha256sum -c verification/sources.sha256
 ```
 
@@ -76,9 +76,9 @@ See the [release audit](publication/AUDIT.md), [provenance](publication/PROVENAN
 
 Traverso Gianini, J. P. (2026). *Poisson bounds for marked matchings and the optimal retained mass*. Preprint 1.0. December 7, 2026. Reserved DOI: 10.5281/zenodo.24954502.
 
-[ORCID](https://orcid.org/0009-0003-6068-4096) · [Citation metadata](CITATION.cff) · [Licenses](LICENSE.md) · [Notices](NOTICE.md).
+[ORCID](https://orcid.org/0009-0003-6068-4096) · [Citation metadata](CITATION.cff) · [Licenses](LEGAL_NOTICES.md) · [Notices](NOTICE.md).
 
-The manuscripts and companions are licensed under **CC BY 4.0**; original source and packaging materials under **Apache-2.0**, with third-party notices preserved.
+All contents of this repository, including the manuscripts and companions, are licensed under **Apache-2.0** ([LICENSE](LICENSE)); third-party notices are preserved. The published Zenodo and alphaXiv editions are additionally available under CC BY 4.0.
 
 ## Authorship and review / Autoría y revisión
 

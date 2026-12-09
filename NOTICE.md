@@ -10,4 +10,6 @@ The author's formalizations of [Baranyai's theorem](https://github.com/jtraverso
 
 ChatGPT/Codex (OpenAI) assisted with developing and checking arguments, the Lean formalization, and preparing the manuscript. Claude Opus 5.5 (Anthropic) assisted with mathematical and editorial review, including numerical claims. **The author remains responsible for the arguments, citations, code, and presentation. No AI system is listed as an author.**
 
+**License.** All contents of this repository are licensed under Apache-2.0 (see [LICENSE](LICENSE) and [LEGAL_NOTICES.md](LEGAL_NOTICES.md)). The author additionally licenses every file in this repository, including the manuscripts, under the Apache License 2.0. The adapted Lindemann files keep their upstream Apache-2.0 attribution to Yuyang Zhao and Mathlib contributors.
+
 The new CI execution and its results must be distinguished from the historical Lean, NanoDa and con-ron records, which were not independently re-run merely by importing the frozen source.

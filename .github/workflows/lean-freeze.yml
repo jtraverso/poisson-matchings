@@ -1,8 +1,6 @@
 name: Lean proof freeze (Preprint 1.0)
 
 on:
-  push:
-    branches: [main]
   workflow_dispatch:
 
 permissions:
@@ -28,9 +26,9 @@ jobs:
         run: |
           set -euo pipefail
           cd formalization
-          lake env lean AppendixAudit.lean > ../freeze-appendix-axioms.txt
+          lake env lean AppendixAudit.lean.txt > ../freeze-appendix-axioms.txt
           diff -u verification/appendix-axioms.txt ../freeze-appendix-axioms.txt
-          lake env lean Audit.lean > ../freeze-axioms.txt
+          lake env lean Audit.lean.txt > ../freeze-axioms.txt
           diff -u verification/axioms.txt ../freeze-axioms.txt
           sha256sum --check verification/sources.sha256
 

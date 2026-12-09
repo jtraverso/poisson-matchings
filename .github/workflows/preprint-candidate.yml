@@ -91,7 +91,7 @@ jobs:
           from zipfile import ZipFile,ZipInfo,ZIP_DEFLATED
           import hashlib
           archive=Path('poisson-matchings-preprint-v1.0.zip')
-          roots=[Path(s) for s in ('README.md','CITATION.cff','LICENSE.md','NOTICE.md')]
+          roots=[Path(s) for s in ('README.md','CITATION.cff','LICENSE','LEGAL_NOTICES.md','NOTICE.md')]
           files=roots+sorted(p for d in ('preprints/POISSON','publication','scripts') for p in Path(d).rglob('*') if p.is_file() and '__pycache__' not in p.parts)
           with ZipFile(archive,'w',ZIP_DEFLATED,compresslevel=9) as z:
               for p in files:

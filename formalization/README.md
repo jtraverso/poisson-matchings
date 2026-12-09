@@ -1,37 +1,38 @@
-# Sharp Poisson bounds for marked matchings and set partitions
+# Poisson bounds for marked matchings and the optimal retained mass: Lean formalization
 
-[Preprint 1.0, December 7, 2026 (PDF)](manuscript/poisson-matchings.pdf) · [Review in Markdown](manuscript/poisson-matchings.md) · [LaTeX source and build instructions](manuscript/README.md)
+Lean 4 companion to the preprint *Poisson bounds for marked matchings and the optimal retained mass* by Juan Pablo Traverso Gianini (Preprint 1.0, 7 December 2026, DOI [10.5281/zenodo.24954502](https://doi.org/10.5281/zenodo.24954502)). The manuscript is in [`../preprints/POISSON/01_manuscript`](../preprints/POISSON/01_manuscript/). Its Appendix A lists the declarations below.
 
-The [proof reproduction guide](REPRODUCE.md) accompanies the PDF and standalone source archive. The manuscript proves that the optimal full-retention probability on $K_{2r}$ is of order $r^{-1/4}$.
+## Compared statements
 
-On eight vertices the [common-mean maximum](Poisson/NoteTheorems.lean) holds for all finite laws with their own edge marginals, even without an individual marginal cap. Its explicit optimizer has marginal θ/28 on each edge. The [transcendence proof](Poisson/ContactTranscendence.lean) establishes that the mass and its unique positive contact activity are both transcendental. The [rational bisection](Poisson/NoteBisection.lean) converges to that mass with interval width 10⁻¹²·2⁻ⁿ after n steps.
+[`comparator.json`](comparator.json) compares exactly the 32 declarations of the Appendix A table. [`Challenge.lean`](Challenge.lean) states them. [`Solution.lean`](Solution.lean) imports their proofs from the 84 modules under [`Poisson/`](Poisson/). Each declaration depends only on `propext`, `Classical.choice` and `Quot.sound` ([`verification/appendix-axioms.txt`](verification/appendix-axioms.txt)). Names are in `PoissonRoute` unless another namespace is shown.
 
-
-Private formalization candidate. The original [mathematical ledger](LEDGER.md) fixes the claims and the [verification checkpoint](CHECKPOINT.md) records their status. The [Lean closure](LEAN_CLOSURE.md) gives the certified intervals. On eight vertices, the optimum with capped, possibly unequal marginals belongs to [3.256263243110, 3.460241). When all perfect tests have equal mean, the optimum belongs to [3.256263243110, 3.256263243111). Each decimal endpoint is an exact rational. The [earlier review](FINAL_REVIEW.md) records the preceding constants. The [previous optimization ledger](OPTIMIZATION.md) gives the exact minimax profile, improved hypotheses, and certified upper and lower bounds for retained mass on eight vertices.
-
-For a weighted uniform perfect matching, the package verifies a lower Chernoff tail at the scale of the mean via a two-edge switch. Zero weights at a distinguished vertex specialize it to the dummy law. The sharp common-mean threshold on eight vertices has a unique positive contact with the exponential. [Lower tail](Poisson/PairSwitch.lean) · [Endpoint and Gaussian bound](Poisson/LowerEndpoint.lean) · [Unique contact](Poisson/Contact.lean)
-
-A marked family H has rank s equal to the maximum cardinality of a disjoint subfamily. For a uniformly sampled family M, the positive transform is the expectation of the product of 1+a over the selected marked objects. Each activity a is an arbitrary nonnegative real. Poisson domination with edge marginal p means that this expectation is at most exp(p times the total activity), for every such assignment.
-
-| Compared declaration in PoissonRoute | Mathematical meaning |
+| Manuscript statement | Lean declarations |
 |---|---|
-| equipartition_pushforward_uniform | The random permutation construction assigns reciprocal partition-count probability to each unordered partition. |
-| equipartition_floor_iff | On qm vertices partitioned uniformly into m unordered q-blocks, all positive transforms satisfy the Poisson bound exactly when the rank is at most floor(B₀/(B₀−B₁)), where Bᵢ counts possible partners of a distinguished vertex after i disjoint blocks have been prescribed. Both q and m are at least two. |
-| transversal_poisson_rank_iff | For one anchor part and d parts independently permuted, the exact condition is (s−1)n^d ≤ s(n−1)^d. The law is a product of uniform permutations. |
-| three_classes_half_iff | With three vertex parts of equal size n≥2, the precise threshold is floor(n/2). |
-| odd_exact_rounding | Deleting a dummy vertex in a uniform perfect matching and retaining marked edges independently realizes each prescribed cap z≤1/(2m−1). The same law is nonnegative, normalized, reaches total mass Σz and obeys the positive Poisson bound. |
-| uniformEight_attains | The uniform perfect matching on eight vertices reaches all marginal caps 1/7 and has expected size four. |
-| k8_optimal_obstruction | Every law on partial matchings of eight vertices reaching size four under those caps has a fixed perfect matching whose positive transform violates Poisson domination. |
-| cyclicRoundPerm_fiber_card | Conjugating a fixed round yields 2^R R! permutations per almost-perfect matching of order 2R+1. |
-| perfect_pairing_poisson_iff_no_marked_perfect | In even order at least four the bound holds on a marked support exactly when it contains no perfect matching. |
-| k8_partial_iff_matching | The eight-vertex carrier contains all simple partial matchings. |
-| k8_average_factorial_excess | With exact uniform marginals, averaging the second factorial moment minus its Poisson benchmark over the 105 perfect test matchings gives 4/245. |
-| transform_equality_iff_balanced | Equality in the finite-law envelope is equivalent to a complete multipartite positive support with equal part masses, under the stated nondegeneracy conditions. |
-| joint_exponential_test and weighted_positive_test | The positive activity inequality gives the joint exponential bound and its scalar form for arbitrary weights in the unit interval. |
-| pairwiseIncident_iff_starOrTriangle | Pairwise intersecting families of simple edges are precisely empty families, stars and the three edges of a triangle. |
+| Uniform pairing | `equipartition_pushforward_uniform` |
+| Lemma 2.1, maximum at fixed total activity | `PoissonMatching.weighted_clique_bound`, `attain_profile` |
+| Theorem 2.2 and Corollary 2.3, even and odd matchings | `perfect_pairing_poisson_iff_no_marked_perfect`, `odd_exact_rounding`, `weighted_positive_test` |
+| Corollary 2.4, partition models | `equipartition_floor_iff`, `transversal_poisson_rank_iff`, `three_classes_half_iff` |
+| Vertex representation of common test means | `perfect_weight_constant_iff_vertex_potentials` |
+| Six-vertex optimum | `six_common_mean_mass_iff`, `six_common_mean_optimum_contact`, `six_threshold_contact_precision` |
+| Theorem 3.1, general mass criterion | `general_common_mean_mass_iff`, `general_common_mean_optimum` |
+| Theorem 3.2, four vertices and the quadratic bound | `four_layer_optimal_mass`, `layer_mass_lt_quadratic_bound` |
+| Corollary 3.3, finite-rank bounds and order r^(-1/4) | `common_mean_gain_bounds`, `common_mean_gain_order` |
+| Perfect-test averages | `uniform_test_binomial_moment_partial`, `eight_common_test_mean`, `eight_common_mean_ray` |
+| Quartic criterion and optimizer on eight vertices | `eight_uniform_mass_criterion`, `eight_layer_poisson_iff`, `eight_common_mean_optimum_contact` |
+| Theorem 4.1 and Section 4.1, contact, transcendence and iteration | `eight_threshold_contact_transcendental`, `eight_common_mean_bisection`, `eight_rational_stationary_separation` |
+| Section 3.2, unequal means with cap p_e ≤ 1/7 (m < 3.460241) | `eight_capped_mass_residual_tuned` |
+| Lemma 5.1, lower comparison | `perfect_weight_lower_laplace`, `perfect_weight_lower_chernoff`, `perfect_weight_zero_score_bound` |
 
-The finite counting and extremal arguments are implemented inside the package. The mathematical context and prior results are credited in the ledger and formalization.yaml. The [dictionary of definitions](MATHLIB_DEFINITIONS.md) explains the permutation, subset and finite-probability models.
+**Scope.** The manuscript proves uniqueness of the positive contact and transcendence for every r ≥ 3 in prose. Lean certifies those two conclusions at r = 3 and r = 4 only. The exact optimum on eight vertices with unequal test means is open. The precise hypotheses of each statement are summarized in [`formalization.yaml`](formalization.yaml).
 
-Lean and Mathlib are pinned in lean-toolchain and lake-manifest.json. To reproduce the checks locally, run `lake build`, `lake env lean Audit.lean`, and `scripts/verify-comparator.sh` with the pinned toolchain on PATH. The script compares the independently elaborated Challenge and Solution, then checks the solution with the bundled Lean, NanoDa and con-ron kernels. Challenge.lean contains the statement placeholders expected by the registry. Mathematical authorship and the use of AI assistance are recorded in formalization.yaml.
+The development also proves further auxiliary and historical results, recorded in [`LEDGER.md`](LEDGER.md), [`CHECKPOINT.md`](CHECKPOINT.md), [`LEAN_CLOSURE.md`](LEAN_CLOSURE.md), [`FINAL_REVIEW.md`](FINAL_REVIEW.md) and [`OPTIMIZATION.md`](OPTIMIZATION.md). They are not part of the compared statement set. The [dictionary of definitions](MATHLIB_DEFINITIONS.md) explains the permutation, subset and finite-probability models.
 
-The optional arithmetic replay uses Certo-Math 0.40.0. Run `python3 certificates/certo/replay.py` with the pinned `certo` executable on PATH. It regenerates eight certificates covering the profile secant, the three-class threshold, the maximum-mass obstruction, the quantitative deficit margin, the edgewise chord bound, both branches of the two-secant bound on eight vertices and the residual margin at activity 25/12, and checks each against the stored certificate. The full probabilistic statements are checked by Lean.
+## Reproduction
+
+Lean 4.35.0-rc3 and Mathlib `c55e6e786f49471c72fbddbec5415808896aec1e` are pinned in `lean-toolchain` and `lake-manifest.json`. Run `lake build`, then `lake env lean AppendixAudit.lean.txt` for the axioms of the 32 compared declarations, and `lake env lean Audit.lean.txt` for the wider historical audit. The two audit drivers are stored with the `.lean.txt` extension so that they are not build targets. `scripts/verify-comparator.sh` compares Challenge and Solution. See [`REPRODUCE.md`](REPRODUCE.md) for the exact rational checks. The files in `verification/` are the records of the Preprint 1.0 audit.
+
+The optional arithmetic replay uses Certo-Math 0.40.0. Run `python3 certificates/certo/replay.py` with the pinned `certo` executable on PATH. Lean proves the bounds independently.
+
+## License
+
+Apache License 2.0 ([`LICENSE`](LICENSE)). The adapted Lindemann–Weierstrass files `Poisson/LindemannBasic.lean`, `Poisson/LindemannAlgebraic.lean` and `Poisson/LindemannCompat.lean` keep their Mathlib copyright notices (Yuyang Zhao and Mathlib contributors, Apache 2.0).

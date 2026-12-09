@@ -9,11 +9,11 @@ With Elan and the Lean toolchain specified in `lean-toolchain`, run
 ```sh
 lake exe cache get
 lake build
-lake env lean AppendixAudit.lean > appendix-local.txt
+lake env lean AppendixAudit.lean.txt > appendix-local.txt
 diff -u verification/appendix-axioms.txt appendix-local.txt
 ```
 
-The complete Mathlib revision is `c55e6e786f49471c72fbddbec5415808896aec1e`. The compiler is Lean 4.35.0-rc3. Each line of the appendix audit gives a declaration name and its full dependency list. Running `lake env lean Audit.lean` reproduces `verification/axioms.txt` for 140 declarations, including all 28 public theorems in the eight asymptotic modules. The holes in `Challenge.lean` belong to the statement-only registry template. `Solution.lean` imports the implementations for those targets. See `verification/comparator.txt` for the scope of the recorded independent replays. The supplementary asymptotic modules are audited in the appendix.
+The complete Mathlib revision is `c55e6e786f49471c72fbddbec5415808896aec1e`. The compiler is Lean 4.35.0-rc3. Each line of the appendix audit gives a declaration name and its full dependency list. Running `lake env lean Audit.lean.txt` reproduces `verification/axioms.txt` for 140 declarations, including all 28 public theorems in the eight asymptotic modules. The holes in `Challenge.lean` belong to the statement-only registry template. `Solution.lean` imports the implementations for those targets. See `verification/comparator.txt` for the scope of the recorded independent replays. The supplementary asymptotic modules are audited in the appendix.
 
 The local proof of Hermite–Lindemann can be compared directly with Mathlib pull request 28013 at commit `5c8ad56960976888c5b34594e3854b60b45f7f8c`. The file headers record attribution and how the compatibility lemmas were selected. [Upstream Basic.lean](https://github.com/leanprover-community/mathlib4/blob/5c8ad56960976888c5b34594e3854b60b45f7f8c/Mathlib/NumberTheory/Transcendental/Lindemann/Basic.lean) · [Upstream AlgebraicPart.lean](https://github.com/leanprover-community/mathlib4/blob/5c8ad56960976888c5b34594e3854b60b45f7f8c/Mathlib/NumberTheory/Transcendental/Lindemann/AlgebraicPart.lean) · [Local basic proof](Poisson/LindemannBasic.lean) · [Local algebraic proof](Poisson/LindemannAlgebraic.lean) · [Compatibility lemmas](Poisson/LindemannCompat.lean)
 
