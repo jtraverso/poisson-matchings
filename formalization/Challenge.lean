@@ -63,6 +63,9 @@ noncomputable def sixStationary (m t : ℝ) : ℝ :=
   let b := (m-2)/15
   (2*a-k^2)+(3*b-k*a)*t-k*b*t^2
 
+noncomputable def sixLayerRay (m t : ℝ) : ℝ :=
+  1+(m/5)*t+((2*m-3)/15)*t^2+((m-2)/15)*t^3
+
 end PoissonRoute
 
 namespace PoissonMatching
@@ -356,9 +359,6 @@ theorem eight_threshold_contact_transcendental :
 theorem eight_rational_stationary_separation (m : ℚ) {t : ℝ}
     (hm : 3 < (m : ℝ)) (ht : 0 < t) (hq : eightStationaryCubic m t = 0) :
     eightLayerRay m t ≠ Real.exp (m*t/7) := by sorry
-
-noncomputable def sixLayerRay (m t : ℝ) : ℝ :=
-  1+(m/5)*t+((2*m-3)/15)*t^2+((m-2)/15)*t^3
 
 abbrev SixBlock := Block 3 2
 

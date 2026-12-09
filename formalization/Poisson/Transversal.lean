@@ -4,6 +4,7 @@ Released under Apache 2.0 license as described in the file LICENSE.
 Authors: Juan Pablo Traverso Gianini
 -/
 module
+public import Poisson.Spec
 public import Poisson.BlockLaw
 public import Poisson.Envelope
 public import Poisson.LawCriterion
@@ -12,17 +13,6 @@ public import Poisson.LawCriterion
 open scoped BigOperators
 open PoissonMatching
 namespace PoissonRoute
-
-/-- There are d+1 parts. An edge records its vertex in the first part and one in
-    each of the other d parts. A sample consists of d independent permutations. -/
-abbrev TranEdge (n d : ℕ) := Fin n × (Fin d → Fin n)
-abbrev TranSample (n d : ℕ) := Fin d → Equiv.Perm (Fin n)
-
-def transMatching {n d : ℕ} (σ : TranSample n d) : Finset (TranEdge n d) :=
-  Finset.univ.image (fun x => (x, fun j => σ j x))
-
-def transDisjoint {n d : ℕ} (x y : TranEdge n d) : Prop :=
-  x.1 ≠ y.1 ∧ ∀ j, x.2 j ≠ y.2 j
 
 @[simp] theorem mem_transMatching {n d : ℕ} (σ : TranSample n d) (x : TranEdge n d) :
     x ∈ transMatching σ ↔ ∀ j, σ j x.1 = x.2 j := by
@@ -104,9 +94,6 @@ theorem trans_count {n d : ℕ} (T : Finset (TranEdge n d))
       rw [← Finset.prod_mul_distrib]
       exact Finset.prod_congr rfl (fun j _ => hj j)
     _ = _ := by rw [Nat.card_fun]; simp
-
-noncomputable def transLaw (n d : ℕ) (_ : TranSample n d) : ℝ :=
-  1 / (Fintype.card (TranSample n d) : ℝ)
 
 theorem trans_inclusion {n d : ℕ} (T : Finset (TranEdge n d))
     [Decidable (pairCompatible transDisjoint T)] :

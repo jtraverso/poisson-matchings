@@ -4,6 +4,7 @@ Released under Apache 2.0 license as described in the file LICENSE.
 Authors: Juan Pablo Traverso Gianini
 -/
 module
+public import Poisson.Spec
 public import Poisson.FinalMinimax
 public import Poisson.LawCriterion
 public import Poisson.SixRay
@@ -16,7 +17,6 @@ namespace PoissonRoute
 
 abbrev SixVertex := Fin 3 × Fin 2
 abbrev SixTestPerm := Equiv.Perm SixVertex
-abbrev SixBlock := Block 3 2
 abbrev SixRetainedSample := SixTestPerm × Option SixVertex
 
 private theorem six_sum_row_weights : (∑ σ : SixTestPerm, rowWeight σ) = 1 := by
@@ -288,16 +288,6 @@ theorem six_layer_parameters {μ : ℝ} (h2 : 2 ≤ μ) (h3 : μ ≤ 3) :
   ring
 
 
-
-/-- Existence of a finite matching law with its own marginal benchmark and a common
-mean on perfect tests. The witnessing sample space is unrestricted. -/
-def SixAdmitsMass (μ : ℝ) : Prop :=
-  ∃ (Ω : Type) (_ : Fintype Ω) (w : Ω → ℝ) (M : Ω → Finset SixBlock),
-    (∀ i, 0 ≤ w i) ∧ (∑ i, w i) = 1 ∧ (∀ i, pairCompatible blockDisjoint (M i)) ∧
-    (∑ i, w i * ((M i).card : ℝ)) = μ ∧
-    (∃ c : ℝ, ∀ F, IsUnorderedPartition F → (∑ e ∈ F, inclusionMass w M {e}) = c) ∧
-    ∀ a : SixBlock → ℝ, (∀ e, 0 ≤ a e) → transform w M Finset.univ a ≤
-      Real.exp (∑ e, inclusionMass w M {e} * a e)
 
 /-- No matching of K₆ has more than three edges. -/
 theorem six_mass_le_three {μ : ℝ} (h : SixAdmitsMass μ) : μ ≤ 3 := by

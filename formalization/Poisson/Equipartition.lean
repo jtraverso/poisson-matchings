@@ -4,6 +4,7 @@ Released under Apache 2.0 license as described in the file LICENSE.
 Authors: Juan Pablo Traverso Gianini
 -/
 module
+public import Poisson.Spec
 
 public import Poisson.BlockLaw
 public import Poisson.LawCriterion
@@ -12,25 +13,6 @@ public import Poisson.LawCriterion
 open scoped BigOperators
 open PoissonMatching
 namespace PoissonRoute
-
-abbrev Block (m q : ℕ) := {b : Finset (Fin m × Fin q) // b.card = q}
-
-def blockDisjoint {m q : ℕ} (a b : Block m q) : Prop := Disjoint a.val b.val
-
-noncomputable def blockPoints {m q : ℕ} (b : Block m q) : Fin q ≃ b.val :=
-  (Finset.equivFinOfCardEq b.property).symm
-
-def fillsRow {m q : ℕ} (σ : Equiv.Perm (Fin m × Fin q))
-    (b : Block m q) (j : Fin m) (π : Equiv.Perm (Fin q)) : Prop :=
-  ∀ u, σ ((blockPoints b u).val) = (j, π u)
-
-/-- The partition sampled by a uniform labelling. Each observed q-set is a whole row. -/
-noncomputable def rowSample {m q : ℕ} (σ : Equiv.Perm (Fin m × Fin q)) : Finset (Block m q) := by
-  classical
-  exact Finset.univ.filter fun b => ∃ j π, fillsRow σ b j π
-
-noncomputable def rowWeight {m q : ℕ} (_ : Equiv.Perm (Fin m × Fin q)) : ℝ :=
-  1 / (Nat.card (Equiv.Perm (Fin m × Fin q)) : ℝ)
 
 private theorem mem_rowSample {m q : ℕ} (σ : Equiv.Perm (Fin m × Fin q)) (b : Block m q) :
     b ∈ rowSample σ ↔ ∃ j π, fillsRow σ b j π := by

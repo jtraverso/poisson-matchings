@@ -4,6 +4,7 @@ Released under Apache 2.0 license as described in the file LICENSE.
 Authors: Juan Pablo Traverso Gianini
 -/
 module
+public import Poisson.Spec
 
 public import Mathlib
 
@@ -16,15 +17,6 @@ namespace PoissonMatching
 section FiniteLaw
 
 variable {E Ω : Type*} [DecidableEq E] [Fintype Ω]
-
-/-- Joint inclusion mass of a prescribed family, under an explicitly weighted finite sample. -/
-noncomputable def inclusionMass (w : Ω → ℝ) (M : Ω → Finset E) (T : Finset E) : ℝ :=
-  ∑ u, if T ⊆ M u then w u else 0
-
-/-- The positive-activity transform restricted to the observed family H. -/
-noncomputable def transform (w : Ω → ℝ) (M : Ω → Finset E)
-    (H : Finset E) (a : E → ℝ) : ℝ :=
-  ∑ u, w u * ∏ e ∈ H, (1 + if e ∈ M u then a e else 0)
 
 private theorem masked_monomial (T M : Finset E) (a : E → ℝ) :
     (∏ e ∈ T, (if e ∈ M then a e else 0)) = if T ⊆ M then ∏ e ∈ T, a e else 0 := by
@@ -51,11 +43,6 @@ theorem transform_expansion (w : Ω → ℝ) (M : Ω → Finset E)
   rw [Finset.sum_mul]
   refine Finset.sum_congr rfl fun u _ => ?_
   by_cases h : T ⊆ M u <;> simp [h]
-
-/-- Total activity monomial of compatible marked families of a given size. -/
-noncomputable def compatibleWeight (H : Finset E) (D : Finset E → Prop)
-    [DecidablePred D] (a : E → ℝ) (r : ℕ) : ℝ :=
-  ∑ T ∈ H.powersetCard r, if D T then ∏ e ∈ T, a e else 0
 
 omit [DecidableEq E] in
 private theorem sum_powerset_levels (H : Finset E) (f : Finset E → ℝ) :
@@ -222,10 +209,6 @@ end ElementarySymmetric
 section GraphEnvelope
 
 variable {E : Type*} [DecidableEq E]
-
-/-- An admissible family is pairwise compatible (each ordered pair of distinct members). -/
-def pairCompatible (R : E → E → Prop) (T : Finset E) : Prop :=
-  ∀ i ∈ T, ∀ j ∈ T, i ≠ j → R i j
 
 private def merge (a : E → ℝ) (i j e : E) : ℝ :=
   if e = i then a i + a j else if e = j then 0 else a e

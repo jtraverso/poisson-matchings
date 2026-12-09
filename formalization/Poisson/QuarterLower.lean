@@ -4,6 +4,7 @@ Released under Apache 2.0 license as described in the file LICENSE.
 Authors: Juan Pablo Traverso Gianini
 -/
 module
+public import Poisson.Spec
 public import Poisson.AsymptoticProfile
 public import Poisson.ProfileCrossing
 public import Poisson.PoissonWindow
@@ -14,9 +15,6 @@ public import Poisson.AsymptoticSmallRank
 @[expose] public section
 open scoped BigOperators
 namespace PoissonRoute
-
-/-- The lower bound for the excess retained mass. -/
-noncomputable def quarterGain (r : ℕ) : ℝ := 1/(32*Real.sqrt (Real.sqrt r))
 
 private theorem quarterGain_range {r : ℕ} (hr : 512 ≤ r) :
     0 ≤ quarterGain r ∧ quarterGain r ≤ 1/10 := by

@@ -4,6 +4,7 @@ Released under Apache 2.0 license as described in the file LICENSE.
 Authors: Juan Pablo Traverso Gianini
 -/
 module
+public import Poisson.Spec
 public import Poisson.QuarterLower
 public import Poisson.AsymptoticUpper
 
@@ -11,9 +12,6 @@ public import Poisson.AsymptoticUpper
 open Asymptotics Filter
 open scoped Asymptotics
 namespace PoissonRoute
-
-/-- The optimal expected size among matching laws with common test means. -/
-noncomputable def optimalCommonMass (r : ℕ) : ℝ := sSup {m : ℝ | GeneralAdmitsMass r m}
 
 /-- The supremum defining the optimal common-mean mass is attained at every rank r≥2. -/
 theorem optimalCommonMass_isGreatest {r : ℕ} (hr : 2 ≤ r) :

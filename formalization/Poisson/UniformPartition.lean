@@ -4,6 +4,7 @@ Released under Apache 2.0 license as described in the file LICENSE.
 Authors: Juan Pablo Traverso Gianini
 -/
 module
+public import Poisson.Spec
 
 public import Poisson.Equipartition
 
@@ -12,11 +13,6 @@ open scoped BigOperators
 open PoissonMatching
 
 namespace PoissonRoute
-
-/-- An unordered partition is a disjoint family covering every vertex.
-The block type enforces cardinality q for every member. -/
-def IsUnorderedPartition {m q : ℕ} (F : Finset (Block m q)) : Prop :=
-  pairCompatible blockDisjoint F ∧ F.biUnion Subtype.val = Finset.univ
 
 private def rowVertices {m q : ℕ} (σ : Equiv.Perm (Fin m × Fin q)) (j : Fin m) :
     Fin q ↪ (Fin m × Fin q) where
@@ -86,10 +82,6 @@ theorem unorderedPartition_card {m q : ℕ} (hq : 0 < q) {F : Finset (Block m q)
       _ = ∑ _b ∈ F, q := Finset.sum_congr rfl (fun b _ => b.property)
       _ = _ := by simp
   exact Nat.eq_of_mul_eq_mul_right hq (hs.trans hqsum).symm
-
-/-- Probability of an individual unordered partition under uniform relabelling. -/
-noncomputable def partitionPointMass {m q : ℕ} (F : Finset (Block m q)) : ℝ :=
-  ∑ σ : Equiv.Perm (Fin m × Fin q), if rowSample σ = F then rowWeight σ else 0
 
 /-- All unordered partitions carry the same explicit point mass. -/
 theorem partitionPointMass_eq {m q : ℕ} (hq : 0 < q) {F : Finset (Block m q)}

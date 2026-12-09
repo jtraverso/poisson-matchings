@@ -4,6 +4,7 @@ Released under Apache 2.0 license as described in the file LICENSE.
 Authors: Juan Pablo Traverso Gianini
 -/
 module
+public import Poisson.Spec
 public import Poisson.SixRay
 import all Poisson.MassThreshold
 import all Poisson.ContactTranscendence
@@ -11,14 +12,6 @@ import all Poisson.ContactTranscendence
 @[expose] public section
 open Set
 namespace PoissonRoute
-
-/-- After removing the positive factors from the derivative of the normalized
-ray, the remaining polynomial has degree two. -/
-noncomputable def sixStationary (m t : ℝ) : ℝ :=
-  let k := m/5
-  let a := (2*m-3)/15
-  let b := (m-2)/15
-  (2*a-k^2)+(3*b-k*a)*t-k*b*t^2
 
 private noncomputable abbrev sixGood (m : ℝ) :=
   ∀ t : ℝ, 0 ≤ t → sixLayerRay m t ≤ Real.exp ((m/5)*t)

@@ -4,6 +4,7 @@ Released under Apache 2.0 license as described in the file LICENSE.
 Authors: Juan Pablo Traverso Gianini
 -/
 module
+public import Poisson.Spec
 public import Poisson.Rank
 public import Poisson.Transport
 
@@ -12,11 +13,6 @@ public import Poisson.Transport
 namespace PoissonRoute
 open scoped BigOperators
 open PoissonMatching
-
-/-- Delete the dummy edge and restrict the sample to the observed real edges. -/
-noncomputable def oddObserved {m : ℕ} (H : Finset (Block m 2))
-    (σ : Equiv.Perm (Fin m × Fin 2)) : Finset (Block m 2) :=
-  H ∩ rowSample σ
 
 /-- Boundary case: deleting one of two vertices leaves no observable pair. -/
 theorem one_vertex_dummy (dummy : Fin 1 × Fin 2) (H : Finset (Block 1 2))

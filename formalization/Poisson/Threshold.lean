@@ -4,6 +4,7 @@ Released under Apache 2.0 license as described in the file LICENSE.
 Authors: Juan Pablo Traverso Gianini
 -/
 module
+public import Poisson.Spec
 
 public import Mathlib
 
@@ -129,10 +130,6 @@ theorem profile_factorial_iff {B : ℕ → ℝ} {s : ℕ}
       have hc' : (s : ℝ) * (B 0 - B 1) ≤ B 0 := by linarith
       have h2 := mul_le_mul_of_nonneg_left hc' (show (0 : ℝ) ≤ i by positivity)
       nlinarith only [h1, h2]
-
-/-- The number of available blocks containing a distinguished vertex at exposure i. -/
-noncomputable def blockProfile (q m i : ℕ) : ℝ :=
-  ((q * m - 1 - q * i).choose (q - 1) : ℕ)
 
 /-- The number of available partners in the transversal model at exposure i. -/
 noncomputable def transversalProfile (q n i : ℕ) : ℝ := ((n - i : ℕ) : ℝ) ^ (q - 1)

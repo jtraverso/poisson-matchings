@@ -4,28 +4,13 @@ Released under Apache 2.0 license as described in the file LICENSE.
 Authors: Juan Pablo Traverso Gianini
 -/
 module
+public import Poisson.Spec
 public import Poisson.Analytic
 
 @[expose] public section
 open scoped BigOperators
 
 namespace PoissonRoute
-
-/-- The sign of consecutive normalized coefficients of the two-layer law. -/
-def layerSign (r d j : ℝ) : ℝ :=
-  r - (2*r-1)*d^2 - d + j*d*(2*d-1)
-
-/-- The disjoint-edge factor before taking account of the possible deletion. -/
-noncomputable def layerBase (r : ℕ) (j : ℕ) : ℝ :=
-  ∏ i ∈ Finset.range j, ((r:ℝ)-i)/(2*r-1-2*i)
-
-/-- The jth factorial coefficient on a perfect test, with deletion probability d. -/
-noncomputable def layerMoment (r : ℕ) (d : ℝ) (j : ℕ) : ℝ :=
-  layerBase r j * (1 - j*d/r)
-
-/-- The perfect-test transform at a common edge activity. -/
-noncomputable def layerProfile (r : ℕ) (d t : ℝ) : ℝ :=
-  ∑ j ∈ Finset.range (r+1), layerMoment r d j * t^j / j.factorial
 
 theorem layer_sign_numerator (r d j : ℝ) :
     (2*r-1)*(r-j)*(r-(j+1)*d)-(r-d)*(2*r-1-2*j)*(r-j*d)

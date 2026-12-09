@@ -4,6 +4,7 @@ Released under Apache 2.0 license as described in the file LICENSE.
 Authors: Juan Pablo Traverso Gianini
 -/
 module
+public import Poisson.Spec
 public import Poisson.GeneralMassCriterion
 public import Poisson.GeneralMassLaw
 
@@ -11,16 +12,6 @@ public import Poisson.GeneralMassLaw
 open scoped BigOperators
 open PoissonMatching
 namespace PoissonRoute
-
-/-- Existence of a finite matching law with its own marginal benchmark and a common
-mean on perfect tests. The witnessing sample space is unrestricted. -/
-def GeneralAdmitsMass (r : ℕ) (μ : ℝ) : Prop :=
-  ∃ (Ω : Type) (_ : Fintype Ω) (w : Ω → ℝ) (M : Ω → Finset (Block r 2)),
-    (∀ i, 0 ≤ w i) ∧ (∑ i, w i) = 1 ∧ (∀ i, pairCompatible blockDisjoint (M i)) ∧
-    (∑ i, w i * ((M i).card : ℝ)) = μ ∧
-    (∃ c : ℝ, ∀ F, IsUnorderedPartition F → (∑ e ∈ F, inclusionMass w M {e}) = c) ∧
-    ∀ a : (Block r 2) → ℝ, (∀ e, 0 ≤ a e) → transform w M Finset.univ a ≤
-      Real.exp (∑ e, inclusionMass w M {e} * a e)
 
 /-- A matching on 2r vertices has at most r edges. -/
 theorem general_mass_le_rank {r : ℕ} {μ : ℝ} (h : GeneralAdmitsMass r μ) : μ ≤ r := by

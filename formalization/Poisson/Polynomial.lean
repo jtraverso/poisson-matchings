@@ -4,16 +4,13 @@ Released under Apache 2.0 license as described in the file LICENSE.
 Authors: Juan Pablo Traverso Gianini
 -/
 module
+public import Poisson.Spec
 public import Poisson.Analytic
 public import Poisson.Threshold
 
 @[expose] public section
 open scoped BigOperators
 namespace PoissonRoute
-
-noncomputable def profilePolynomial (B : ℕ → ℝ) (s : ℕ) (u : ℝ) : ℝ :=
-  ∑ r ∈ Finset.range (s+1),
-    (s.choose r : ℝ) * u^r / ∏ i ∈ Finset.range r, B i
 
 private theorem falling_prod (s r : ℕ) (hr : r ≤ s) :
     (∏ i ∈ Finset.range r, ((s : ℝ) - i)) =

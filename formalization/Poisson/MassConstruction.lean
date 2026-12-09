@@ -4,6 +4,7 @@ Released under Apache 2.0 license as described in the file LICENSE.
 Authors: Juan Pablo Traverso Gianini
 -/
 module
+public import Poisson.Spec
 public import Poisson.HypothesisOptimization
 public import Poisson.UniformPartition
 
@@ -96,15 +97,8 @@ theorem retained_eight_ray (t : ℝ) (ht : 0 ≤ t) :
   unfold retainedEightSlack retainedEightSlackHom at hs
   linarith only [hs]
 
-abbrev EightVertex := Fin 4 × Fin 2
-abbrev EightRetainedSample := Equiv.Perm EightVertex × Option EightVertex
-
 noncomputable def eightRetainedWeight (ω : EightRetainedSample) : ℝ :=
   rowWeight ω.1 * ω.2.elim (41/160) (fun _ => 119/1280)
-
-noncomputable def eightRetainedEdges (ω : EightRetainedSample) : Finset (Block 4 2) := by
-  classical
-  exact ω.2.elim (rowSample ω.1) (fun v => (rowSample ω.1).filter (fun e => v ∉ e.val))
 
 theorem eightRetained_weight_nonneg (ω : EightRetainedSample) : 0 ≤ eightRetainedWeight ω := by
   rcases ω with ⟨σ, _ | v⟩ <;> simp only [eightRetainedWeight, rowWeight, Option.elim] <;> positivity

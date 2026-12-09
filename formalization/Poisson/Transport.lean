@@ -4,6 +4,7 @@ Released under Apache 2.0 license as described in the file LICENSE.
 Authors: Juan Pablo Traverso Gianini
 -/
 module
+public import Poisson.Spec
 public import Mathlib
 
 /-! Finite product laws for independently retaining each element of a sampled set.
@@ -16,10 +17,6 @@ open scoped BigOperators
 
 section Retention
 variable {E Ω : Type*} [DecidableEq E]
-
-/-- Probability of retaining exactly T, conditional on S, when T is a subset of S. -/
-noncomputable def retentionWeight (q : E → ℝ) (S T : Finset E) : ℝ :=
-  (∏ e ∈ T, q e) * ∏ e ∈ S \ T, (1 - q e)
 
 theorem retentionWeight_nonneg (q : E → ℝ) (hq₀ : ∀ e, 0 ≤ q e)
     (hq₁ : ∀ e, q e ≤ 1) (S T : Finset E) : 0 ≤ retentionWeight q S T :=

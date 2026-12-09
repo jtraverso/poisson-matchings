@@ -4,6 +4,7 @@ Released under Apache 2.0 license as described in the file LICENSE.
 Authors: Juan Pablo Traverso Gianini
 -/
 module
+public import Poisson.Spec
 public import Poisson.MassConstruction
 public import Poisson.MassOptimization
 
@@ -11,12 +12,6 @@ public import Poisson.MassOptimization
 open scoped BigOperators
 open PoissonMatching
 namespace PoissonRoute
-
-/-- The affine interpolation between the hitting polynomials of rows of
-sizes three and four, expressed through expected size rather than the
-probability of retaining the perfect matching. -/
-noncomputable def eightLayerRay (μ u : ℝ) : ℝ :=
-  1 + μ*u/7 + (3*μ-6)*u^2/35 + (3*μ-8)*u^3/105 + (μ-3)*u^4/105
 
 private theorem layer_ray_row (S : Finset EightBlock) (hS : pairCompatible blockDisjoint S)
     (u : ℝ) (hu : 0 ≤ u) :
@@ -118,11 +113,6 @@ theorem eight_constant_test_mass_bound {Ω : Type*} [Fintype Ω] (w : Ω → ℝ
   by_contra! hbad
   exact (not_lt_of_ge hh) (eight_layer_strict hbad hm)
 
-
-/-- On a uniform perfect matching retain all four edges with probability μ−3,
-and otherwise erase the edge incident to a uniformly chosen vertex. -/
-noncomputable def eightLayerWeight (μ : ℝ) (ω : EightRetainedSample) : ℝ :=
-  rowWeight ω.1 * ω.2.elim (μ-3) (fun _ => (4-μ)/8)
 
 private theorem layer_nonnegative {μ : ℝ} (h3 : 3 ≤ μ) (h4 : μ ≤ 4)
     (ω : EightRetainedSample) : 0 ≤ eightLayerWeight μ ω := by

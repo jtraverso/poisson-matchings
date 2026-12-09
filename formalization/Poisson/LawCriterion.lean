@@ -4,6 +4,7 @@ Released under Apache 2.0 license as described in the file LICENSE.
 Authors: Juan Pablo Traverso Gianini
 -/
 module
+public import Poisson.Spec
 
 public import Poisson.Envelope
 public import Poisson.Polynomial
@@ -13,11 +14,6 @@ open scoped BigOperators
 open PoissonMatching
 
 namespace PoissonRoute
-
-/-- Uniform Poisson domination on a family of observed objects, for all nonnegative activities. -/
-def PoissonOn {E Ω : Type*} [DecidableEq E] [Fintype Ω] (w : Ω → ℝ)
-    (M : Ω → Finset E) (H : Finset E) (p : ℝ) : Prop :=
-  ∀ a : E → ℝ, (∀ e, 0 ≤ a e) → transform w M H a ≤ Real.exp (p * ∑ e ∈ H, a e)
 
 theorem poissonOn_empty {E Ω : Type*} [DecidableEq E] [Fintype Ω]
     (w : Ω → ℝ) (M : Ω → Finset E) (hw : ∑ u, w u = 1) (p : ℝ) :

@@ -4,6 +4,7 @@ Released under Apache 2.0 license as described in the file LICENSE.
 Authors: Juan Pablo Traverso Gianini
 -/
 module
+public import Poisson.Spec
 
 public import Poisson.Equipartition
 public import Poisson.Transversal
@@ -13,16 +14,6 @@ open scoped BigOperators
 open PoissonMatching
 
 namespace PoissonRoute
-
-noncomputable def compatibleSubfamilies {E : Type*} [DecidableEq E]
-    (R : E → E → Prop) (H : Finset E) : Finset (Finset E) := by
-  classical
-  exact H.powerset.filter (pairCompatible R)
-
-/-- Intrinsic rank of an observed family. The empty family has rank zero. -/
-noncomputable def disjointRank {E : Type*} [DecidableEq E]
-    (R : E → E → Prop) (H : Finset E) : ℕ :=
-  (compatibleSubfamilies R H).sup Finset.card
 
 private theorem mem_compatibleSubfamilies {E : Type*} [DecidableEq E]
     (R : E → E → Prop) (H T : Finset E) :
