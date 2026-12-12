@@ -1,0 +1,28 @@
+{
+  "status": "PASS",
+  "scope": "Independent coordinator comparison of the completed integrated receipt, final source hashes, original strict module passes, current object and log hashes, export identities, and named-interface axioms; it is not a separate Lean compilation.",
+  "source_modules": 174,
+  "strict_module_passes_in_this_output": 174,
+  "last_invocation_module_states": {
+    "REUSED_STRICT_BUILD": 171,
+    "PASS": 3
+  },
+  "named_interfaces": 310,
+  "named_interface_kinds": {
+    "theorem": 227,
+    "definition": 83
+  },
+  "public_proofs": 1535,
+  "kernel_declarations": 3049,
+  "source_a_objects_reused": 0,
+  "pending_claims": [],
+  "source_manifest_sha256": "1a291047fd499f3e0431da10e99b881d97fe0ed5ee8af4687576ac5f4729d57c",
+  "rebuild_script_sha256": "48f2ae6d32fef948d51d092b29a8f7ebb97c41464235dd16b1bfb2362ea6ed77",
+  "rebuild_receipt_sha256": "3bbff653449bd516ef6982c655e52202dd7c3d96bfa0f8b7309292724fd70c64",
+  "copied_evidence": {
+    "REBUILD-RECEIPT.json": "3bbff653449bd516ef6982c655e52202dd7c3d96bfa0f8b7309292724fd70c64",
+    "EXPORT-SUMMARY.json": "e6c6b28f132efaa1f21e75906f3a4500ca74a65f5f449842ed9d34691604baff",
+    "MANUSCRIPT-EXPORT-RECEIPT.json": "116930205a85ce3b318946098e9a9c301085750a38bc27d62c995e741187bb09",
+    "NAMED-ENDPOINTS.json": "21bb4fc69b17ea24b18e82b98a0cc7eef07930e0b7b4d17a7d0cdcb7aaa7f839"
+  }
+}

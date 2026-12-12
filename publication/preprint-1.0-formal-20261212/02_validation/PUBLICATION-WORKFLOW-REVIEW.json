@@ -1,0 +1,42 @@
+{
+  "schema": "poisson-publication-automation-review-v1",
+  "status": "PASS_STATIC_REVIEW_AND_LIMITED_CONTROL_FLOW_CHECKS",
+  "reviewed_at_utc": "2026-12-12T14:01:53.648887+00:00",
+  "review_scope": "Independent assistant review plus coordinator syntax and draft-visibility control-flow checks; this is distinct from the subsequent clean Lean CI and live publication verification.",
+  "checks": [
+    "Exact eight-asset inventory and SHA-256 manifest",
+    "Original manuscript PDFs remain byte-identical",
+    "Formal ZIP equals every committed complete-source-package file",
+    "Distribution ZIP equals the current documents and verified formal ZIP",
+    "Source tag/commit and both ZIP member counts match the release metadata",
+    "Pending proved claims block release preparation",
+    "Strict CI compiles every source afresh and compares kernel/export counts and all dependency revisions",
+    "Publication runs only after successful strict CI on a push to main",
+    "Existing tags and release assets cannot be overwritten",
+    "Existing remote assets are downloaded and hashed before publication",
+    "New draft visibility is checked with a bounded retry"
+  ],
+  "review_findings_resolved": [
+    {
+      "finding": "Full ZIP checked only against its own manifest",
+      "resolution": "Compare all ZIP members with current documents, direct PDFs, and exact formal ZIP"
+    },
+    {
+      "finding": "Asset index identity and member counts were not compared",
+      "resolution": "Require source/tag equality and exact member counts"
+    },
+    {
+      "finding": "CI did not compare every dependency revision to the frozen receipt",
+      "resolution": "Compare dependency_revisions in addition to Mathlib and compiler identity"
+    }
+  ],
+  "files": {
+    ".github/scripts/build-poisson-formal-assets.py": "176088411e344a71850ff0b3c13f3fc77515947b60e22c28f4d154b9928ba735",
+    ".github/scripts/prepare-poisson-formal-assets.py": "acc87e74392610ccc7bf45fca74799bd9bed126aaf618be4e930d8aafeb59049",
+    ".github/scripts/publish-poisson-formal-release.py": "a752b2fa9ac963670ce22286e8e373bcb16631b24ab0a542c2bff4e63d0bb9c9",
+    ".github/workflows/general-contact-supplement.yml": "a33ee180c4d0bc7acecb21cf59515e7a32513b85ab84b0b58ec9709b632ce165"
+  },
+  "coordinator_additional_check": "Both companion Markdown files must cite the complete immutable source anchor, with no unresolved source marker.",
+  "coordinator_additional_trigger_check": "Full candidate verification runs on pull_request; publication verification runs on push to main. Branch pushes do not duplicate the full candidate build. The historical publisher remains restricted to release/v1.0.",
+  "coordinator_additional_identity_check": "The fresh CI result also must match the frozen rebuild_script_sha256."
+}

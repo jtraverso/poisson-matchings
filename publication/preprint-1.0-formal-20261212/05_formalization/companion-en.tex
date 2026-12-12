@@ -1,0 +1,220 @@
+% Adapted from the author's public Erdos Paper IV v1.23 series_template.tex.
+\documentclass[english,11pt,a4paper]{article}
+\usepackage[margin=1in]{geometry}
+\usepackage{fontspec}
+\setmainfont{lmroman10-regular.otf}[BoldFont=lmroman10-bold.otf,ItalicFont=lmroman10-italic.otf,BoldItalicFont=lmroman10-bolditalic.otf]
+\setsansfont{lmsans10-regular.otf}[BoldFont=lmsans10-bold.otf]
+\setmonofont{lmmono10-regular.otf}[Scale=MatchLowercase]
+\usepackage{amsmath,amssymb}
+\providecommand{\mathscr}{\mathcal}
+\usepackage[english]{babel}
+\usepackage{microtype,parskip}
+\usepackage{longtable,booktabs,array,calc}
+\usepackage{xcolor,xurl}
+\usepackage{hyperref,bookmark}
+\usepackage{etoolbox,needspace}
+\setcounter{secnumdepth}{-\maxdimen}
+\setlength{\emergencystretch}{3em}
+\providecommand{\tightlist}{\setlength{\itemsep}{0pt}\setlength{\parskip}{0pt}}
+\newcounter{none}
+\AtBeginEnvironment{longtable}{\Needspace{8\baselineskip}\small}
+\pretocmd{\section}{\Needspace{5\baselineskip}}{}{}
+\pretocmd{\subsection}{\Needspace{7\baselineskip}}{}{}
+\pretocmd{\subsubsection}{\Needspace{6\baselineskip}}{}{}
+\urlstyle{same}
+
+\usepackage{graphicx}
+\providecommand{\pandocbounded}[1]{#1}
+
+\usepackage{float}
+
+
+\usepackage{unicode-math}
+\setmathfont{latinmodern-math.otf}
+\AtBeginDocument{\let\setminus\smallsetminus}
+\usepackage{enumitem}
+\newcommand{\passthrough}[1]{#1}
+\setlength{\tabcolsep}{4pt}
+\setlength{\LTpost}{0.3\baselineskip}
+\renewcommand{\arraystretch}{1.08}
+\setlength{\parskip}{4pt plus 1pt}
+\raggedbottom
+\widowpenalty=10000 \clubpenalty=10000
+\hypersetup{unicode=true,colorlinks=true,allcolors=blue!32!black,pdfauthor={Juan Pablo Traverso Gianini}}
+
+\AddToHook{shipout/firstpage}{\special{pdf:trailerid [ <bbca2ec5cbb71bae92bfa91c35b92b4e> <bbca2ec5cbb71bae92bfa91c35b92b4e> ]}}
+\begin{document}
+\begin{center}
+{\LARGE\bfseries Formal companion: Poisson bounds for marked matchings and the optimal retained mass\par}
+\vspace{2mm}
+\textbf{Juan Pablo Traverso Gianini}\\
+\textbf{Preprint 1.0 · Manuscript dated December 7, 2026}\\
+\textbf{Formal revision · December 12, 2026}
+
+\textbf{DOI:} \href{https://doi.org/10.5281/zenodo.24954502}{10.5281/zenodo.24954502}\\
+\textbf{Manuscript:} \href{https://github.com/jtraverso/poisson-matchings/releases/tag/v1.0}{Preprint 1.0}\\
+\textbf{Formal release:} \href{https://github.com/jtraverso/poisson-matchings/releases/tag/v1.0-formal-20261212}{v1.0-formal-20261212}
+\end{center}
+
+\subsection{The formal revision}\label{the-formal-revision}
+
+This companion records the Lean proofs supporting the nine numbered statements of the manuscript and the supplementary results described below. The December 12 revision extends the general contact theorem to every \(r\ge3\), certifies the precise numerical cells printed for six and eight vertices and the quantitative Newton and residual estimates, and exposes direct statements for the additional results and numerical comparisons in the text.
+
+The manuscript remains Preprint 1.0. Its original PDF and Appendix A document the formal package released on December 7. This companion describes the subsequent formal supplement, with its own source manifest, public interface, and reproducible audit.
+
+\subsection{The nine numbered statements}\label{the-nine-numbered-statements}
+
+Names in the table belong to \texttt{Poisson\allowbreak{}Route} unless another namespace is displayed. A statement may use several complementary endpoints; the final column specifies their mathematical role.
+
+\begin{longtable}[]{@{}
+  >{\raggedright\arraybackslash}p{(\columnwidth - 4\tabcolsep) * \real{0.3333}}
+  >{\raggedright\arraybackslash}p{(\columnwidth - 4\tabcolsep) * \real{0.3333}}
+  >{\raggedright\arraybackslash}p{(\columnwidth - 4\tabcolsep) * \real{0.3333}}@{}}
+\toprule\noalign{}
+\begin{minipage}[b]{\linewidth}\raggedright
+Manuscript statement
+\end{minipage} & \begin{minipage}[b]{\linewidth}\raggedright
+Public Lean endpoints
+\end{minipage} & \begin{minipage}[b]{\linewidth}\raggedright
+Coverage
+\end{minipage} \\
+\midrule\noalign{}
+\endhead
+\bottomrule\noalign{}
+\endlastfoot
+Lemma 2.1 & \texttt{Poisson\allowbreak{}Matching.\allowbreak{}weighted\_\allowbreak{}clique\_\allowbreak{}bound}; \texttt{Poisson\allowbreak{}Matching.\allowbreak{}weighted\_\allowbreak{}coefficient\_\allowbreak{}simultaneous\_\allowbreak{}attainment} & The weighted coefficient bound and simultaneous attainment on a largest compatible family. Disjoint edges give the matching formulation. \\
+Theorem 2.2 & \texttt{perfect\_\allowbreak{}pairing\_\allowbreak{}poisson\_\allowbreak{}iff\_\allowbreak{}no\_\allowbreak{}marked\_\allowbreak{}perfect}; \texttt{equipartition\_\allowbreak{}pushforward\_\allowbreak{}uniform} & The exact marked-support criterion and the uniform distribution of perfect matchings. \\
+Corollary 2.3 & \texttt{odd\_\allowbreak{}exact\_\allowbreak{}rounding\_\allowbreak{}exponential}; \texttt{odd\_\allowbreak{}exact\_\allowbreak{}rounding} & A normalized explicit matching law with the prescribed, possibly unequal marginals and the stated exponential inequality for every weight in \([0,1]\). \\
+Corollary 2.4 & \texttt{equipartition\_\allowbreak{}floor\_\allowbreak{}iff}; \texttt{transversal\_\allowbreak{}poisson\_\allowbreak{}rank\_\allowbreak{}iff}; \texttt{three\_\allowbreak{}classes\_\allowbreak{}half\_\allowbreak{}iff} & The rank criteria for uniform blocks and transversals, including the floor thresholds. \\
+Theorem 3.1 & \texttt{general\_\allowbreak{}common\_\allowbreak{}mean\_\allowbreak{}mass\_\allowbreak{}iff}; \texttt{general\_\allowbreak{}layer\_\allowbreak{}poisson\_\allowbreak{}iff}; \texttt{general\_\allowbreak{}layer\_\allowbreak{}parameters}; \texttt{general\_\allowbreak{}common\_\allowbreak{}mean\_\allowbreak{}optimum} & The scalar criterion, the adjacent-layer law, its mass and marginals, and the attained global maximum. \\
+Theorem 3.2 & \texttt{four\_\allowbreak{}layer\_\allowbreak{}optimal\_\allowbreak{}mass}; \texttt{layer\_\allowbreak{}mass\_\allowbreak{}lt\_\allowbreak{}quadratic\_\allowbreak{}bound}; \texttt{Unified\allowbreak{}PSD.\allowbreak{}Poisson\allowbreak{}General\allowbreak{}Contact\allowbreak{}Closure.\allowbreak{}unique\_\allowbreak{}tangent\_\allowbreak{}transcendental\_\allowbreak{}contact} & The four-vertex value, the strict quadratic obstruction, and existence, uniqueness, tangency, and transcendence of both contact coordinates for every \(r\ge3\). \\
+Corollary 3.3 & \texttt{common\_\allowbreak{}mean\_\allowbreak{}gain\_\allowbreak{}bounds}; \texttt{common\_\allowbreak{}mean\_\allowbreak{}gain\_\allowbreak{}order} & The two finite-rank lower bounds, the explicit upper bound, and order \(r^{-1/4}\) for the optimal excess. \\
+Theorem 4.1 & \texttt{eight\_\allowbreak{}common\_\allowbreak{}mean\_\allowbreak{}optimum\_\allowbreak{}contact}; \texttt{eight\_\allowbreak{}threshold\_\allowbreak{}contact\_\allowbreak{}transcendental} & The actual eight-vertex optimum, its unique positive tangent contact, the displayed rational rectangle, and both transcendences. \\
+Lemma 5.1 & \texttt{perfect\_\allowbreak{}weight\_\allowbreak{}lower\_\allowbreak{}laplace}; \texttt{perfect\_\allowbreak{}weight\_\allowbreak{}lower\_\allowbreak{}chernoff}; \texttt{perfect\_\allowbreak{}weight\_\allowbreak{}zero\_\allowbreak{}score\_\allowbreak{}bound} & The scale-two lower Laplace bound, the lower Chernoff estimate for \(0<q\le1\), and the endpoint \(q=0\). \\
+\end{longtable}
+
+The formal probability model allows an arbitrary finite sample space. Every law on matchings of a fixed finite graph has finite support, so this represents the full optimization problem. The predicate \texttt{General\allowbreak{}Admits\allowbreak{}Mass} uses the actual marginals of the competing law and requires common means only on the perfect tests. The uniform marginals in Theorem 3.1 describe the explicit law that attains the optimum.
+
+\subsection{General contact and transcendence}\label{general-contact-and-transcendence}
+
+The quantity \texttt{Unified\allowbreak{}PSD.\allowbreak{}Graph\allowbreak{}Even\allowbreak{}Clique.\allowbreak{}theta} is the greatest mass supplied by \texttt{general\_\allowbreak{}common\_\allowbreak{}mean\_\allowbreak{}optimum}. Its specification includes \(r-1<\theta_r<r\) and maximality over all admissible matching laws.
+
+For every \(r\ge3\), the joint endpoint proves that exactly one positive \(t_r\) satisfies \[
+H_{r,\theta_r}(t_r)
+=\exp\!\left(\frac{\theta_r t_r}{2r-1}\right).
+\] It also proves the derivative equality at that contact and the transcendence over \(\mathbb Q\) of both \(\theta_r\) and \(t_r\).
+
+The proof first obtains a positive contact by compactness, using the strict quadratic bound near zero and exponential domination at large activity. The stationary polynomial has at most two positive roots. Rolle\textquotesingle s theorem then excludes two distinct positive contacts. Finally, algebraicity of the activity would make the stationary relation a nonzero quadratic in the mass with algebraic coefficients. This contradicts the mass-transcendence theorem derived from Hermite-Lindemann. The public endpoint takes only the rank and the assumption \(r\ge3\).
+
+\subsection{Exact numerical cells}\label{exact-numerical-cells}
+
+The supplementary numerical endpoints belong to \texttt{Unified\allowbreak{}PSD.\allowbreak{}Poisson\allowbreak{}Numerical}. They identify their scalar thresholds with the original \texttt{Graph\allowbreak{}Even\allowbreak{}Clique.\allowbreak{}theta}, so their intervals enclose the optimum of the matching problem.
+
+For six vertices, \texttt{actual\_\allowbreak{}k6\_\allowbreak{}printed\_\allowbreak{}precision} gives \[
+\begin{aligned}
+2.264506882751159879826397660778600671
+&<\theta_3\\
+&<2.264506882751159879826397660778600672,
+\\[2pt]
+0.567078289836022917756530768538
+&<t_3\\
+&<0.567078289836022917756530768539.
+\end{aligned}
+\] The widths are exactly \(10^{-36}\) and \(10^{-30}\).
+
+For eight vertices, \texttt{actual\_\allowbreak{}k8\_\allowbreak{}printed\_\allowbreak{}precision} gives the exact open cells \[
+a_4<\theta_4<a_4+10^{-105},
+\qquad
+b_4<t_4<b_4+10^{-105},
+\] where \(a_4\) and \(b_4\) are the rational constants \texttt{mass\_\allowbreak{}printed\_\allowbreak{}lo4} and \texttt{time\_\allowbreak{}lo4} in \texttt{Numerical\allowbreak{}Constants.\allowbreak{}lean}. Their integer numerators and denominators are recorded in the source and agree with the cells in the original numerical certificate. The theorem \texttt{printed\_\allowbreak{}interval\_\allowbreak{}widths} checks all four widths. The theorem \texttt{k8\_\allowbreak{}printed\_\allowbreak{}rounding} certifies the corresponding values rounded to 24 decimal places: \[
+\theta_4\approx3.256263243110708124369221,
+\qquad
+t_4\approx1.581109654157750614150659.
+\] Its error bounds are strictly smaller than \(\tfrac12\,10^{-24}\).
+
+These numerical proofs use rational root isolation and upper and lower Taylor bounds for the exponential. The original Python certificates remain available as an independent exact-arithmetic check.
+
+The endpoints in \texttt{Unified\allowbreak{}PSD.\allowbreak{}Poisson\allowbreak{}Manuscript\allowbreak{}Interfaces} also verify the exact four-vertex value and strict comparison (\texttt{actual\_\allowbreak{}four\_\allowbreak{}vertex\_\allowbreak{}optimum}), identify the manuscript\textquotesingle s radical expression for \(q_r\) with the original formal bound (\texttt{manuscript\_\allowbreak{}quadratic\_\allowbreak{}bound\_\allowbreak{}identity}), and prove \(\theta_r<q_r\) for \(r\ge3\). The endpoints \texttt{six\_\allowbreak{}and\_\allowbreak{}eight\_\allowbreak{}mass\_\allowbreak{}contact\_\allowbreak{}rounding} and \texttt{quadratic\_\allowbreak{}bound\_\allowbreak{}table\_\allowbreak{}rounding}, together with \texttt{quadratic\_\allowbreak{}bound\_\allowbreak{}two}, certify every entry of Table 1. Each decimal entry has error strictly smaller than \(\tfrac12\,10^{-6}\).
+
+\subsection{Checks used in the numerical arguments}\label{checks-used-in-the-numerical-arguments}
+
+The endpoints in this section belong to \texttt{Unified\allowbreak{}PSD.\allowbreak{}Poisson\allowbreak{}Numerical\allowbreak{}Auxiliary}.
+
+For the Newton computation, \texttt{newton\_\allowbreak{}rectangle\_\allowbreak{}partials} verifies \(P_m<-90\) and \(P_t>9/10\) on the closed rectangle \([3.256,3.257]\times[1.581,1.582]\). The theorem \texttt{newton\_\allowbreak{}branch\_\allowbreak{}spec} verifies the explicit smaller-root formula, its positive discriminant and denominator, and its location in the rectangle. The endpoints \texttt{mass\allowbreak{}Branch\_\allowbreak{}has\allowbreak{}Deriv\allowbreak{}At} and \texttt{contact\allowbreak{}Branch\_\allowbreak{}has\allowbreak{}Deriv\allowbreak{}At} give both derivative identities printed in Section 4.1, including the endpoints of the activity interval.
+
+The residual argument uses the manuscript\textquotesingle s actual function \(F\) and matrix \(J\). Each entry of \(I-J\,DF\) has absolute value at most \(1/25\) throughout the closed contact rectangle. The induced maximum norm is therefore at most \(2/25\). The endpoint \texttt{printed\_\allowbreak{}jacobian\_\allowbreak{}sup\_\allowbreak{}bound} gives the stated strict supremum bound, and \texttt{contact\_\allowbreak{}residual\_\allowbreak{}error\_\allowbreak{}bound} proves \[
+\|x-x_0\|_\infty\le\frac{10}{9}\|JF(x_0)\|_\infty.
+\] The theorem \texttt{exists\_\allowbreak{}optimal\_\allowbreak{}contact\_\allowbreak{}residual\_\allowbreak{}certificate} supplies the optimal contact to which this estimate applies.
+
+The degree-20 margins in the proof of Theorem 4.1 are certified by \texttt{quartic\_\allowbreak{}printed\_\allowbreak{}lower\_\allowbreak{}margin} and \texttt{quartic\_\allowbreak{}printed\_\allowbreak{}upper\_\allowbreak{}margin}. The associated bracket endpoints, signs, containment, and width are checked at the exact dyadic intervals obtained after the original 32 bisections.
+
+For the one-activity envelope in Section 3.2, \texttt{cap\_\allowbreak{}envelope\_\allowbreak{}unique\_\allowbreak{}root} proves uniqueness of its equality point on \([24/7,25/7]\). The theorem \texttt{cap\_\allowbreak{}root\_\allowbreak{}printed\_\allowbreak{}precision} gives \[
+3.46024006152665915<m<3.46024006152665925,
+\] and the rounding to \(3.4602400615266592\). The endpoint \texttt{cap\_\allowbreak{}profile\_\allowbreak{}printed\_\allowbreak{}margin} proves the strict margin greater than \(4\cdot10^{-7}\) at \(m_0=3.460241\), directly with \(H_{4,m_0}(25/12)\) and the exact envelope expression. These statements concern the fixed-activity test used to obtain the cap bound.
+
+\subsection{Further public results}\label{further-public-results}
+
+The supplement also exposes several statements that occur in the prose of the manuscript.
+
+\begin{longtable}[]{@{}
+  >{\raggedright\arraybackslash}p{(\columnwidth - 2\tabcolsep) * \real{0.5000}}
+  >{\raggedright\arraybackslash}p{(\columnwidth - 2\tabcolsep) * \real{0.5000}}@{}}
+\toprule\noalign{}
+\begin{minipage}[b]{\linewidth}\raggedright
+Mathematical statement
+\end{minipage} & \begin{minipage}[b]{\linewidth}\raggedright
+Public Lean endpoint
+\end{minipage} \\
+\midrule\noalign{}
+\endhead
+\bottomrule\noalign{}
+\endlastfoot
+Common perfect-test means are equivalent to a vertex-potential representation & \texttt{perfect\_\allowbreak{}weight\_\allowbreak{}constant\_\allowbreak{}iff\_\allowbreak{}vertex\_\allowbreak{}potentials} \\
+Averaging perfect tests against any partial matching gives the binomial hit moments & \texttt{uniform\_\allowbreak{}test\_\allowbreak{}binomial\_\allowbreak{}moment\_\allowbreak{}partial} \\
+The optimal adjacent-layer law retains all \(r\) edges with probability \(\theta_r-(r-1)\) & \texttt{general\_\allowbreak{}layer\_\allowbreak{}retained\_\allowbreak{}all\_\allowbreak{}probability} \\
+Independent thinning of a uniform perfect matching has maximum mass \(r-1\) & \texttt{independent\_\allowbreak{}thinning\_\allowbreak{}sharp\_\allowbreak{}mass} \\
+With the common-mean condition and marginal cap removed, the maximum mass is \(r\) & \texttt{unrestricted\_\allowbreak{}mass\_\allowbreak{}is\allowbreak{}Greatest} \\
+The explicit upper bound, multiplied by \(r^{1/4}\), tends to \(8/3\) & \texttt{rescaled\_\allowbreak{}common\_\allowbreak{}mean\_\allowbreak{}upper\_\allowbreak{}tendsto} \\
+The \(K_5\) example has covariance \(2/75\), transform \(1+2t/5+t^2/15\), and nonreal zeros & \texttt{k5\_\allowbreak{}positive\_\allowbreak{}covariance\_\allowbreak{}nonreal\_\allowbreak{}hit\_\allowbreak{}example} \\
+On \(K_8\), a marginal cap of \(1/7\) implies mass strictly below \(3.460241\) & \texttt{eight\_\allowbreak{}capped\_\allowbreak{}mass\_\allowbreak{}residual\_\allowbreak{}tuned} \\
+The three-full-deficit and one-residual-deficit test has the stated exact generating expression & \texttt{eight\_\allowbreak{}perfect\_\allowbreak{}residual\_\allowbreak{}laplace}; \texttt{eight\_\allowbreak{}three\_\allowbreak{}caps\_\allowbreak{}laplace\_\allowbreak{}bound} \\
+The nested bisection bounds enclose the optimum, have the stated gap, and converge to it & \texttt{eight\_\allowbreak{}common\_\allowbreak{}mean\_\allowbreak{}bisection} \\
+A rational mass and positive algebraic stationary point have a nonzero contact gap & \texttt{eight\_\allowbreak{}rational\_\allowbreak{}stationary\_\allowbreak{}separation} \\
+The lower-tail comparison implies the displayed Gaussian estimate & \texttt{perfect\_\allowbreak{}weight\_\allowbreak{}lower\_\allowbreak{}gaussian} \\
+\end{longtable}
+
+The unrestricted maximum is proved for arbitrary finite matching laws and attained by a deterministic perfect matching. The \(K_5\) endpoint includes the actual uniform odd-graph law, both one-edge marginals, the joint probability, the exact transform, an explicit complex zero, and the assertion that every complex zero has nonzero imaginary part.
+
+The bisection theorem verifies a recursively defined mathematical sequence, including enclosure, the exact interval width, and both limits. The definition uses classical choice of branch. In \texttt{Unified\allowbreak{}PSD.\allowbreak{}Poisson\allowbreak{}Sign\allowbreak{}Precision}, \texttt{eight\_\allowbreak{}midpoint\_\allowbreak{}finite\_\allowbreak{}sign\_\allowbreak{}decision} closes the finite-precision argument for every actual rational midpoint. It derives the unique stationary root and a finite precision \(N\) such that, for every \(n\ge N\), any rational enclosures with error at most \(2^{-n}\) determine the correct branch. The rational decision is defined in Lean, and rational centers satisfying these error bounds are proved to exist.
+
+Lemma 5.1 is proved by the direct switching argument. The comparison for all real parameters attributed to Roos supplies the bibliographic context in Section 5. The lower-tail estimate transfers to the unthinned odd matching by assigning weight zero to the added vertex\textquotesingle s edges.
+
+\subsection{Source, public interface, and reproduction}\label{source-public-interface-and-reproduction}
+
+The complete revised source is in the \href{https://github.com/jtraverso/poisson-matchings/tree/7ffd3552e3817d5531866b7764c6a5310d344faf/formalization/supplements/poisson-closure-20261212}{December 12 formal supplement}. Its manifest records source hashes and distinguishes the original Poisson modules, the necessary mathematical closure reused from Paper IV, and the new proofs.
+
+The public import is:
+
+\begin{verbatim}
+import PoissonFormalSupplement
+\end{verbatim}
+
+With Lean \texttt{4.\allowbreak{}35.\allowbreak{}0-\allowbreak{}rc3} available through \texttt{elan} or on \texttt{PATH}, run from the repository root:
+
+\begin{verbatim}
+python3 \
+  formalization/supplements/poisson-closure-20261212/rebuild.py \
+  --output-dir /tmp/poisson-closure-build
+\end{verbatim}
+
+The wrapper checks the compiler, obtains the pinned Mathlib dependencies, and compiles the Lean project's mathematical sources with warnings treated as errors. It enumerates kernel declarations in the mathematical modules and checks their transitive axioms. An independent client imports the public interface and checks access to the public proofs; another checks the named manuscript endpoints and their types. The accepted axiom set is \texttt{\{propext,\ Classical.choice,\ Quot.sound\}}.
+
+The output directory contains \texttt{REBUILD-\allowbreak{}RECEIPT.\allowbreak{}json}, \texttt{MODULE-\allowbreak{}RECEIPTS.\allowbreak{}json}, \texttt{KERNEL-\allowbreak{}DECLARATIONS.\allowbreak{}jsonl}, \texttt{NAMED-\allowbreak{}ENDPOINTS.\allowbreak{}json}, and \texttt{EXPORT-\allowbreak{}SUMMARY.\allowbreak{}json}. The records distinguish compilation, kernel audit, and public access, and retain source, object, and log hashes. The component receipts in \texttt{evidence/} preserve the earlier strict checks.
+
+The \href{https://github.com/jtraverso/poisson-matchings/tree/b36f9d30eed01e28f190079b8a2dd646171d9695/formalization}{original v1.0 formalization} and its release archive retain their original contents. The new supplement includes the necessary source closure from \href{https://github.com/jtraverso/lovasz-theta/tree/6b69e4838e5e7d8d45680404d9a174fc4eefe6a1/preprints/PSD-QUADRATIC-IV/05_formalization/source/lean}{Paper IV\textquotesingle s frozen source}; these modules carry their provenance in the manifest.
+
+\subsection{Attribution}\label{attribution}
+
+Mathlib is pinned to commit \texttt{c55e6e78\allowbreak{}6f49471c\allowbreak{}72fbddbe\allowbreak{}c5415808\allowbreak{}896aec1e}. The local Hermite-Lindemann adaptation uses \texttt{Complex.\allowbreak{}transcendental\_\allowbreak{}exp} and preserves attribution to \href{https://github.com/leanprover-community/mathlib4/commit/5c8ad56960976888c5b34594e3854b60b45f7f8c}{Mathlib PR \#28013, upstream commit \texttt{5c8ad569\allowbreak{}60976888\allowbreak{}c5b34594\allowbreak{}e3854b60\allowbreak{}b45f7f8c}}. The author\textquotesingle s Baranyai and Edmonds matching-polytope formalizations are related work. The original Certo-Math certificates provide additional exact checks of selected inequalities, with their own recorded scope.
+
+\end{document}

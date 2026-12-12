@@ -1,0 +1,23 @@
+{
+  "schema": "poisson-sign-precision-semantic-review-v1",
+  "status": "PASS",
+  "date": "2026-12-12",
+  "claim": "U-SIGN-DECISION",
+  "component_audit_sha256": "d4fa9229602a3f40974a9f327e64b38e56ca8584453fca783567f6b58c55e336",
+  "component_frozen_manifest_sha256": "b16b36726b84346e21bb0962a1a45e1629b577b08fdc913c193e83cc837233d2",
+  "manuscript_sha256": "748dc14f6d372514ace20add4375f67ed716e091164c377cec94303cceb4c686",
+  "checked_file_count": 40,
+  "public_declarations": 18,
+  "public_theorems": 15,
+  "public_definitions": 3,
+  "semantic_findings": [
+    "The generic finite_precision_decision assumes only distinct real values. It derives a finite N and correctness for every n >= N and every rational pair whose errors are at most 2^-n.",
+    "The four-radius gap accounts for both center errors and both interval radii. The returned rational Option Bool is true exactly for the correct strict order, false for its reverse, and eventually never none.",
+    "Rational centers with the stated error exist; rational_stationary_separating_enclosures supplies an actual separating pair for the original stationary cubic.",
+    "The final eight_midpoint_finite_sign_decision uses every actual midpoint of eightMassBracket. Initial bounds follow by induction through both branches; positivity and original isolated-root existence and uniqueness are derived.",
+    "At the unique stationary root the original transcendence endpoint excludes equality. This proves that the strict comparison is equivalent to the exact eightOuterTest predicate, and the false decision to its negation.",
+    "The endpoint proves finite mathematical precision and a correct rational interval decision. It does not assert a quantitative iteration bound or verification of the external Python approximation program."
+  ],
+  "sufficient_public_endpoint": "UnifiedPSD.PoissonSignPrecision.eight_midpoint_finite_sign_decision",
+  "errors": []
+}

@@ -1,0 +1,11 @@
+{
+  "schema": "poisson-formal-companion-links-v1",
+  "repository": "jtraverso/poisson-matchings",
+  "manuscript_version": "1.0",
+  "formal_revision_date": "2026-12-12",
+  "formal_revision_tag": "v1.0-formal-20261212",
+  "source_commit": "7ffd3552e3817d5531866b7764c6a5310d344faf",
+  "source_path": "formalization/supplements/poisson-closure-20261212",
+  "doi": "10.5281/zenodo.24954502",
+  "source_date_epoch": 1797033600
+}
