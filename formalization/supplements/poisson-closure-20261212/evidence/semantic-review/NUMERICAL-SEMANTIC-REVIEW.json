@@ -1,0 +1,113 @@
+{
+  "status": "PASS",
+  "original_audit_sha256": "10d53580e97583c299a5d04ee90e54c33d5be095d643dde4cce21672efa3f878",
+  "modules": [
+    {
+      "module": "NumericalConstants",
+      "source_matches": true,
+      "object_matches": true,
+      "status": "PASS",
+      "warnings": 0
+    },
+    {
+      "module": "NumericalArithmetic",
+      "source_matches": true,
+      "object_matches": true,
+      "status": "PASS",
+      "warnings": 0
+    },
+    {
+      "module": "SixPrintedPrecision",
+      "source_matches": true,
+      "object_matches": true,
+      "status": "PASS",
+      "warnings": 0
+    },
+    {
+      "module": "EightPrintedPrecision",
+      "source_matches": true,
+      "object_matches": true,
+      "status": "PASS",
+      "warnings": 0
+    },
+    {
+      "module": "NumericalOptima",
+      "source_matches": true,
+      "object_matches": true,
+      "status": "PASS",
+      "warnings": 0
+    },
+    {
+      "module": "NumericalPublicClient",
+      "source_matches": true,
+      "object_matches": true,
+      "status": "PASS",
+      "warnings": 0
+    }
+  ],
+  "constants": [
+    {
+      "name": "mass_lo3",
+      "matches_printed_cell": true,
+      "exact_rational": "2264506882751159879826397660778600671/1000000000000000000000000000000000000"
+    },
+    {
+      "name": "mass_hi3",
+      "matches_printed_cell": true,
+      "exact_rational": "70765840085973746244574926899331271/31250000000000000000000000000000000"
+    },
+    {
+      "name": "time_lo3",
+      "matches_printed_cell": true,
+      "exact_rational": "283539144918011458878265384269/500000000000000000000000000000"
+    },
+    {
+      "name": "time_hi3",
+      "matches_printed_cell": true,
+      "exact_rational": "567078289836022917756530768539/1000000000000000000000000000000"
+    },
+    {
+      "name": "mass_printed_lo4",
+      "matches_printed_cell": true,
+      "exact_rational": "1628131621555354062184610741314556513212161239361572330296780270736363123784290422318471195754371488880523/500000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000"
+    },
+    {
+      "name": "mass_printed_hi4",
+      "matches_printed_cell": true,
+      "exact_rational": "3256263243110708124369221482629113026424322478723144660593560541472726247568580844636942391508742977761047/1000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000"
+    },
+    {
+      "name": "time_lo4",
+      "matches_printed_cell": true,
+      "exact_rational": "1581109654157750614150658525788967852457624032567870317892261551229180158326647702234421127520456103104917/1000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000"
+    },
+    {
+      "name": "time_hi4",
+      "matches_printed_cell": true,
+      "exact_rational": "790554827078875307075329262894483926228812016283935158946130775614590079163323851117210563760228051552459/500000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000"
+    }
+  ],
+  "endpoints": {
+    "UnifiedPSD.PoissonNumerical.actual_k6_printed_precision": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "UnifiedPSD.PoissonNumerical.actual_k8_printed_precision": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "UnifiedPSD.PoissonNumerical.printed_interval_widths": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "UnifiedPSD.PoissonNumerical.k8_printed_rounding": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ]
+  },
+  "semantic_conclusion": "classification_eq_theta proves identity with the original greatest GeneralAdmitsMass mass. General rays at ranks3and4 are normalized identically to the numerical profiles. New cells are exactly the printed/script cells; widths and24-place rounding are kernel checked. Unique positive contact follows from existing/joint contact endpoint."
+}

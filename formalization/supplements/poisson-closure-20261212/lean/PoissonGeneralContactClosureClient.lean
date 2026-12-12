@@ -1,0 +1,8 @@
+import PoissonGeneralContactClosure
+import PaperIVEndpointAuditTools
+
+#check @UnifiedPSD.PoissonGeneralContactClosure.unique_tangent_transcendental_contact
+set_option pp.all true
+set_option pp.universes true
+set_option pp.proofs true
+audit_endpoint UnifiedPSD.PoissonGeneralContactClosure.unique_tangent_transcendental_contact

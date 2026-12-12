@@ -1,0 +1,209 @@
+{
+  "schema": "poisson-general-contact-uniqueness-audit-v1",
+  "status": "PASS",
+  "time_utc": "2026-12-12T12:56:55.866077+00:00",
+  "lean_version": "Lean (version 4.35.0-rc3, x86_64-unknown-linux-gnu, commit 470d5ce1400764999581fd26d5d72b00d990b0f4, Release)",
+  "lean_binary_sha256": "bf8d54e4714cc4b03d3f6bb34c83b7202b87e49c8bfcbff6895c085bb90ceb38",
+  "source_anchor": "6b69e4838e5e7d8d45680404d9a174fc4eefe6a1",
+  "repository": "jtraverso/lovasz-theta",
+  "strict_compilation": {
+    "GeneralContactUniqueness": {
+      "time_utc": "2026-12-12T12:53:49.723526+00:00",
+      "status": "PASS",
+      "exit_code": 0,
+      "source": "GeneralContactUniqueness.lean",
+      "source_sha256": "59f150248dc16c491b593a171ca5ca2cf0a82e8e89434df02110dedffd3d6413",
+      "command": [
+        "/workspace/scratch/47a7184177c0/paper-iv-freeze-20261212/formal-closure-20261210/runtime/lean-4.35.0-rc3-linux/bin/lean",
+        "-j1",
+        "-DwarningAsError=true",
+        "-o",
+        "/workspace/scratch/47a7184177c0/paper-iv-freeze-20261212/poisson-general-closure/uniqueness/GeneralContactUniqueness.olean",
+        "/workspace/scratch/47a7184177c0/paper-iv-freeze-20261212/poisson-general-closure/uniqueness/GeneralContactUniqueness.lean"
+      ],
+      "log_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "olean_sha256": "d6c47e5b323aaf876fe0379e3308c30b5b4218ce9729a9654d057d35c70fc734"
+    },
+    "PoissonGeneralUniqueness": {
+      "time_utc": "2026-12-12T12:55:20.902547+00:00",
+      "status": "PASS",
+      "exit_code": 0,
+      "source": "PoissonGeneralUniqueness.lean",
+      "source_sha256": "15bddc552575491a05194726588639c5c0d300f3c29716881987a9a569aaef59",
+      "command": [
+        "/workspace/scratch/47a7184177c0/paper-iv-freeze-20261212/formal-closure-20261210/runtime/lean-4.35.0-rc3-linux/bin/lean",
+        "-j1",
+        "-DwarningAsError=true",
+        "-o",
+        "/workspace/scratch/47a7184177c0/paper-iv-freeze-20261212/poisson-general-closure/uniqueness/PoissonGeneralUniqueness.olean",
+        "/workspace/scratch/47a7184177c0/paper-iv-freeze-20261212/poisson-general-closure/uniqueness/PoissonGeneralUniqueness.lean"
+      ],
+      "log_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "olean_sha256": "750224ba4f3c47d2bbd0819066555f1869e944ab9985a30f7ef48daa8324d4bd"
+    },
+    "UniquenessPublicClient": {
+      "time_utc": "2026-12-12T12:56:47.606864+00:00",
+      "status": "PASS",
+      "exit_code": 0,
+      "source": "UniquenessPublicClient.lean",
+      "source_sha256": "35bf19b6cfb417ecd21d2a724a22b7a3a5f6a81bc2c87663bef26b32965d9ba3",
+      "command": [
+        "/workspace/scratch/47a7184177c0/paper-iv-freeze-20261212/formal-closure-20261210/runtime/lean-4.35.0-rc3-linux/bin/lean",
+        "-j1",
+        "-DwarningAsError=true",
+        "-o",
+        "/workspace/scratch/47a7184177c0/paper-iv-freeze-20261212/poisson-general-closure/uniqueness/UniquenessPublicClient.olean",
+        "/workspace/scratch/47a7184177c0/paper-iv-freeze-20261212/poisson-general-closure/uniqueness/UniquenessPublicClient.lean"
+      ],
+      "log_sha256": "1145d5bb062c5ff96fe2efb19d2562ffba18dd321304e6f79057e5683f203c0a",
+      "olean_sha256": "424229d79518444d2ca1ee34b7f5160361dd7527c0f51b8ccbb34b12250e7f04"
+    }
+  },
+  "public_declarations": 28,
+  "public_proofs": 25,
+  "public_definitions": 3,
+  "allowed_axioms": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "axioms": {
+    "UnifiedPSD.GeneralContactUniqueness.signVariations_cons_nonpos": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "UnifiedPSD.GeneralContactUniqueness.signVariations_nonpos": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "UnifiedPSD.GeneralContactUniqueness.signVariations_cons_le_one": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "UnifiedPSD.GeneralContactUniqueness.signVariations_le_one": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "UnifiedPSD.GeneralContactUniqueness.polynomial_signVariations_le_one": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "UnifiedPSD.GeneralContactUniqueness.profilePolynomial_coeff": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "UnifiedPSD.GeneralContactUniqueness.profilePolynomial_eval": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "UnifiedPSD.GeneralContactUniqueness.contactPolynomial_coeff_lt": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "UnifiedPSD.GeneralContactUniqueness.contactPolynomial_coeff_top": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "UnifiedPSD.GeneralContactUniqueness.contactPolynomial_degree_le": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "UnifiedPSD.GeneralContactUniqueness.layerBase_positive": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "UnifiedPSD.GeneralContactUniqueness.layerMoment_positive": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "UnifiedPSD.GeneralContactUniqueness.contactPolynomial_top_negative": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "UnifiedPSD.GeneralContactUniqueness.contactPolynomial_natDegree": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "UnifiedPSD.GeneralContactUniqueness.contactPolynomial_coeff_zero": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "UnifiedPSD.GeneralContactUniqueness.contactPolynomial_coeff_neg_iff": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "UnifiedPSD.GeneralContactUniqueness.contactPolynomial_signVariations_le_two": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "UnifiedPSD.GeneralContactUniqueness.no_three_positive_roots": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "UnifiedPSD.GeneralContactUniqueness.normalizedProfile_hasDerivAt": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "UnifiedPSD.GeneralContactUniqueness.normalizedProfile_contact": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "UnifiedPSD.GeneralContactUniqueness.no_two_positive_contacts": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "UnifiedPSD.GeneralContactUniqueness.layerProfile_contact_unique": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "UnifiedPSD.GeneralContactUniqueness.general_mass_positive_contact_unique": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "UnifiedPSD.GeneralContactUniqueness.theta_positive_contact_unique": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "UnifiedPSD.GeneralContactUniqueness.existsUniqueTheta": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ]
+  },
+  "claims": {
+    "general_feasible_profile_positive_contact_uniqueness": "CERT",
+    "actual_theta_positive_contact_uniqueness_all_r_ge_3": "CERT",
+    "actual_theta_exists_unique_positive_contact_all_r_ge_3": "CERT"
+  },
+  "full_paper_scope": "This receipt closes the focal uniqueness gap only; activity transcendence is audited independently.",
+  "files": {
+    "PUBLIC-ENDPOINT-NAMES.json": "e5ef58bf1f8fb22f3efbd72141b8220dfbda8b52fccc2134347d306fe434e250",
+    "BASE-DEPENDENCIES.json": "1ed32f7d4831bfca8a0cc491c331c2ed8183d04e710379fd39a281e7debc466a",
+    "compile.py": "8308808dcf8468992a89cdbae38760f31521937d14e04f95a6e1efce71082761",
+    "finalize_audit.py": "9ed406099b5b519037c2768f3497b4911b52ebb015272a336277cb91afba6fba"
+  }
+}

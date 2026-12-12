@@ -1,0 +1,35 @@
+{
+  "schema": "poisson-formal-companion-editorial-status-v1",
+  "status": "PASS_FINAL_IMMUTABLE",
+  "date": "2026-12-12",
+  "manuscript_version": "1.0",
+  "formal_revision_tag": "v1.0-formal-20261212",
+  "unchanged_manuscript_pdfs": true,
+  "aggregate_metrics_printed": false,
+  "numbered_statements_mapped": 9,
+  "component_gates": {
+    "general_contact": "PASS",
+    "printed_numerical_cells": "PASS",
+    "elementary_wrappers": "PASS",
+    "numerical_auxiliary": "PASS",
+    "cap_profile_bridge": "PASS",
+    "sign_precision": "PASS",
+    "remaining_interfaces": "PASS",
+    "integrated_source_and_exports": "PASS",
+    "k6_wide_signs": "PASS"
+  },
+  "current_new_files": [
+    "companion-en.md",
+    "companion-es.md",
+    "release-links.json"
+  ],
+  "source_commit": "7ffd3552e3817d5531866b7764c6a5310d344faf",
+  "render_gate": "PASS",
+  "visual_gate": "PASS",
+  "unresolved_placeholders": 0,
+  "final_pdf_pages": {
+    "en": 5,
+    "es": 5
+  },
+  "math_expressions_per_language": 57
+}

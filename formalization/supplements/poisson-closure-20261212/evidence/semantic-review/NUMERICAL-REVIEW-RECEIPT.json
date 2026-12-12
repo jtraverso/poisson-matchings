@@ -1,0 +1,39 @@
+{
+  "status": "PASS",
+  "scope": "Fresh exact-arithmetic supplement replay, not a Lean compilation or proof-coverage claim.",
+  "checks": [
+    {
+      "source": "inputs/scripts/k6-verify.py",
+      "source_sha256": "71db8024378cefd0c7e1254c4ab92d90ea4d38dae6995ee681ab343d3061431a",
+      "command": [
+        "python",
+        "inputs/scripts/k6-verify.py"
+      ],
+      "exit_code": 0,
+      "log": "logs/k6-verify.log",
+      "log_sha256": "6a316928e99e04752f3eca16d666b1ccc51b370d039766d3b4e4d94df07dfe91"
+    },
+    {
+      "source": "inputs/scripts/common-mean-verify.py",
+      "source_sha256": "8308d1b2a8dc0d0258067b530ce6cfa99800421ae92b6d48f3b2c308123c2c2d",
+      "command": [
+        "python",
+        "inputs/scripts/common-mean-verify.py"
+      ],
+      "exit_code": 0,
+      "log": "logs/common-mean-verify.log",
+      "log_sha256": "a4d108c3372debd954f0e1e59789af1656fcfe794f3a2cb248f415c7f8cbb778"
+    },
+    {
+      "source": "inputs/scripts/capped-verify.py",
+      "source_sha256": "cfdd60bd9490793020755ebed04f7b02da26907ddc26cfcd9a09bdcca3ca28c4",
+      "command": [
+        "python",
+        "inputs/scripts/capped-verify.py"
+      ],
+      "exit_code": 0,
+      "log": "logs/capped-verify.log",
+      "log_sha256": "3dfc8740231ab3b51aab670be8f27f31339bf3273399d74d64fd09e2770448b8"
+    }
+  ]
+}

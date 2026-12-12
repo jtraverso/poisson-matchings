@@ -1,0 +1,311 @@
+{
+  "schema": "poisson-sign-precision-closure-v1",
+  "status": "PASS",
+  "time_utc": "2026-12-12T14:10:44.211160+00:00",
+  "lean_version": "Lean (version 4.35.0-rc3, x86_64-unknown-linux-gnu, commit 470d5ce1400764999581fd26d5d72b00d990b0f4, Release)",
+  "lean_binary_sha256": "bf8d54e4714cc4b03d3f6bb34c83b7202b87e49c8bfcbff6895c085bb90ceb38",
+  "mathlib_commit": "c55e6e786f49471c72fbddbec5415808896aec1e",
+  "poisson_source_anchor": "b36f9d30eed01e28f190079b8a2dd646171d9695",
+  "paper_iv_source_anchor": "6b69e4838e5e7d8d45680404d9a174fc4eefe6a1",
+  "manuscript": {
+    "path": "/workspace/scratch/47a7184177c0/paper-iv-freeze-20261212/poisson-general-closure/scope-review/inputs/poisson-matchings-en.md",
+    "sha256": "748dc14f6d372514ace20add4375f67ed716e091164c377cec94303cceb4c686",
+    "url": "https://github.com/jtraverso/poisson-matchings/blob/b36f9d30eed01e28f190079b8a2dd646171d9695/preprints/POISSON/01_manuscript/poisson-matchings-en.md"
+  },
+  "new_modules": {
+    "DyadicSignSeparation": {
+      "status": "PASS",
+      "exit_code": 0,
+      "warnings": 0,
+      "module": "DyadicSignSeparation",
+      "source": "DyadicSignSeparation.lean",
+      "source_sha256": "a46d34a50b94deaaf7e9f3fb17b3808fdfe0e68476cba5363b1d2625287166a4",
+      "command": [
+        "/workspace/scratch/47a7184177c0/paper-iv-freeze-20261212/formal-closure-20261210/runtime/lean-4.35.0-rc3-linux/bin/lean",
+        "-j1",
+        "-DwarningAsError=true",
+        "-o",
+        "/workspace/scratch/47a7184177c0/paper-iv-freeze-20261212/poisson-general-closure/sign-precision/.build/DyadicSignSeparation.olean",
+        "/workspace/scratch/47a7184177c0/paper-iv-freeze-20261212/poisson-general-closure/sign-precision/DyadicSignSeparation.lean"
+      ],
+      "log_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "elapsed_seconds": 3.505,
+      "time_utc": "2026-12-12T14:04:46.669380+00:00",
+      "olean_sha256": "0a19e276fe01918f96579825800f74e1af2cf54fe22097525ade920167010535"
+    },
+    "PoissonMidpointSign": {
+      "status": "PASS",
+      "exit_code": 0,
+      "warnings": 0,
+      "module": "PoissonMidpointSign",
+      "source": "PoissonMidpointSign.lean",
+      "source_sha256": "d290bb3dbc34317fedf9a2f9d00788d7de6cde3be87a250bbdf0792d5b951608",
+      "command": [
+        "/workspace/scratch/47a7184177c0/paper-iv-freeze-20261212/formal-closure-20261210/runtime/lean-4.35.0-rc3-linux/bin/lean",
+        "-j1",
+        "-DwarningAsError=true",
+        "-o",
+        "/workspace/scratch/47a7184177c0/paper-iv-freeze-20261212/poisson-general-closure/sign-precision/.build/PoissonMidpointSign.olean",
+        "/workspace/scratch/47a7184177c0/paper-iv-freeze-20261212/poisson-general-closure/sign-precision/PoissonMidpointSign.lean"
+      ],
+      "log_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "elapsed_seconds": 5.172,
+      "time_utc": "2026-12-12T14:06:54.715132+00:00",
+      "olean_sha256": "dbf986c6c2827dca0f95799f6103bac2c429c6321463279e55cd930972931c54"
+    },
+    "SignPrecisionPublicClient": {
+      "status": "PASS",
+      "exit_code": 0,
+      "warnings": 0,
+      "module": "SignPrecisionPublicClient",
+      "source": "SignPrecisionPublicClient.lean",
+      "source_sha256": "3e946aa5d7cb5f02df769a06f2b86a4ba5528206c2ce4ab8bd294ff934bf1017",
+      "command": [
+        "/workspace/scratch/47a7184177c0/paper-iv-freeze-20261212/formal-closure-20261210/runtime/lean-4.35.0-rc3-linux/bin/lean",
+        "-j1",
+        "-DwarningAsError=true",
+        "-o",
+        "/workspace/scratch/47a7184177c0/paper-iv-freeze-20261212/poisson-general-closure/sign-precision/.build/SignPrecisionPublicClient.olean",
+        "/workspace/scratch/47a7184177c0/paper-iv-freeze-20261212/poisson-general-closure/sign-precision/SignPrecisionPublicClient.lean"
+      ],
+      "log_sha256": "4025208c1dd112297d617cd4f01606b615c4e0ba4c64d5bd3fb387adb7c5f555",
+      "elapsed_seconds": 2.937,
+      "time_utc": "2026-12-12T14:07:33.940849+00:00",
+      "olean_sha256": "4320ddd52556d3f6f11335f243a6ae86113492bec0a87b0834de59dbed777f9a"
+    }
+  },
+  "compiled_artifacts": {
+    "DyadicSignSeparation": {
+      ".build/DyadicSignSeparation.ir": "509b7665033e96c5bc47e304749def4ba302354e669c649fba0f734f444431cb",
+      ".build/DyadicSignSeparation.ir.sig": "b66365e81cd3586edaefe2406f1892acce5b6d13f95449853b570b05f6f6bd87",
+      ".build/DyadicSignSeparation.olean": "0a19e276fe01918f96579825800f74e1af2cf54fe22097525ade920167010535",
+      ".build/DyadicSignSeparation.olean.private": "1e752fdfe501fbf7cfb0b8396ef6e7c01dca5f9007e0581645217949bf89cda3",
+      ".build/DyadicSignSeparation.olean.server": "155a46aaa22a66488d3ca55816d76b3f5574555d6c9a184ab241e104f40e722a"
+    },
+    "PoissonMidpointSign": {
+      ".build/PoissonMidpointSign.ir": "c11f543ea077f1b255123e367ada468ac71b4fc8f279020322042bc21ba0ca4c",
+      ".build/PoissonMidpointSign.ir.sig": "f38b0d830c987608542ca070877d46e0050304f90398fb03af6735eb74902ef2",
+      ".build/PoissonMidpointSign.olean": "dbf986c6c2827dca0f95799f6103bac2c429c6321463279e55cd930972931c54",
+      ".build/PoissonMidpointSign.olean.private": "ea5ce298fcbd806f658ef847ca7c104212052c2c016995163c8890aff98fc7f7",
+      ".build/PoissonMidpointSign.olean.server": "e8a361158faca0d5e21655ea822300b91702df95508bd91550bff151c6d073f9"
+    },
+    "SignPrecisionPublicClient": {
+      ".build/SignPrecisionPublicClient.ir": "b8ac1e4af0c17df5acf131be9e3227c65f30ea8a1a5e0d241c095536c9d18a8d",
+      ".build/SignPrecisionPublicClient.ir.sig": "8e6f2013159e98092f93a0c66f5899152a260f265db35448ed5e7e77a0049504",
+      ".build/SignPrecisionPublicClient.olean": "4320ddd52556d3f6f11335f243a6ae86113492bec0a87b0834de59dbed777f9a",
+      ".build/SignPrecisionPublicClient.olean.private": "4c9271467d1537663913356751161dcd04dfd99097921ebac3160c193e085606",
+      ".build/SignPrecisionPublicClient.olean.server": "b9482a37300805b0db19c2f6b29155c6660152caa0f72f216c82dee8bd58c9b1"
+    }
+  },
+  "public_declarations": 18,
+  "public_proofs": 15,
+  "public_definitions": 3,
+  "public_client": {
+    "path": "SignPrecisionPublicClient.lean",
+    "public_imports_only": true,
+    "checked_names": 18,
+    "axiom_reports": 18,
+    "literal_examples": 3
+  },
+  "allowed_axioms": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "axioms": {
+    "UnifiedPSD.PoissonSignPrecision.dyadicRadius": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "UnifiedPSD.PoissonSignPrecision.enclosureDecision": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "UnifiedPSD.PoissonSignPrecision.dyadicRadius_cast": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "UnifiedPSD.PoissonSignPrecision.dyadicRadius_positive": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "UnifiedPSD.PoissonSignPrecision.dyadicRadius_antitone": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "UnifiedPSD.PoissonSignPrecision.exists_dyadic_gap": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "UnifiedPSD.PoissonSignPrecision.rational_enclosure_sign_sound": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "UnifiedPSD.PoissonSignPrecision.rational_enclosure_sign_complete": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "UnifiedPSD.PoissonSignPrecision.enclosureDecision_complete": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "UnifiedPSD.PoissonSignPrecision.exists_rational_dyadic_approximation": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "UnifiedPSD.PoissonSignPrecision.exists_rational_separating_enclosures": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "UnifiedPSD.PoissonSignPrecision.finite_precision_decision": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "UnifiedPSD.PoissonSignPrecision.midpointMass": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "UnifiedPSD.PoissonSignPrecision.rational_stationary_finite_precision": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "UnifiedPSD.PoissonSignPrecision.rational_stationary_separating_enclosures": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "UnifiedPSD.PoissonSignPrecision.eightMassBracket_initial_bounds": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "UnifiedPSD.PoissonSignPrecision.midpointMass_mem_interval": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "UnifiedPSD.PoissonSignPrecision.eight_midpoint_finite_sign_decision": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ]
+  },
+  "claims": {
+    "U-SIGN-DECISION": {
+      "status": "CERT_LEAN",
+      "endpoints": [
+        "UnifiedPSD.PoissonSignPrecision.exists_dyadic_gap",
+        "UnifiedPSD.PoissonSignPrecision.rational_enclosure_sign_sound",
+        "UnifiedPSD.PoissonSignPrecision.rational_enclosure_sign_complete",
+        "UnifiedPSD.PoissonSignPrecision.enclosureDecision_complete",
+        "UnifiedPSD.PoissonSignPrecision.exists_rational_dyadic_approximation",
+        "UnifiedPSD.PoissonSignPrecision.exists_rational_separating_enclosures",
+        "UnifiedPSD.PoissonSignPrecision.finite_precision_decision",
+        "UnifiedPSD.PoissonSignPrecision.rational_stationary_finite_precision",
+        "UnifiedPSD.PoissonSignPrecision.rational_stationary_separating_enclosures",
+        "UnifiedPSD.PoissonSignPrecision.eightMassBracket_initial_bounds",
+        "UnifiedPSD.PoissonSignPrecision.midpointMass_mem_interval",
+        "UnifiedPSD.PoissonSignPrecision.eight_midpoint_finite_sign_decision"
+      ],
+      "original_endpoints": [
+        "PoissonRoute.eight_rational_stationary_separation",
+        "PoissonRoute.eight_outer_root_unique"
+      ],
+      "scope": "For distinct real values, rational enclosures of dyadic radius 2^-n are strictly disjoint at every sufficiently large n. A rational Option Bool decision certifies the correct strict sign for every pair of valid approximations, with eventual exclusion of none. Rational centers satisfying the errors exist. The application is to every actual rational midpoint of eightMassBracket and the unique root of the manuscript stationary cubic in its isolating interval; some true is equivalent to eightOuterTest and some false to its negation.",
+      "precision": "Existence of a finite N, with correctness for every n >= N; no quantitative complexity bound is asserted.",
+      "implementation_scope": "The decision on supplied rational enclosures is defined in Lean. This certificate does not claim verification of the external Python approximation/refinement program."
+    }
+  },
+  "original_dependency": {
+    "receipt": "/workspace/scratch/47a7184177c0/paper-iv-freeze-20261212/poisson-general-closure/activity/integrated-rebuild/Poisson-NoteBranch-receipt.json",
+    "receipt_sha256": "6bd1456ba79245bf9edc0ac6b36797283c2c201ec4768d31c98bd4cb8009e4dd",
+    "receipt_contents": {
+      "module": "Poisson.NoteBranch",
+      "status": "PASS",
+      "exit_code": 0,
+      "warnings": 0,
+      "source_sha256": "7ff4f84367ff931c57f24fe84e212beeb2e71a8573c7296de4ba67e0730f1ed8",
+      "source_and_dependencies_unchanged": true,
+      "dependency_olean_sha256": {
+        "Poisson.NoteBisection": "412f1c41caee38ee6738d69eb3fcfe9f68a3961e3f11e024a6bba59cc575f953",
+        "Poisson.ContactTranscendence": "2dc726a64c4d37ed87a33c30d811e15fd6be3d03162886a5567444daf9618db9",
+        "Poisson.FinalConstruction": "d38270578cc63c67d11b6c5919eb17a1c639cc31496f9d9f792d0c62a0ed16b2"
+      },
+      "log": "logs/Poisson-NoteBranch.log",
+      "log_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "elapsed_seconds": 3.945,
+      "olean_sha256": "51848eb29f7e8fa58835270fc7e1e66a9eb192945aedd00a28a9039ba1e75ae9"
+    },
+    "sources": {
+      "Poisson.NoteBranch": {
+        "source": "/workspace/scratch/47a7184177c0/paper-iv-freeze-20261212/poisson-general-closure/activity/integrated-rebuild/project/Poisson/NoteBranch.lean",
+        "source_sha256": "7ff4f84367ff931c57f24fe84e212beeb2e71a8573c7296de4ba67e0730f1ed8",
+        "olean": "/workspace/scratch/47a7184177c0/paper-iv-freeze-20261212/poisson-general-closure/activity/integrated-rebuild/project/.lake/build/lib/lean/Poisson/NoteBranch.olean",
+        "olean_sha256": "51848eb29f7e8fa58835270fc7e1e66a9eb192945aedd00a28a9039ba1e75ae9",
+        "origin": {
+          "repository": "jtraverso/poisson-matchings",
+          "commit": "b36f9d30eed01e28f190079b8a2dd646171d9695",
+          "path": "formalization/Poisson/NoteBranch.lean",
+          "git_blob_sha": "bb081adbe7975b2212dfc43bd388a6bf41244af9"
+        }
+      },
+      "Poisson.NoteBisection": {
+        "source": "/workspace/scratch/47a7184177c0/paper-iv-freeze-20261212/poisson-general-closure/activity/integrated-rebuild/project/Poisson/NoteBisection.lean",
+        "source_sha256": "5b186327510036d87e47fb988fab486d4374ad91c220a4c7c717003b81372de9",
+        "olean": "/workspace/scratch/47a7184177c0/paper-iv-freeze-20261212/poisson-general-closure/activity/integrated-rebuild/project/.lake/build/lib/lean/Poisson/NoteBisection.olean",
+        "olean_sha256": "412f1c41caee38ee6738d69eb3fcfe9f68a3961e3f11e024a6bba59cc575f953",
+        "origin": {
+          "repository": "jtraverso/poisson-matchings",
+          "commit": "b36f9d30eed01e28f190079b8a2dd646171d9695",
+          "path": "formalization/Poisson/NoteBisection.lean",
+          "git_blob_sha": "1ee532530067cad6968ef61c0ed5e34173c4d69e"
+        }
+      },
+      "Poisson.ContactTranscendence": {
+        "source": "/workspace/scratch/47a7184177c0/paper-iv-freeze-20261212/poisson-general-closure/activity/integrated-rebuild/project/Poisson/ContactTranscendence.lean",
+        "source_sha256": "4e9cd89f40367f0cf0cdcc59c1a8ad115ca3800733341c0f92a13b6cb212f5b3",
+        "olean": "/workspace/scratch/47a7184177c0/paper-iv-freeze-20261212/poisson-general-closure/activity/integrated-rebuild/project/.lake/build/lib/lean/Poisson/ContactTranscendence.olean",
+        "olean_sha256": "2dc726a64c4d37ed87a33c30d811e15fd6be3d03162886a5567444daf9618db9",
+        "origin": {
+          "repository": "jtraverso/poisson-matchings",
+          "commit": "b36f9d30eed01e28f190079b8a2dd646171d9695",
+          "path": "formalization/Poisson/ContactTranscendence.lean",
+          "git_blob_sha": "7749c6ae3b7282e83b6e602cfb23d9688dd7b364"
+        }
+      },
+      "Poisson.FinalConstruction": {
+        "source": "/workspace/scratch/47a7184177c0/paper-iv-freeze-20261212/poisson-general-closure/activity/integrated-rebuild/project/Poisson/FinalConstruction.lean",
+        "source_sha256": "7c0d524e18ed5f8601e064ef5f36780fa48dcf4d305c7090214e09703a46e96e",
+        "olean": "/workspace/scratch/47a7184177c0/paper-iv-freeze-20261212/poisson-general-closure/activity/integrated-rebuild/project/.lake/build/lib/lean/Poisson/FinalConstruction.olean",
+        "olean_sha256": "d38270578cc63c67d11b6c5919eb17a1c639cc31496f9d9f792d0c62a0ed16b2",
+        "origin": {
+          "repository": "jtraverso/poisson-matchings",
+          "commit": "b36f9d30eed01e28f190079b8a2dd646171d9695",
+          "path": "formalization/Poisson/FinalConstruction.lean",
+          "git_blob_sha": "e4ed864545dbd627d1aabc58ed5cdad2372396b5"
+        }
+      }
+    },
+    "scope": "Individual Poisson.NoteBranch receipt and its recorded direct dependencies are verified here. No assertion about completion of the separate entire integrated rebuild is made."
+  },
+  "method": "Dyadic convergence, exact rational interval arithmetic, rational density, original stationary-contact transcendence, original isolated-root uniqueness, and an induction on the actual bisection brackets.",
+  "files": {
+    "PUBLIC-DECLARATIONS.json": "49fc8cc78b172dc8c493e0e2b56d9d455510dabfc33fb63379c8281eb9f3647a",
+    "compile.py": "eeb06afe3be5a640410c8b09584dfa4b8633d1f77431c3c535827539ee1960a4",
+    "finalize_audit.py": "d23b560610bbde68a26b24e8a298b9923d1938c92a2b64425ee807d3ccbf636d"
+  }
+}

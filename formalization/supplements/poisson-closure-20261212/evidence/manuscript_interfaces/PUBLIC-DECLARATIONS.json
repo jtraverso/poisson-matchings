@@ -1,0 +1,67 @@
+[
+  {
+    "name": "PoissonMatching.compatibleWeight_masked_uniform",
+    "kind": "theorem",
+    "module": "CoefficientAttainment"
+  },
+  {
+    "name": "PoissonMatching.weighted_coefficient_simultaneous_attainment",
+    "kind": "theorem",
+    "module": "CoefficientAttainment"
+  },
+  {
+    "name": "PoissonRoute.general_layer_full_card_iff_none",
+    "kind": "theorem",
+    "module": "LayerRetention"
+  },
+  {
+    "name": "PoissonRoute.general_layer_retained_all_probability",
+    "kind": "theorem",
+    "module": "LayerRetention"
+  },
+  {
+    "name": "UnifiedPSD.PoissonManuscriptInterfaces.manuscriptQuadraticBound",
+    "kind": "definition",
+    "module": "ManuscriptNumericalTable"
+  },
+  {
+    "name": "UnifiedPSD.PoissonManuscriptInterfaces.manuscript_quadratic_bound_identity",
+    "kind": "theorem",
+    "module": "ManuscriptNumericalTable"
+  },
+  {
+    "name": "UnifiedPSD.PoissonManuscriptInterfaces.optimal_mass_lt_manuscript_quadratic_bound",
+    "kind": "theorem",
+    "module": "ManuscriptNumericalTable"
+  },
+  {
+    "name": "UnifiedPSD.PoissonManuscriptInterfaces.general_ray_two",
+    "kind": "theorem",
+    "module": "ManuscriptNumericalTable"
+  },
+  {
+    "name": "UnifiedPSD.PoissonManuscriptInterfaces.actual_four_vertex_optimum",
+    "kind": "theorem",
+    "module": "ManuscriptNumericalTable"
+  },
+  {
+    "name": "UnifiedPSD.PoissonManuscriptInterfaces.quadratic_bound_two",
+    "kind": "theorem",
+    "module": "ManuscriptNumericalTable"
+  },
+  {
+    "name": "UnifiedPSD.PoissonManuscriptInterfaces.decimal_rounding_of_enclosure",
+    "kind": "theorem",
+    "module": "ManuscriptNumericalTable"
+  },
+  {
+    "name": "UnifiedPSD.PoissonManuscriptInterfaces.six_and_eight_mass_contact_rounding",
+    "kind": "theorem",
+    "module": "ManuscriptNumericalTable"
+  },
+  {
+    "name": "UnifiedPSD.PoissonManuscriptInterfaces.quadratic_bound_table_rounding",
+    "kind": "theorem",
+    "module": "ManuscriptNumericalTable"
+  }
+]

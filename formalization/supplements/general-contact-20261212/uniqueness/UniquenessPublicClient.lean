@@ -1,0 +1,62 @@
+import PoissonGeneralUniqueness
+
+#check UnifiedPSD.GeneralContactUniqueness.signVariations_cons_nonpos
+#print axioms UnifiedPSD.GeneralContactUniqueness.signVariations_cons_nonpos
+#check UnifiedPSD.GeneralContactUniqueness.signVariations_nonpos
+#print axioms UnifiedPSD.GeneralContactUniqueness.signVariations_nonpos
+#check UnifiedPSD.GeneralContactUniqueness.signVariations_cons_le_one
+#print axioms UnifiedPSD.GeneralContactUniqueness.signVariations_cons_le_one
+#check UnifiedPSD.GeneralContactUniqueness.signVariations_le_one
+#print axioms UnifiedPSD.GeneralContactUniqueness.signVariations_le_one
+#check UnifiedPSD.GeneralContactUniqueness.polynomial_signVariations_le_one
+#print axioms UnifiedPSD.GeneralContactUniqueness.polynomial_signVariations_le_one
+#check UnifiedPSD.GeneralContactUniqueness.profilePolynomial
+#check UnifiedPSD.GeneralContactUniqueness.contactPolynomial
+#check UnifiedPSD.GeneralContactUniqueness.profilePolynomial_coeff
+#print axioms UnifiedPSD.GeneralContactUniqueness.profilePolynomial_coeff
+#check UnifiedPSD.GeneralContactUniqueness.profilePolynomial_eval
+#print axioms UnifiedPSD.GeneralContactUniqueness.profilePolynomial_eval
+#check UnifiedPSD.GeneralContactUniqueness.contactPolynomial_coeff_lt
+#print axioms UnifiedPSD.GeneralContactUniqueness.contactPolynomial_coeff_lt
+#check UnifiedPSD.GeneralContactUniqueness.contactPolynomial_coeff_top
+#print axioms UnifiedPSD.GeneralContactUniqueness.contactPolynomial_coeff_top
+#check UnifiedPSD.GeneralContactUniqueness.contactPolynomial_degree_le
+#print axioms UnifiedPSD.GeneralContactUniqueness.contactPolynomial_degree_le
+#check UnifiedPSD.GeneralContactUniqueness.layerBase_positive
+#print axioms UnifiedPSD.GeneralContactUniqueness.layerBase_positive
+#check UnifiedPSD.GeneralContactUniqueness.layerMoment_positive
+#print axioms UnifiedPSD.GeneralContactUniqueness.layerMoment_positive
+#check UnifiedPSD.GeneralContactUniqueness.contactPolynomial_top_negative
+#print axioms UnifiedPSD.GeneralContactUniqueness.contactPolynomial_top_negative
+#check UnifiedPSD.GeneralContactUniqueness.contactPolynomial_natDegree
+#print axioms UnifiedPSD.GeneralContactUniqueness.contactPolynomial_natDegree
+#check UnifiedPSD.GeneralContactUniqueness.contactPolynomial_coeff_zero
+#print axioms UnifiedPSD.GeneralContactUniqueness.contactPolynomial_coeff_zero
+#check UnifiedPSD.GeneralContactUniqueness.contactPolynomial_coeff_neg_iff
+#print axioms UnifiedPSD.GeneralContactUniqueness.contactPolynomial_coeff_neg_iff
+#check UnifiedPSD.GeneralContactUniqueness.contactPolynomial_signVariations_le_two
+#print axioms UnifiedPSD.GeneralContactUniqueness.contactPolynomial_signVariations_le_two
+#check UnifiedPSD.GeneralContactUniqueness.no_three_positive_roots
+#print axioms UnifiedPSD.GeneralContactUniqueness.no_three_positive_roots
+#check UnifiedPSD.GeneralContactUniqueness.normalizedProfile
+#check UnifiedPSD.GeneralContactUniqueness.normalizedProfile_hasDerivAt
+#print axioms UnifiedPSD.GeneralContactUniqueness.normalizedProfile_hasDerivAt
+#check UnifiedPSD.GeneralContactUniqueness.normalizedProfile_contact
+#print axioms UnifiedPSD.GeneralContactUniqueness.normalizedProfile_contact
+#check UnifiedPSD.GeneralContactUniqueness.no_two_positive_contacts
+#print axioms UnifiedPSD.GeneralContactUniqueness.no_two_positive_contacts
+#check UnifiedPSD.GeneralContactUniqueness.layerProfile_contact_unique
+#print axioms UnifiedPSD.GeneralContactUniqueness.layerProfile_contact_unique
+#check UnifiedPSD.GeneralContactUniqueness.general_mass_positive_contact_unique
+#print axioms UnifiedPSD.GeneralContactUniqueness.general_mass_positive_contact_unique
+#check UnifiedPSD.GeneralContactUniqueness.theta_positive_contact_unique
+#print axioms UnifiedPSD.GeneralContactUniqueness.theta_positive_contact_unique
+#check UnifiedPSD.GeneralContactUniqueness.existsUniqueTheta
+#print axioms UnifiedPSD.GeneralContactUniqueness.existsUniqueTheta
+
+example (r : ℕ) (hr : 3 ≤ r) :
+    ∃! t : ℝ, 0 < t ∧
+      PoissonRoute.generalLayerRay r
+        (UnifiedPSD.GraphEvenClique.theta r (by omega)) t =
+      Real.exp (UnifiedPSD.GraphEvenClique.theta r (by omega) / (2 * r - 1) * t) :=
+  UnifiedPSD.GeneralContactUniqueness.existsUniqueTheta r hr

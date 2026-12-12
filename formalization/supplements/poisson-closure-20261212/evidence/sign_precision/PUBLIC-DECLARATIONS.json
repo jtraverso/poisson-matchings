@@ -1,0 +1,92 @@
+[
+  {
+    "module": "DyadicSignSeparation",
+    "kind": "def",
+    "name": "UnifiedPSD.PoissonSignPrecision.dyadicRadius"
+  },
+  {
+    "module": "DyadicSignSeparation",
+    "kind": "def",
+    "name": "UnifiedPSD.PoissonSignPrecision.enclosureDecision"
+  },
+  {
+    "module": "DyadicSignSeparation",
+    "kind": "theorem",
+    "name": "UnifiedPSD.PoissonSignPrecision.dyadicRadius_cast"
+  },
+  {
+    "module": "DyadicSignSeparation",
+    "kind": "theorem",
+    "name": "UnifiedPSD.PoissonSignPrecision.dyadicRadius_positive"
+  },
+  {
+    "module": "DyadicSignSeparation",
+    "kind": "theorem",
+    "name": "UnifiedPSD.PoissonSignPrecision.dyadicRadius_antitone"
+  },
+  {
+    "module": "DyadicSignSeparation",
+    "kind": "theorem",
+    "name": "UnifiedPSD.PoissonSignPrecision.exists_dyadic_gap"
+  },
+  {
+    "module": "DyadicSignSeparation",
+    "kind": "theorem",
+    "name": "UnifiedPSD.PoissonSignPrecision.rational_enclosure_sign_sound"
+  },
+  {
+    "module": "DyadicSignSeparation",
+    "kind": "theorem",
+    "name": "UnifiedPSD.PoissonSignPrecision.rational_enclosure_sign_complete"
+  },
+  {
+    "module": "DyadicSignSeparation",
+    "kind": "theorem",
+    "name": "UnifiedPSD.PoissonSignPrecision.enclosureDecision_complete"
+  },
+  {
+    "module": "DyadicSignSeparation",
+    "kind": "theorem",
+    "name": "UnifiedPSD.PoissonSignPrecision.exists_rational_dyadic_approximation"
+  },
+  {
+    "module": "DyadicSignSeparation",
+    "kind": "theorem",
+    "name": "UnifiedPSD.PoissonSignPrecision.exists_rational_separating_enclosures"
+  },
+  {
+    "module": "DyadicSignSeparation",
+    "kind": "theorem",
+    "name": "UnifiedPSD.PoissonSignPrecision.finite_precision_decision"
+  },
+  {
+    "module": "PoissonMidpointSign",
+    "kind": "def",
+    "name": "UnifiedPSD.PoissonSignPrecision.midpointMass"
+  },
+  {
+    "module": "PoissonMidpointSign",
+    "kind": "theorem",
+    "name": "UnifiedPSD.PoissonSignPrecision.rational_stationary_finite_precision"
+  },
+  {
+    "module": "PoissonMidpointSign",
+    "kind": "theorem",
+    "name": "UnifiedPSD.PoissonSignPrecision.rational_stationary_separating_enclosures"
+  },
+  {
+    "module": "PoissonMidpointSign",
+    "kind": "theorem",
+    "name": "UnifiedPSD.PoissonSignPrecision.eightMassBracket_initial_bounds"
+  },
+  {
+    "module": "PoissonMidpointSign",
+    "kind": "theorem",
+    "name": "UnifiedPSD.PoissonSignPrecision.midpointMass_mem_interval"
+  },
+  {
+    "module": "PoissonMidpointSign",
+    "kind": "theorem",
+    "name": "UnifiedPSD.PoissonSignPrecision.eight_midpoint_finite_sign_decision"
+  }
+]

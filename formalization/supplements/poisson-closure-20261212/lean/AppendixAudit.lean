@@ -1,0 +1,36 @@
+module
+import Solution
+import Poisson.AsymptoticOrder
+
+#print axioms PoissonRoute.equipartition_pushforward_uniform
+#print axioms PoissonMatching.weighted_clique_bound
+#print axioms PoissonRoute.attain_profile
+#print axioms PoissonRoute.perfect_pairing_poisson_iff_no_marked_perfect
+#print axioms PoissonRoute.odd_exact_rounding
+#print axioms PoissonRoute.weighted_positive_test
+#print axioms PoissonRoute.equipartition_floor_iff
+#print axioms PoissonRoute.transversal_poisson_rank_iff
+#print axioms PoissonRoute.three_classes_half_iff
+#print axioms PoissonRoute.perfect_weight_constant_iff_vertex_potentials
+#print axioms PoissonRoute.six_common_mean_mass_iff
+#print axioms PoissonRoute.six_common_mean_optimum_contact
+#print axioms PoissonRoute.six_threshold_contact_precision
+#print axioms PoissonRoute.general_common_mean_mass_iff
+#print axioms PoissonRoute.general_common_mean_optimum
+#print axioms PoissonRoute.four_layer_optimal_mass
+#print axioms PoissonRoute.layer_mass_lt_quadratic_bound
+#print axioms PoissonRoute.common_mean_gain_bounds
+#print axioms PoissonRoute.common_mean_gain_order
+#print axioms PoissonRoute.uniform_test_binomial_moment_partial
+#print axioms PoissonRoute.eight_common_test_mean
+#print axioms PoissonRoute.eight_common_mean_ray
+#print axioms PoissonRoute.eight_uniform_mass_criterion
+#print axioms PoissonRoute.eight_layer_poisson_iff
+#print axioms PoissonRoute.eight_common_mean_optimum_contact
+#print axioms PoissonRoute.eight_threshold_contact_transcendental
+#print axioms PoissonRoute.eight_common_mean_bisection
+#print axioms PoissonRoute.eight_rational_stationary_separation
+#print axioms PoissonRoute.eight_capped_mass_residual_tuned
+#print axioms PoissonRoute.perfect_weight_lower_laplace
+#print axioms PoissonRoute.perfect_weight_lower_chernoff
+#print axioms PoissonRoute.perfect_weight_zero_score_bound

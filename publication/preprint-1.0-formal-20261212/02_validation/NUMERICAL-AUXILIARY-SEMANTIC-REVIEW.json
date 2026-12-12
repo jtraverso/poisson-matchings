@@ -1,0 +1,189 @@
+{
+  "schema": "poisson-numerical-auxiliary-semantic-review-v1",
+  "status": "PASS",
+  "original_audit_sha256": "074de7bc9fab4bdb58e8a00a680a6a92b677d525a5c1b82e0dedef1074191312",
+  "frozen_manifest_sha256": "ec37fc250d795d7876dd0e8e75358e033ac8e00f49092b08e4a201784876472a",
+  "manuscript_sha256": "748dc14f6d372514ace20add4375f67ed716e091164c377cec94303cceb4c686",
+  "modules": [
+    {
+      "module": "IntervalCertificates",
+      "source_sha256": "8b539a1b206c34ace4f1d761c8a10b58dd653576f12ff186ac3e286897ac4ec0",
+      "olean_sha256": "b0ebcc339af5a09d82e8a848cb663bd1319b4c384df8b19932e3f16cc27d76f6",
+      "strict_build": "PASS"
+    },
+    {
+      "module": "ContactModels",
+      "source_sha256": "23bc7e61baf9ec95f4ecbe781423ff2b0f2e015179af8bfa92c49c719873a62f",
+      "olean_sha256": "14e1f598a9ba3224ab669bee46d94e981863d7913db2eba49a32c8f74624fefd",
+      "strict_build": "PASS"
+    },
+    {
+      "module": "ContactIntervals",
+      "source_sha256": "65c0d727e8c3d2bc72b6767aa5f514f39443807e9ecf45464db3cca459f3de08",
+      "olean_sha256": "65824e2941bb75676542fad36968006a29ae8eeccc95ea96f52a098c7e6acfd3",
+      "strict_build": "PASS"
+    },
+    {
+      "module": "ContactDerivatives",
+      "source_sha256": "fa205eb4c644caef2cbac911ad2d3ad9f3d30489e9f23e0330b50a55b72befcb",
+      "olean_sha256": "202dd6caa2ded2aab060c6e86d12d17c8ac4e3d456a09e61f6ffc8c6089f6907",
+      "strict_build": "PASS"
+    },
+    {
+      "module": "ContactExponential",
+      "source_sha256": "5028aaac9e885d53480c2a1c0bff33b5b7a957f74429873f71058c008c06b495",
+      "olean_sha256": "b4ca5e2e14351f357e3b201c5824b74b39af37e7f2ff701791a48b74ed1d1d53",
+      "strict_build": "PASS"
+    },
+    {
+      "module": "NewtonBranch",
+      "source_sha256": "772cf0a09265aee428bc05e1e103da3134009b37e4ddd02096ac5b3bdf4deef2",
+      "olean_sha256": "cf66bb60cb8d82a26b35f187af2f2a3887afa230518415e4f798ad702c8426d0",
+      "strict_build": "PASS"
+    },
+    {
+      "module": "ResidualJacobian",
+      "source_sha256": "4cedf2ad239ca5648784239df06299e7324650b760e5ba7c73069dfea17c2c69",
+      "olean_sha256": "e6c851a831ce07ffaf5b510f70d8af897b2d82ffafcecfcca0a28c1b090f3dd7",
+      "strict_build": "PASS"
+    },
+    {
+      "module": "CapEnvelopeModels",
+      "source_sha256": "e328acf97afdbc6cb3fbede78d6b1d5b1e130434d6311413bc143defa44d7004",
+      "olean_sha256": "1d7918f461d20cfe4f1a7ecaf0153b36b83b7d2a150eb3c4d0c119838ef02f56",
+      "strict_build": "PASS"
+    },
+    {
+      "module": "CapEnvelopeCertificates",
+      "source_sha256": "55a5e4e177f0f9736f1b05cc8d5ab83ace9af8972c769bf6be1accbb006bf386",
+      "olean_sha256": "ac685e921f6e6c4486f626e6dc40c2ae202e48893d148cc48c232df8bdb24c6e",
+      "strict_build": "PASS"
+    },
+    {
+      "module": "CapEnvelopeRoot",
+      "source_sha256": "9f856a147c2c944493a51ad6092f5fa631430bee4a88e6273b8eca14bcfe967d",
+      "olean_sha256": "fb08b11ad197dc4f3b0f7d78aac30e6e1e0fad37e550d0d2303d75e675f5b58c",
+      "strict_build": "PASS"
+    },
+    {
+      "module": "QuarticMargins",
+      "source_sha256": "0ae561e805ba26c186333c1e93caadcac5c638849cf87d39104ca3c0b0d82f84",
+      "olean_sha256": "d107aac2bf796e3ff76f15efbb016d261cbd2fd4f0f42b1ee2711f1de01aec7f",
+      "strict_build": "PASS"
+    },
+    {
+      "module": "ContactResidualWitness",
+      "source_sha256": "50d00ab21a60891252777b2bb61a29213e22d4445f2e5e7102698d0de3645fff",
+      "olean_sha256": "58e0321ac86fa81f5084890af8c00c3bbb698df6554cde96876eaaaf68235e33",
+      "strict_build": "PASS"
+    },
+    {
+      "module": "AuxiliaryPublicClient",
+      "source_sha256": "b5d5b64567d248bcdb30ccb45c0fcd97c0b21617e81bcc7bba8449b882bc6c6c",
+      "olean_sha256": "1d91c7fd14f7563fa4ba49cc636dc46252c25102ae89740ed2eacbbc27b5a8fa",
+      "strict_build": "PASS"
+    }
+  ],
+  "all_public_declarations_checked": 117,
+  "all_public_axiom_closures_allowed": true,
+  "allowed_axioms": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "exact_rational_cross_checks": {
+    "cap_root_lower": "69204801230533183/20000000000000000",
+    "cap_root_upper": "13840960246106637/4000000000000000",
+    "cap_root_rounding": "1081325019227081/312500000000000",
+    "quartic_lower_dyadic_indices": [
+      28258504,
+      28258505
+    ],
+    "quartic_upper_dyadic_indices": [
+      4229362863,
+      4229362864
+    ]
+  },
+  "semantic_claims": {
+    "U-NEWTON": {
+      "status": "CERT_LEAN",
+      "scope": "P, C2, C1, C0 and H are the manuscript polynomials. The smaller explicit root is selected on the entire closed rectangle. Existence, positive discriminant and denominator, Pm<-90, Pt>9/10, and both derivative identities are proved, including the two activity endpoints.",
+      "extra_assumptions": "Only membership in the printed rectangle; no root, differentiability or stationarity hypothesis remains on the branch endpoints."
+    },
+    "U-RESIDUAL": {
+      "status": "CERT_LEAN",
+      "scope": "F is exactly (H-exp(mt/7),-P/735), J exactly [[7,0],[443,-506]]. The theorem uses the actual Frechet derivative and the product maximum norm. Every entry of I-JDF is <=1/25 in absolute value; the operator norm is <=2/25 and its supremum over the nonempty printed closed box is <1/10.",
+      "contact_application": "The convex mean-value argument proves the 10/9 bound for every approximate point in the rectangle. ContactResidualWitness derives an actual zero and its scalar optimum classification from eight_printed_precision. NumericalOptima.classification_eq_theta together with general_ray_four identifies this classification with the original GraphEvenClique.theta."
+    },
+    "U-CAP-ROOT": {
+      "status": "CERT_LEAN",
+      "scope": "capEnvelopeOriginal is precisely exp(4t/7)(alpha^3 beta+6alpha^2+6alpha beta+24alpha+8beta+60)/105 at t=25/12 and residual25/7-m. Its equality with the affine profile has a unique root on [24/7,25/7]. The exact open bracket and strict half-unit rounding error are proved.",
+      "interpretation": "This is the one-activity envelope root, not the still-open cap-only optimal mass."
+    },
+    "U-CAP-RATIONAL": {
+      "status": "CERT_LEAN",
+      "scope": "The new strict margin >4/10^7 at m=3.460241 holds for the exact alpha/beta envelope. The separate public CapProfileBridge identifies capAffine with the actual quartic at25/12 and exports the margin directly with that profile.",
+      "original_counting": "Original eight_perfect_residual_laplace and eight_three_caps_laplace_bound prove the exact profile with coefficients1,6,6,24,8,60 over105; no empirical enumeration is substituted."
+    },
+    "U-K8-MARGINS": {
+      "status": "CERT_LEAN",
+      "scope": "The dyadic intervals coincide exactly with32 bisections of the original stationary polynomial. Their endpoint signs, containment and widths are proved. taylorLower21 is S20 and geometricTaylor20 is S20+x^21/(21!(1-x/22)); the literal margins >10^-13 and >4*10^-14 are certified."
+    }
+  },
+  "bridge_receipts": [
+    {
+      "status": "PASS",
+      "exit_code": 0,
+      "warnings": 0,
+      "module": "CapProfileBridge",
+      "source": "CapProfileBridge.lean",
+      "source_sha256": "89f9a35ab201cbe16f88f076cf14b362568c7ec0e13724f8e0dd6a80ad154453",
+      "command": [
+        "/workspace/scratch/47a7184177c0/paper-iv-freeze-20261212/formal-closure-20261210/runtime/lean-4.35.0-rc3-linux/bin/lean",
+        "-j1",
+        "-DwarningAsError=true",
+        "-o",
+        "/workspace/scratch/47a7184177c0/paper-iv-freeze-20261212/poisson-general-closure/cap-profile-bridge/.build/CapProfileBridge.olean",
+        "/workspace/scratch/47a7184177c0/paper-iv-freeze-20261212/poisson-general-closure/cap-profile-bridge/CapProfileBridge.lean"
+      ],
+      "log_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "elapsed_seconds": 17.123,
+      "time_utc": "2026-12-12T13:57:35.319498+00:00",
+      "olean_sha256": "281309c0ad3208279e797f3373fdbaa42c34adffc7183d64f3da87dc8f7a4a5c"
+    },
+    {
+      "status": "PASS",
+      "exit_code": 0,
+      "warnings": 0,
+      "module": "CapProfileBridgeClient",
+      "source": "CapProfileBridgeClient.lean",
+      "source_sha256": "d5302dd3ad6c170b6184090ada056b239be5fe960fa88b2dc8859cd3738cd17c",
+      "command": [
+        "/workspace/scratch/47a7184177c0/paper-iv-freeze-20261212/formal-closure-20261210/runtime/lean-4.35.0-rc3-linux/bin/lean",
+        "-j1",
+        "-DwarningAsError=true",
+        "-o",
+        "/workspace/scratch/47a7184177c0/paper-iv-freeze-20261212/poisson-general-closure/cap-profile-bridge/.build/CapProfileBridgeClient.olean",
+        "/workspace/scratch/47a7184177c0/paper-iv-freeze-20261212/poisson-general-closure/cap-profile-bridge/CapProfileBridgeClient.lean"
+      ],
+      "log_sha256": "a776d624519e3155039d052d2a55fe338a3095b99b6434b7262174a8c85e477a",
+      "elapsed_seconds": 91.755,
+      "time_utc": "2026-12-12T13:59:07.074930+00:00",
+      "olean_sha256": "0f29c56802a96e2a07e6e6d412e93c2688bdba52de285444b19a14c8f61a0069"
+    }
+  ],
+  "bridge_axioms": {
+    "UnifiedPSD.PoissonNumericalAuxiliary.capAffine_profile_identity": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "UnifiedPSD.PoissonNumericalAuxiliary.cap_profile_printed_margin": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ]
+  },
+  "method": "Independent source and type reading, artifact identity checks, and exact rational cross-checks. Strict Lean clients and their already completed compilation receipts supply the kernel evidence.",
+  "review_script_sha256": "3f6ae87b14967c37555fbb3671d29e6e62fd4f61258e2ecf1a4dc1a8b504f17d"
+}

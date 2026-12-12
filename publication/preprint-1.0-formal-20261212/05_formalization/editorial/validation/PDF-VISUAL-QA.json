@@ -1,0 +1,115 @@
+{
+  "status": "PASS",
+  "manuscript_version": "1.0",
+  "formal_revision": "2026-12-12",
+  "render_receipt_sha256": "feef8208cbfa66e780aec55f3daf610776c4944f13a33cbbf69c94bad3b18e92",
+  "outputs": [
+    {
+      "pdf": "output/pdf/companion-en.pdf",
+      "pdf_sha256": "ce071663a23844f8b3e06edfa79b3dcd3dc5a57e25a16d94dc59b4a5c8e11b42",
+      "source": "companion-en.md",
+      "source_sha256": "59b2f28de7d0c12885649bf8a667cfccaa041d732b05fef8badd8bcd50148672",
+      "preview": false,
+      "pages": 5,
+      "contact_sheets": [
+        {
+          "path": "validation/visual/companion-en-pages-1-5.png",
+          "sha256": "4514f8bca46342b699d88d7f3e7632564db7cc87fd583c57ec8d96d63d1250e6"
+        }
+      ],
+      "critical_pages": [
+        {
+          "page": 1,
+          "path": "validation/visual/pages/companion-en-page-1.png",
+          "sha256": "6fbc338b1359d619d9ffdc2eb423b82b016f2106318d0f1fd683869ecfa8c69a"
+        },
+        {
+          "page": 2,
+          "path": "validation/visual/pages/companion-en-page-2.png",
+          "sha256": "e33a41d21671b9e13ffe7e07134b0ce8c903a0057fe65ac09385d1f25ce4f19e"
+        },
+        {
+          "page": 3,
+          "path": "validation/visual/pages/companion-en-page-3.png",
+          "sha256": "1adb937d93910670bc4ce393c775a736fa7cd61f99947d42f465322421739e03"
+        },
+        {
+          "page": 4,
+          "path": "validation/visual/pages/companion-en-page-4.png",
+          "sha256": "43f1fec3e82c74c085246daba7081f9b12fd76f133e01d73cb3a56a7453959db"
+        },
+        {
+          "page": 5,
+          "path": "validation/visual/pages/companion-en-page-5.png",
+          "sha256": "8a9cb216931b3cedf892e850016362598b3c834f714fbf82556d30e42de53694"
+        }
+      ],
+      "external_link_check": "PASS",
+      "visual_review": "PASS",
+      "reviewed_pages": [
+        1,
+        2,
+        3,
+        4,
+        5
+      ],
+      "raster_identity_with_reviewed_preview": "PASS"
+    },
+    {
+      "pdf": "output/pdf/companion-es.pdf",
+      "pdf_sha256": "1e622fade6589c385b96160e33766503db02fbf5e1316ebceacf266217541b95",
+      "source": "companion-es.md",
+      "source_sha256": "0a1daf1e404facb08f24d3468bbdf2345d0978ba05329cb92dfb3657bff3f973",
+      "preview": false,
+      "pages": 5,
+      "contact_sheets": [
+        {
+          "path": "validation/visual/companion-es-pages-1-5.png",
+          "sha256": "8df98466fadb4d7ae6cf257b9bd0d9279a7215fdd64deba4bdb52d046246fda0"
+        }
+      ],
+      "critical_pages": [
+        {
+          "page": 1,
+          "path": "validation/visual/pages/companion-es-page-1.png",
+          "sha256": "af7947a657c912827a1db78a7ce07aaa060cddaabf83768b3fa7f169f424d6cd"
+        },
+        {
+          "page": 2,
+          "path": "validation/visual/pages/companion-es-page-2.png",
+          "sha256": "9b2eeacc3cf36fbdc7eb6f91a217bb3fcf02db18f21d20b89272aed642a47282"
+        },
+        {
+          "page": 3,
+          "path": "validation/visual/pages/companion-es-page-3.png",
+          "sha256": "14fec5dbece0572db83739a392c028dd0fdde1dd836d1d689c92f0ed40df3f43"
+        },
+        {
+          "page": 4,
+          "path": "validation/visual/pages/companion-es-page-4.png",
+          "sha256": "ea2458bfeaee89ad79d002121fab180a34595566f2947f6a5c07d403b2705f0d"
+        },
+        {
+          "page": 5,
+          "path": "validation/visual/pages/companion-es-page-5.png",
+          "sha256": "fdaabca7f2c578dc0aa5c52097868a6a7ac9cb31d996f666205868e173757997"
+        }
+      ],
+      "external_link_check": "PASS",
+      "visual_review": "PASS",
+      "reviewed_pages": [
+        1,
+        2,
+        3,
+        4,
+        5
+      ],
+      "raster_identity_with_reviewed_preview": "PASS"
+    }
+  ],
+  "render_script_sha256": "7f772616e69ec63d1f9c92d6886173dfc935fec7b0bc3f71e71e35a8b943bd1d",
+  "review_date": "2026-12-12",
+  "review_method": "All ten preview pages were inspected individually at 1.4 scale. Final pages are byte-identical PNG rasters; the sole Markdown change is the invisible source-commit link target. External PDF links are absolute. The supplement-source URI in both final PDFs matches the immutable source commit.",
+  "preview_visual_baseline_sha256": "f525ff630ae56c600d7b7b9fd11ab3c81e56012e902cc61220775d184ce09efa",
+  "final_page_raster_comparisons": 10
+}

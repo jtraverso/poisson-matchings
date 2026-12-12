@@ -1,0 +1,326 @@
+{
+  "schema": "poisson-manuscript-public-interfaces-v1",
+  "status": "PASS",
+  "scope": "Public access, kernel types, and axiom checks for the independently reviewed correspondence.",
+  "coverage_sha256": "4230f016559fa5580f28bd1f86a883fffcd53b115aa44bd9e65f83251c54c7f8",
+  "numbered_statements": 9,
+  "certified_claim_rows": 37,
+  "distinct_public_interfaces": 83,
+  "coverage_status_counts": {
+    "CERT_LEAN": 37,
+    "INTERNAL_LEAN_STEP": 1,
+    "BIBLIOGRAPHIC_CONTEXT": 1,
+    "OPEN_RESEARCH": 2
+  },
+  "claims": [
+    {
+      "id": "L2.1",
+      "status": "PASS_PUBLIC_ACCESS",
+      "endpoints": [
+        "PoissonMatching.weighted_clique_bound",
+        "PoissonMatching.weighted_coefficient_simultaneous_attainment"
+      ]
+    },
+    {
+      "id": "T2.2",
+      "status": "PASS_PUBLIC_ACCESS",
+      "endpoints": [
+        "PoissonRoute.perfect_pairing_poisson_iff_no_marked_perfect",
+        "PoissonRoute.equipartition_pushforward_uniform"
+      ]
+    },
+    {
+      "id": "C2.3",
+      "status": "PASS_PUBLIC_ACCESS",
+      "endpoints": [
+        "PoissonRoute.odd_exact_rounding_exponential"
+      ]
+    },
+    {
+      "id": "U-K5",
+      "status": "PASS_PUBLIC_ACCESS",
+      "endpoints": [
+        "PoissonRoute.k5_positive_covariance_nonreal_hit_example"
+      ]
+    },
+    {
+      "id": "C2.4",
+      "status": "PASS_PUBLIC_ACCESS",
+      "endpoints": [
+        "PoissonRoute.equipartition_floor_iff",
+        "PoissonRoute.transversal_poisson_rank_iff",
+        "PoissonRoute.three_classes_half_iff"
+      ]
+    },
+    {
+      "id": "U-VERTEX",
+      "status": "PASS_PUBLIC_ACCESS",
+      "endpoints": [
+        "PoissonRoute.perfect_weight_constant_iff_vertex_potentials"
+      ]
+    },
+    {
+      "id": "U-AVERAGE",
+      "status": "PASS_PUBLIC_ACCESS",
+      "endpoints": [
+        "PoissonRoute.uniform_test_binomial_moment_partial"
+      ]
+    },
+    {
+      "id": "T3.1-EQUIV",
+      "status": "PASS_PUBLIC_ACCESS",
+      "endpoints": [
+        "PoissonRoute.general_common_mean_mass_iff",
+        "PoissonRoute.general_layer_poisson_iff"
+      ]
+    },
+    {
+      "id": "T3.1-LAW",
+      "status": "PASS_PUBLIC_ACCESS",
+      "endpoints": [
+        "PoissonRoute.general_layer_parameters",
+        "PoissonRoute.general_layer_full_card_iff_none",
+        "PoissonRoute.general_layer_retained_all_probability"
+      ]
+    },
+    {
+      "id": "T3.1-OPT",
+      "status": "PASS_PUBLIC_ACCESS",
+      "endpoints": [
+        "PoissonRoute.general_common_mean_optimum"
+      ]
+    },
+    {
+      "id": "U-THIN",
+      "status": "PASS_PUBLIC_ACCESS",
+      "endpoints": [
+        "PoissonRoute.independent_thinning_sharp_mass"
+      ]
+    },
+    {
+      "id": "U-UNCAPPED",
+      "status": "PASS_PUBLIC_ACCESS",
+      "endpoints": [
+        "PoissonRoute.unrestricted_mass_isGreatest"
+      ]
+    },
+    {
+      "id": "T3.2-K4",
+      "status": "PASS_PUBLIC_ACCESS",
+      "endpoints": [
+        "UnifiedPSD.PoissonManuscriptInterfaces.actual_four_vertex_optimum"
+      ]
+    },
+    {
+      "id": "T3.2-Q",
+      "status": "PASS_PUBLIC_ACCESS",
+      "endpoints": [
+        "UnifiedPSD.PoissonManuscriptInterfaces.manuscript_quadratic_bound_identity",
+        "UnifiedPSD.PoissonManuscriptInterfaces.optimal_mass_lt_manuscript_quadratic_bound"
+      ]
+    },
+    {
+      "id": "T3.2-EXIST",
+      "status": "PASS_PUBLIC_ACCESS",
+      "endpoints": [
+        "UnifiedPSD.GeneralMassContact.exists_stationary_contact"
+      ]
+    },
+    {
+      "id": "T3.2-UNIQUE",
+      "status": "PASS_PUBLIC_ACCESS",
+      "endpoints": [
+        "UnifiedPSD.GeneralContactUniqueness.existsUniqueTheta",
+        "UnifiedPSD.GeneralContactUniqueness.theta_positive_contact_unique"
+      ]
+    },
+    {
+      "id": "T3.2-TRANS",
+      "status": "PASS_PUBLIC_ACCESS",
+      "endpoints": [
+        "UnifiedPSD.GeneralActivityContact.contact_coordinates_transcendental",
+        "UnifiedPSD.GeneralActivityContact.exists_optimal_contact_transcendental",
+        "UnifiedPSD.PoissonGeneralContactClosure.unique_tangent_transcendental_contact"
+      ]
+    },
+    {
+      "id": "C3.3-BOUNDS",
+      "status": "PASS_PUBLIC_ACCESS",
+      "endpoints": [
+        "PoissonRoute.common_mean_gain_bounds"
+      ]
+    },
+    {
+      "id": "C3.3-ORDER",
+      "status": "PASS_PUBLIC_ACCESS",
+      "endpoints": [
+        "PoissonRoute.common_mean_gain_order",
+        "PoissonRoute.optimalCommonMass_isGreatest"
+      ]
+    },
+    {
+      "id": "U-ASYM-LIMIT",
+      "status": "PASS_PUBLIC_ACCESS",
+      "endpoints": [
+        "PoissonRoute.rescaled_common_mean_upper_tendsto"
+      ]
+    },
+    {
+      "id": "U-CAP",
+      "status": "PASS_PUBLIC_ACCESS",
+      "endpoints": [
+        "PoissonRoute.eight_capped_mass_residual_tuned"
+      ]
+    },
+    {
+      "id": "U-CAP-RATIONAL",
+      "status": "PASS_PUBLIC_ACCESS",
+      "endpoints": [
+        "PoissonRoute.eight_perfect_residual_laplace",
+        "PoissonRoute.eight_three_caps_laplace_bound",
+        "UnifiedPSD.PoissonNumericalAuxiliary.capAffine_profile_identity",
+        "UnifiedPSD.PoissonNumericalAuxiliary.cap_profile_printed_margin"
+      ]
+    },
+    {
+      "id": "U-CAP-ROOT",
+      "status": "PASS_PUBLIC_ACCESS",
+      "endpoints": [
+        "UnifiedPSD.PoissonNumericalAuxiliary.capEnvelope_identity",
+        "UnifiedPSD.PoissonNumericalAuxiliary.capGap_strictMono",
+        "UnifiedPSD.PoissonNumericalAuxiliary.cap_envelope_unique_root",
+        "UnifiedPSD.PoissonNumericalAuxiliary.cap_root_printed_precision"
+      ]
+    },
+    {
+      "id": "U-K6-SHAPE",
+      "status": "PASS_PUBLIC_ACCESS",
+      "endpoints": [
+        "UnifiedPSD.PoissonSixWideSigns.sixPrintedStationary_eq_original",
+        "UnifiedPSD.PoissonSixWideSigns.six_printed_wide_interval_signs",
+        "UnifiedPSD.PoissonSixWideSigns.six_original_wide_interval_signs",
+        "UnifiedPSD.PoissonSixWideSigns.six_printed_mass_hasDerivAt",
+        "UnifiedPSD.PoissonSixWideSigns.six_printed_mass_derivative_positive",
+        "PoissonRoute.six_common_mean_optimum_contact",
+        "UnifiedPSD.PoissonNumerical.actual_k6_printed_precision"
+      ]
+    },
+    {
+      "id": "U-K6-FINE",
+      "status": "PASS_PUBLIC_ACCESS",
+      "endpoints": [
+        "UnifiedPSD.PoissonNumerical.actual_k6_printed_precision",
+        "UnifiedPSD.PoissonNumerical.printed_interval_widths"
+      ]
+    },
+    {
+      "id": "U-TABLE",
+      "status": "PASS_PUBLIC_ACCESS",
+      "endpoints": [
+        "UnifiedPSD.PoissonManuscriptInterfaces.actual_four_vertex_optimum",
+        "UnifiedPSD.PoissonManuscriptInterfaces.quadratic_bound_two",
+        "UnifiedPSD.PoissonManuscriptInterfaces.six_and_eight_mass_contact_rounding",
+        "UnifiedPSD.PoissonManuscriptInterfaces.quadratic_bound_table_rounding"
+      ]
+    },
+    {
+      "id": "T4.1",
+      "status": "PASS_PUBLIC_ACCESS",
+      "endpoints": [
+        "PoissonRoute.eight_common_mean_optimum_contact",
+        "PoissonRoute.eight_threshold_contact_transcendental"
+      ]
+    },
+    {
+      "id": "U-K8-MARGINS",
+      "status": "PASS_PUBLIC_ACCESS",
+      "endpoints": [
+        "UnifiedPSD.PoissonNumericalAuxiliary.quartic_dyadic32_lower_bracket",
+        "UnifiedPSD.PoissonNumericalAuxiliary.quartic_dyadic32_upper_bracket",
+        "UnifiedPSD.PoissonNumericalAuxiliary.quartic_dyadic32_width",
+        "UnifiedPSD.PoissonNumericalAuxiliary.quartic_printed_lower_margin",
+        "UnifiedPSD.PoissonNumericalAuxiliary.quartic_printed_upper_margin"
+      ]
+    },
+    {
+      "id": "U-K8-ELIM",
+      "status": "PASS_PUBLIC_ACCESS",
+      "endpoints": [
+        "UnifiedPSD.PoissonNumericalAuxiliary.stationary_identity",
+        "UnifiedPSD.PoissonNumericalAuxiliary.stationary_derivative_identity"
+      ]
+    },
+    {
+      "id": "U-BISECTION",
+      "status": "PASS_PUBLIC_ACCESS",
+      "endpoints": [
+        "PoissonRoute.eight_common_mean_bisection"
+      ]
+    },
+    {
+      "id": "U-SIGN-DECISION",
+      "status": "PASS_PUBLIC_ACCESS",
+      "endpoints": [
+        "UnifiedPSD.PoissonSignPrecision.finite_precision_decision",
+        "UnifiedPSD.PoissonSignPrecision.rational_stationary_separating_enclosures",
+        "UnifiedPSD.PoissonSignPrecision.eight_midpoint_finite_sign_decision"
+      ]
+    },
+    {
+      "id": "U-NEWTON",
+      "status": "PASS_PUBLIC_ACCESS",
+      "endpoints": [
+        "UnifiedPSD.PoissonNumericalAuxiliary.newton_rectangle_partials",
+        "UnifiedPSD.PoissonNumericalAuxiliary.newton_branch_spec",
+        "UnifiedPSD.PoissonNumericalAuxiliary.newton_smaller_root_formula",
+        "UnifiedPSD.PoissonNumericalAuxiliary.massBranch_hasDerivAt",
+        "UnifiedPSD.PoissonNumericalAuxiliary.contactBranch_hasDerivAt"
+      ]
+    },
+    {
+      "id": "U-RESIDUAL",
+      "status": "PASS_PUBLIC_ACCESS",
+      "endpoints": [
+        "UnifiedPSD.PoissonNumericalAuxiliary.hasFDerivAt_contactF",
+        "UnifiedPSD.PoissonNumericalAuxiliary.remainderDF_identity",
+        "UnifiedPSD.PoissonNumericalAuxiliary.contact_jacobian_entries",
+        "UnifiedPSD.PoissonNumericalAuxiliary.remainderDF_norm_bound",
+        "UnifiedPSD.PoissonNumericalAuxiliary.printed_jacobian_sup_bound",
+        "UnifiedPSD.PoissonNumericalAuxiliary.contact_residual_error_bound",
+        "UnifiedPSD.PoissonNumericalAuxiliary.exists_optimal_contact_residual_certificate"
+      ]
+    },
+    {
+      "id": "U-K8-FINE",
+      "status": "PASS_PUBLIC_ACCESS",
+      "endpoints": [
+        "UnifiedPSD.PoissonNumerical.actual_k8_printed_precision",
+        "UnifiedPSD.PoissonNumerical.printed_interval_widths",
+        "UnifiedPSD.PoissonNumerical.k8_printed_rounding"
+      ]
+    },
+    {
+      "id": "L5.1-LAPLACE",
+      "status": "PASS_PUBLIC_ACCESS",
+      "endpoints": [
+        "PoissonRoute.perfect_weight_lower_laplace"
+      ]
+    },
+    {
+      "id": "L5.1-CHERNOFF",
+      "status": "PASS_PUBLIC_ACCESS",
+      "endpoints": [
+        "PoissonRoute.perfect_weight_lower_chernoff",
+        "PoissonRoute.perfect_weight_zero_score_bound"
+      ]
+    },
+    {
+      "id": "U-GAUSSIAN",
+      "status": "PASS_PUBLIC_ACCESS",
+      "endpoints": [
+        "PoissonRoute.perfect_weight_lower_gaussian",
+        "PoissonRoute.perfect_weight_lower_laplace"
+      ]
+    }
+  ]
+}

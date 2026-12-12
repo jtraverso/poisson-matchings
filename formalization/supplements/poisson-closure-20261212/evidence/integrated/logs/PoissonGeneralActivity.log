@@ -1,0 +1,12 @@
+'UnifiedPSD.GeneralActivityContact.activity_transcendental_of_contact' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'UnifiedPSD.GeneralActivityContact.contact_coordinates_transcendental' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'UnifiedPSD.GeneralActivityContact.optimal_activity_transcendental' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'UnifiedPSD.GeneralActivityContact.exists_optimal_contact_transcendental' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]

@@ -1,0 +1,80 @@
+[
+  {
+    "key": "poisson-scope-manuscript",
+    "git_blob_sha": "cc6cb1490a62203372b944968b887d75dd522d00",
+    "url": "https://github.com/jtraverso/poisson-matchings/blob/b36f9d30eed01e28f190079b8a2dd646171d9695/preprints/POISSON/01_manuscript/poisson-matchings-en.md",
+    "title": "poisson-matchings-en.md"
+  },
+  {
+    "key": "poisson-scope-companion",
+    "git_blob_sha": "6c22fd4ffd9c39a82b170bd4bc882e57158ba482",
+    "url": "https://github.com/jtraverso/poisson-matchings/blob/b36f9d30eed01e28f190079b8a2dd646171d9695/preprints/POISSON/05_formalization/companion-en.md",
+    "title": "companion-en.md"
+  },
+  {
+    "key": "poisson-scope-read-2",
+    "git_blob_sha": "9efc94d670261e7c177aeb07200442d42559d4ca",
+    "url": "https://github.com/jtraverso/poisson-matchings/blob/b36f9d30eed01e28f190079b8a2dd646171d9695/formalization/AppendixAudit.lean",
+    "title": "AppendixAudit.lean"
+  },
+  {
+    "key": "poisson-scope-read-3",
+    "git_blob_sha": "8f9b4c78aa9f08566f66fd36c50bd2584254cc55",
+    "url": "https://github.com/jtraverso/poisson-matchings/blob/b36f9d30eed01e28f190079b8a2dd646171d9695/formalization/Audit.lean",
+    "title": "Audit.lean"
+  },
+  {
+    "key": "poisson-scope-evidence-1",
+    "git_blob_sha": "abb9995504dccfa6921fdec4d745d35376d5914c",
+    "url": "https://github.com/jtraverso/poisson-matchings/blob/b36f9d30eed01e28f190079b8a2dd646171d9695/formalization/FINAL_REVIEW.md",
+    "title": "FINAL_REVIEW.md"
+  },
+  {
+    "key": "poisson-scope-evidence-2",
+    "git_blob_sha": "3407f3db7a4bbef6997c6fd13c39326f0b0ff5b7",
+    "url": "https://github.com/jtraverso/poisson-matchings/blob/b36f9d30eed01e28f190079b8a2dd646171d9695/formalization/verification/appendix-axioms.txt",
+    "title": "appendix-axioms.txt"
+  },
+  {
+    "key": "poisson-scope-evidence-3",
+    "git_blob_sha": "98561f81c007e03f573482c40f9f3a013969b12d",
+    "url": "https://github.com/jtraverso/poisson-matchings/blob/b36f9d30eed01e28f190079b8a2dd646171d9695/formalization/LEAN_CLOSURE.md",
+    "title": "LEAN_CLOSURE.md"
+  },
+  {
+    "key": "poisson-scope-further-1",
+    "git_blob_sha": "418d7df9dc0001b3262eee79f67876fb44520c2e",
+    "url": "https://github.com/jtraverso/poisson-matchings/blob/b36f9d30eed01e28f190079b8a2dd646171d9695/formalization/Poisson/QuarterLower.lean",
+    "title": "QuarterLower.lean"
+  },
+  {
+    "key": "poisson-scope-further-2",
+    "git_blob_sha": "30e645176bc139a7a7361b1e27012c0363fcc5f5",
+    "url": "https://github.com/jtraverso/poisson-matchings/blob/b36f9d30eed01e28f190079b8a2dd646171d9695/formalization/verification/axioms.txt",
+    "title": "axioms.txt"
+  },
+  {
+    "key": "poisson-numeric-k6-verify.py",
+    "git_blob_sha": "5ecba74e09d544c1d2aa24fe41fd229326c33df1",
+    "url": "https://github.com/jtraverso/poisson-matchings/blob/b36f9d30eed01e28f190079b8a2dd646171d9695/formalization/supplements/k6/verify.py",
+    "title": "verify.py"
+  },
+  {
+    "key": "poisson-numeric-common-mean-verify.py",
+    "git_blob_sha": "99fc0580f1bc6f6d80d8210260188a12b97eb8b4",
+    "url": "https://github.com/jtraverso/poisson-matchings/blob/b36f9d30eed01e28f190079b8a2dd646171d9695/formalization/supplements/common-mean/verify.py",
+    "title": "verify.py"
+  },
+  {
+    "key": "poisson-numeric-capped-verify.py",
+    "git_blob_sha": "95795d9872eac243e5d73fe53466a0d8c80cda2b",
+    "url": "https://github.com/jtraverso/poisson-matchings/blob/b36f9d30eed01e28f190079b8a2dd646171d9695/formalization/supplements/capped/verify.py",
+    "title": "verify.py"
+  },
+  {
+    "key": "poisson-numeric-check_sealed",
+    "git_blob_sha": "ac228765cf0d84336d9f54ef936d35a830a2cb0b",
+    "url": "https://github.com/jtraverso/poisson-matchings/blob/b36f9d30eed01e28f190079b8a2dd646171d9695/formalization/scripts/check_sealed.py",
+    "title": "check_sealed.py"
+  }
+]

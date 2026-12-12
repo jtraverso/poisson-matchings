@@ -1,0 +1,17 @@
+public-client import-ready
+public-client-progress 100
+public-client-progress 200
+public-client-progress 300
+public-client-progress 400
+public-client-progress 500
+public-client-progress 600
+public-client-progress 700
+public-client-progress 800
+public-client-progress 900
+public-client-progress 1000
+public-client-progress 1100
+public-client-progress 1200
+public-client-progress 1300
+public-client-progress 1400
+public-client-progress 1500
+{"public_proofs":1535,"public_theorems":1535,"record":"public-client","status":"PASS"}

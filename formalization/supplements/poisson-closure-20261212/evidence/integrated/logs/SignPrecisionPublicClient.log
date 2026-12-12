@@ -1,0 +1,100 @@
+UnifiedPSD.PoissonSignPrecision.dyadicRadius (n : ℕ) : ℚ
+UnifiedPSD.PoissonSignPrecision.enclosureDecision (n : ℕ) (a b : ℚ) : Option Bool
+UnifiedPSD.PoissonSignPrecision.dyadicRadius_cast (n : ℕ) : ↑(dyadicRadius n) = (1 / 2) ^ n
+UnifiedPSD.PoissonSignPrecision.dyadicRadius_positive (n : ℕ) : 0 < ↑(dyadicRadius n)
+UnifiedPSD.PoissonSignPrecision.dyadicRadius_antitone {n N : ℕ} (hn : N ≤ n) : ↑(dyadicRadius n) ≤ ↑(dyadicRadius N)
+UnifiedPSD.PoissonSignPrecision.exists_dyadic_gap {x y : ℝ} (hne : x ≠ y) :
+  ∃ N, ∀ (n : ℕ), N ≤ n → 4 * ↑(dyadicRadius n) < |x - y|
+UnifiedPSD.PoissonSignPrecision.rational_enclosure_sign_sound {x y : ℝ} {n : ℕ} {a b : ℚ}
+  (ha : |x - ↑a| ≤ ↑(dyadicRadius n)) (hb : |y - ↑b| ≤ ↑(dyadicRadius n)) :
+  (a + dyadicRadius n < b - dyadicRadius n → x < y) ∧ (b + dyadicRadius n < a - dyadicRadius n → y < x)
+UnifiedPSD.PoissonSignPrecision.rational_enclosure_sign_complete {x y : ℝ} {n : ℕ} {a b : ℚ}
+  (hgap : 4 * ↑(dyadicRadius n) < |x - y|) (ha : |x - ↑a| ≤ ↑(dyadicRadius n)) (hb : |y - ↑b| ≤ ↑(dyadicRadius n)) :
+  (a + dyadicRadius n < b - dyadicRadius n ↔ x < y) ∧ (b + dyadicRadius n < a - dyadicRadius n ↔ y < x)
+UnifiedPSD.PoissonSignPrecision.enclosureDecision_complete {x y : ℝ} {n : ℕ} {a b : ℚ} (hne : x ≠ y)
+  (hgap : 4 * ↑(dyadicRadius n) < |x - y|) (ha : |x - ↑a| ≤ ↑(dyadicRadius n)) (hb : |y - ↑b| ≤ ↑(dyadicRadius n)) :
+  (enclosureDecision n a b = some true ↔ x < y) ∧
+    (enclosureDecision n a b = some false ↔ y < x) ∧ enclosureDecision n a b ≠ none
+UnifiedPSD.PoissonSignPrecision.exists_rational_dyadic_approximation (x : ℝ) (n : ℕ) : ∃ a, |x - ↑a| ≤ ↑(dyadicRadius n)
+UnifiedPSD.PoissonSignPrecision.exists_rational_separating_enclosures {x y : ℝ} (hne : x ≠ y) :
+  ∃ n a b,
+    |x - ↑a| ≤ ↑(dyadicRadius n) ∧
+      |y - ↑b| ≤ ↑(dyadicRadius n) ∧ (a + dyadicRadius n < b - dyadicRadius n ∨ b + dyadicRadius n < a - dyadicRadius n)
+UnifiedPSD.PoissonSignPrecision.finite_precision_decision {x y : ℝ} (hne : x ≠ y) :
+  ∃ N,
+    ∀ (n : ℕ),
+      N ≤ n →
+        ∀ (a b : ℚ),
+          |x - ↑a| ≤ ↑(dyadicRadius n) →
+            |y - ↑b| ≤ ↑(dyadicRadius n) →
+              (enclosureDecision n a b = some true ↔ x < y) ∧
+                (enclosureDecision n a b = some false ↔ y < x) ∧ enclosureDecision n a b ≠ none
+UnifiedPSD.PoissonSignPrecision.midpointMass (n : ℕ) : ℚ
+UnifiedPSD.PoissonSignPrecision.rational_stationary_finite_precision (m : ℚ) {t : ℝ} (hm : 3 < ↑m) (ht : 0 < t)
+  (hq : eightStationaryCubic (↑m) t = 0) :
+  ∃ N,
+    ∀ (n : ℕ),
+      N ≤ n →
+        ∀ (a b : ℚ),
+          |eightLayerRay (↑m) t - ↑a| ≤ ↑(dyadicRadius n) →
+            |Real.exp (↑m * t / 7) - ↑b| ≤ ↑(dyadicRadius n) →
+              (enclosureDecision n a b = some true ↔ eightLayerRay (↑m) t < Real.exp (↑m * t / 7)) ∧
+                (enclosureDecision n a b = some false ↔ Real.exp (↑m * t / 7) < eightLayerRay (↑m) t) ∧
+                  enclosureDecision n a b ≠ none
+UnifiedPSD.PoissonSignPrecision.rational_stationary_separating_enclosures (m : ℚ) {t : ℝ} (hm : 3 < ↑m) (ht : 0 < t)
+  (hq : eightStationaryCubic (↑m) t = 0) :
+  ∃ n a b,
+    |eightLayerRay (↑m) t - ↑a| ≤ ↑(dyadicRadius n) ∧
+      |Real.exp (↑m * t / 7) - ↑b| ≤ ↑(dyadicRadius n) ∧
+        (a + dyadicRadius n < b - dyadicRadius n ∨ b + dyadicRadius n < a - dyadicRadius n)
+UnifiedPSD.PoissonSignPrecision.eightMassBracket_initial_bounds (n : ℕ) :
+  3256263243110 / 10 ^ 12 ≤ (eightMassBracket n).1 ∧
+    (eightMassBracket n).1 ≤ (eightMassBracket n).2 ∧ (eightMassBracket n).2 ≤ 3256263243111 / 10 ^ 12
+UnifiedPSD.PoissonSignPrecision.midpointMass_mem_interval (n : ℕ) :
+  ↑(midpointMass n) ∈ Set.Icc (3256263243110 / 10 ^ 12) (3256263243111 / 10 ^ 12)
+UnifiedPSD.PoissonSignPrecision.eight_midpoint_finite_sign_decision (k : ℕ) :
+  ∃ t ∈ Set.Icc (1581109654113 / 10 ^ 12) (1581109654177 / 10 ^ 12),
+    eightStationaryCubic (↑(midpointMass k)) t = 0 ∧
+      ∃ N,
+        ∀ (n : ℕ),
+          N ≤ n →
+            ∀ (a b : ℚ),
+              |eightLayerRay (↑(midpointMass k)) t - ↑a| ≤ ↑(dyadicRadius n) →
+                |Real.exp (↑(midpointMass k) * t / 7) - ↑b| ≤ ↑(dyadicRadius n) →
+                  (enclosureDecision n a b = some true ↔ eightOuterTest ↑(midpointMass k)) ∧
+                    (enclosureDecision n a b = some false ↔ ¬eightOuterTest ↑(midpointMass k)) ∧
+                      enclosureDecision n a b ≠ none
+'UnifiedPSD.PoissonSignPrecision.dyadicRadius' depends on axioms: [propext, Classical.choice, Quot.sound]
+'UnifiedPSD.PoissonSignPrecision.enclosureDecision' depends on axioms: [propext, Classical.choice, Quot.sound]
+'UnifiedPSD.PoissonSignPrecision.dyadicRadius_cast' depends on axioms: [propext, Classical.choice, Quot.sound]
+'UnifiedPSD.PoissonSignPrecision.dyadicRadius_positive' depends on axioms: [propext, Classical.choice, Quot.sound]
+'UnifiedPSD.PoissonSignPrecision.dyadicRadius_antitone' depends on axioms: [propext, Classical.choice, Quot.sound]
+'UnifiedPSD.PoissonSignPrecision.exists_dyadic_gap' depends on axioms: [propext, Classical.choice, Quot.sound]
+'UnifiedPSD.PoissonSignPrecision.rational_enclosure_sign_sound' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'UnifiedPSD.PoissonSignPrecision.rational_enclosure_sign_complete' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'UnifiedPSD.PoissonSignPrecision.enclosureDecision_complete' depends on axioms: [propext, Classical.choice, Quot.sound]
+'UnifiedPSD.PoissonSignPrecision.exists_rational_dyadic_approximation' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'UnifiedPSD.PoissonSignPrecision.exists_rational_separating_enclosures' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'UnifiedPSD.PoissonSignPrecision.finite_precision_decision' depends on axioms: [propext, Classical.choice, Quot.sound]
+'UnifiedPSD.PoissonSignPrecision.midpointMass' depends on axioms: [propext, Classical.choice, Quot.sound]
+'UnifiedPSD.PoissonSignPrecision.rational_stationary_finite_precision' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'UnifiedPSD.PoissonSignPrecision.rational_stationary_separating_enclosures' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'UnifiedPSD.PoissonSignPrecision.eightMassBracket_initial_bounds' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'UnifiedPSD.PoissonSignPrecision.midpointMass_mem_interval' depends on axioms: [propext, Classical.choice, Quot.sound]
+'UnifiedPSD.PoissonSignPrecision.eight_midpoint_finite_sign_decision' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]

@@ -1,0 +1,49 @@
+{
+  "schema": "poisson-general-activity-strict-v1",
+  "module": "QuadraticAlgebraicity",
+  "attempt": 3,
+  "status": "PASS",
+  "exit_code": 0,
+  "source_sha256": "5e44343e8bb3ef92fab607c7fdc472e2f65496f7bb5dd34696c8360256c57a8b",
+  "source_and_dependencies_unchanged": true,
+  "dependencies": {
+    "ExpPolynomialTangency": {
+      "source_sha256": "39ba0dc024c2e0f226454d0db4205c6a601fe180dc9f8452a749c3919e430205",
+      "olean_sha256": "ff311b8b2010494b1847fb0059779e1ed521024d5a6502b32d18f8ceb3706294",
+      "frozen": true
+    },
+    "Poisson.LindemannBasic": {
+      "source_sha256": "6d1da8617c21a2ac980c44c2e8b8bf4eb3bc12828ccaf5015fc7ced0360a03f9",
+      "olean_sha256": "a77a6d0e157ca6092f6e48711e22d31662ee4c95cead9749f018d62ce91c67ef",
+      "frozen": true
+    },
+    "Poisson.LindemannAlgebraic": {
+      "source_sha256": "a9602e1d75a4b1a7c43a56362552c46e96f0947b2ee20264c76bc0d991517c78",
+      "olean_sha256": "a0565334e4d532306b463f02b3b42451bff81e15dd39a21a0d3130369116dadc",
+      "frozen": true
+    },
+    "Poisson.LindemannCompat": {
+      "source_sha256": "3e327f323778b9e22d92f821909b12bce2f5dc61b31e54c23066f717990eef87",
+      "olean_sha256": "dc0e9c99d8656988c3446da9e0940ade56c4ce9ce2f734e6e4cc921a423e6212",
+      "frozen": true
+    }
+  },
+  "elapsed_seconds": 3.082,
+  "lean_binary_sha256": "bf8d54e4714cc4b03d3f6bb34c83b7202b87e49c8bfcbff6895c085bb90ceb38",
+  "lean_version": "Lean (version 4.35.0-rc3, x86_64-unknown-linux-gnu, commit 470d5ce1400764999581fd26d5d72b00d990b0f4, Release)",
+  "command": [
+    "/workspace/scratch/47a7184177c0/paper-iv-freeze-20261212/formal-closure-20261210/runtime/lean-4.35.0-rc3-linux/bin/lean",
+    "-j1",
+    "-DwarningAsError=true",
+    "-o",
+    "/workspace/scratch/47a7184177c0/paper-iv-freeze-20261212/poisson-general-closure/activity/.build/QuadraticAlgebraicity.olean",
+    "/workspace/scratch/47a7184177c0/paper-iv-freeze-20261212/poisson-general-closure/activity/QuadraticAlgebraicity.lean"
+  ],
+  "log": "logs/QuadraticAlgebraicity-attempt-003.log",
+  "log_sha256": "3a8761352be16624040c7dcb5a6fae3ca5f69c8204d32807fd38da451944b570",
+  "source_anchor": "6b69e4838e5e7d8d45680404d9a174fc4eefe6a1",
+  "base_manifest_sha256": "0ab377b68f624d0ce1c4d5ae947e8174dd420f14b422f7017ad5162c37247541",
+  "lake_manifest_sha256": "a5387c0963a5a522ac515fd1963b72123f8afbe8f8e218605f5db6f52bf82f69",
+  "driver_sha256": "f90b014ad598f8acfb806019e95bfd7ff6e80b8908907f260ae8cc8c8755558a",
+  "olean_sha256": "0bafa6dc36ad847df47668683aa6ae0ebd61ee37067da40085e25cb5181b3f14"
+}

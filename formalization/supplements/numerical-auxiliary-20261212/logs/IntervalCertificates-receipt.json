@@ -1,0 +1,20 @@
+{
+  "status": "PASS",
+  "exit_code": 0,
+  "warnings": 0,
+  "module": "IntervalCertificates",
+  "source": "IntervalCertificates.lean",
+  "source_sha256": "8b539a1b206c34ace4f1d761c8a10b58dd653576f12ff186ac3e286897ac4ec0",
+  "command": [
+    "/workspace/scratch/47a7184177c0/paper-iv-freeze-20261212/formal-closure-20261210/runtime/lean-4.35.0-rc3-linux/bin/lean",
+    "-j1",
+    "-DwarningAsError=true",
+    "-o",
+    "/workspace/scratch/47a7184177c0/paper-iv-freeze-20261212/poisson-general-closure/numerical-auxiliary/.build/IntervalCertificates.olean",
+    "/workspace/scratch/47a7184177c0/paper-iv-freeze-20261212/poisson-general-closure/numerical-auxiliary/IntervalCertificates.lean"
+  ],
+  "log_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+  "elapsed_seconds": 42.478,
+  "time_utc": "2026-12-12T13:38:14.545136+00:00",
+  "olean_sha256": "b0ebcc339af5a09d82e8a848cb663bd1319b4c384df8b19932e3f16cc27d76f6"
+}

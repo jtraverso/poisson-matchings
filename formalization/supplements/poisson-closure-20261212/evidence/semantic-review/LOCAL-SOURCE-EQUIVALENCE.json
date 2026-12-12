@@ -1,0 +1,226 @@
+[
+  {
+    "remote_path": "formalization/Poisson/Analytic.lean",
+    "local_path": "/workspace/scratch/47a7184177c0/paper-iv-freeze-20261212/formal-closure-20261210/lean/Poisson/Analytic.lean",
+    "github_blob_sha": "68a4114a6b1dbb32c00a653fa225c38d29037a75",
+    "actual_blob_sha": "68a4114a6b1dbb32c00a653fa225c38d29037a75",
+    "identical": true
+  },
+  {
+    "remote_path": "formalization/Poisson/BlockLaw.lean",
+    "local_path": "/workspace/scratch/47a7184177c0/paper-iv-freeze-20261212/formal-closure-20261210/lean/Poisson/BlockLaw.lean",
+    "github_blob_sha": "fb498c75c9478992311e881f7b0dbdd0e20133ff",
+    "actual_blob_sha": "fb498c75c9478992311e881f7b0dbdd0e20133ff",
+    "identical": true
+  },
+  {
+    "remote_path": "formalization/Poisson/Envelope.lean",
+    "local_path": "/workspace/scratch/47a7184177c0/paper-iv-freeze-20261212/formal-closure-20261210/lean/Poisson/Envelope.lean",
+    "github_blob_sha": "0f8ad15f0af7727d6104d0b46bdc592515da4f77",
+    "actual_blob_sha": "0f8ad15f0af7727d6104d0b46bdc592515da4f77",
+    "identical": true
+  },
+  {
+    "remote_path": "formalization/Poisson/Equipartition.lean",
+    "local_path": "/workspace/scratch/47a7184177c0/paper-iv-freeze-20261212/formal-closure-20261210/lean/Poisson/Equipartition.lean",
+    "github_blob_sha": "a3b940626653e32b2244d6852276766fcfb4e83d",
+    "actual_blob_sha": "a3b940626653e32b2244d6852276766fcfb4e83d",
+    "identical": true
+  },
+  {
+    "remote_path": "formalization/Poisson/FinalConstruction.lean",
+    "local_path": "/workspace/scratch/47a7184177c0/paper-iv-freeze-20261212/formal-closure-20261210/lean/Poisson/FinalConstruction.lean",
+    "github_blob_sha": "e4ed864545dbd627d1aabc58ed5cdad2372396b5",
+    "actual_blob_sha": "e4ed864545dbd627d1aabc58ed5cdad2372396b5",
+    "identical": true
+  },
+  {
+    "remote_path": "formalization/Poisson/FinalMinimax.lean",
+    "local_path": "/workspace/scratch/47a7184177c0/paper-iv-freeze-20261212/formal-closure-20261210/lean/Poisson/FinalMinimax.lean",
+    "github_blob_sha": "2da0a4d853db4a60356f2edb7c0f320b60ab2191",
+    "actual_blob_sha": "2da0a4d853db4a60356f2edb7c0f320b60ab2191",
+    "identical": true
+  },
+  {
+    "remote_path": "formalization/Poisson/FourMass.lean",
+    "local_path": "/workspace/scratch/47a7184177c0/paper-iv-freeze-20261212/formal-closure-20261210/lean/Poisson/FourMass.lean",
+    "github_blob_sha": "715235864c5e7e0ec7d89aa1c39d714ba840061a",
+    "actual_blob_sha": "715235864c5e7e0ec7d89aa1c39d714ba840061a",
+    "identical": true
+  },
+  {
+    "remote_path": "formalization/Poisson/GeneralContactAlgebra.lean",
+    "local_path": "/workspace/scratch/47a7184177c0/paper-iv-freeze-20261212/formal-closure-20261210/lean/Poisson/GeneralContactAlgebra.lean",
+    "github_blob_sha": "3ed1713060df757c9e5e0b93dc69055f17a6d35d",
+    "actual_blob_sha": "3ed1713060df757c9e5e0b93dc69055f17a6d35d",
+    "identical": true
+  },
+  {
+    "remote_path": "formalization/Poisson/GeneralMassCriterion.lean",
+    "local_path": "/workspace/scratch/47a7184177c0/paper-iv-freeze-20261212/formal-closure-20261210/lean/Poisson/GeneralMassCriterion.lean",
+    "github_blob_sha": "2526055d364410feddc13da0f0d62f68cfff99ac",
+    "actual_blob_sha": "2526055d364410feddc13da0f0d62f68cfff99ac",
+    "identical": true
+  },
+  {
+    "remote_path": "formalization/Poisson/GeneralMassEquivalence.lean",
+    "local_path": "/workspace/scratch/47a7184177c0/paper-iv-freeze-20261212/formal-closure-20261210/lean/Poisson/GeneralMassEquivalence.lean",
+    "github_blob_sha": "a0720ec4f8a01947fa8059f2d0a101c510db1dba",
+    "actual_blob_sha": "a0720ec4f8a01947fa8059f2d0a101c510db1dba",
+    "identical": true
+  },
+  {
+    "remote_path": "formalization/Poisson/GeneralMassLaw.lean",
+    "local_path": "/workspace/scratch/47a7184177c0/paper-iv-freeze-20261212/formal-closure-20261210/lean/Poisson/GeneralMassLaw.lean",
+    "github_blob_sha": "73489ff310373c9765bcb87cb94a421da87b00c9",
+    "actual_blob_sha": "73489ff310373c9765bcb87cb94a421da87b00c9",
+    "identical": true
+  },
+  {
+    "remote_path": "formalization/Poisson/GeneralMassOptimum.lean",
+    "local_path": "/workspace/scratch/47a7184177c0/paper-iv-freeze-20261212/formal-closure-20261210/lean/Poisson/GeneralMassOptimum.lean",
+    "github_blob_sha": "a9517e880fd899d98fd44e7533599a7dd74eec75",
+    "actual_blob_sha": "a9517e880fd899d98fd44e7533599a7dd74eec75",
+    "identical": true
+  },
+  {
+    "remote_path": "formalization/Poisson/GeneralMassProfile.lean",
+    "local_path": "/workspace/scratch/47a7184177c0/paper-iv-freeze-20261212/formal-closure-20261210/lean/Poisson/GeneralMassProfile.lean",
+    "github_blob_sha": "23cf1a516bbdacf9bc24e7a07d2ae38b7694e778",
+    "actual_blob_sha": "23cf1a516bbdacf9bc24e7a07d2ae38b7694e778",
+    "identical": true
+  },
+  {
+    "remote_path": "formalization/Poisson/GeneralMassRay.lean",
+    "local_path": "/workspace/scratch/47a7184177c0/paper-iv-freeze-20261212/formal-closure-20261210/lean/Poisson/GeneralMassRay.lean",
+    "github_blob_sha": "537b1eecfa1c0c94d385813c2c7896d46408a474",
+    "actual_blob_sha": "537b1eecfa1c0c94d385813c2c7896d46408a474",
+    "identical": true
+  },
+  {
+    "remote_path": "formalization/Poisson/GeneralMassThreshold.lean",
+    "local_path": "/workspace/scratch/47a7184177c0/paper-iv-freeze-20261212/formal-closure-20261210/lean/Poisson/GeneralMassThreshold.lean",
+    "github_blob_sha": "d69c8224cb1b5dd1a7bacbc90ac2fec67d5d3af6",
+    "actual_blob_sha": "d69c8224cb1b5dd1a7bacbc90ac2fec67d5d3af6",
+    "identical": true
+  },
+  {
+    "remote_path": "formalization/Poisson/HypothesisOptimization.lean",
+    "local_path": "/workspace/scratch/47a7184177c0/paper-iv-freeze-20261212/formal-closure-20261210/lean/Poisson/HypothesisOptimization.lean",
+    "github_blob_sha": "b8f86b9efdbccc382ff017f62e17a3ccde556018",
+    "actual_blob_sha": "b8f86b9efdbccc382ff017f62e17a3ccde556018",
+    "identical": true
+  },
+  {
+    "remote_path": "formalization/Poisson/LawCriterion.lean",
+    "local_path": "/workspace/scratch/47a7184177c0/paper-iv-freeze-20261212/formal-closure-20261210/lean/Poisson/LawCriterion.lean",
+    "github_blob_sha": "2f5846cea470e43f996827043b1ac943b6dbb78a",
+    "actual_blob_sha": "2f5846cea470e43f996827043b1ac943b6dbb78a",
+    "identical": true
+  },
+  {
+    "remote_path": "formalization/Poisson/LindemannAlgebraic.lean",
+    "local_path": "/workspace/scratch/47a7184177c0/paper-iv-freeze-20261212/formal-closure-20261210/lean/Poisson/LindemannAlgebraic.lean",
+    "github_blob_sha": "c09beb9c0a81f0ecef4c1acb1460b20d8e7064d6",
+    "actual_blob_sha": "c09beb9c0a81f0ecef4c1acb1460b20d8e7064d6",
+    "identical": true
+  },
+  {
+    "remote_path": "formalization/Poisson/LindemannBasic.lean",
+    "local_path": "/workspace/scratch/47a7184177c0/paper-iv-freeze-20261212/formal-closure-20261210/lean/Poisson/LindemannBasic.lean",
+    "github_blob_sha": "1f3341c7d855ae2a5bfa782bcbb8d6dbdbade4be",
+    "actual_blob_sha": "1f3341c7d855ae2a5bfa782bcbb8d6dbdbade4be",
+    "identical": true
+  },
+  {
+    "remote_path": "formalization/Poisson/LindemannCompat.lean",
+    "local_path": "/workspace/scratch/47a7184177c0/paper-iv-freeze-20261212/formal-closure-20261210/lean/Poisson/LindemannCompat.lean",
+    "github_blob_sha": "0fcbef5732eda35c25fed0198021a8e3ffd17e93",
+    "actual_blob_sha": "0fcbef5732eda35c25fed0198021a8e3ffd17e93",
+    "identical": true
+  },
+  {
+    "remote_path": "formalization/Poisson/MassConstruction.lean",
+    "local_path": "/workspace/scratch/47a7184177c0/paper-iv-freeze-20261212/formal-closure-20261210/lean/Poisson/MassConstruction.lean",
+    "github_blob_sha": "95ba8673d1d2ab1ebda45ce082caea2a82ac8611",
+    "actual_blob_sha": "95ba8673d1d2ab1ebda45ce082caea2a82ac8611",
+    "identical": true
+  },
+  {
+    "remote_path": "formalization/Poisson/MassOptimization.lean",
+    "local_path": "/workspace/scratch/47a7184177c0/paper-iv-freeze-20261212/formal-closure-20261210/lean/Poisson/MassOptimization.lean",
+    "github_blob_sha": "e74cd6974e89fb1878614ae78067d36b5a641b5d",
+    "actual_blob_sha": "e74cd6974e89fb1878614ae78067d36b5a641b5d",
+    "identical": true
+  },
+  {
+    "remote_path": "formalization/Poisson/MassThreshold.lean",
+    "local_path": "/workspace/scratch/47a7184177c0/paper-iv-freeze-20261212/formal-closure-20261210/lean/Poisson/MassThreshold.lean",
+    "github_blob_sha": "012f7f339797a1537e9ded3412087c80955f4b14",
+    "actual_blob_sha": "012f7f339797a1537e9ded3412087c80955f4b14",
+    "identical": true
+  },
+  {
+    "remote_path": "formalization/Poisson/Odd.lean",
+    "local_path": "/workspace/scratch/47a7184177c0/paper-iv-freeze-20261212/formal-closure-20261210/lean/Poisson/Odd.lean",
+    "github_blob_sha": "28452fc9152f04f2f135e00f8eb6ac3341cd3bc2",
+    "actual_blob_sha": "28452fc9152f04f2f135e00f8eb6ac3341cd3bc2",
+    "identical": true
+  },
+  {
+    "remote_path": "formalization/Poisson/PerfectMeans.lean",
+    "local_path": "/workspace/scratch/47a7184177c0/paper-iv-freeze-20261212/formal-closure-20261210/lean/Poisson/PerfectMeans.lean",
+    "github_blob_sha": "dcab2f2d2deadd13c60ff285e234acc48def2e50",
+    "actual_blob_sha": "dcab2f2d2deadd13c60ff285e234acc48def2e50",
+    "identical": true
+  },
+  {
+    "remote_path": "formalization/Poisson/Polynomial.lean",
+    "local_path": "/workspace/scratch/47a7184177c0/paper-iv-freeze-20261212/formal-closure-20261210/lean/Poisson/Polynomial.lean",
+    "github_blob_sha": "93e169f1d4d43ac7b86149dd1bdb7f8cd6192704",
+    "actual_blob_sha": "93e169f1d4d43ac7b86149dd1bdb7f8cd6192704",
+    "identical": true
+  },
+  {
+    "remote_path": "formalization/Poisson/Rank.lean",
+    "local_path": "/workspace/scratch/47a7184177c0/paper-iv-freeze-20261212/formal-closure-20261210/lean/Poisson/Rank.lean",
+    "github_blob_sha": "789089b836de900af46d7a05cc0499e5e37efcbb",
+    "actual_blob_sha": "789089b836de900af46d7a05cc0499e5e37efcbb",
+    "identical": true
+  },
+  {
+    "remote_path": "formalization/Poisson/SharpObstruction.lean",
+    "local_path": "/workspace/scratch/47a7184177c0/paper-iv-freeze-20261212/formal-closure-20261210/lean/Poisson/SharpObstruction.lean",
+    "github_blob_sha": "62c7ca2b15cf58cc34d77a0f9a831f9b46e92293",
+    "actual_blob_sha": "62c7ca2b15cf58cc34d77a0f9a831f9b46e92293",
+    "identical": true
+  },
+  {
+    "remote_path": "formalization/Poisson/Threshold.lean",
+    "local_path": "/workspace/scratch/47a7184177c0/paper-iv-freeze-20261212/formal-closure-20261210/lean/Poisson/Threshold.lean",
+    "github_blob_sha": "ec076c7fc44e3e7b565bc470835d5efa58e12d3b",
+    "actual_blob_sha": "ec076c7fc44e3e7b565bc470835d5efa58e12d3b",
+    "identical": true
+  },
+  {
+    "remote_path": "formalization/Poisson/Transport.lean",
+    "local_path": "/workspace/scratch/47a7184177c0/paper-iv-freeze-20261212/formal-closure-20261210/lean/Poisson/Transport.lean",
+    "github_blob_sha": "accb8107f7b1fafe8b89677ae781d242b8617d87",
+    "actual_blob_sha": "accb8107f7b1fafe8b89677ae781d242b8617d87",
+    "identical": true
+  },
+  {
+    "remote_path": "formalization/Poisson/Transversal.lean",
+    "local_path": "/workspace/scratch/47a7184177c0/paper-iv-freeze-20261212/formal-closure-20261210/lean/Poisson/Transversal.lean",
+    "github_blob_sha": "f45bb6003c29809f3538988b629802f21aaa8315",
+    "actual_blob_sha": "f45bb6003c29809f3538988b629802f21aaa8315",
+    "identical": true
+  },
+  {
+    "remote_path": "formalization/Poisson/UniformPartition.lean",
+    "local_path": "/workspace/scratch/47a7184177c0/paper-iv-freeze-20261212/formal-closure-20261210/lean/Poisson/UniformPartition.lean",
+    "github_blob_sha": "7823f8270f4a98c7b726b158c7474dfe96b86a28",
+    "actual_blob_sha": "7823f8270f4a98c7b726b158c7474dfe96b86a28",
+    "identical": true
+  }
+]

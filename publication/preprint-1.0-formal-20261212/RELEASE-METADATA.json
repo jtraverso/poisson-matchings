@@ -1,0 +1,40 @@
+{
+  "schema": "poisson-formal-release-metadata-v1",
+  "repository": "jtraverso/poisson-matchings",
+  "tag": "v1.0-formal-20261212",
+  "manuscript_version": "1.0",
+  "manuscript_date": "2026-12-07",
+  "formal_revision_date": "2026-12-12",
+  "formal_source_commit": "7ffd3552e3817d5531866b7764c6a5310d344faf",
+  "formal_source_tree": "5e86909ff40fb15196d232a1a52baa94bbf902aa",
+  "formal_source_path": "formalization/supplements/poisson-closure-20261212",
+  "original_manuscript_commit": "b36f9d30eed01e28f190079b8a2dd646171d9695",
+  "original_manuscript_tag": "v1.0",
+  "doi": "10.5281/zenodo.24954502",
+  "formal_scope_status": "COMPLETE_FOR_PROVED_MANUSCRIPT_CLAIMS",
+  "formal_metrics": {
+    "source_modules": 174,
+    "mathematics_modules_in_census": 155,
+    "kernel_declarations": 3049,
+    "kernel_proofs": 2571,
+    "kernel_theorems": 2567,
+    "public_proofs": 1535,
+    "named_endpoints": 310,
+    "pending_claims": [],
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "public_module": "PoissonFormalSupplement"
+  },
+  "named_theorems": 227,
+  "named_definitions": 83,
+  "certified_claim_rows": 37,
+  "numbered_manuscript_statements": 9,
+  "distinct_manuscript_interface_names": 83,
+  "source_manifest_sha256": "1a291047fd499f3e0431da10e99b881d97fe0ed5ee8af4687576ac5f4729d57c",
+  "rebuild_receipt_sha256": "3bbff653449bd516ef6982c655e52202dd7c3d96bfa0f8b7309292724fd70c64",
+  "editorial_manifest_sha256": "5b0de9325c703c6c82c6dbc6d2b61826ec48e1ddcd3d3fdcdb65e83c3c5c7306",
+  "original_manuscript_pdfs_preserved": true
+}

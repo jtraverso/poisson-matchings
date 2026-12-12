@@ -1,0 +1,219 @@
+% Adapted from the author's public Erdos Paper IV v1.23 series_template.tex.
+\documentclass[spanish,11pt,a4paper]{article}
+\usepackage[margin=1in]{geometry}
+\usepackage{fontspec}
+\setmainfont{lmroman10-regular.otf}[BoldFont=lmroman10-bold.otf,ItalicFont=lmroman10-italic.otf,BoldItalicFont=lmroman10-bolditalic.otf]
+\setsansfont{lmsans10-regular.otf}[BoldFont=lmsans10-bold.otf]
+\setmonofont{lmmono10-regular.otf}[Scale=MatchLowercase]
+\usepackage{amsmath,amssymb}
+\providecommand{\mathscr}{\mathcal}
+\usepackage[spanish,provide=*]{babel}
+\usepackage{microtype,parskip}
+\usepackage{longtable,booktabs,array,calc}
+\usepackage{xcolor,xurl}
+\usepackage{hyperref,bookmark}
+\usepackage{etoolbox,needspace}
+\setcounter{secnumdepth}{-\maxdimen}
+\setlength{\emergencystretch}{3em}
+\providecommand{\tightlist}{\setlength{\itemsep}{0pt}\setlength{\parskip}{0pt}}
+\newcounter{none}
+\AtBeginEnvironment{longtable}{\Needspace{8\baselineskip}\small}
+\pretocmd{\section}{\Needspace{5\baselineskip}}{}{}
+\pretocmd{\subsection}{\Needspace{7\baselineskip}}{}{}
+\pretocmd{\subsubsection}{\Needspace{6\baselineskip}}{}{}
+\urlstyle{same}
+
+\usepackage{graphicx}
+\providecommand{\pandocbounded}[1]{#1}
+
+\usepackage{float}
+
+\usepackage{unicode-math}
+\setmathfont{latinmodern-math.otf}
+\AtBeginDocument{\let\setminus\smallsetminus}
+\usepackage{enumitem}
+\newcommand{\passthrough}[1]{#1}
+\setlength{\tabcolsep}{4pt}
+\setlength{\LTpost}{0.3\baselineskip}
+\renewcommand{\arraystretch}{1.08}
+\setlength{\parskip}{4pt plus 1pt}
+\raggedbottom
+\widowpenalty=10000 \clubpenalty=10000
+\hypersetup{unicode=true,colorlinks=true,allcolors=blue!32!black,pdfauthor={Juan Pablo Traverso Gianini}}
+
+\AddToHook{shipout/firstpage}{\special{pdf:trailerid [ <92527b55a06efd008454dac8ef313079> <92527b55a06efd008454dac8ef313079> ]}}
+\begin{document}
+\begin{center}
+{\LARGE\bfseries Companion formal: cotas de Poisson para emparejamientos marcados y masa retenida óptima\par}
+\vspace{2mm}
+\textbf{Juan Pablo Traverso Gianini}\\
+\textbf{Preprint 1.0 · Manuscrito del 7 de diciembre de 2026}\\
+\textbf{Revisión formal · 12 de diciembre de 2026}
+
+\textbf{DOI:} \href{https://doi.org/10.5281/zenodo.24954502}{10.5281/zenodo.24954502}\\
+\textbf{Manuscrito:} \href{https://github.com/jtraverso/poisson-matchings/releases/tag/v1.0}{Preprint 1.0}\\
+\textbf{Liberación formal:} \href{https://github.com/jtraverso/poisson-matchings/releases/tag/v1.0-formal-20261212}{v1.0-formal-20261212}
+\end{center}
+
+\subsection{La revisión formal}\label{la-revisiuxf3n-formal}
+
+Este companion identifica las pruebas en Lean que respaldan los nueve enunciados numerados del manuscrito y los resultados adicionales descritos más abajo. La revisión del 12 de diciembre extiende el teorema general de contacto a todo \(r\ge3\), certifica las celdas numéricas precisas impresas para seis y ocho vértices y las estimaciones cuantitativas de Newton y del residual, y expone enunciados directos para los resultados adicionales y las comparaciones numéricas del texto.
+
+El manuscrito conserva la versión Preprint 1.0. Su PDF original y el Apéndice A describen el paquete formal del 7 de diciembre. Este companion documenta el suplemento formal posterior, con su propio manifiesto de fuentes, interfaz pública y auditoría reproducible.
+
+\subsection{Los nueve enunciados numerados}\label{los-nueve-enunciados-numerados}
+
+Los nombres de la tabla pertenecen a \texttt{Poisson\allowbreak{}Route} salvo cuando se indica otro espacio de nombres. Un enunciado puede utilizar varios endpoints complementarios; la última columna precisa la función matemática de cada grupo.
+
+\begin{longtable}[]{@{}
+  >{\raggedright\arraybackslash}p{(\columnwidth - 4\tabcolsep) * \real{0.3333}}
+  >{\raggedright\arraybackslash}p{(\columnwidth - 4\tabcolsep) * \real{0.3333}}
+  >{\raggedright\arraybackslash}p{(\columnwidth - 4\tabcolsep) * \real{0.3333}}@{}}
+\toprule\noalign{}
+\begin{minipage}[b]{\linewidth}\raggedright
+Enunciado del manuscrito
+\end{minipage} & \begin{minipage}[b]{\linewidth}\raggedright
+Endpoints públicos de Lean
+\end{minipage} & \begin{minipage}[b]{\linewidth}\raggedright
+Alcance
+\end{minipage} \\
+\midrule\noalign{}
+\endhead
+\bottomrule\noalign{}
+\endlastfoot
+Lema 2.1 & \texttt{Poisson\allowbreak{}Matching.\allowbreak{}weighted\_\allowbreak{}clique\_\allowbreak{}bound}; \texttt{Poisson\allowbreak{}Matching.\allowbreak{}weighted\_\allowbreak{}coefficient\_\allowbreak{}simultaneous\_\allowbreak{}attainment} & La cota para los coeficientes ponderados y su igualdad simultánea sobre una familia compatible máxima. Las aristas disjuntas dan la formulación para emparejamientos. \\
+Teorema 2.2 & \texttt{perfect\_\allowbreak{}pairing\_\allowbreak{}poisson\_\allowbreak{}iff\_\allowbreak{}no\_\allowbreak{}marked\_\allowbreak{}perfect}; \texttt{equipartition\_\allowbreak{}pushforward\_\allowbreak{}uniform} & El criterio exacto para el soporte marcado y la distribución uniforme de los emparejamientos perfectos. \\
+Corolario 2.3 & \texttt{odd\_\allowbreak{}exact\_\allowbreak{}rounding\_\allowbreak{}exponential}; \texttt{odd\_\allowbreak{}exact\_\allowbreak{}rounding} & Una ley explícita normalizada con los marginales prescritos, que pueden ser distintos, y la desigualdad exponencial para toda función de pesos en \([0,1]\). \\
+Corolario 2.4 & \texttt{equipartition\_\allowbreak{}floor\_\allowbreak{}iff}; \texttt{transversal\_\allowbreak{}poisson\_\allowbreak{}rank\_\allowbreak{}iff}; \texttt{three\_\allowbreak{}classes\_\allowbreak{}half\_\allowbreak{}iff} & Los criterios de rango para bloques uniformes y transversales, incluidos los umbrales con parte entera. \\
+Teorema 3.1 & \texttt{general\_\allowbreak{}common\_\allowbreak{}mean\_\allowbreak{}mass\_\allowbreak{}iff}; \texttt{general\_\allowbreak{}layer\_\allowbreak{}poisson\_\allowbreak{}iff}; \texttt{general\_\allowbreak{}layer\_\allowbreak{}parameters}; \texttt{general\_\allowbreak{}common\_\allowbreak{}mean\_\allowbreak{}optimum} & El criterio escalar, la ley de capas adyacentes, su masa y sus marginales, y el máximo global alcanzado. \\
+Teorema 3.2 & \texttt{four\_\allowbreak{}layer\_\allowbreak{}optimal\_\allowbreak{}mass}; \texttt{layer\_\allowbreak{}mass\_\allowbreak{}lt\_\allowbreak{}quadratic\_\allowbreak{}bound}; \texttt{Unified\allowbreak{}PSD.\allowbreak{}Poisson\allowbreak{}General\allowbreak{}Contact\allowbreak{}Closure.\allowbreak{}unique\_\allowbreak{}tangent\_\allowbreak{}transcendental\_\allowbreak{}contact} & El valor en cuatro vértices, la obstrucción cuadrática estricta y la existencia, unicidad, tangencia y trascendencia de ambas coordenadas del contacto para todo \(r\ge3\). \\
+Corolario 3.3 & \texttt{common\_\allowbreak{}mean\_\allowbreak{}gain\_\allowbreak{}bounds}; \texttt{common\_\allowbreak{}mean\_\allowbreak{}gain\_\allowbreak{}order} & Las dos cotas inferiores de rango finito, la cota superior explícita y el orden \(r^{-1/4}\) del exceso óptimo. \\
+Teorema 4.1 & \texttt{eight\_\allowbreak{}common\_\allowbreak{}mean\_\allowbreak{}optimum\_\allowbreak{}contact}; \texttt{eight\_\allowbreak{}threshold\_\allowbreak{}contact\_\allowbreak{}transcendental} & El óptimo real en ocho vértices, su único contacto positivo tangente, el rectángulo racional impreso y ambas trascendencias. \\
+Lema 5.1 & \texttt{perfect\_\allowbreak{}weight\_\allowbreak{}lower\_\allowbreak{}laplace}; \texttt{perfect\_\allowbreak{}weight\_\allowbreak{}lower\_\allowbreak{}chernoff}; \texttt{perfect\_\allowbreak{}weight\_\allowbreak{}zero\_\allowbreak{}score\_\allowbreak{}bound} & La cota de Laplace inferior con escala dos, la estimación de Chernoff inferior para \(0<q\le1\) y el extremo \(q=0\). \\
+\end{longtable}
+
+El modelo probabilístico formal permite un espacio muestral finito arbitrario. Toda ley sobre los emparejamientos de un grafo finito tiene soporte finito, de modo que el modelo representa el problema completo de optimización. El predicado \texttt{General\allowbreak{}Admits\allowbreak{}Mass} utiliza los marginales reales de la ley competidora y exige medias comunes únicamente en los tests perfectos. Los marginales uniformes del Teorema 3.1 corresponden a la ley explícita que alcanza el óptimo.
+
+\subsection{Contacto general y trascendencia}\label{contacto-general-y-trascendencia}
+
+La cantidad \texttt{Unified\allowbreak{}PSD.\allowbreak{}Graph\allowbreak{}Even\allowbreak{}Clique.\allowbreak{}theta} es la mayor masa proporcionada por \texttt{general\_\allowbreak{}common\_\allowbreak{}mean\_\allowbreak{}optimum}. Su especificación incluye \(r-1<\theta_r<r\) y la maximalidad sobre todas las leyes admisibles de emparejamientos.
+
+Para cada \(r\ge3\), el endpoint conjunto demuestra que existe exactamente un \(t_r>0\) tal que \[
+H_{r,\theta_r}(t_r)
+=\exp\!\left(\frac{\theta_r t_r}{2r-1}\right).
+\] También demuestra la igualdad de derivadas en ese contacto y la trascendencia sobre \(\mathbb Q\) tanto de \(\theta_r\) como de \(t_r\).
+
+La prueba obtiene primero un contacto positivo por compactitud, usando la cota cuadrática estricta cerca de cero y el predominio del exponencial para actividades grandes. El polinomio estacionario tiene a lo sumo dos raíces positivas. El teorema de Rolle excluye entonces dos contactos positivos distintos. Por último, la algebraicidad de la actividad convertiría la relación estacionaria en una cuadrática no nula en la masa, con coeficientes algebraicos. Esto contradice el teorema de trascendencia de la masa obtenido mediante Hermite-Lindemann. El endpoint público recibe únicamente el rango y la hipótesis \(r\ge3\).
+
+\subsection{Celdas numéricas exactas}\label{celdas-numuxe9ricas-exactas}
+
+Los endpoints numéricos del suplemento pertenecen a \texttt{Unified\allowbreak{}PSD.\allowbreak{}Poisson\allowbreak{}Numerical}. Identifican sus umbrales escalares con el \texttt{Graph\allowbreak{}Even\allowbreak{}Clique.\allowbreak{}theta} original, por lo que sus intervalos encierran el óptimo del problema de emparejamientos.
+
+Para seis vértices, \texttt{actual\_\allowbreak{}k6\_\allowbreak{}printed\_\allowbreak{}precision} demuestra \[
+\begin{aligned}
+2.264506882751159879826397660778600671
+&<\theta_3\\
+&<2.264506882751159879826397660778600672,
+\\[2pt]
+0.567078289836022917756530768538
+&<t_3\\
+&<0.567078289836022917756530768539.
+\end{aligned}
+\] Las anchuras son exactamente \(10^{-36}\) y \(10^{-30}\).
+
+Para ocho vértices, \texttt{actual\_\allowbreak{}k8\_\allowbreak{}printed\_\allowbreak{}precision} demuestra las celdas abiertas exactas \[
+a_4<\theta_4<a_4+10^{-105},
+\qquad
+b_4<t_4<b_4+10^{-105},
+\] donde \(a_4\) y \(b_4\) son las constantes racionales \texttt{mass\_\allowbreak{}printed\_\allowbreak{}lo4} y \texttt{time\_\allowbreak{}lo4} de \texttt{Numerical\allowbreak{}Constants.\allowbreak{}lean}. Sus numeradores y denominadores enteros están registrados en la fuente y coinciden con las celdas del certificado numérico original. El teorema \texttt{printed\_\allowbreak{}interval\_\allowbreak{}widths} verifica las cuatro anchuras. El teorema \texttt{k8\_\allowbreak{}printed\_\allowbreak{}rounding} certifica los valores correspondientes redondeados a 24 decimales: \[
+\theta_4\approx3.256263243110708124369221,
+\qquad
+t_4\approx1.581109654157750614150659.
+\] Sus cotas de error son estrictamente menores que \(\tfrac12\,10^{-24}\).
+
+Estas pruebas numéricas utilizan aislamiento racional de raíces y cotas superiores e inferiores de Taylor para el exponencial. Los certificados originales de Python se conservan como comprobación independiente mediante aritmética exacta.
+
+Los endpoints de \texttt{Unified\allowbreak{}PSD.\allowbreak{}Poisson\allowbreak{}Manuscript\allowbreak{}Interfaces} también verifican el valor exacto en cuatro vértices y la comparación estricta (\texttt{actual\_\allowbreak{}four\_\allowbreak{}vertex\_\allowbreak{}optimum}), identifican la expresión radical de \(q_r\) del manuscrito con la cota formal original (\texttt{manuscript\_\allowbreak{}quadratic\_\allowbreak{}bound\_\allowbreak{}identity}) y demuestran \(\theta_r<q_r\) para \(r\ge3\). Los endpoints \texttt{six\_\allowbreak{}and\_\allowbreak{}eight\_\allowbreak{}mass\_\allowbreak{}contact\_\allowbreak{}rounding} y \texttt{quadratic\_\allowbreak{}bound\_\allowbreak{}table\_\allowbreak{}rounding}, junto con \texttt{quadratic\_\allowbreak{}bound\_\allowbreak{}two}, certifican todas las entradas de la Tabla 1. Cada entrada decimal tiene error estrictamente menor que \(\tfrac12\,10^{-6}\).
+
+\subsection{Comprobaciones de los argumentos numéricos}\label{comprobaciones-de-los-argumentos-numuxe9ricos}
+
+Los endpoints de esta sección pertenecen a \texttt{Unified\allowbreak{}PSD.\allowbreak{}Poisson\allowbreak{}Numerical\allowbreak{}Auxiliary}.
+
+Para el cálculo de Newton, \texttt{newton\_\allowbreak{}rectangle\_\allowbreak{}partials} verifica \(P_m<-90\) y \(P_t>9/10\) en el rectángulo cerrado \([3.256,3.257]\times[1.581,1.582]\). El teorema \texttt{newton\_\allowbreak{}branch\_\allowbreak{}spec} verifica la fórmula explícita de la raíz menor, la positividad de su discriminante y de su denominador, y su ubicación en el rectángulo. Los endpoints \texttt{mass\allowbreak{}Branch\_\allowbreak{}has\allowbreak{}Deriv\allowbreak{}At} y \texttt{contact\allowbreak{}Branch\_\allowbreak{}has\allowbreak{}Deriv\allowbreak{}At} dan ambas identidades de derivadas impresas en la Sección 4.1, incluidos los extremos del intervalo de actividades.
+
+El argumento del residual utiliza la función \(F\) y la matriz \(J\) del manuscrito. Cada entrada de \(I-J\,DF\) tiene valor absoluto a lo sumo \(1/25\) en todo el rectángulo cerrado del contacto. La norma máximo inducida es, por tanto, a lo sumo \(2/25\). El endpoint \texttt{printed\_\allowbreak{}jacobian\_\allowbreak{}sup\_\allowbreak{}bound} da la cota estricta del supremo indicada, y \texttt{contact\_\allowbreak{}residual\_\allowbreak{}error\_\allowbreak{}bound} demuestra \[
+\|x-x_0\|_\infty\le\frac{10}{9}\|JF(x_0)\|_\infty.
+\] El teorema \texttt{exists\_\allowbreak{}optimal\_\allowbreak{}contact\_\allowbreak{}residual\_\allowbreak{}certificate} proporciona el contacto óptimo al que se aplica esta estimación.
+
+Los márgenes de grado 20 de la prueba del Teorema 4.1 están certificados por \texttt{quartic\_\allowbreak{}printed\_\allowbreak{}lower\_\allowbreak{}margin} y \texttt{quartic\_\allowbreak{}printed\_\allowbreak{}upper\_\allowbreak{}margin}. Los extremos de los intervalos, sus signos, su contención y su anchura se comprueban en los intervalos diádicos exactos obtenidos tras las 32 bisecciones originales.
+
+Para la envolvente de una actividad de la Sección 3.2, \texttt{cap\_\allowbreak{}envelope\_\allowbreak{}unique\_\allowbreak{}root} demuestra la unicidad de su punto de igualdad en \([24/7,25/7]\). El teorema \texttt{cap\_\allowbreak{}root\_\allowbreak{}printed\_\allowbreak{}precision} da \[
+3.46024006152665915<m<3.46024006152665925,
+\] y el redondeo a \(3.4602400615266592\). El endpoint \texttt{cap\_\allowbreak{}profile\_\allowbreak{}printed\_\allowbreak{}margin} demuestra el margen estricto mayor que \(4\cdot10^{-7}\) en \(m_0=3.460241\), directamente con \(H_{4,m_0}(25/12)\) y la expresión exacta de la envolvente. Estos enunciados corresponden al test de actividad fija utilizado para obtener la cota con marginales acotados.
+
+\subsection{Otros resultados públicos}\label{otros-resultados-puxfablicos}
+
+El suplemento también expone varios enunciados que aparecen en la prosa del manuscrito.
+
+\begin{longtable}[]{@{}
+  >{\raggedright\arraybackslash}p{(\columnwidth - 2\tabcolsep) * \real{0.5000}}
+  >{\raggedright\arraybackslash}p{(\columnwidth - 2\tabcolsep) * \real{0.5000}}@{}}
+\toprule\noalign{}
+\begin{minipage}[b]{\linewidth}\raggedright
+Enunciado matemático
+\end{minipage} & \begin{minipage}[b]{\linewidth}\raggedright
+Endpoint público de Lean
+\end{minipage} \\
+\midrule\noalign{}
+\endhead
+\bottomrule\noalign{}
+\endlastfoot
+Las medias comunes de los tests perfectos equivalen a una representación por potenciales de vértice & \texttt{perfect\_\allowbreak{}weight\_\allowbreak{}constant\_\allowbreak{}iff\_\allowbreak{}vertex\_\allowbreak{}potentials} \\
+El promedio sobre tests perfectos de cualquier emparejamiento parcial da los momentos binomiales de hits & \texttt{uniform\_\allowbreak{}test\_\allowbreak{}binomial\_\allowbreak{}moment\_\allowbreak{}partial} \\
+La ley óptima de capas adyacentes retiene las \(r\) aristas con probabilidad \(\theta_r-(r-1)\) & \texttt{general\_\allowbreak{}layer\_\allowbreak{}retained\_\allowbreak{}all\_\allowbreak{}probability} \\
+El thinning independiente de un emparejamiento perfecto uniforme tiene masa máxima \(r-1\) & \texttt{independent\_\allowbreak{}thinning\_\allowbreak{}sharp\_\allowbreak{}mass} \\
+Al retirar la condición de medias comunes y la cota de marginales, la masa máxima es \(r\) & \texttt{unrestricted\_\allowbreak{}mass\_\allowbreak{}is\allowbreak{}Greatest} \\
+La cota superior explícita, multiplicada por \(r^{1/4}\), tiende a \(8/3\) & \texttt{rescaled\_\allowbreak{}common\_\allowbreak{}mean\_\allowbreak{}upper\_\allowbreak{}tendsto} \\
+El ejemplo de \(K_5\) tiene covarianza \(2/75\), transformada \(1+2t/5+t^2/15\) y ceros no reales & \texttt{k5\_\allowbreak{}positive\_\allowbreak{}covariance\_\allowbreak{}nonreal\_\allowbreak{}hit\_\allowbreak{}example} \\
+En \(K_8\), una cota de \(1/7\) para los marginales implica masa estrictamente menor que \(3.460241\) & \texttt{eight\_\allowbreak{}capped\_\allowbreak{}mass\_\allowbreak{}residual\_\allowbreak{}tuned} \\
+El test con tres déficits completos y uno residual tiene la expresión generadora exacta indicada & \texttt{eight\_\allowbreak{}perfect\_\allowbreak{}residual\_\allowbreak{}laplace}; \texttt{eight\_\allowbreak{}three\_\allowbreak{}caps\_\allowbreak{}laplace\_\allowbreak{}bound} \\
+Los intervalos de bisección anidados encierran el óptimo, tienen la brecha indicada y convergen a él & \texttt{eight\_\allowbreak{}common\_\allowbreak{}mean\_\allowbreak{}bisection} \\
+Una masa racional y un punto estacionario positivo algebraico tienen una brecha de contacto no nula & \texttt{eight\_\allowbreak{}rational\_\allowbreak{}stationary\_\allowbreak{}separation} \\
+La comparación de cola inferior implica la estimación gaussiana impresa & \texttt{perfect\_\allowbreak{}weight\_\allowbreak{}lower\_\allowbreak{}gaussian} \\
+\end{longtable}
+
+El máximo sin restricciones de medias se demuestra para leyes finitas arbitrarias de emparejamientos y se alcanza mediante un emparejamiento perfecto determinista. El endpoint de \(K_5\) incluye la ley uniforme del grafo impar, ambos marginales de una arista, la probabilidad conjunta, la transformada exacta, un cero complejo explícito y la afirmación de que todo cero complejo tiene parte imaginaria no nula.
+
+El teorema de bisección verifica una sucesión matemática definida recursivamente, incluidos el encierro, la anchura exacta del intervalo y ambos límites. La definición utiliza elección clásica de rama. En \texttt{Unified\allowbreak{}PSD.\allowbreak{}Poisson\allowbreak{}Sign\allowbreak{}Precision}, \texttt{eight\_\allowbreak{}midpoint\_\allowbreak{}finite\_\allowbreak{}sign\_\allowbreak{}decision} cierra el argumento de precisión finita para cada punto medio racional de la sucesión original. Deduce la raíz estacionaria única y una precisión finita \(N\) tal que, para todo \(n\ge N\), cualesquiera encierros racionales con error a lo sumo \(2^{-n}\) determinan la rama correcta. La decisión racional está definida en Lean y se demuestra la existencia de centros racionales que satisfacen esas cotas de error.
+
+El Lema 5.1 se demuestra mediante el intercambio directo de aristas. La comparación para todo parámetro real atribuida a Roos aporta el contexto bibliográfico de la Sección 5. La estimación de cola inferior se transfiere al emparejamiento impar sin thinning asignando peso cero a las aristas del vértice añadido.
+
+\subsection{Fuente, interfaz pública y reproducción}\label{fuente-interfaz-puxfablica-y-reproducciuxf3n}
+
+La fuente revisada completa está en el \href{https://github.com/jtraverso/poisson-matchings/tree/7ffd3552e3817d5531866b7764c6a5310d344faf/formalization/supplements/poisson-closure-20261212}{suplemento formal del 12 de diciembre}. Su manifiesto registra los hashes de las fuentes y distingue los módulos originales de Poisson, el cierre matemático necesario reutilizado de Paper IV y las pruebas nuevas.
+
+La importación pública es:
+
+\begin{verbatim}
+import PoissonFormalSupplement
+\end{verbatim}
+
+Con Lean \texttt{4.\allowbreak{}35.\allowbreak{}0-\allowbreak{}rc3} disponible mediante \texttt{elan} o en \texttt{PATH}, ejecute desde la raíz del repositorio:
+
+\begin{verbatim}
+python3 \
+  formalization/supplements/poisson-closure-20261212/rebuild.py \
+  --output-dir /tmp/poisson-closure-build
+\end{verbatim}
+
+El programa comprueba el compilador, obtiene las dependencias fijadas de Mathlib y compila las fuentes matemáticas del proyecto Lean tratando las advertencias como errores. Enumera las declaraciones del kernel en los módulos matemáticos y comprueba sus axiomas transitivos. Un cliente independiente importa la interfaz pública y verifica el acceso a las pruebas públicas; otro comprueba los endpoints del manuscrito y sus tipos. El conjunto de axiomas admitido es \texttt{\{propext,\ Classical.choice,\ Quot.sound\}}.
+
+El directorio de salida contiene \texttt{REBUILD-\allowbreak{}RECEIPT.\allowbreak{}json}, \texttt{MODULE-\allowbreak{}RECEIPTS.\allowbreak{}json}, \texttt{KERNEL-\allowbreak{}DECLARATIONS.\allowbreak{}jsonl}, \texttt{NAMED-\allowbreak{}ENDPOINTS.\allowbreak{}json} y \texttt{EXPORT-\allowbreak{}SUMMARY.\allowbreak{}json}. Los registros distinguen compilación, auditoría del kernel y acceso público, y conservan hashes de fuentes, objetos y logs. Los recibos de componentes en \texttt{evidence/} preservan las comprobaciones estrictas anteriores.
+
+La \href{https://github.com/jtraverso/poisson-matchings/tree/b36f9d30eed01e28f190079b8a2dd646171d9695/formalization}{formalización original de v1.0} y su archivo de liberación conservan sus contenidos originales. El suplemento nuevo incluye el cierre de fuentes necesario del \href{https://github.com/jtraverso/lovasz-theta/tree/6b69e4838e5e7d8d45680404d9a174fc4eefe6a1/preprints/PSD-QUADRATIC-IV/05_formalization/source/lean}{freeze de Paper IV}; el manifiesto registra la procedencia de esos módulos.
+
+\subsection{Atribución}\label{atribuciuxf3n}
+
+Mathlib está fijado al commit \texttt{c55e6e78\allowbreak{}6f49471c\allowbreak{}72fbddbe\allowbreak{}c5415808\allowbreak{}896aec1e}. La adaptación local de Hermite-Lindemann utiliza \texttt{Complex.\allowbreak{}transcendental\_\allowbreak{}exp} y conserva la atribución a \href{https://github.com/leanprover-community/mathlib4/commit/5c8ad56960976888c5b34594e3854b60b45f7f8c}{Mathlib PR \#28013, commit de origen \texttt{5c8ad569\allowbreak{}60976888\allowbreak{}c5b34594\allowbreak{}e3854b60\allowbreak{}b45f7f8c}}. Las formalizaciones del autor del teorema de Baranyai y del politopo de emparejamientos de Edmonds son trabajos relacionados. Los certificados originales de Certo-Math aportan comprobaciones exactas adicionales de desigualdades seleccionadas, con su propio alcance registrado.
+
+\end{document}

@@ -1,0 +1,51 @@
+{
+  "schema": "poisson-formal-companion-render-v1",
+  "status": "PASS",
+  "manuscript_version": "1.0",
+  "formal_revision": "2026-12-12",
+  "outputs": [
+    {
+      "status": "PASS",
+      "preview": false,
+      "language": "en",
+      "source": "companion-en.md",
+      "pdf": "output/pdf/companion-en.pdf",
+      "tex": "output/tex/companion-en.tex",
+      "source_sha256": "59b2f28de7d0c12885649bf8a667cfccaa041d732b05fef8badd8bcd50148672",
+      "tex_sha256": "402ed393a38169cf8e6c09a56a24650acc8a89d8b128a7f988dc5f77db02a359",
+      "pdf_sha256": "ce071663a23844f8b3e06edfa79b3dcd3dc5a57e25a16d94dc59b4a5c8e11b42",
+      "pdf_bytes": 48606,
+      "math_expressions_preserved": 57,
+      "pages": 5,
+      "engine": "XeTeX 3.141592653-2.6-0.999996 (TeX Live 2025/dev/Debian)",
+      "pandoc": "pandoc 3.1.11.1",
+      "tex_issues": [],
+      "visual_review": "PENDING",
+      "unresolved_source_marker": false
+    },
+    {
+      "status": "PASS",
+      "preview": false,
+      "language": "es",
+      "source": "companion-es.md",
+      "pdf": "output/pdf/companion-es.pdf",
+      "tex": "output/tex/companion-es.tex",
+      "source_sha256": "0a1daf1e404facb08f24d3468bbdf2345d0978ba05329cb92dfb3657bff3f973",
+      "tex_sha256": "a1dded6c9e08a5398295a4bd2d9e0ff1962c8089114abea57f6ea962c77709bc",
+      "pdf_sha256": "1e622fade6589c385b96160e33766503db02fbf5e1316ebceacf266217541b95",
+      "pdf_bytes": 49521,
+      "math_expressions_preserved": 57,
+      "pages": 5,
+      "engine": "XeTeX 3.141592653-2.6-0.999996 (TeX Live 2025/dev/Debian)",
+      "pandoc": "pandoc 3.1.11.1",
+      "tex_issues": [],
+      "visual_review": "PENDING",
+      "unresolved_source_marker": false
+    }
+  ],
+  "layout_sources": {
+    "scripts/render_companions.py": "5ad336ebfa2780437c09d4095d1a03b8e2f4ab3b0978313b1077f8e24cf60a43",
+    "layout/series_en.tex": "f5307c452f8bd9e17a8a17cb6945280ebd1e15b2d62fae7a7309bca04a24481b",
+    "layout/series_es.tex": "558a5fbb5765bc2ae0b0cf6f7b54883c1547f2e0dbc0b49c1ca74c17acfbc181"
+  }
+}

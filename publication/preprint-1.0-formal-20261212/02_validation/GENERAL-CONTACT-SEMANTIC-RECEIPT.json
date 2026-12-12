@@ -1,0 +1,460 @@
+{
+  "review": "Independent semantic audit; no Lean recompilation in this scope review",
+  "joint_source_matches_receipt": true,
+  "joint_source_sha256": "51f95ba9be3020d6ab0694c58b9bbfc5fa9fca5204dfd8ad8795007ba3adbc27",
+  "joint_client_endpoints": [
+    {
+      "name": "UnifiedPSD.PoissonGeneralContactClosure.unique_tangent_transcendental_contact",
+      "kind": "theorem",
+      "module": "PoissonGeneralContactClosure",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ]
+    }
+  ],
+  "dependency_sources": [
+    {
+      "module": "GeneralMassContact",
+      "source_path": "paper-iv-freeze-20261212/formal-closure-20261210/lean/GeneralMassContact.lean",
+      "matches": true,
+      "expected_sha256": "23020433fc7feba5afd12ff55f26396aea43bae48fa4d29b402a11e773c1b7e0"
+    },
+    {
+      "module": "GeneralMassTranscendence",
+      "source_path": "paper-iv-freeze-20261212/formal-closure-20261210/lean/GeneralMassTranscendence.lean",
+      "matches": true,
+      "expected_sha256": "c6813c26ed7771aab73d98e57dfa010543f471244450f30d2b4e17cbaa5ef14a"
+    },
+    {
+      "module": "ExpPolynomialTangency",
+      "source_path": "paper-iv-freeze-20261212/formal-closure-20261210/lean/ExpPolynomialTangency.lean",
+      "matches": true,
+      "expected_sha256": "39ba0dc024c2e0f226454d0db4205c6a601fe180dc9f8452a749c3919e430205"
+    },
+    {
+      "module": "Poisson.LindemannBasic",
+      "source_path": "paper-iv-freeze-20261212/formal-closure-20261210/lean/Poisson/LindemannBasic.lean",
+      "matches": true,
+      "expected_sha256": "6d1da8617c21a2ac980c44c2e8b8bf4eb3bc12828ccaf5015fc7ced0360a03f9"
+    },
+    {
+      "module": "Poisson.LindemannAlgebraic",
+      "source_path": "paper-iv-freeze-20261212/formal-closure-20261210/lean/Poisson/LindemannAlgebraic.lean",
+      "matches": true,
+      "expected_sha256": "a9602e1d75a4b1a7c43a56362552c46e96f0947b2ee20264c76bc0d991517c78"
+    },
+    {
+      "module": "Poisson.LindemannCompat",
+      "source_path": "paper-iv-freeze-20261212/formal-closure-20261210/lean/Poisson/LindemannCompat.lean",
+      "matches": true,
+      "expected_sha256": "3e327f323778b9e22d92f821909b12bce2f5dc61b31e54c23066f717990eef87"
+    },
+    {
+      "module": "GraphEvenClique",
+      "source_path": "paper-iv-freeze-20261212/formal-closure-20261210/lean/GraphEvenClique.lean",
+      "matches": true,
+      "expected_sha256": "588d2453a38d6d8a06a64f6fffde0dcae5fc11a61ab2623e1cdb8606d8d614e2"
+    },
+    {
+      "module": "PoissonGraphBridge",
+      "source_path": "paper-iv-freeze-20261212/formal-closure-20261210/lean/PoissonGraphBridge.lean",
+      "matches": true,
+      "expected_sha256": "7310cadee2afce21ef5cae3d3ccce5908565aedc866b6cbd293d4aa48b5d4fc9"
+    },
+    {
+      "module": "GraphCliqueRetention",
+      "source_path": "paper-iv-freeze-20261212/formal-closure-20261210/lean/GraphCliqueRetention.lean",
+      "matches": true,
+      "expected_sha256": "c4eded3825b52a67b909a50e0364e03eb85c58f027c04681181fb951ca30199e"
+    },
+    {
+      "module": "GraphBookRetention",
+      "source_path": "paper-iv-freeze-20261212/formal-closure-20261210/lean/GraphBookRetention.lean",
+      "matches": true,
+      "expected_sha256": "10df22c789adea9faa16fbf41b9977888ef8603184631b06b4e7309b7d7205e7"
+    },
+    {
+      "module": "BookEdges",
+      "source_path": "paper-iv-freeze-20261212/formal-closure-20261210/lean/BookEdges.lean",
+      "matches": true,
+      "expected_sha256": "76b4d4a758b2caaae8dc25636b7e4f0e53ad22c644b3ba623cb4b27e9b168861"
+    },
+    {
+      "module": "BookGraphCoordinates",
+      "source_path": "paper-iv-freeze-20261212/formal-closure-20261210/lean/BookGraphCoordinates.lean",
+      "matches": true,
+      "expected_sha256": "5d217541193911ba9d5b2316266177db672fd51ebdc13b810f5f7cace123e36d"
+    },
+    {
+      "module": "GraphGramCut",
+      "source_path": "paper-iv-freeze-20261212/formal-closure-20261210/lean/GraphGramCut.lean",
+      "matches": true,
+      "expected_sha256": "23519f62243ef0d6365a5f36d721194c7b4bcef0a2ea7d628983811b5d94ca2b"
+    },
+    {
+      "module": "GraphNormalization",
+      "source_path": "paper-iv-freeze-20261212/formal-closure-20261210/lean/GraphNormalization.lean",
+      "matches": true,
+      "expected_sha256": "89fa8a89f1706793dfdd0ee40d9532274b4d33559df8927f215483188f369be4"
+    },
+    {
+      "module": "GraphAllocation",
+      "source_path": "paper-iv-freeze-20261212/formal-closure-20261210/lean/GraphAllocation.lean",
+      "matches": true,
+      "expected_sha256": "cf18771360645a39c7025a1b6f4b5f9f8382140c9834bd02204fe37e8e553be8"
+    },
+    {
+      "module": "AllocationPrinciple",
+      "source_path": "paper-iv-freeze-20261212/formal-closure-20261210/lean/AllocationPrinciple.lean",
+      "matches": true,
+      "expected_sha256": "2d9cf16b1674724acdbea7d51bccded7c83e09d633b6fea834a64438a590eb29"
+    },
+    {
+      "module": "UnifiedPSD.DeterministicSelection",
+      "source_path": "paper-iv-freeze-20261212/formal-closure-20261210/lean/UnifiedPSD/DeterministicSelection.lean",
+      "matches": true,
+      "expected_sha256": "ea9428e35a28ef5305f75f0083ec0973c8a893d790f0c5bfc20dfae10f9e8745"
+    },
+    {
+      "module": "UnifiedPSD.BlockComposition",
+      "source_path": "paper-iv-freeze-20261212/formal-closure-20261210/lean/UnifiedPSD/BlockComposition.lean",
+      "matches": true,
+      "expected_sha256": "53905975428c500a1378a2cc0ccfdbd68824188e509edf8bee38b4f8ebb0bc18"
+    },
+    {
+      "module": "UnifiedPSD.MatchingGenerating",
+      "source_path": "paper-iv-freeze-20261212/formal-closure-20261210/lean/UnifiedPSD/MatchingGenerating.lean",
+      "matches": true,
+      "expected_sha256": "33dbdedaf577b4f30d9735ec1e2e4f54a2dfaa102f317526648ccb956ea16e6d"
+    },
+    {
+      "module": "UnifiedPSD.PoissonRankTwo",
+      "source_path": "paper-iv-freeze-20261212/formal-closure-20261210/lean/UnifiedPSD/PoissonRankTwo.lean",
+      "matches": true,
+      "expected_sha256": "40ccc0444fe75f787a5ecac0795317325e2a1924f2a73647ba77b1d0c72f8a54"
+    },
+    {
+      "module": "UnifiedPSD.GramSplit",
+      "source_path": "paper-iv-freeze-20261212/formal-closure-20261210/lean/UnifiedPSD/GramSplit.lean",
+      "matches": true,
+      "expected_sha256": "887f2443ac83aad9095ceac8596d7b0b162fa13003abfef75b9f0298aa2d1cbc"
+    },
+    {
+      "module": "DiagonalCouplingMaximum",
+      "source_path": "paper-iv-freeze-20261212/formal-closure-20261210/lean/DiagonalCouplingMaximum.lean",
+      "matches": true,
+      "expected_sha256": "d762f802c818e19dc0ed2b40e68023719e4f7f6f1dd3e94df3f95a318e995f38"
+    },
+    {
+      "module": "DiagonalCouplingSupport",
+      "source_path": "paper-iv-freeze-20261212/formal-closure-20261210/lean/DiagonalCouplingSupport.lean",
+      "matches": true,
+      "expected_sha256": "a02decc00a0e6600ffbf3f16d5e71a74c927477e730a2e70aab6b99e0e9cdf89"
+    },
+    {
+      "module": "TwoMomentReduction",
+      "source_path": "paper-iv-freeze-20261212/formal-closure-20261210/lean/TwoMomentReduction.lean",
+      "matches": true,
+      "expected_sha256": "e0e252a3f09add27b998a43cf6d591684e58d33d6b19f88896a8a09125413cd0"
+    },
+    {
+      "module": "UnifiedPSD.BookPoisson",
+      "source_path": "paper-iv-freeze-20261212/formal-closure-20261210/lean/UnifiedPSD/BookPoisson.lean",
+      "matches": true,
+      "expected_sha256": "5bdd7afb889281388fbc7df364fe215cc64be0acd74bb7bfe4d44c6f67b2564a"
+    },
+    {
+      "module": "GraphTriangle",
+      "source_path": "paper-iv-freeze-20261212/formal-closure-20261210/lean/GraphTriangle.lean",
+      "matches": true,
+      "expected_sha256": "562b23ff16073bf231b5a1a0d9ec02a8147050eef49a5701eb31e6f482150c50"
+    },
+    {
+      "module": "GraphReciprocal",
+      "source_path": "paper-iv-freeze-20261212/formal-closure-20261210/lean/GraphReciprocal.lean",
+      "matches": true,
+      "expected_sha256": "1fef9805cd52a2acd91fa6c24de114d63075507ab4b7d1e542058bf6efa78602"
+    },
+    {
+      "module": "ReciprocalProposals",
+      "source_path": "paper-iv-freeze-20261212/formal-closure-20261210/lean/ReciprocalProposals.lean",
+      "matches": true,
+      "expected_sha256": "9a2a0b40c286069e679a6219d4903cf38894fac3ca3e7900a737b66d56b31dc9"
+    },
+    {
+      "module": "GraphPairCapacity",
+      "source_path": "paper-iv-freeze-20261212/formal-closure-20261210/lean/GraphPairCapacity.lean",
+      "matches": true,
+      "expected_sha256": "63ccdf5a9c605eb9609eb20e86be7d4f79dda1a95291b56aca8065f401296cac"
+    },
+    {
+      "module": "PairCapacityTransport",
+      "source_path": "paper-iv-freeze-20261212/formal-closure-20261210/lean/PairCapacityTransport.lean",
+      "matches": true,
+      "expected_sha256": "50f08e47d23e87e9a892eaac59d745b7df1806cb5d1337998a78b936acfe6ba5"
+    },
+    {
+      "module": "GeneralPairCapacity",
+      "source_path": "paper-iv-freeze-20261212/formal-closure-20261210/lean/GeneralPairCapacity.lean",
+      "matches": true,
+      "expected_sha256": "172246d7f63cd397b5b05cd9726a4d9f922193c25146996ae61cf0b2fe232a43"
+    },
+    {
+      "module": "GraphPoweredRetention",
+      "source_path": "paper-iv-freeze-20261212/formal-closure-20261210/lean/GraphPoweredRetention.lean",
+      "matches": true,
+      "expected_sha256": "826130b681ed333d1e154f18c8df4d9678466eaac25d6486485c49fa91c7c817"
+    },
+    {
+      "module": "GraphRetention",
+      "source_path": "paper-iv-freeze-20261212/formal-closure-20261210/lean/GraphRetention.lean",
+      "matches": true,
+      "expected_sha256": "a858f428422f3cf6027f4281023dffaee2ce857988da092d8df56a03617bfcae"
+    },
+    {
+      "module": "GraphPoissonTopology",
+      "source_path": "paper-iv-freeze-20261212/formal-closure-20261210/lean/GraphPoissonTopology.lean",
+      "matches": true,
+      "expected_sha256": "538e192cacfbf1129a52c207b4049e84c560847b85e3cf02fa40d8a56fe530c4"
+    },
+    {
+      "module": "GraphPoissonThinning",
+      "source_path": "paper-iv-freeze-20261212/formal-closure-20261210/lean/GraphPoissonThinning.lean",
+      "matches": true,
+      "expected_sha256": "3da000326012702c8d22ecba3c9be93537f20a3fc755d18aea43d2b0d3bf0e5b"
+    },
+    {
+      "module": "GraphEmbeddingTransport",
+      "source_path": "paper-iv-freeze-20261212/formal-closure-20261210/lean/GraphEmbeddingTransport.lean",
+      "matches": true,
+      "expected_sha256": "b6614118b4914436a9756e6928953016a253a23dcc84f994f02a01c5e88a22ff"
+    },
+    {
+      "module": "EdgeLawTransport",
+      "source_path": "paper-iv-freeze-20261212/formal-closure-20261210/lean/EdgeLawTransport.lean",
+      "matches": true,
+      "expected_sha256": "e48382676c61f839492beef740c5cab818a1dd5874ae82efffa0072357936c87"
+    },
+    {
+      "module": "Poisson.GeneralMassOptimum",
+      "source_path": "paper-iv-freeze-20261212/formal-closure-20261210/lean/Poisson/GeneralMassOptimum.lean",
+      "matches": true,
+      "expected_sha256": "e8090ead1fe7d9cd9078e564678e986d7e22780b989ecac5679403e5a8f227a6"
+    },
+    {
+      "module": "Poisson.GeneralMassEquivalence",
+      "source_path": "paper-iv-freeze-20261212/formal-closure-20261210/lean/Poisson/GeneralMassEquivalence.lean",
+      "matches": true,
+      "expected_sha256": "75f4ee3f48691637277f366349e0371fb55799af136f7c23dc667e6f1eb6b42d"
+    },
+    {
+      "module": "Poisson.GeneralMassCriterion",
+      "source_path": "paper-iv-freeze-20261212/formal-closure-20261210/lean/Poisson/GeneralMassCriterion.lean",
+      "matches": true,
+      "expected_sha256": "0d2488c5803201ce73db793db328f24c1a278790f58949c8c0746e1cd38fa38a"
+    },
+    {
+      "module": "Poisson.GeneralMassRay",
+      "source_path": "paper-iv-freeze-20261212/formal-closure-20261210/lean/Poisson/GeneralMassRay.lean",
+      "matches": true,
+      "expected_sha256": "dd2d1597f5f71eda59f51a25a4e2c42f388f6f7f79640b0f69407f45dbc084a0"
+    },
+    {
+      "module": "Poisson.FinalMinimax",
+      "source_path": "paper-iv-freeze-20261212/formal-closure-20261210/lean/Poisson/FinalMinimax.lean",
+      "matches": true,
+      "expected_sha256": "0fe74af1e1e217ff5fa1c09ed3d4bdbe659aea35f0d255e129495e8d4f4b4db9"
+    },
+    {
+      "module": "Poisson.SharpObstruction",
+      "source_path": "paper-iv-freeze-20261212/formal-closure-20261210/lean/Poisson/SharpObstruction.lean",
+      "matches": true,
+      "expected_sha256": "c746db7fdbcbcaeebff53d3c7479256f6bdc35e62cf9564f9aded2b72c575fee"
+    },
+    {
+      "module": "Poisson.UniformPartition",
+      "source_path": "paper-iv-freeze-20261212/formal-closure-20261210/lean/Poisson/UniformPartition.lean",
+      "matches": true,
+      "expected_sha256": "4f76fbad3940c7309ead613b76ecccff9b4c8a2bc2baac4f9ab1600ed0d5ff3b"
+    },
+    {
+      "module": "Poisson.Equipartition",
+      "source_path": "paper-iv-freeze-20261212/formal-closure-20261210/lean/Poisson/Equipartition.lean",
+      "matches": true,
+      "expected_sha256": "a9b3e06314b679816040592152005f4a424dff9b0d0b84f81d4744b356508db6"
+    },
+    {
+      "module": "Poisson.BlockLaw",
+      "source_path": "paper-iv-freeze-20261212/formal-closure-20261210/lean/Poisson/BlockLaw.lean",
+      "matches": true,
+      "expected_sha256": "ee2710b759a113cc633c72dc4b82a05aa43af2c3d5cf0814dc6c38733892e89b"
+    },
+    {
+      "module": "Poisson.LawCriterion",
+      "source_path": "paper-iv-freeze-20261212/formal-closure-20261210/lean/Poisson/LawCriterion.lean",
+      "matches": true,
+      "expected_sha256": "3b0c944f12c75bb486f408911f4e3a85a4057dafee0d07545ca2db49b3ce1af9"
+    },
+    {
+      "module": "Poisson.Envelope",
+      "source_path": "paper-iv-freeze-20261212/formal-closure-20261210/lean/Poisson/Envelope.lean",
+      "matches": true,
+      "expected_sha256": "cacdc283746d164d6684e98b2d51503ae9408e0995e4fa38917c38da2407c432"
+    },
+    {
+      "module": "Poisson.Polynomial",
+      "source_path": "paper-iv-freeze-20261212/formal-closure-20261210/lean/Poisson/Polynomial.lean",
+      "matches": true,
+      "expected_sha256": "fdb8e37fabe609060f0c2be11ff7f6f6cafafa43251074263187388a77f122df"
+    },
+    {
+      "module": "Poisson.Analytic",
+      "source_path": "paper-iv-freeze-20261212/formal-closure-20261210/lean/Poisson/Analytic.lean",
+      "matches": true,
+      "expected_sha256": "3217fe098a26d23f5053b71eb393045c8dfea37cbf53bd8418e3b7c7d4dc567b"
+    },
+    {
+      "module": "Poisson.Threshold",
+      "source_path": "paper-iv-freeze-20261212/formal-closure-20261210/lean/Poisson/Threshold.lean",
+      "matches": true,
+      "expected_sha256": "00339984228fe49c72373c0ef802633d08140153f3eee90f0e5f29a741c9738a"
+    },
+    {
+      "module": "Poisson.PerfectMeans",
+      "source_path": "paper-iv-freeze-20261212/formal-closure-20261210/lean/Poisson/PerfectMeans.lean",
+      "matches": true,
+      "expected_sha256": "3dde00be1296caac4e173abcf2e549b21d048319b2414d6018c7d775c13578d9"
+    },
+    {
+      "module": "Poisson.GeneralMassLaw",
+      "source_path": "paper-iv-freeze-20261212/formal-closure-20261210/lean/Poisson/GeneralMassLaw.lean",
+      "matches": true,
+      "expected_sha256": "09b84ae510795eb15c4f5414c0eaa47d2d91a54660778eb85bf2826f3e7b16a7"
+    },
+    {
+      "module": "Poisson.HypothesisOptimization",
+      "source_path": "paper-iv-freeze-20261212/formal-closure-20261210/lean/Poisson/HypothesisOptimization.lean",
+      "matches": true,
+      "expected_sha256": "5d04a4be8df2d1b286ed9569bf3dfd11bd56d3ebb930bdd33e0573691c65df20"
+    },
+    {
+      "module": "Poisson.GeneralMassThreshold",
+      "source_path": "paper-iv-freeze-20261212/formal-closure-20261210/lean/Poisson/GeneralMassThreshold.lean",
+      "matches": true,
+      "expected_sha256": "c7b3dd41ce641f17613da0c66279ce120d90f0d13fe296670ac2f73e454a7f9a"
+    },
+    {
+      "module": "Poisson.GeneralMassProfile",
+      "source_path": "paper-iv-freeze-20261212/formal-closure-20261210/lean/Poisson/GeneralMassProfile.lean",
+      "matches": true,
+      "expected_sha256": "4a2e9e0af6d8faa1e1bb4d9dbccf98d8adbd65a0372c2411cce41eb2718230ae"
+    },
+    {
+      "module": "Poisson.GeneralContactAlgebra",
+      "source_path": "paper-iv-freeze-20261212/formal-closure-20261210/lean/Poisson/GeneralContactAlgebra.lean",
+      "matches": true,
+      "expected_sha256": "7a52e26bd8cfd7132fb9c9adbe7e5a2ae83777f176dacdefba2048095fad2a0a"
+    },
+    {
+      "module": "Poisson.MassThreshold",
+      "source_path": "paper-iv-freeze-20261212/formal-closure-20261210/lean/Poisson/MassThreshold.lean",
+      "matches": true,
+      "expected_sha256": "0ec1c1063d5a083b596a17aabab7bc28f5b2a558c52ca6c9bcbc31d54add5ce7"
+    },
+    {
+      "module": "Poisson.FinalConstruction",
+      "source_path": "paper-iv-freeze-20261212/formal-closure-20261210/lean/Poisson/FinalConstruction.lean",
+      "matches": true,
+      "expected_sha256": "7c0d524e18ed5f8601e064ef5f36780fa48dcf4d305c7090214e09703a46e96e"
+    },
+    {
+      "module": "Poisson.MassConstruction",
+      "source_path": "paper-iv-freeze-20261212/formal-closure-20261210/lean/Poisson/MassConstruction.lean",
+      "matches": true,
+      "expected_sha256": "3356f9325af05ab9cc3a88849ecdd8a17c2189bc11fbd4e5a61c97ce678cb264"
+    },
+    {
+      "module": "Poisson.MassOptimization",
+      "source_path": "paper-iv-freeze-20261212/formal-closure-20261210/lean/Poisson/MassOptimization.lean",
+      "matches": true,
+      "expected_sha256": "d5684ba58cb91d2ad7da70ff0c624718c263000b064f46b693d44898ee2e4d58"
+    },
+    {
+      "module": "Poisson.Odd",
+      "source_path": "paper-iv-freeze-20261212/formal-closure-20261210/lean/Poisson/Odd.lean",
+      "matches": true,
+      "expected_sha256": "d5217d2e1d0d3c302e1a2b110089b40eee00238d0f62e5623c866bed0a80f627"
+    },
+    {
+      "module": "Poisson.Rank",
+      "source_path": "paper-iv-freeze-20261212/formal-closure-20261210/lean/Poisson/Rank.lean",
+      "matches": true,
+      "expected_sha256": "dbdc95acb3da1e44a3a8b6d5c3f67f627fdf3b58ede1c6a62ddb94852d360795"
+    },
+    {
+      "module": "Poisson.Transversal",
+      "source_path": "paper-iv-freeze-20261212/formal-closure-20261210/lean/Poisson/Transversal.lean",
+      "matches": true,
+      "expected_sha256": "7b96580f303df2de44b0c8424338e8979de4d84eaaf9999dabe2293db2e1d235"
+    },
+    {
+      "module": "Poisson.Transport",
+      "source_path": "paper-iv-freeze-20261212/formal-closure-20261210/lean/Poisson/Transport.lean",
+      "matches": true,
+      "expected_sha256": "e3f7354fdfd9c97d9ea67e88f06819600a64c0b16aab88f45f64999c20d12d23"
+    },
+    {
+      "module": "FinitePowerPolynomial",
+      "source_path": "paper-iv-freeze-20261212/formal-closure-20261210/lean/FinitePowerPolynomial.lean",
+      "matches": true,
+      "expected_sha256": "c78409b1f2d53adb94c1ce87f3318e5ede0d3cee94ba6d75ab047f112159b7d4"
+    },
+    {
+      "module": "PositiveContactCompact",
+      "source_path": "paper-iv-freeze-20261212/formal-closure-20261210/lean/PositiveContactCompact.lean",
+      "matches": true,
+      "expected_sha256": "8a6392750d106d115709fab3c77eb0e9fbfce6261b227817c68e6ad62015b02c"
+    },
+    {
+      "module": "PaperIVEndpointAuditTools",
+      "source_path": "paper-iv-freeze-20261212/formal-closure-20261210/lean/PaperIVEndpointAuditTools.lean",
+      "matches": true,
+      "expected_sha256": "09209fde10f66a902c229f23409539bdd447b431b890753b1adc0900004a807d"
+    },
+    {
+      "module": "QuadraticAlgebraicity",
+      "source_path": "paper-iv-freeze-20261212/poisson-general-closure/activity/QuadraticAlgebraicity.lean",
+      "matches": true,
+      "expected_sha256": "5e44343e8bb3ef92fab607c7fdc472e2f65496f7bb5dd34696c8360256c57a8b"
+    },
+    {
+      "module": "PoissonGeneralActivity",
+      "source_path": "paper-iv-freeze-20261212/poisson-general-closure/activity/PoissonGeneralActivity.lean",
+      "matches": true,
+      "expected_sha256": "7a9a9878d787e1590a1f02f6e4949e8694e4cb5c649c22d2081cc36039fb2107"
+    },
+    {
+      "module": "GeneralContactUniqueness",
+      "source_path": "paper-iv-freeze-20261212/poisson-general-closure/uniqueness/GeneralContactUniqueness.lean",
+      "matches": true,
+      "expected_sha256": "59f150248dc16c491b593a171ca5ca2cf0a82e8e89434df02110dedffd3d6413"
+    },
+    {
+      "module": "PoissonGeneralUniqueness",
+      "source_path": "paper-iv-freeze-20261212/poisson-general-closure/uniqueness/PoissonGeneralUniqueness.lean",
+      "matches": true,
+      "expected_sha256": "15bddc552575491a05194726588639c5c0d300f3c29716881987a9a569aaef59"
+    }
+  ],
+  "dependency_sources_all_match": true,
+  "appendix_audited_endpoints": 32,
+  "general_audit_requested": 140,
+  "general_audit_recorded": 140,
+  "general_audit_missing_outputs": [],
+  "general_audit_axiom_sets": [
+    "propext,Classical.choice,Quot.sound"
+  ],
+  "status": "PASS"
+}

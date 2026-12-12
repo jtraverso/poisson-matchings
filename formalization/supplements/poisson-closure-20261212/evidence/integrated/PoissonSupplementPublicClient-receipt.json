@@ -1,0 +1,19 @@
+{
+  "module": "PoissonSupplementPublicClient",
+  "status": "PASS",
+  "exit_code": 0,
+  "warnings": 0,
+  "source_sha256": "b38ffe8feca5a6387e753c653da82bc630a410a26e181eff1c7cee3e029f8fab",
+  "source_and_dependencies_unchanged": true,
+  "dependency_olean_sha256": {
+    "PoissonFormalSupplement": "a5c9e999170c77a76676999466fd8574ece6957dc93f0c3195ba0163afe4b113",
+    "PaperIVExportTools": "0e8912ef52d32668911158d4f05d4e1d31ce224f1dc8ac4ed5b981d5aa6b9903"
+  },
+  "log": "logs/PoissonSupplementPublicClient.log",
+  "log_sha256": "527f4c4eb72f811042668655cb5097f7ccac538b7ce56ec29941105cd48c870a",
+  "elapsed_seconds": 33.952,
+  "olean_sha256": "acf7d545a4be82b361e4e3e3da22195f79ce921bdf5dc8d307159284103825a2",
+  "artifacts_sha256": {
+    "project/.lake/build/lib/lean/PoissonSupplementPublicClient.olean": "acf7d545a4be82b361e4e3e3da22195f79ce921bdf5dc8d307159284103825a2"
+  }
+}

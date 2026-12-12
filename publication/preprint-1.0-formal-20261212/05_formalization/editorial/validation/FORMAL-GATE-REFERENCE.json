@@ -1,0 +1,20 @@
+{
+  "schema": "poisson-editorial-formal-gate-reference-v1",
+  "status": "PASS",
+  "date": "2026-12-12",
+  "source_commit": "7ffd3552e3817d5531866b7764c6a5310d344faf",
+  "source_url": "https://github.com/jtraverso/poisson-matchings/tree/7ffd3552e3817d5531866b7764c6a5310d344faf/formalization/supplements/poisson-closure-20261212",
+  "source_manifest_sha256": "1a291047fd499f3e0431da10e99b881d97fe0ed5ee8af4687576ac5f4729d57c",
+  "integrated_rebuild_receipt_sha256": "3bbff653449bd516ef6982c655e52202dd7c3d96bfa0f8b7309292724fd70c64",
+  "manuscript_export_receipt_sha256": "116930205a85ce3b318946098e9a9c301085750a38bc27d62c995e741187bb09",
+  "named_endpoints": 310,
+  "public_proofs": 1535,
+  "kernel_proofs": 2571,
+  "axioms": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "aggregate_metrics_printed_in_companions": false,
+  "verification": "References the completed independent rebuild and public clients; all hashes match the immutable integrated source manifest."
+}

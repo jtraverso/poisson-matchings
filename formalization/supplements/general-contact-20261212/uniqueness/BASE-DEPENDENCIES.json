@@ -1,0 +1,59 @@
+{
+  "schema": "poisson-general-uniqueness-base-v1",
+  "repository": "jtraverso/lovasz-theta",
+  "source_anchor": "6b69e4838e5e7d8d45680404d9a174fc4eefe6a1",
+  "prefix": "preprints/PSD-QUADRATIC-IV/05_formalization/source/",
+  "scope": "selected directly used frozen source/object anchors, not a new full dependency rebuild",
+  "modules": {
+    "GeneralMassContact": {
+      "source": "lean/GeneralMassContact.lean",
+      "source_sha256": "23020433fc7feba5afd12ff55f26396aea43bae48fa4d29b402a11e773c1b7e0",
+      "olean_sha256": "84df757e6f4a72f985cdf67489ffeb9cbd57cc52b98e80c7bdeae549911e7444",
+      "strict_receipt": "logs/GeneralMassContact-strict-direct-receipt.json",
+      "strict_receipt_sha256": "d573a534a49be001ae228ddd42ffd79f9d1b50260cce9877168a8a901a750afc"
+    },
+    "GraphEvenClique": {
+      "source": "lean/GraphEvenClique.lean",
+      "source_sha256": "588d2453a38d6d8a06a64f6fffde0dcae5fc11a61ab2623e1cdb8606d8d614e2",
+      "olean_sha256": "8c90b116fd40b2411a88a840cabb2731800565b9fb8e2b97ba661c4faa6d4223",
+      "strict_receipt": "logs/GraphEvenClique-strict-direct-receipt.json",
+      "strict_receipt_sha256": "5e6bf05a4ce5525120447a9b51a897ac73b11228cf03c22bff5b671dd8c464b2"
+    },
+    "Poisson.GeneralContactAlgebra": {
+      "source": "lean/Poisson/GeneralContactAlgebra.lean",
+      "source_sha256": "7a52e26bd8cfd7132fb9c9adbe7e5a2ae83777f176dacdefba2048095fad2a0a",
+      "olean_sha256": "65e02d3909047d2a95f7c43344c999803df9f47640efa7c77046af49f087ec1e",
+      "strict_receipt": "logs/Poisson-GeneralContactAlgebra-strict-direct-receipt.json",
+      "strict_receipt_sha256": "a6ec3f0324a70aed09a426da9ff9d2e6c7973b461c66f510c8caac5418243ac9"
+    },
+    "Poisson.GeneralMassProfile": {
+      "source": "lean/Poisson/GeneralMassProfile.lean",
+      "source_sha256": "4a2e9e0af6d8faa1e1bb4d9dbccf98d8adbd65a0372c2411cce41eb2718230ae",
+      "olean_sha256": "6cbc22fcb9d6ab6053985f03c74c6947955f116d12ea087e70b55df49b1f5609",
+      "strict_receipt": "logs/Poisson-GeneralMassProfile-strict-direct-receipt.json",
+      "strict_receipt_sha256": "5132b1acfd7fbf30f969ebab8f62d6ecf69f86288e393da42d2db2cb7ac40a24"
+    },
+    "Poisson.GeneralMassOptimum": {
+      "source": "lean/Poisson/GeneralMassOptimum.lean",
+      "source_sha256": "e8090ead1fe7d9cd9078e564678e986d7e22780b989ecac5679403e5a8f227a6",
+      "olean_sha256": "a3c18a969a589d5a27772fb17c8cb5a3badebda897fef9102b5a4a40401fa2da",
+      "strict_receipt": "logs/Poisson-GeneralMassOptimum-strict-direct-receipt.json",
+      "strict_receipt_sha256": "e079cc0ec2bb29f955ae39928f12d7c8d157485d40fc96eed778c5cebf113178"
+    }
+  },
+  "mathlib_modules": {
+    "Mathlib.Algebra.Polynomial.RuleOfSigns": {
+      "source_sha256": "3383288e9303f56c4e17b5036b83df6b2dbc56c210bfcc4090a3a30a96cfb9b1",
+      "olean_sha256": "51b8ff21f87ead1e8d1f98c6dccb2cbedf42fc2184ea1267cbafba7fde8ac2a7"
+    },
+    "Mathlib.Data.List.SignVariations": {
+      "source_sha256": "04650a8619fb1d2b1dd801b55095fc1d277739387c982723ce305c8167091ba9",
+      "olean_sha256": "5b917e32ab521ef5b5050146c9ddba49b5578a7eb4b12e3ef6b1a156d158d929"
+    },
+    "Mathlib.Analysis.Calculus.LocalExtr.Rolle": {
+      "source_sha256": "30e76f2c08ee6d0f19c6eeb93f2484154accb9862b4563d040664efa32f0057b",
+      "olean_sha256": "a9d0088c61c6dc57382b95b821c6a294231599427cefb68ae0ea5fbd15b59f4b"
+    }
+  },
+  "mathlib_commit": "c55e6e786f49471c72fbddbec5415808896aec1e"
+}

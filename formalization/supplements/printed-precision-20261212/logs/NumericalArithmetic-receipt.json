@@ -1,0 +1,20 @@
+{
+  "status": "PASS",
+  "exit_code": 0,
+  "warnings": 0,
+  "module": "NumericalArithmetic",
+  "source": "NumericalArithmetic.lean",
+  "source_sha256": "cdb43d884e1c4d600efe2b3193e2899183978b7aa4c7081b8663359a2716bc27",
+  "command": [
+    "/workspace/scratch/47a7184177c0/paper-iv-freeze-20261212/formal-closure-20261210/runtime/lean-4.35.0-rc3-linux/bin/lean",
+    "-j1",
+    "-DwarningAsError=true",
+    "-o",
+    "/workspace/scratch/47a7184177c0/paper-iv-freeze-20261212/poisson-general-closure/numerical/.build/NumericalArithmetic.olean",
+    "/workspace/scratch/47a7184177c0/paper-iv-freeze-20261212/poisson-general-closure/numerical/NumericalArithmetic.lean"
+  ],
+  "log_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+  "elapsed_seconds": 3.522,
+  "time_utc": "2026-12-12T13:11:20.829737+00:00",
+  "olean_sha256": "afe228b84a0510faa715b15b09a9b5ac39a8454bf02e5614f5f0ece531a271d7"
+}

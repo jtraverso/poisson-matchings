@@ -1,0 +1,47 @@
+{
+  "schema": "poisson-integration-package-validation-v1",
+  "status": "PASS",
+  "scope": "Integrity, complete source preparation, corruption refusal, and output isolation; this report does not claim Lean compilation.",
+  "source_manifest_sha256": "1a291047fd499f3e0431da10e99b881d97fe0ed5ee8af4687576ac5f4729d57c",
+  "rebuild_script_sha256": "48f2ae6d32fef948d51d092b29a8f7ebb97c41464235dd16b1bfb2362ea6ed77",
+  "verify_script_sha256": "4020773c53e2bb887918591e81bb96932a70ac365d4f67e5e08cfe1ef1ee88bd",
+  "test_script_sha256": "b01c11159669f9ff537f6f1d5d6cd923298b3dec7d81727865b3e1323290d2f4",
+  "checks": [
+    {
+      "test": "intact package accepted",
+      "status": "PASS"
+    },
+    {
+      "test": "all self-contained sources prepared in isolated output",
+      "status": "PASS"
+    },
+    {
+      "test": "changed theorem source rejected",
+      "status": "PASS"
+    },
+    {
+      "test": "traversal source path rejected with updated package manifest",
+      "status": "PASS"
+    },
+    {
+      "test": "unlisted source rejected with updated package manifest",
+      "status": "PASS"
+    },
+    {
+      "test": "source-overlapping output rejected before writing",
+      "status": "PASS"
+    },
+    {
+      "test": "inconsistent Mathlib lock rejected with updated package manifest",
+      "status": "PASS"
+    },
+    {
+      "test": "continuation without prior environment rejected before overwriting pins",
+      "status": "PASS"
+    },
+    {
+      "test": "continuation with different environment rejected before overwriting pins",
+      "status": "PASS"
+    }
+  ]
+}

@@ -1,0 +1,19 @@
+{
+  "status": "PASS",
+  "preview": false,
+  "language": "es",
+  "source": "companion-es.md",
+  "pdf": "output/pdf/companion-es.pdf",
+  "tex": "output/tex/companion-es.tex",
+  "source_sha256": "0a1daf1e404facb08f24d3468bbdf2345d0978ba05329cb92dfb3657bff3f973",
+  "tex_sha256": "a1dded6c9e08a5398295a4bd2d9e0ff1962c8089114abea57f6ea962c77709bc",
+  "pdf_sha256": "1e622fade6589c385b96160e33766503db02fbf5e1316ebceacf266217541b95",
+  "pdf_bytes": 49521,
+  "math_expressions_preserved": 57,
+  "pages": 5,
+  "engine": "XeTeX 3.141592653-2.6-0.999996 (TeX Live 2025/dev/Debian)",
+  "pandoc": "pandoc 3.1.11.1",
+  "tex_issues": [],
+  "visual_review": "PENDING",
+  "unresolved_source_marker": false
+}

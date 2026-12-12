@@ -1,0 +1,20 @@
+{
+  "schema": "poisson-remaining-interfaces-semantic-review-v1",
+  "date": "2026-12-12",
+  "status": "PASS",
+  "reviewer": "independent numerical-component agent, read-only review communicated to editorial agent",
+  "component_receipt_sha256": "14bde2d157d8ab67f2f969075a65acfae1f96b5cd04be81bb3ffcce5dfaa6302",
+  "source_sha256": {
+    "CoefficientAttainment": "367f694c907f6a3c8b2d93356f890c31f6a6f7d62849572f2a919e4ec13922d9",
+    "LayerRetention": "6940518086a9d67bd62b74de29d3243ba9d610bf78ea598ddfb912c776913896",
+    "ManuscriptNumericalTable": "252c6e410722b33b7c7507bc10a3194b9bf6597cd6b187d6ee9129fd18912586"
+  },
+  "findings": [
+    "CoefficientAttainment constructs a single nonnegative activity with total A attaining every weighted coefficient. Choosing a largest matching is exactly the manuscript s>=1 hypothesis; no additional premise is introduced.",
+    "LayerRetention identifies the actual full-cardinality event and sums its original weights to mu-(r-1). Normalization and nonnegativity in the manuscript regime are provided by the original general_layer_parameters.",
+    "ManuscriptNumericalTable identifies the original theta2, strict absence of positive contact, the exact printed radical and its strict global bound. Every decimal in Table 1 is within half a unit in the sixth decimal; t3 and t4 are contacts of the original theta, with uniqueness already certified."
+  ],
+  "substantial_unproved_premises": [],
+  "source_mutations_by_independent_reviewer": false,
+  "compilation_by_independent_reviewer": false
+}

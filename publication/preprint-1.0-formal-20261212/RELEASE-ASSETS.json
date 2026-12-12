@@ -1,0 +1,40 @@
+{
+  "tag": "v1.0-formal-20261212",
+  "formal_source_commit": "7ffd3552e3817d5531866b7764c6a5310d344faf",
+  "formal_source_members": 438,
+  "distribution_members": 82,
+  "assets": {
+    "SHA256SUMS": {
+      "bytes": 736,
+      "sha256": "96c97ee1c206f6cef2ae019505a6746f8b8c422f7630913bead7f1c58692b13e"
+    },
+    "poisson-companion-20261212-en.pdf": {
+      "bytes": 48606,
+      "sha256": "ce071663a23844f8b3e06edfa79b3dcd3dc5a57e25a16d94dc59b4a5c8e11b42"
+    },
+    "poisson-companion-20261212-es.pdf": {
+      "bytes": 49521,
+      "sha256": "1e622fade6589c385b96160e33766503db02fbf5e1316ebceacf266217541b95"
+    },
+    "poisson-matchings-en.pdf": {
+      "bytes": 156546,
+      "sha256": "55119419e1910581f13ff85ab362b75eba175d67c28eb98f2f882b95478d51d3"
+    },
+    "poisson-matchings-es.pdf": {
+      "bytes": 159665,
+      "sha256": "bbe72d17215498dd3bbd625e602e7a6df7a1aa2136b9ffba3bb596e1a3547c45"
+    },
+    "poisson-matchings-formal-complete-20261212.zip": {
+      "bytes": 3676246,
+      "sha256": "7b39d57e581728634e77751d4eed1cbe664e1d2131962e8251c2360a3939b2a8"
+    },
+    "poisson-matchings-preprint-1.0-formal-20261212.zip": {
+      "bytes": 6670058,
+      "sha256": "d34a74f778c9cc7b7891c1952fa3d1fff8130fd574d635495ecb2e2a370382b2"
+    },
+    "poisson-matchings-preprint-1.0-formal-20261212.zip.sha256": {
+      "bytes": 117,
+      "sha256": "77379afe9ff714cf288651b6529cac2ba5e6c07ba0fbad4fe962854202192a4d"
+    }
+  }
+}

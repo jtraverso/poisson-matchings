@@ -1,0 +1,20 @@
+{
+  "status": "PASS",
+  "exit_code": 0,
+  "warnings": 0,
+  "module": "CapEnvelopeRoot",
+  "source": "CapEnvelopeRoot.lean",
+  "source_sha256": "9f856a147c2c944493a51ad6092f5fa631430bee4a88e6273b8eca14bcfe967d",
+  "command": [
+    "/workspace/scratch/47a7184177c0/paper-iv-freeze-20261212/formal-closure-20261210/runtime/lean-4.35.0-rc3-linux/bin/lean",
+    "-j1",
+    "-DwarningAsError=true",
+    "-o",
+    "/workspace/scratch/47a7184177c0/paper-iv-freeze-20261212/poisson-general-closure/numerical-auxiliary/.build/CapEnvelopeRoot.olean",
+    "/workspace/scratch/47a7184177c0/paper-iv-freeze-20261212/poisson-general-closure/numerical-auxiliary/CapEnvelopeRoot.lean"
+  ],
+  "log_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+  "elapsed_seconds": 3.344,
+  "time_utc": "2026-12-12T13:48:46.698186+00:00",
+  "olean_sha256": "fb08b11ad197dc4f3b0f7d78aac30e6e1e0fad37e550d0d2303d75e675f5b58c"
+}

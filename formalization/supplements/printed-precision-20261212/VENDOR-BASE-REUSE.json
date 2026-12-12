@@ -1,0 +1,17 @@
+[
+  {
+    "module": "Poisson.FinalConstruction",
+    "source_sha256": "7c0d524e18ed5f8601e064ef5f36780fa48dcf4d305c7090214e09703a46e96e",
+    "olean_sha256": "d38270578cc63c67d11b6c5919eb17a1c639cc31496f9d9f792d0c62a0ed16b2"
+  },
+  {
+    "module": "Poisson.MassThreshold",
+    "source_sha256": "0ec1c1063d5a083b596a17aabab7bc28f5b2a558c52ca6c9bcbc31d54add5ce7",
+    "olean_sha256": "cd46d30051cc7414de994412ef42f221d714fa144cca497a00bcef3802a35579"
+  },
+  {
+    "module": "Poisson.LindemannBasic",
+    "source_sha256": "6d1da8617c21a2ac980c44c2e8b8bf4eb3bc12828ccaf5015fc7ced0360a03f9",
+    "olean_sha256": "a77a6d0e157ca6092f6e48711e22d31662ee4c95cead9749f018d62ce91c67ef"
+  }
+]

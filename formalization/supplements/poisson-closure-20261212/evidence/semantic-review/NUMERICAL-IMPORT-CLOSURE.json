@@ -1,0 +1,310 @@
+{
+  "repository": "jtraverso/poisson-matchings",
+  "commit": "b36f9d30eed01e28f190079b8a2dd646171d9695",
+  "roots": [
+    "Poisson.SixContact",
+    "Poisson.Contact"
+  ],
+  "status": "COMPLETE",
+  "modules": [
+    {
+      "module": "Poisson.Analytic",
+      "git_blob_sha": "68a4114a6b1dbb32c00a653fa225c38d29037a75",
+      "sha256": "3217fe098a26d23f5053b71eb393045c8dfea37cbf53bd8418e3b7c7d4dc567b",
+      "bytes": 1978,
+      "url": "https://github.com/jtraverso/poisson-matchings/blob/b36f9d30eed01e28f190079b8a2dd646171d9695/formalization/Poisson/Analytic.lean",
+      "imports": [
+        "Mathlib"
+      ]
+    },
+    {
+      "module": "Poisson.BlockLaw",
+      "git_blob_sha": "fb498c75c9478992311e881f7b0dbdd0e20133ff",
+      "sha256": "ee2710b759a113cc633c72dc4b82a05aa43af2c3d5cf0814dc6c38733892e89b",
+      "bytes": 8139,
+      "url": "https://github.com/jtraverso/poisson-matchings/blob/b36f9d30eed01e28f190079b8a2dd646171d9695/formalization/Poisson/BlockLaw.lean",
+      "imports": [
+        "Mathlib"
+      ]
+    },
+    {
+      "module": "Poisson.Closure",
+      "git_blob_sha": "51c981435aaf020336e8df0ad91b914a2df90ada",
+      "sha256": "a7c5f5c811ffcc2e8918b5c8b77e6d90350bdfe862e03777005f8bd07eba6b71",
+      "bytes": 1722,
+      "url": "https://github.com/jtraverso/poisson-matchings/blob/b36f9d30eed01e28f190079b8a2dd646171d9695/formalization/Poisson/Closure.lean",
+      "imports": [
+        "Poisson.Precision",
+        "Poisson.MassThreshold"
+      ]
+    },
+    {
+      "module": "Poisson.Contact",
+      "git_blob_sha": "a2fc28c3b0ed7693de27ffb406ad0883379d7362",
+      "sha256": "b5b4319a17026be7baaf260fa0a98a4e61dd8acca996f0c87b71cc50ef82ebab",
+      "bytes": 9988,
+      "url": "https://github.com/jtraverso/poisson-matchings/blob/b36f9d30eed01e28f190079b8a2dd646171d9695/formalization/Poisson/Contact.lean",
+      "imports": [
+        "Poisson.Closure"
+      ]
+    },
+    {
+      "module": "Poisson.ContactTranscendence",
+      "git_blob_sha": "7749c6ae3b7282e83b6e602cfb23d9688dd7b364",
+      "sha256": "4e9cd89f40367f0cf0cdcc59c1a8ad115ca3800733341c0f92a13b6cb212f5b3",
+      "bytes": 5124,
+      "url": "https://github.com/jtraverso/poisson-matchings/blob/b36f9d30eed01e28f190079b8a2dd646171d9695/formalization/Poisson/ContactTranscendence.lean",
+      "imports": [
+        "Poisson.Contact",
+        "Poisson.LindemannBasic",
+        "Mathlib.FieldTheory.AlgebraicClosure",
+        "Mathlib.RingTheory.Localization.Integral"
+      ]
+    },
+    {
+      "module": "Poisson.Envelope",
+      "git_blob_sha": "0f8ad15f0af7727d6104d0b46bdc592515da4f77",
+      "sha256": "cacdc283746d164d6684e98b2d51503ae9408e0995e4fa38917c38da2407c432",
+      "bytes": 16497,
+      "url": "https://github.com/jtraverso/poisson-matchings/blob/b36f9d30eed01e28f190079b8a2dd646171d9695/formalization/Poisson/Envelope.lean",
+      "imports": [
+        "Mathlib"
+      ]
+    },
+    {
+      "module": "Poisson.Equipartition",
+      "git_blob_sha": "a3b940626653e32b2244d6852276766fcfb4e83d",
+      "sha256": "a9b3e06314b679816040592152005f4a424dff9b0d0b84f81d4744b356508db6",
+      "bytes": 11761,
+      "url": "https://github.com/jtraverso/poisson-matchings/blob/b36f9d30eed01e28f190079b8a2dd646171d9695/formalization/Poisson/Equipartition.lean",
+      "imports": [
+        "Poisson.BlockLaw",
+        "Poisson.LawCriterion"
+      ]
+    },
+    {
+      "module": "Poisson.FinalConstruction",
+      "git_blob_sha": "e4ed864545dbd627d1aabc58ed5cdad2372396b5",
+      "sha256": "7c0d524e18ed5f8601e064ef5f36780fa48dcf4d305c7090214e09703a46e96e",
+      "bytes": 19343,
+      "url": "https://github.com/jtraverso/poisson-matchings/blob/b36f9d30eed01e28f190079b8a2dd646171d9695/formalization/Poisson/FinalConstruction.lean",
+      "imports": [
+        "Poisson.MassConstruction",
+        "Poisson.MassOptimization"
+      ]
+    },
+    {
+      "module": "Poisson.HypothesisOptimization",
+      "git_blob_sha": "b8f86b9efdbccc382ff017f62e17a3ccde556018",
+      "sha256": "5d04a4be8df2d1b286ed9569bf3dfd11bd56d3ebb930bdd33e0573691c65df20",
+      "bytes": 9596,
+      "url": "https://github.com/jtraverso/poisson-matchings/blob/b36f9d30eed01e28f190079b8a2dd646171d9695/formalization/Poisson/HypothesisOptimization.lean",
+      "imports": [
+        "Poisson.LawCriterion"
+      ]
+    },
+    {
+      "module": "Poisson.LawCriterion",
+      "git_blob_sha": "2f5846cea470e43f996827043b1ac943b6dbb78a",
+      "sha256": "3b0c944f12c75bb486f408911f4e3a85a4057dafee0d07545ca2db49b3ce1af9",
+      "bytes": 7507,
+      "url": "https://github.com/jtraverso/poisson-matchings/blob/b36f9d30eed01e28f190079b8a2dd646171d9695/formalization/Poisson/LawCriterion.lean",
+      "imports": [
+        "Poisson.Envelope",
+        "Poisson.Polynomial"
+      ]
+    },
+    {
+      "module": "Poisson.LindemannAlgebraic",
+      "git_blob_sha": "c09beb9c0a81f0ecef4c1acb1460b20d8e7064d6",
+      "sha256": "a9602e1d75a4b1a7c43a56362552c46e96f0947b2ee20264c76bc0d991517c78",
+      "bytes": 12975,
+      "url": "https://github.com/jtraverso/poisson-matchings/blob/b36f9d30eed01e28f190079b8a2dd646171d9695/formalization/Poisson/LindemannAlgebraic.lean",
+      "imports": [
+        "Mathlib.FieldTheory.IsAlgClosed.Basic",
+        "Mathlib.Algebra.Group.UniqueProds.VectorSpace",
+        "Poisson.LindemannCompat",
+        "Mathlib.FieldTheory.Minpoly.ConjRootClass",
+        "Mathlib.FieldTheory.Normal.Closure",
+        "Mathlib.RingTheory.Ideal.GoingUp",
+        "Mathlib.RingTheory.Invariant.Basic"
+      ]
+    },
+    {
+      "module": "Poisson.LindemannBasic",
+      "git_blob_sha": "1f3341c7d855ae2a5bfa782bcbb8d6dbdbade4be",
+      "sha256": "6d1da8617c21a2ac980c44c2e8b8bf4eb3bc12828ccaf5015fc7ced0360a03f9",
+      "bytes": 13372,
+      "url": "https://github.com/jtraverso/poisson-matchings/blob/b36f9d30eed01e28f190079b8a2dd646171d9695/formalization/Poisson/LindemannBasic.lean",
+      "imports": [
+        "Mathlib.Analysis.SpecialFunctions.Complex.Log",
+        "Mathlib.RingTheory.Algebraic.Defs",
+        "Mathlib.RingTheory.AlgebraicIndependent.Defs",
+        "Mathlib.RingTheory.IntegralClosure.Algebra.Basic",
+        "Mathlib.Analysis.Complex.IsIntegral",
+        "Mathlib.Analysis.Complex.Polynomial.Basic",
+        "Poisson.LindemannAlgebraic",
+        "Mathlib.NumberTheory.Transcendental.Lindemann.AnalyticalPart",
+        "Mathlib.RingTheory.MvPolynomial.Symmetric.Eval",
+        "Mathlib.Topology.Algebra.Order.Floor"
+      ]
+    },
+    {
+      "module": "Poisson.LindemannCompat",
+      "git_blob_sha": "0fcbef5732eda35c25fed0198021a8e3ffd17e93",
+      "sha256": "3e327f323778b9e22d92f821909b12bce2f5dc61b31e54c23066f717990eef87",
+      "bytes": 6497,
+      "url": "https://github.com/jtraverso/poisson-matchings/blob/b36f9d30eed01e28f190079b8a2dd646171d9695/formalization/Poisson/LindemannCompat.lean",
+      "imports": [
+        "Mathlib.Algebra.MonoidAlgebra.Basic",
+        "Mathlib.Data.Finsupp.Quotient",
+        "Mathlib.Data.Set.Finite.Lattice",
+        "Mathlib.RingTheory.Localization.Integral",
+        "Mathlib.Algebra.Polynomial.Splits",
+        "Mathlib.FieldTheory.Fixed",
+        "Mathlib.RingTheory.Invariant.Basic"
+      ]
+    },
+    {
+      "module": "Poisson.MassConstruction",
+      "git_blob_sha": "95ba8673d1d2ab1ebda45ce082caea2a82ac8611",
+      "sha256": "3356f9325af05ab9cc3a88849ecdd8a17c2189bc11fbd4e5a61c97ce678cb264",
+      "bytes": 12520,
+      "url": "https://github.com/jtraverso/poisson-matchings/blob/b36f9d30eed01e28f190079b8a2dd646171d9695/formalization/Poisson/MassConstruction.lean",
+      "imports": [
+        "Poisson.HypothesisOptimization",
+        "Poisson.UniformPartition"
+      ]
+    },
+    {
+      "module": "Poisson.MassOptimization",
+      "git_blob_sha": "e74cd6974e89fb1878614ae78067d36b5a641b5d",
+      "sha256": "d5684ba58cb91d2ad7da70ff0c624718c263000b064f46b693d44898ee2e4d58",
+      "bytes": 8569,
+      "url": "https://github.com/jtraverso/poisson-matchings/blob/b36f9d30eed01e28f190079b8a2dd646171d9695/formalization/Poisson/MassOptimization.lean",
+      "imports": [
+        "Poisson.SharpObstruction"
+      ]
+    },
+    {
+      "module": "Poisson.MassThreshold",
+      "git_blob_sha": "012f7f339797a1537e9ded3412087c80955f4b14",
+      "sha256": "0ec1c1063d5a083b596a17aabab7bc28f5b2a558c52ca6c9bcbc31d54add5ce7",
+      "bytes": 3671,
+      "url": "https://github.com/jtraverso/poisson-matchings/blob/b36f9d30eed01e28f190079b8a2dd646171d9695/formalization/Poisson/MassThreshold.lean",
+      "imports": [
+        "Poisson.FinalConstruction"
+      ]
+    },
+    {
+      "module": "Poisson.Polynomial",
+      "git_blob_sha": "93e169f1d4d43ac7b86149dd1bdb7f8cd6192704",
+      "sha256": "fdb8e37fabe609060f0c2be11ff7f6f6cafafa43251074263187388a77f122df",
+      "bytes": 2261,
+      "url": "https://github.com/jtraverso/poisson-matchings/blob/b36f9d30eed01e28f190079b8a2dd646171d9695/formalization/Poisson/Polynomial.lean",
+      "imports": [
+        "Poisson.Analytic",
+        "Poisson.Threshold"
+      ]
+    },
+    {
+      "module": "Poisson.Precision",
+      "git_blob_sha": "15142229231818c83bb24621d7b8b40c3bb58768",
+      "sha256": "1aefc42c9638329da065a4db5082e84a962b1e67bef94c47929efb9cd5cd6fc3",
+      "bytes": 5803,
+      "url": "https://github.com/jtraverso/poisson-matchings/blob/b36f9d30eed01e28f190079b8a2dd646171d9695/formalization/Poisson/Precision.lean",
+      "imports": [
+        "Poisson.Stationary"
+      ]
+    },
+    {
+      "module": "Poisson.SharpObstruction",
+      "git_blob_sha": "62c7ca2b15cf58cc34d77a0f9a831f9b46e92293",
+      "sha256": "c746db7fdbcbcaeebff53d3c7479256f6bdc35e62cf9564f9aded2b72c575fee",
+      "bytes": 9826,
+      "url": "https://github.com/jtraverso/poisson-matchings/blob/b36f9d30eed01e28f190079b8a2dd646171d9695/formalization/Poisson/SharpObstruction.lean",
+      "imports": [
+        "Poisson.UniformPartition"
+      ]
+    },
+    {
+      "module": "Poisson.SixContact",
+      "git_blob_sha": "b9f08310f2368a6b6f6265b3f96a86105f7a0eb1",
+      "sha256": "9abfc831e5f73d46e9490bc049a6ef26d995b3012ff841c54b52044d95e3d95d",
+      "bytes": 15596,
+      "url": "https://github.com/jtraverso/poisson-matchings/blob/b36f9d30eed01e28f190079b8a2dd646171d9695/formalization/Poisson/SixContact.lean",
+      "imports": [
+        "Poisson.SixRay",
+        "Poisson.MassThreshold",
+        "Poisson.ContactTranscendence"
+      ]
+    },
+    {
+      "module": "Poisson.SixRay",
+      "git_blob_sha": "675142ac144305b3fcbeeb624e3bf04366c11f24",
+      "sha256": "d56a3608f20ebde3728337d45926f308babaf030652daf5a5c5e3bff9e4043dd",
+      "bytes": 286,
+      "url": "https://github.com/jtraverso/poisson-matchings/blob/b36f9d30eed01e28f190079b8a2dd646171d9695/formalization/Poisson/SixRay.lean",
+      "imports": [
+        "Poisson.Stationary"
+      ]
+    },
+    {
+      "module": "Poisson.Stationary",
+      "git_blob_sha": "d7bf7e24403a8ab0343ca55b13f23cab4babe025",
+      "sha256": "c1c9e4aa77d26e5c158a7bca155e5c83959dd79973c5c801732da228fb4be778",
+      "bytes": 2760,
+      "url": "https://github.com/jtraverso/poisson-matchings/blob/b36f9d30eed01e28f190079b8a2dd646171d9695/formalization/Poisson/Stationary.lean",
+      "imports": [
+        "Poisson.FinalConstruction"
+      ]
+    },
+    {
+      "module": "Poisson.Threshold",
+      "git_blob_sha": "ec076c7fc44e3e7b565bc470835d5efa58e12d3b",
+      "sha256": "00339984228fe49c72373c0ef802633d08140153f3eee90f0e5f29a741c9738a",
+      "bytes": 7043,
+      "url": "https://github.com/jtraverso/poisson-matchings/blob/b36f9d30eed01e28f190079b8a2dd646171d9695/formalization/Poisson/Threshold.lean",
+      "imports": [
+        "Mathlib"
+      ]
+    },
+    {
+      "module": "Poisson.UniformPartition",
+      "git_blob_sha": "7823f8270f4a98c7b726b158c7474dfe96b86a28",
+      "sha256": "4f76fbad3940c7309ead613b76ecccff9b4c8a2bc2baac4f9ab1600ed0d5ff3b",
+      "bytes": 7465,
+      "url": "https://github.com/jtraverso/poisson-matchings/blob/b36f9d30eed01e28f190079b8a2dd646171d9695/formalization/Poisson/UniformPartition.lean",
+      "imports": [
+        "Poisson.Equipartition"
+      ]
+    }
+  ],
+  "missing": [],
+  "external_imports": [
+    "Mathlib",
+    "Mathlib.Algebra.Group.UniqueProds.VectorSpace",
+    "Mathlib.Algebra.MonoidAlgebra.Basic",
+    "Mathlib.Algebra.Polynomial.Splits",
+    "Mathlib.Analysis.Complex.IsIntegral",
+    "Mathlib.Analysis.Complex.Polynomial.Basic",
+    "Mathlib.Analysis.SpecialFunctions.Complex.Log",
+    "Mathlib.Data.Finsupp.Quotient",
+    "Mathlib.Data.Set.Finite.Lattice",
+    "Mathlib.FieldTheory.AlgebraicClosure",
+    "Mathlib.FieldTheory.Fixed",
+    "Mathlib.FieldTheory.IsAlgClosed.Basic",
+    "Mathlib.FieldTheory.Minpoly.ConjRootClass",
+    "Mathlib.FieldTheory.Normal.Closure",
+    "Mathlib.NumberTheory.Transcendental.Lindemann.AnalyticalPart",
+    "Mathlib.RingTheory.Algebraic.Defs",
+    "Mathlib.RingTheory.AlgebraicIndependent.Defs",
+    "Mathlib.RingTheory.Ideal.GoingUp",
+    "Mathlib.RingTheory.IntegralClosure.Algebra.Basic",
+    "Mathlib.RingTheory.Invariant.Basic",
+    "Mathlib.RingTheory.Localization.Integral",
+    "Mathlib.RingTheory.MvPolynomial.Symmetric.Eval",
+    "Mathlib.Topology.Algebra.Order.Floor"
+  ],
+  "verified_by": "Git blob byte equality; no compilation performed"
+}

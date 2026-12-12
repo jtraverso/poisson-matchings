@@ -1,0 +1,62 @@
+{
+  "schema": "poisson-cap-profile-bridge-v1",
+  "status": "PASS",
+  "public_theorems": 2,
+  "public_definitions": 0,
+  "modules": [
+    {
+      "status": "PASS",
+      "exit_code": 0,
+      "warnings": 0,
+      "module": "CapProfileBridge",
+      "source": "CapProfileBridge.lean",
+      "source_sha256": "89f9a35ab201cbe16f88f076cf14b362568c7ec0e13724f8e0dd6a80ad154453",
+      "command": [
+        "/workspace/scratch/47a7184177c0/paper-iv-freeze-20261212/formal-closure-20261210/runtime/lean-4.35.0-rc3-linux/bin/lean",
+        "-j1",
+        "-DwarningAsError=true",
+        "-o",
+        "/workspace/scratch/47a7184177c0/paper-iv-freeze-20261212/poisson-general-closure/cap-profile-bridge/.build/CapProfileBridge.olean",
+        "/workspace/scratch/47a7184177c0/paper-iv-freeze-20261212/poisson-general-closure/cap-profile-bridge/CapProfileBridge.lean"
+      ],
+      "log_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "elapsed_seconds": 17.123,
+      "time_utc": "2026-12-12T13:57:35.319498+00:00",
+      "olean_sha256": "281309c0ad3208279e797f3373fdbaa42c34adffc7183d64f3da87dc8f7a4a5c"
+    },
+    {
+      "status": "PASS",
+      "exit_code": 0,
+      "warnings": 0,
+      "module": "CapProfileBridgeClient",
+      "source": "CapProfileBridgeClient.lean",
+      "source_sha256": "d5302dd3ad6c170b6184090ada056b239be5fe960fa88b2dc8859cd3738cd17c",
+      "command": [
+        "/workspace/scratch/47a7184177c0/paper-iv-freeze-20261212/formal-closure-20261210/runtime/lean-4.35.0-rc3-linux/bin/lean",
+        "-j1",
+        "-DwarningAsError=true",
+        "-o",
+        "/workspace/scratch/47a7184177c0/paper-iv-freeze-20261212/poisson-general-closure/cap-profile-bridge/.build/CapProfileBridgeClient.olean",
+        "/workspace/scratch/47a7184177c0/paper-iv-freeze-20261212/poisson-general-closure/cap-profile-bridge/CapProfileBridgeClient.lean"
+      ],
+      "log_sha256": "a776d624519e3155039d052d2a55fe338a3095b99b6434b7262174a8c85e477a",
+      "elapsed_seconds": 91.755,
+      "time_utc": "2026-12-12T13:59:07.074930+00:00",
+      "olean_sha256": "0f29c56802a96e2a07e6e6d412e93c2688bdba52de285444b19a14c8f61a0069"
+    }
+  ],
+  "axioms": {
+    "UnifiedPSD.PoissonNumericalAuxiliary.capAffine_profile_identity": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "UnifiedPSD.PoissonNumericalAuxiliary.cap_profile_printed_margin": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ]
+  },
+  "dependency_audit_sha256": "074de7bc9fab4bdb58e8a00a680a6a92b677d525a5c1b82e0dedef1074191312",
+  "scope": "Exact affine/quartic identity and printed cap margin stated directly with the manuscript profile."
+}

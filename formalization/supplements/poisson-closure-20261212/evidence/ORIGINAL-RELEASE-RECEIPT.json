@@ -1,0 +1,45 @@
+{
+  "status": "ORIGINAL_RELEASE_VERIFIED",
+  "tag": "v1.0",
+  "commit": "b36f9d30eed01e28f190079b8a2dd646171d9695",
+  "archive_sha256": "355e2446ec803919a956765b85331d794616d0331c908ee6e6ece0734e507338",
+  "members": 33,
+  "pdfs": [
+    {
+      "path": "unpacked/poisson-matchings-preprint-1.0/preprints/POISSON/01_manuscript/contact.pdf",
+      "bytes": 16365,
+      "sha256": "ce5b2a2ec0fab3676fc8908605d33c9a0b1f0eb89ebb152930abd1573439d98d",
+      "md5": "e41dc8f9a3bc2b8e30e8c6bdaf150279"
+    },
+    {
+      "path": "unpacked/poisson-matchings-preprint-1.0/preprints/POISSON/01_manuscript/poisson-matchings-en.pdf",
+      "bytes": 156546,
+      "sha256": "55119419e1910581f13ff85ab362b75eba175d67c28eb98f2f882b95478d51d3",
+      "md5": "1fa328a33f14877157fe5fd924094939"
+    },
+    {
+      "path": "unpacked/poisson-matchings-preprint-1.0/preprints/POISSON/01_manuscript/poisson-matchings-es.pdf",
+      "bytes": 159665,
+      "sha256": "bbe72d17215498dd3bbd625e602e7a6df7a1aa2136b9ffba3bb596e1a3547c45",
+      "md5": "46ddf5d849f6e781c80ad1ed4c7477d5"
+    },
+    {
+      "path": "unpacked/poisson-matchings-preprint-1.0/preprints/POISSON/03_reproducibility/contact.pdf",
+      "bytes": 16365,
+      "sha256": "ce5b2a2ec0fab3676fc8908605d33c9a0b1f0eb89ebb152930abd1573439d98d",
+      "md5": "e41dc8f9a3bc2b8e30e8c6bdaf150279"
+    },
+    {
+      "path": "unpacked/poisson-matchings-preprint-1.0/preprints/POISSON/05_formalization/companion-en.pdf",
+      "bytes": 21010,
+      "sha256": "323e5c17a8a1f4e3c53e419a82901762c504b93945e3536391dda7106e8998ee",
+      "md5": "5d7d42ac6a767cc4117befb0561b54fc"
+    },
+    {
+      "path": "unpacked/poisson-matchings-preprint-1.0/preprints/POISSON/05_formalization/companion-es.pdf",
+      "bytes": 20420,
+      "sha256": "27de6febfc7dcaf11466956452f60ebe94b3a08d7d467a67e78cb10c7cbd4c80",
+      "md5": "5b950c550a45c4633ddcd3835aa1829c"
+    }
+  ]
+}

@@ -1,0 +1,390 @@
+UnifiedPSD.PoissonNumericalAuxiliary.affine_interval {x l u a b lo hi : ℝ} (hx : l ≤ x ∧ x ≤ u)
+  (hl : lo ≤ a * l + b ∧ a * l + b ≤ hi) (hu : lo ≤ a * u + b ∧ a * u + b ≤ hi) : lo ≤ a * x + b ∧ a * x + b ≤ hi
+UnifiedPSD.PoissonNumericalAuxiliary.interval_mul {x y lx ux ly uy lo hi : ℝ} (hx : lx ≤ x ∧ x ≤ ux)
+  (hy : ly ≤ y ∧ y ≤ uy) (hll : lo ≤ lx * ly ∧ lx * ly ≤ hi) (hul : lo ≤ ux * ly ∧ ux * ly ≤ hi)
+  (hlu : lo ≤ lx * uy ∧ lx * uy ≤ hi) (huu : lo ≤ ux * uy ∧ ux * uy ≤ hi) : lo ≤ x * y ∧ x * y ≤ hi
+UnifiedPSD.PoissonNumericalAuxiliary.interval_abs_le {x lo hi c : ℝ} (hx : lo ≤ x ∧ x ≤ hi) (hl : -c ≤ lo)
+  (hu : hi ≤ c) : |x| ≤ c
+UnifiedPSD.PoissonNumericalAuxiliary.exp_double (x : ℝ) : Real.exp x = Real.exp (x / 2) ^ 2
+UnifiedPSD.PoissonNumericalAuxiliary.C2 (t : ℝ) : ℝ
+UnifiedPSD.PoissonNumericalAuxiliary.C1 (t : ℝ) : ℝ
+UnifiedPSD.PoissonNumericalAuxiliary.C0 (t : ℝ) : ℝ
+UnifiedPSD.PoissonNumericalAuxiliary.C2t (t : ℝ) : ℝ
+UnifiedPSD.PoissonNumericalAuxiliary.C1t (t : ℝ) : ℝ
+UnifiedPSD.PoissonNumericalAuxiliary.C0t (t : ℝ) : ℝ
+UnifiedPSD.PoissonNumericalAuxiliary.P (m t : ℝ) : ℝ
+UnifiedPSD.PoissonNumericalAuxiliary.Pm (m t : ℝ) : ℝ
+UnifiedPSD.PoissonNumericalAuxiliary.Pt (m t : ℝ) : ℝ
+UnifiedPSD.PoissonNumericalAuxiliary.H (m t : ℝ) : ℝ
+UnifiedPSD.PoissonNumericalAuxiliary.Hm (t : ℝ) : ℝ
+UnifiedPSD.PoissonNumericalAuxiliary.Ht (m t : ℝ) : ℝ
+UnifiedPSD.PoissonNumericalAuxiliary.A00 (_m t e : ℝ) : ℝ
+UnifiedPSD.PoissonNumericalAuxiliary.A01 (m t e : ℝ) : ℝ
+UnifiedPSD.PoissonNumericalAuxiliary.A10 (m t e : ℝ) : ℝ
+UnifiedPSD.PoissonNumericalAuxiliary.A11 (m t e : ℝ) : ℝ
+UnifiedPSD.PoissonNumericalAuxiliary.newtonBox : Set (ℝ × ℝ)
+UnifiedPSD.PoissonNumericalAuxiliary.contactBox : Set (ℝ × ℝ)
+UnifiedPSD.PoissonNumericalAuxiliary.Hm_identity (t : ℝ) : Hm t = t * C2 t / 105
+UnifiedPSD.PoissonNumericalAuxiliary.stationary_identity (m t : ℝ) :
+  UnifiedPSD.PoissonNumerical.stationary8 m t = -P m t / 735
+UnifiedPSD.PoissonNumericalAuxiliary.stationary_derivative_identity (m t : ℝ) :
+  Ht m t - m / 7 * H m t = -t * P m t / 735
+UnifiedPSD.PoissonNumericalAuxiliary.newton_Pm_lt (m t : ℝ) (hm : 407 / 125 ≤ m ∧ m ≤ 3257 / 1000)
+  (ht : 1581 / 1000 ≤ t ∧ t ≤ 791 / 500) : Pm m t < -90
+UnifiedPSD.PoissonNumericalAuxiliary.newton_Pt_gt (m t : ℝ) (hm : 407 / 125 ≤ m ∧ m ≤ 3257 / 1000)
+  (ht : 1581 / 1000 ≤ t ∧ t ≤ 791 / 500) : 9 / 10 < Pt m t
+UnifiedPSD.PoissonNumericalAuxiliary.A00_bound_rational (m t e : ℝ)
+  (ht : 1581109654113 / 1000000000000 ≤ t ∧ t ≤ 1581109654177 / 1000000000000)
+  (he : 208652775142987 / 100000000000000 ≤ e ∧ e ≤ 3260199611707 / 1562500000000) : |A00 m t e| ≤ 1 / 25
+UnifiedPSD.PoissonNumericalAuxiliary.A01_bound_rational (m t e : ℝ)
+  (hm : 325626324311 / 100000000000 ≤ m ∧ m ≤ 3256263243111 / 1000000000000)
+  (ht : 1581109654113 / 1000000000000 ≤ t ∧ t ≤ 1581109654177 / 1000000000000)
+  (he : 208652775142987 / 100000000000000 ≤ e ∧ e ≤ 3260199611707 / 1562500000000) : |A01 m t e| ≤ 1 / 25
+UnifiedPSD.PoissonNumericalAuxiliary.A10_bound_rational (m t e : ℝ)
+  (hm : 325626324311 / 100000000000 ≤ m ∧ m ≤ 3256263243111 / 1000000000000)
+  (ht : 1581109654113 / 1000000000000 ≤ t ∧ t ≤ 1581109654177 / 1000000000000)
+  (he : 208652775142987 / 100000000000000 ≤ e ∧ e ≤ 3260199611707 / 1562500000000) : |A10 m t e| ≤ 1 / 25
+UnifiedPSD.PoissonNumericalAuxiliary.A11_bound_rational (m t e : ℝ)
+  (hm : 325626324311 / 100000000000 ≤ m ∧ m ≤ 3256263243111 / 1000000000000)
+  (ht : 1581109654113 / 1000000000000 ≤ t ∧ t ≤ 1581109654177 / 1000000000000)
+  (he : 208652775142987 / 100000000000000 ≤ e ∧ e ≤ 3260199611707 / 1562500000000) : |A11 m t e| ≤ 1 / 25
+UnifiedPSD.PoissonNumericalAuxiliary.row (a b : ℝ) : ℝ × ℝ →L[ℝ] ℝ
+UnifiedPSD.PoissonNumericalAuxiliary.row_apply (a b : ℝ) (x : ℝ × ℝ) : (row a b) x = a * x.1 + b * x.2
+UnifiedPSD.PoissonNumericalAuxiliary.hasFDerivAt_P (x : ℝ × ℝ) :
+  HasFDerivAt (fun y => P y.1 y.2) (row (Pm x.1 x.2) (Pt x.1 x.2)) x
+UnifiedPSD.PoissonNumericalAuxiliary.hasFDerivAt_H (x : ℝ × ℝ) :
+  HasFDerivAt (fun y => H y.1 y.2) (row (Hm x.2) (Ht x.1 x.2)) x
+UnifiedPSD.PoissonNumericalAuxiliary.hasFDerivAt_contact_exp (x : ℝ × ℝ) :
+  HasFDerivAt (fun y => Real.exp (y.1 * y.2 / 7))
+    (row (x.2 * Real.exp (x.1 * x.2 / 7) / 7) (x.1 * Real.exp (x.1 * x.2 / 7) / 7)) x
+UnifiedPSD.PoissonNumericalAuxiliary.hasDerivAt_P_mass (m t : ℝ) : HasDerivAt (fun z => P z t) (Pm m t) m
+UnifiedPSD.PoissonNumericalAuxiliary.hasDerivAt_P_activity (m t : ℝ) : HasDerivAt (fun z => P m z) (Pt m t) t
+UnifiedPSD.PoissonNumericalAuxiliary.contact_exp_lower_rational :
+  208652775142987 / 10 ^ 14 ≤
+    UnifiedPSD.PoissonNumerical.taylorLower 22 (3256263243110 / 10 ^ 12 * (1581109654113 / 10 ^ 12) / 7)
+UnifiedPSD.PoissonNumericalAuxiliary.contact_exp_upper_rational :
+  UnifiedPSD.PoissonNumerical.taylorUpper 22 (3256263243111 / 10 ^ 12 * (1581109654177 / 10 ^ 12) / 7) ≤
+    208652775149248 / 10 ^ 14
+UnifiedPSD.PoissonNumericalAuxiliary.contact_exp_bounds {m t : ℝ}
+  (hm : 3256263243110 / 10 ^ 12 ≤ m ∧ m ≤ 3256263243111 / 10 ^ 12)
+  (ht : 1581109654113 / 10 ^ 12 ≤ t ∧ t ≤ 1581109654177 / 10 ^ 12) :
+  208652775142987 / 10 ^ 14 ≤ Real.exp (m * t / 7) ∧ Real.exp (m * t / 7) ≤ 208652775149248 / 10 ^ 14
+UnifiedPSD.PoissonNumericalAuxiliary.contact_jacobian_entries {m t : ℝ} (hx : (m, t) ∈ contactBox) :
+  |A00 m t (Real.exp (m * t / 7))| ≤ 1 / 25 ∧
+    |A01 m t (Real.exp (m * t / 7))| ≤ 1 / 25 ∧
+      |A10 m t (Real.exp (m * t / 7))| ≤ 1 / 25 ∧ |A11 m t (Real.exp (m * t / 7))| ≤ 1 / 25
+UnifiedPSD.PoissonNumericalAuxiliary.discriminant (t : ℝ) : ℝ
+UnifiedPSD.PoissonNumericalAuxiliary.massBranch (t : ℝ) : ℝ
+UnifiedPSD.PoissonNumericalAuxiliary.contactBranch (t : ℝ) : ℝ
+UnifiedPSD.PoissonNumericalAuxiliary.newton_rectangle_partials {m t : ℝ} (hm : 3256 / 1000 ≤ m ∧ m ≤ 3257 / 1000)
+  (ht : 1581 / 1000 ≤ t ∧ t ≤ 1582 / 1000) : Pm m t < -90 ∧ 9 / 10 < Pt m t
+UnifiedPSD.PoissonNumericalAuxiliary.newton_C2_positive {t : ℝ} (ht : 1581 / 1000 ≤ t) : 0 < C2 t
+UnifiedPSD.PoissonNumericalAuxiliary.newton_corner_signs :
+  0 < P (3256 / 1000) (1581 / 1000) ∧ P (3257 / 1000) (1582 / 1000) < 0
+UnifiedPSD.PoissonNumericalAuxiliary.newton_activity_strictMono {m : ℝ} (hm : 3256 / 1000 ≤ m ∧ m ≤ 3257 / 1000) :
+  StrictMonoOn (P m) (Set.Icc (1581 / 1000) (1582 / 1000))
+UnifiedPSD.PoissonNumericalAuxiliary.newton_root_exists {t : ℝ} (ht : 1581 / 1000 ≤ t ∧ t ≤ 1582 / 1000) :
+  ∃ m, 3256 / 1000 < m ∧ m < 3257 / 1000 ∧ P m t = 0
+UnifiedPSD.PoissonNumericalAuxiliary.newton_smaller_root_formula {m t : ℝ} (hm : 3256 / 1000 ≤ m ∧ m ≤ 3257 / 1000)
+  (ht : 1581 / 1000 ≤ t ∧ t ≤ 1582 / 1000) (hp : P m t = 0) :
+  massBranch t = m ∧ 0 < discriminant t ∧ 0 < C1 t + √(discriminant t)
+UnifiedPSD.PoissonNumericalAuxiliary.newton_branch_spec {t : ℝ} (ht : 1581 / 1000 ≤ t ∧ t ≤ 1582 / 1000) :
+  3256 / 1000 < massBranch t ∧
+    massBranch t < 3257 / 1000 ∧ P (massBranch t) t = 0 ∧ 0 < discriminant t ∧ 0 < C1 t + √(discriminant t)
+UnifiedPSD.PoissonNumericalAuxiliary.massBranch_differentiableAt {t : ℝ} (ht : 1581 / 1000 ≤ t ∧ t ≤ 1582 / 1000) :
+  DifferentiableAt ℝ massBranch t
+UnifiedPSD.PoissonNumericalAuxiliary.rationalized_quadratic_root {a b c s : ℝ} (hs : s ^ 2 = b ^ 2 - 4 * a * c)
+  (hden : b + s ≠ 0) : a * (2 * c / (b + s)) ^ 2 - b * (2 * c / (b + s)) + c = 0
+UnifiedPSD.PoissonNumericalAuxiliary.massBranch_polynomial {t : ℝ} (hd : 0 ≤ discriminant t)
+  (hden : C1 t + √(discriminant t) ≠ 0) : P (massBranch t) t = 0
+UnifiedPSD.PoissonNumericalAuxiliary.massBranch_hasDerivAt {t : ℝ} (ht : 1581 / 1000 ≤ t ∧ t ≤ 1582 / 1000) :
+  HasDerivAt massBranch (-Pt (massBranch t) t / Pm (massBranch t) t) t
+UnifiedPSD.PoissonNumericalAuxiliary.contactBranch_hasDerivAt {t : ℝ} (ht : 1581 / 1000 ≤ t ∧ t ≤ 1582 / 1000) :
+  HasDerivAt contactBranch
+    (Real.exp (-t * massBranch t / 7) * (-Pt (massBranch t) t / Pm (massBranch t) t) *
+      (t * C2 t / 105 - t * H (massBranch t) t / 7))
+    t
+UnifiedPSD.PoissonNumericalAuxiliary.matrix2 (a b c d : ℝ) : ℝ × ℝ →L[ℝ] ℝ × ℝ
+UnifiedPSD.PoissonNumericalAuxiliary.newtonJ : ℝ × ℝ →L[ℝ] ℝ × ℝ
+UnifiedPSD.PoissonNumericalAuxiliary.contactF (x : ℝ × ℝ) : ℝ × ℝ
+UnifiedPSD.PoissonNumericalAuxiliary.residualMap (x : ℝ × ℝ) : ℝ × ℝ
+UnifiedPSD.PoissonNumericalAuxiliary.contactDF (x : ℝ × ℝ) : ℝ × ℝ →L[ℝ] ℝ × ℝ
+UnifiedPSD.PoissonNumericalAuxiliary.remainderDF (x : ℝ × ℝ) : ℝ × ℝ →L[ℝ] ℝ × ℝ
+UnifiedPSD.PoissonNumericalAuxiliary.hasFDerivAt_contactF (x : ℝ × ℝ) : HasFDerivAt contactF (contactDF x) x
+UnifiedPSD.PoissonNumericalAuxiliary.remainderDF_identity (x : ℝ × ℝ) :
+  ContinuousLinearMap.id ℝ (ℝ × ℝ) - newtonJ ∘SL fderiv ℝ contactF x = remainderDF x
+UnifiedPSD.PoissonNumericalAuxiliary.hasFDerivAt_residualMap (x : ℝ × ℝ) : HasFDerivAt residualMap (remainderDF x) x
+UnifiedPSD.PoissonNumericalAuxiliary.row_norm_bound {a b : ℝ} (ha : |a| ≤ 1 / 25) (hb : |b| ≤ 1 / 25) :
+  ‖row a b‖ ≤ 2 / 25
+UnifiedPSD.PoissonNumericalAuxiliary.matrix2_norm_bound {a b c d : ℝ} (ha : |a| ≤ 1 / 25) (hb : |b| ≤ 1 / 25)
+  (hc : |c| ≤ 1 / 25) (hd : |d| ≤ 1 / 25) : ‖matrix2 a b c d‖ ≤ 2 / 25
+UnifiedPSD.PoissonNumericalAuxiliary.remainderDF_norm_bound {x : ℝ × ℝ} (hx : x ∈ contactBox) : ‖remainderDF x‖ ≤ 2 / 25
+UnifiedPSD.PoissonNumericalAuxiliary.printed_jacobian_bound {x : ℝ × ℝ} (hx : x ∈ contactBox) :
+  ‖ContinuousLinearMap.id ℝ (ℝ × ℝ) - newtonJ ∘SL fderiv ℝ contactF x‖ < 1 / 10
+UnifiedPSD.PoissonNumericalAuxiliary.printed_jacobian_sup_bound :
+  sSup ((fun x => ‖ContinuousLinearMap.id ℝ (ℝ × ℝ) - newtonJ ∘SL fderiv ℝ contactF x‖) '' contactBox) < 1 / 10
+UnifiedPSD.PoissonNumericalAuxiliary.contact_residual_error_bound {x x₀ : ℝ × ℝ} (hx : x ∈ contactBox)
+  (hx₀ : x₀ ∈ contactBox) (hzero : contactF x = 0) : ‖x - x₀‖ ≤ 10 / 9 * ‖newtonJ (contactF x₀)‖
+UnifiedPSD.PoissonNumericalAuxiliary.capEnvelope (m : ℝ) : ℝ
+UnifiedPSD.PoissonNumericalAuxiliary.capAffine (m : ℝ) : ℝ
+UnifiedPSD.PoissonNumericalAuxiliary.capGap (m : ℝ) : ℝ
+UnifiedPSD.PoissonNumericalAuxiliary.capEnvelopeOriginal (m : ℝ) : ℝ
+UnifiedPSD.PoissonNumericalAuxiliary.capRootLower : ℝ
+UnifiedPSD.PoissonNumericalAuxiliary.capRootUpper : ℝ
+UnifiedPSD.PoissonNumericalAuxiliary.capRootRounded : ℝ
+UnifiedPSD.PoissonNumericalAuxiliary.exp_square_enclosure {x l u : ℝ} {n : ℕ} (hx0 : 0 ≤ x) (hx2 : x ≤ 2) (hn : 0 < n)
+  (hl : l ≤ UnifiedPSD.PoissonNumerical.taylorLower n (x / 2) ^ 2)
+  (hu : UnifiedPSD.PoissonNumerical.taylorUpper n (x / 2) ^ 2 ≤ u) : l ≤ Real.exp x ∧ Real.exp x ≤ u
+UnifiedPSD.PoissonNumericalAuxiliary.capEnvelope_identity (m : ℝ) : capEnvelopeOriginal m = capEnvelope m
+UnifiedPSD.PoissonNumericalAuxiliary.cap_exp_0 :
+  53410071021097297383849 / 50000000000000000000000 ≤ Real.exp (4433608613732281 / 67200000000000000) ∧
+    Real.exp (4433608613732281 / 67200000000000000) ≤ 1068201420421945947676981 / 1000000000000000000000000
+UnifiedPSD.PoissonNumericalAuxiliary.cap_exp_1 :
+  1068201420421946170218943 / 1000000000000000000000000 ≤ Real.exp (295573907582153 / 4480000000000000) ∧
+    Real.exp (295573907582153 / 4480000000000000) ≤ 16690647194092908909671 / 15625000000000000000000
+UnifiedPSD.PoissonNumericalAuxiliary.cap_exp_2 :
+  1068203508920978706243659 / 1000000000000000000000000 ≤ Real.exp (221687 / 3360000) ∧
+    Real.exp (221687 / 3360000) ≤ 53410175446048935312183 / 50000000000000000000000
+UnifiedPSD.PoissonNumericalAuxiliary.cap_exp_3 :
+  72538506815540628042727 / 40000000000000000000000 ≤ Real.exp (25 / 42) ∧
+    Real.exp (25 / 42) ≤ 113341416899282231316761 / 62500000000000000000000
+UnifiedPSD.PoissonNumericalAuxiliary.cap_exp_4 :
+  193714340039118764860723 / 100000000000000000000000 ≤ Real.exp (44433608613732281 / 67200000000000000) ∧
+    Real.exp (44433608613732281 / 67200000000000000) ≤ 1937143400391187648607231 / 1000000000000000000000000
+UnifiedPSD.PoissonNumericalAuxiliary.cap_exp_5 :
+  484285850097797013044693 / 250000000000000000000000 ≤ Real.exp (8886721722746459 / 13440000000000000) ∧
+    Real.exp (8886721722746459 / 13440000000000000) ≤ 1937143400391188052178773 / 1000000000000000000000000
+UnifiedPSD.PoissonNumericalAuxiliary.cap_exp_6 :
+  1937147187806220698789691 / 1000000000000000000000000 ≤ Real.exp (2221687 / 3360000) ∧
+    Real.exp (2221687 / 3360000) ≤ 484286796951555174697423 / 250000000000000000000000
+UnifiedPSD.PoissonNumericalAuxiliary.cap_exp_7 :
+  2442097113356743083292281 / 1000000000000000000000000 ≤ Real.exp (25 / 28) ∧
+    Real.exp (25 / 28) ≤ 1221048556678371541646141 / 500000000000000000000000
+UnifiedPSD.PoissonNumericalAuxiliary.cap_exp_8 :
+  1304325802648003454481261 / 500000000000000000000000 ≤ Real.exp (9204801230533183 / 9600000000000000) ∧
+    Real.exp (9204801230533183 / 9600000000000000) ≤ 2608651605296006908962523 / 1000000000000000000000000
+UnifiedPSD.PoissonNumericalAuxiliary.cap_exp_9 :
+  1304325802648003726215803 / 500000000000000000000000 ≤ Real.exp (613653415368879 / 640000000000000) ∧
+    Real.exp (613653415368879 / 640000000000000) ≤ 2608651605296007452431607 / 1000000000000000000000000
+UnifiedPSD.PoissonNumericalAuxiliary.cap_exp_10 :
+  2608656705613466057008219 / 1000000000000000000000000 ≤ Real.exp (460241 / 480000) ∧
+    Real.exp (460241 / 480000) ≤ 130432835280673302850411 / 50000000000000000000000
+UnifiedPSD.PoissonNumericalAuxiliary.cap_exp_11 :
+  131545874275705853653719 / 40000000000000000000000 ≤ Real.exp (25 / 21) ∧
+    Real.exp (25 / 21) ≤ 12846276784736899770871 / 3906250000000000000000
+UnifiedPSD.PoissonNumericalAuxiliary.cap_lower_certificate : capGap capRootLower < 0
+UnifiedPSD.PoissonNumericalAuxiliary.cap_upper_certificate : 0 < capGap capRootUpper
+UnifiedPSD.PoissonNumericalAuxiliary.cap_margin_certificate : 4 / 10 ^ 7 < capGap (3460241 / 10 ^ 6)
+UnifiedPSD.PoissonNumericalAuxiliary.cap_exponential_coarse_bound : Real.exp (25 / 21) ≤ 10 / 3
+UnifiedPSD.PoissonNumericalAuxiliary.capEnvelopeSlope (m : ℝ) : ℝ
+UnifiedPSD.PoissonNumericalAuxiliary.hasDerivAt_capEnvelope (m : ℝ) : HasDerivAt capEnvelope (capEnvelopeSlope m) m
+UnifiedPSD.PoissonNumericalAuxiliary.hasDerivAt_capGap (m : ℝ) :
+  HasDerivAt capGap (482225 / 435456 - capEnvelopeSlope m) m
+UnifiedPSD.PoissonNumericalAuxiliary.capEnvelopeSlope_bound {m : ℝ} (hm : m ≤ 25 / 7) : capEnvelopeSlope m ≤ 125 / 126
+UnifiedPSD.PoissonNumericalAuxiliary.capGap_strictMono : StrictMonoOn capGap (Set.Icc (24 / 7) (25 / 7))
+UnifiedPSD.PoissonNumericalAuxiliary.cap_envelope_unique_root :
+  ∃! m, m ∈ Set.Icc (24 / 7) (25 / 7) ∧ capEnvelopeOriginal m = capAffine m
+UnifiedPSD.PoissonNumericalAuxiliary.cap_root_printed_precision {m : ℝ} (hm : m ∈ Set.Icc (24 / 7) (25 / 7))
+  (heq : capEnvelopeOriginal m = capAffine m) :
+  capRootLower < m ∧ m < capRootUpper ∧ |m - capRootRounded| < 1 / (2 * 10 ^ 16)
+UnifiedPSD.PoissonNumericalAuxiliary.cap_rational_printed_margin :
+  4 / 10 ^ 7 < capAffine (3460241 / 10 ^ 6) - capEnvelopeOriginal (3460241 / 10 ^ 6)
+UnifiedPSD.PoissonNumericalAuxiliary.quarticMassLower : ℝ
+UnifiedPSD.PoissonNumericalAuxiliary.quarticMassUpper : ℝ
+UnifiedPSD.PoissonNumericalAuxiliary.quarticTimeLower : ℝ
+UnifiedPSD.PoissonNumericalAuxiliary.quarticTimeUpper : ℝ
+UnifiedPSD.PoissonNumericalAuxiliary.quarticDyadic32 (k : ℕ) : ℝ
+UnifiedPSD.PoissonNumericalAuxiliary.geometricTaylor20 (x : ℝ) : ℝ
+UnifiedPSD.PoissonNumericalAuxiliary.quartic_dyadic32_lower_bracket :
+  0 < UnifiedPSD.PoissonNumerical.stationary8 quarticMassLower (quarticDyadic32 28258504) ∧
+    UnifiedPSD.PoissonNumerical.stationary8 quarticMassLower (quarticDyadic32 28258505) < 0 ∧
+      quarticTimeLower ≤ quarticDyadic32 28258504 ∧
+        quarticDyadic32 28258504 < quarticDyadic32 28258505 ∧ quarticDyadic32 28258505 ≤ quarticTimeUpper
+UnifiedPSD.PoissonNumericalAuxiliary.quartic_dyadic32_upper_bracket :
+  0 < UnifiedPSD.PoissonNumerical.stationary8 quarticMassUpper (quarticDyadic32 4229362863) ∧
+    UnifiedPSD.PoissonNumerical.stationary8 quarticMassUpper (quarticDyadic32 4229362864) < 0 ∧
+      quarticTimeLower ≤ quarticDyadic32 4229362863 ∧
+        quarticDyadic32 4229362863 < quarticDyadic32 4229362864 ∧ quarticDyadic32 4229362864 ≤ quarticTimeUpper
+UnifiedPSD.PoissonNumericalAuxiliary.quartic_dyadic32_width (k : ℕ) :
+  quarticDyadic32 (k + 1) - quarticDyadic32 k = (quarticTimeUpper - quarticTimeLower) / 2 ^ 32
+UnifiedPSD.PoissonNumericalAuxiliary.quartic_printed_lower_margin :
+  1 / 10 ^ 13 <
+    UnifiedPSD.PoissonNumerical.taylorLower 21 (quarticMassLower * quarticDyadic32 28258504 / 7) -
+      UnifiedPSD.PoissonNumerical.profile8 quarticMassLower (quarticDyadic32 28258505)
+UnifiedPSD.PoissonNumericalAuxiliary.quartic_printed_upper_margin :
+  4 / 10 ^ 14 <
+    UnifiedPSD.PoissonNumerical.profile8 quarticMassUpper (quarticDyadic32 4229362863) -
+      geometricTaylor20 (quarticMassUpper * quarticDyadic32 4229362864 / 7)
+UnifiedPSD.PoissonNumericalAuxiliary.exists_optimal_contact_residual_certificate :
+  ∃ m t,
+    (m, t) ∈ contactBox ∧
+      contactF (m, t) = 0 ∧
+        massBranch t = m ∧
+          (∀ (z : ℝ),
+              3 ≤ z →
+                z ≤ 4 →
+                  ((∀ (u : ℝ), 0 ≤ u → UnifiedPSD.PoissonNumerical.profile8 z u ≤ Real.exp (z / 7 * u)) ↔ z ≤ m)) ∧
+            ∀ x₀ ∈ contactBox, ‖(m, t) - x₀‖ ≤ 10 / 9 * ‖newtonJ (contactF x₀)‖
+'UnifiedPSD.PoissonNumericalAuxiliary.affine_interval' depends on axioms: [propext, Classical.choice, Quot.sound]
+'UnifiedPSD.PoissonNumericalAuxiliary.interval_mul' depends on axioms: [propext, Classical.choice, Quot.sound]
+'UnifiedPSD.PoissonNumericalAuxiliary.interval_abs_le' depends on axioms: [propext, Classical.choice, Quot.sound]
+'UnifiedPSD.PoissonNumericalAuxiliary.exp_double' depends on axioms: [propext, Classical.choice, Quot.sound]
+'UnifiedPSD.PoissonNumericalAuxiliary.C2' depends on axioms: [propext, Classical.choice, Quot.sound]
+'UnifiedPSD.PoissonNumericalAuxiliary.C1' depends on axioms: [propext, Classical.choice, Quot.sound]
+'UnifiedPSD.PoissonNumericalAuxiliary.C0' depends on axioms: [propext, Classical.choice, Quot.sound]
+'UnifiedPSD.PoissonNumericalAuxiliary.C2t' depends on axioms: [propext, Classical.choice, Quot.sound]
+'UnifiedPSD.PoissonNumericalAuxiliary.C1t' depends on axioms: [propext, Classical.choice, Quot.sound]
+'UnifiedPSD.PoissonNumericalAuxiliary.C0t' depends on axioms: [propext, Classical.choice, Quot.sound]
+'UnifiedPSD.PoissonNumericalAuxiliary.P' depends on axioms: [propext, Classical.choice, Quot.sound]
+'UnifiedPSD.PoissonNumericalAuxiliary.Pm' depends on axioms: [propext, Classical.choice, Quot.sound]
+'UnifiedPSD.PoissonNumericalAuxiliary.Pt' depends on axioms: [propext, Classical.choice, Quot.sound]
+'UnifiedPSD.PoissonNumericalAuxiliary.H' depends on axioms: [propext, Classical.choice, Quot.sound]
+'UnifiedPSD.PoissonNumericalAuxiliary.Hm' depends on axioms: [propext, Classical.choice, Quot.sound]
+'UnifiedPSD.PoissonNumericalAuxiliary.Ht' depends on axioms: [propext, Classical.choice, Quot.sound]
+'UnifiedPSD.PoissonNumericalAuxiliary.A00' depends on axioms: [propext, Classical.choice, Quot.sound]
+'UnifiedPSD.PoissonNumericalAuxiliary.A01' depends on axioms: [propext, Classical.choice, Quot.sound]
+'UnifiedPSD.PoissonNumericalAuxiliary.A10' depends on axioms: [propext, Classical.choice, Quot.sound]
+'UnifiedPSD.PoissonNumericalAuxiliary.A11' depends on axioms: [propext, Classical.choice, Quot.sound]
+'UnifiedPSD.PoissonNumericalAuxiliary.newtonBox' depends on axioms: [propext, Classical.choice, Quot.sound]
+'UnifiedPSD.PoissonNumericalAuxiliary.contactBox' depends on axioms: [propext, Classical.choice, Quot.sound]
+'UnifiedPSD.PoissonNumericalAuxiliary.Hm_identity' depends on axioms: [propext, Classical.choice, Quot.sound]
+'UnifiedPSD.PoissonNumericalAuxiliary.stationary_identity' depends on axioms: [propext, Classical.choice, Quot.sound]
+'UnifiedPSD.PoissonNumericalAuxiliary.stationary_derivative_identity' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'UnifiedPSD.PoissonNumericalAuxiliary.newton_Pm_lt' depends on axioms: [propext, Classical.choice, Quot.sound]
+'UnifiedPSD.PoissonNumericalAuxiliary.newton_Pt_gt' depends on axioms: [propext, Classical.choice, Quot.sound]
+'UnifiedPSD.PoissonNumericalAuxiliary.A00_bound_rational' depends on axioms: [propext, Classical.choice, Quot.sound]
+'UnifiedPSD.PoissonNumericalAuxiliary.A01_bound_rational' depends on axioms: [propext, Classical.choice, Quot.sound]
+'UnifiedPSD.PoissonNumericalAuxiliary.A10_bound_rational' depends on axioms: [propext, Classical.choice, Quot.sound]
+'UnifiedPSD.PoissonNumericalAuxiliary.A11_bound_rational' depends on axioms: [propext, Classical.choice, Quot.sound]
+'UnifiedPSD.PoissonNumericalAuxiliary.row' depends on axioms: [propext, Classical.choice, Quot.sound]
+'UnifiedPSD.PoissonNumericalAuxiliary.row_apply' depends on axioms: [propext, Classical.choice, Quot.sound]
+'UnifiedPSD.PoissonNumericalAuxiliary.hasFDerivAt_P' depends on axioms: [propext, Classical.choice, Quot.sound]
+'UnifiedPSD.PoissonNumericalAuxiliary.hasFDerivAt_H' depends on axioms: [propext, Classical.choice, Quot.sound]
+'UnifiedPSD.PoissonNumericalAuxiliary.hasFDerivAt_contact_exp' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'UnifiedPSD.PoissonNumericalAuxiliary.hasDerivAt_P_mass' depends on axioms: [propext, Classical.choice, Quot.sound]
+'UnifiedPSD.PoissonNumericalAuxiliary.hasDerivAt_P_activity' depends on axioms: [propext, Classical.choice, Quot.sound]
+'UnifiedPSD.PoissonNumericalAuxiliary.contact_exp_lower_rational' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'UnifiedPSD.PoissonNumericalAuxiliary.contact_exp_upper_rational' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'UnifiedPSD.PoissonNumericalAuxiliary.contact_exp_bounds' depends on axioms: [propext, Classical.choice, Quot.sound]
+'UnifiedPSD.PoissonNumericalAuxiliary.contact_jacobian_entries' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'UnifiedPSD.PoissonNumericalAuxiliary.discriminant' depends on axioms: [propext, Classical.choice, Quot.sound]
+'UnifiedPSD.PoissonNumericalAuxiliary.massBranch' depends on axioms: [propext, Classical.choice, Quot.sound]
+'UnifiedPSD.PoissonNumericalAuxiliary.contactBranch' depends on axioms: [propext, Classical.choice, Quot.sound]
+'UnifiedPSD.PoissonNumericalAuxiliary.newton_rectangle_partials' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'UnifiedPSD.PoissonNumericalAuxiliary.newton_C2_positive' depends on axioms: [propext, Classical.choice, Quot.sound]
+'UnifiedPSD.PoissonNumericalAuxiliary.newton_corner_signs' depends on axioms: [propext, Classical.choice, Quot.sound]
+'UnifiedPSD.PoissonNumericalAuxiliary.newton_activity_strictMono' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'UnifiedPSD.PoissonNumericalAuxiliary.newton_root_exists' depends on axioms: [propext, Classical.choice, Quot.sound]
+'UnifiedPSD.PoissonNumericalAuxiliary.newton_smaller_root_formula' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'UnifiedPSD.PoissonNumericalAuxiliary.newton_branch_spec' depends on axioms: [propext, Classical.choice, Quot.sound]
+'UnifiedPSD.PoissonNumericalAuxiliary.massBranch_differentiableAt' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'UnifiedPSD.PoissonNumericalAuxiliary.rationalized_quadratic_root' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'UnifiedPSD.PoissonNumericalAuxiliary.massBranch_polynomial' depends on axioms: [propext, Classical.choice, Quot.sound]
+'UnifiedPSD.PoissonNumericalAuxiliary.massBranch_hasDerivAt' depends on axioms: [propext, Classical.choice, Quot.sound]
+'UnifiedPSD.PoissonNumericalAuxiliary.contactBranch_hasDerivAt' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'UnifiedPSD.PoissonNumericalAuxiliary.matrix2' depends on axioms: [propext, Classical.choice, Quot.sound]
+'UnifiedPSD.PoissonNumericalAuxiliary.newtonJ' depends on axioms: [propext, Classical.choice, Quot.sound]
+'UnifiedPSD.PoissonNumericalAuxiliary.contactF' depends on axioms: [propext, Classical.choice, Quot.sound]
+'UnifiedPSD.PoissonNumericalAuxiliary.residualMap' depends on axioms: [propext, Classical.choice, Quot.sound]
+'UnifiedPSD.PoissonNumericalAuxiliary.contactDF' depends on axioms: [propext, Classical.choice, Quot.sound]
+'UnifiedPSD.PoissonNumericalAuxiliary.remainderDF' depends on axioms: [propext, Classical.choice, Quot.sound]
+'UnifiedPSD.PoissonNumericalAuxiliary.hasFDerivAt_contactF' depends on axioms: [propext, Classical.choice, Quot.sound]
+'UnifiedPSD.PoissonNumericalAuxiliary.remainderDF_identity' depends on axioms: [propext, Classical.choice, Quot.sound]
+'UnifiedPSD.PoissonNumericalAuxiliary.hasFDerivAt_residualMap' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'UnifiedPSD.PoissonNumericalAuxiliary.row_norm_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+'UnifiedPSD.PoissonNumericalAuxiliary.matrix2_norm_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+'UnifiedPSD.PoissonNumericalAuxiliary.remainderDF_norm_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+'UnifiedPSD.PoissonNumericalAuxiliary.printed_jacobian_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+'UnifiedPSD.PoissonNumericalAuxiliary.printed_jacobian_sup_bound' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'UnifiedPSD.PoissonNumericalAuxiliary.contact_residual_error_bound' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'UnifiedPSD.PoissonNumericalAuxiliary.capEnvelope' depends on axioms: [propext, Classical.choice, Quot.sound]
+'UnifiedPSD.PoissonNumericalAuxiliary.capAffine' depends on axioms: [propext, Classical.choice, Quot.sound]
+'UnifiedPSD.PoissonNumericalAuxiliary.capGap' depends on axioms: [propext, Classical.choice, Quot.sound]
+'UnifiedPSD.PoissonNumericalAuxiliary.capEnvelopeOriginal' depends on axioms: [propext, Classical.choice, Quot.sound]
+'UnifiedPSD.PoissonNumericalAuxiliary.capRootLower' depends on axioms: [propext, Classical.choice, Quot.sound]
+'UnifiedPSD.PoissonNumericalAuxiliary.capRootUpper' depends on axioms: [propext, Classical.choice, Quot.sound]
+'UnifiedPSD.PoissonNumericalAuxiliary.capRootRounded' depends on axioms: [propext, Classical.choice, Quot.sound]
+'UnifiedPSD.PoissonNumericalAuxiliary.exp_square_enclosure' depends on axioms: [propext, Classical.choice, Quot.sound]
+'UnifiedPSD.PoissonNumericalAuxiliary.capEnvelope_identity' depends on axioms: [propext, Classical.choice, Quot.sound]
+'UnifiedPSD.PoissonNumericalAuxiliary.cap_exp_0' depends on axioms: [propext, Classical.choice, Quot.sound]
+'UnifiedPSD.PoissonNumericalAuxiliary.cap_exp_1' depends on axioms: [propext, Classical.choice, Quot.sound]
+'UnifiedPSD.PoissonNumericalAuxiliary.cap_exp_2' depends on axioms: [propext, Classical.choice, Quot.sound]
+'UnifiedPSD.PoissonNumericalAuxiliary.cap_exp_3' depends on axioms: [propext, Classical.choice, Quot.sound]
+'UnifiedPSD.PoissonNumericalAuxiliary.cap_exp_4' depends on axioms: [propext, Classical.choice, Quot.sound]
+'UnifiedPSD.PoissonNumericalAuxiliary.cap_exp_5' depends on axioms: [propext, Classical.choice, Quot.sound]
+'UnifiedPSD.PoissonNumericalAuxiliary.cap_exp_6' depends on axioms: [propext, Classical.choice, Quot.sound]
+'UnifiedPSD.PoissonNumericalAuxiliary.cap_exp_7' depends on axioms: [propext, Classical.choice, Quot.sound]
+'UnifiedPSD.PoissonNumericalAuxiliary.cap_exp_8' depends on axioms: [propext, Classical.choice, Quot.sound]
+'UnifiedPSD.PoissonNumericalAuxiliary.cap_exp_9' depends on axioms: [propext, Classical.choice, Quot.sound]
+'UnifiedPSD.PoissonNumericalAuxiliary.cap_exp_10' depends on axioms: [propext, Classical.choice, Quot.sound]
+'UnifiedPSD.PoissonNumericalAuxiliary.cap_exp_11' depends on axioms: [propext, Classical.choice, Quot.sound]
+'UnifiedPSD.PoissonNumericalAuxiliary.cap_lower_certificate' depends on axioms: [propext, Classical.choice, Quot.sound]
+'UnifiedPSD.PoissonNumericalAuxiliary.cap_upper_certificate' depends on axioms: [propext, Classical.choice, Quot.sound]
+'UnifiedPSD.PoissonNumericalAuxiliary.cap_margin_certificate' depends on axioms: [propext, Classical.choice, Quot.sound]
+'UnifiedPSD.PoissonNumericalAuxiliary.cap_exponential_coarse_bound' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'UnifiedPSD.PoissonNumericalAuxiliary.capEnvelopeSlope' depends on axioms: [propext, Classical.choice, Quot.sound]
+'UnifiedPSD.PoissonNumericalAuxiliary.hasDerivAt_capEnvelope' depends on axioms: [propext, Classical.choice, Quot.sound]
+'UnifiedPSD.PoissonNumericalAuxiliary.hasDerivAt_capGap' depends on axioms: [propext, Classical.choice, Quot.sound]
+'UnifiedPSD.PoissonNumericalAuxiliary.capEnvelopeSlope_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+'UnifiedPSD.PoissonNumericalAuxiliary.capGap_strictMono' depends on axioms: [propext, Classical.choice, Quot.sound]
+'UnifiedPSD.PoissonNumericalAuxiliary.cap_envelope_unique_root' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'UnifiedPSD.PoissonNumericalAuxiliary.cap_root_printed_precision' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'UnifiedPSD.PoissonNumericalAuxiliary.cap_rational_printed_margin' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'UnifiedPSD.PoissonNumericalAuxiliary.quarticMassLower' depends on axioms: [propext, Classical.choice, Quot.sound]
+'UnifiedPSD.PoissonNumericalAuxiliary.quarticMassUpper' depends on axioms: [propext, Classical.choice, Quot.sound]
+'UnifiedPSD.PoissonNumericalAuxiliary.quarticTimeLower' depends on axioms: [propext, Classical.choice, Quot.sound]
+'UnifiedPSD.PoissonNumericalAuxiliary.quarticTimeUpper' depends on axioms: [propext, Classical.choice, Quot.sound]
+'UnifiedPSD.PoissonNumericalAuxiliary.quarticDyadic32' depends on axioms: [propext, Classical.choice, Quot.sound]
+'UnifiedPSD.PoissonNumericalAuxiliary.geometricTaylor20' depends on axioms: [propext, Classical.choice, Quot.sound]
+'UnifiedPSD.PoissonNumericalAuxiliary.quartic_dyadic32_lower_bracket' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'UnifiedPSD.PoissonNumericalAuxiliary.quartic_dyadic32_upper_bracket' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'UnifiedPSD.PoissonNumericalAuxiliary.quartic_dyadic32_width' depends on axioms: [propext, Classical.choice, Quot.sound]
+'UnifiedPSD.PoissonNumericalAuxiliary.quartic_printed_lower_margin' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'UnifiedPSD.PoissonNumericalAuxiliary.quartic_printed_upper_margin' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'UnifiedPSD.PoissonNumericalAuxiliary.exists_optimal_contact_residual_certificate' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
