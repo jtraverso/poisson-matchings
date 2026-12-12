@@ -1,16 +1,35 @@
 {
-  "schema": "poisson-integration-progress-v1",
-  "status": "RUNNING",
-  "recorded_at_utc": "2026-12-12T13:58:31.608482+00:00",
-  "scope": "All four supplemental components are individually CERT. The current self-contained run compiles 151 sources; numerical auxiliaries are durably preserved in their own folder and will enter the final aggregate next.",
-  "certified_components": {
-    "general_contact": 41,
-    "printed_precision": 51,
-    "auxiliary_interfaces": 17,
-    "numerical_auxiliary": 117
+  "schema": "poisson-integration-status-v2",
+  "status": "PASS",
+  "revision_date": "2026-12-12",
+  "scope": "Strict build of the complete bundled source graph, exhaustive scoped kernel census, independent public-import client, named interfaces, and reviewed manuscript mapping.",
+  "aggregate_receipt": "evidence/integrated/REBUILD-RECEIPT.json",
+  "aggregate_receipt_sha256": "3bbff653449bd516ef6982c655e52202dd7c3d96bfa0f8b7309292724fd70c64",
+  "source_manifest_sha256": "1a291047fd499f3e0431da10e99b881d97fe0ed5ee8af4687576ac5f4729d57c",
+  "source_modules": 174,
+  "mathematics_modules_in_census": 155,
+  "kernel_declarations": 3049,
+  "kernel_proofs": 2571,
+  "kernel_theorems": 2567,
+  "public_proofs": 1535,
+  "named_endpoints": 310,
+  "numbered_manuscript_statements": 9,
+  "certified_claim_rows": 37,
+  "distinct_manuscript_interfaces": 83,
+  "coverage_status_counts": {
+    "CERT_LEAN": 37,
+    "INTERNAL_LEAN_STEP": 1,
+    "BIBLIOGRAPHIC_CONTEXT": 1,
+    "OPEN_RESEARCH": 2
   },
-  "aggregate_kernel_census": "PENDING",
-  "aggregate_public_import_client": "PENDING",
-  "final_source_commit": "PENDING",
-  "manuscript_release_unchanged": "v1.0"
+  "all_sources_compiled_in_this_output": true,
+  "external_source_a_objects_reused": 0,
+  "axioms": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "pending_claims": [],
+  "manuscript_release_unchanged": "v1.0",
+  "anchor_policy": "The immutable Git commit containing this file is the source anchor; its hash is recorded by the later companion/release commit to avoid a self-reference."
 }

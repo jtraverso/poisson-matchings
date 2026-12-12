@@ -1,0 +1,46 @@
+UnifiedPSD.PoissonSixWideSigns.sixPrintedStationary (m t : ℝ) : ℝ
+UnifiedPSD.PoissonSixWideSigns.sixPrintedStationary_eq_original (m t : ℝ) :
+  sixPrintedStationary m t = 75 * sixStationary m t
+UnifiedPSD.PoissonSixWideSigns.six_printed_at_zero_negative {m : ℝ} (hm : m ∈ Icc (2264 / 1000) (2265 / 1000)) :
+  sixPrintedStationary m 0 < 0
+UnifiedPSD.PoissonSixWideSigns.six_printed_at_half_positive {m : ℝ} (hm : m ∈ Icc (2264 / 1000) (2265 / 1000)) :
+  0 < sixPrintedStationary m (1 / 2)
+UnifiedPSD.PoissonSixWideSigns.six_printed_at_three_fifths_negative {m : ℝ} (hm : m ∈ Icc (2264 / 1000) (2265 / 1000)) :
+  sixPrintedStationary m (3 / 5) < 0
+UnifiedPSD.PoissonSixWideSigns.six_printed_wide_interval_signs {m : ℝ} (hm : m ∈ Icc (2264 / 1000) (2265 / 1000)) :
+  sixPrintedStationary m 0 < 0 ∧ 0 < sixPrintedStationary m (1 / 2) ∧ sixPrintedStationary m (3 / 5) < 0
+UnifiedPSD.PoissonSixWideSigns.six_original_wide_interval_signs {m : ℝ} (hm : m ∈ Icc (2264 / 1000) (2265 / 1000)) :
+  sixStationary m 0 < 0 ∧ 0 < sixStationary m (1 / 2) ∧ sixStationary m (3 / 5) < 0
+UnifiedPSD.PoissonSixWideSigns.six_printed_mass_hasDerivAt (m t : ℝ) :
+  HasDerivAt (fun u => sixPrintedStationary u t) (20 - 6 * m + (18 - 4 * m) * t + (2 - 2 * m) * t ^ 2) m
+UnifiedPSD.PoissonSixWideSigns.six_printed_mass_derivative_formula (m t : ℝ) :
+  deriv (fun u => sixPrintedStationary u t) m = 20 - 6 * m + (18 - 4 * m) * t + (2 - 2 * m) * t ^ 2
+UnifiedPSD.PoissonSixWideSigns.six_printed_mass_derivative_bound {m t : ℝ} (hm : m ∈ Icc (2264 / 1000) (2265 / 1000))
+  (ht : t ∈ Icc 0 (3 / 5)) : 5 < 20 - 6 * m + (18 - 4 * m) * t + (2 - 2 * m) * t ^ 2
+UnifiedPSD.PoissonSixWideSigns.six_printed_mass_derivative_positive {m t : ℝ} (hm : m ∈ Icc (2264 / 1000) (2265 / 1000))
+  (ht : t ∈ Icc 0 (3 / 5)) : 0 < deriv (fun u => sixPrintedStationary u t) m
+'UnifiedPSD.PoissonSixWideSigns.sixPrintedStationary' depends on axioms: [propext, Classical.choice, Quot.sound]
+'UnifiedPSD.PoissonSixWideSigns.sixPrintedStationary_eq_original' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'UnifiedPSD.PoissonSixWideSigns.six_printed_at_zero_negative' depends on axioms: [propext, Classical.choice, Quot.sound]
+'UnifiedPSD.PoissonSixWideSigns.six_printed_at_half_positive' depends on axioms: [propext, Classical.choice, Quot.sound]
+'UnifiedPSD.PoissonSixWideSigns.six_printed_at_three_fifths_negative' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'UnifiedPSD.PoissonSixWideSigns.six_printed_wide_interval_signs' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'UnifiedPSD.PoissonSixWideSigns.six_original_wide_interval_signs' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'UnifiedPSD.PoissonSixWideSigns.six_printed_mass_hasDerivAt' depends on axioms: [propext, Classical.choice, Quot.sound]
+'UnifiedPSD.PoissonSixWideSigns.six_printed_mass_derivative_formula' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'UnifiedPSD.PoissonSixWideSigns.six_printed_mass_derivative_bound' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'UnifiedPSD.PoissonSixWideSigns.six_printed_mass_derivative_positive' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]

@@ -1,0 +1,571 @@
+{
+  "schema": "poisson-semantic-claim-inventory-v1",
+  "date": "2026-12-12",
+  "repository": "jtraverso/poisson-matchings",
+  "original_commit": "b36f9d30eed01e28f190079b8a2dd646171d9695",
+  "numbered_statements": 9,
+  "numbered_statement_names": [
+    "Lemma2.1",
+    "Theorem2.2",
+    "Corollary2.3",
+    "Corollary2.4",
+    "Theorem3.1",
+    "Theorem3.2",
+    "Corollary3.3",
+    "Theorem4.1",
+    "Lemma5.1"
+  ],
+  "scope": "Final semantic inventory. The nine numbered statements and independent locally proved claims have sufficient public Lean endpoints. Internal proof routes, external context and research questions are classified separately. The integrator records the independent rebuild/export gate.",
+  "rows": [
+    {
+      "id": "L2.1",
+      "statement": "Weighted matching-coefficient bound and simultaneous attainment",
+      "manuscript_location": "Lemma 2.1; equation(2)",
+      "status": "CERT_LEAN",
+      "endpoints": [
+        "PoissonMatching.weighted_clique_bound",
+        "PoissonMatching.weighted_coefficient_simultaneous_attainment"
+      ],
+      "reduction": "The bound applies to the general compatibility relation. One nonnegative activity of total A on any nonempty compatible family attains every coefficient simultaneously. A maximum matching gives exactly the manuscript hypothesis s>=1.",
+      "scope": "manuscript claim",
+      "receipt": "../remaining-interfaces/REMAINING-INTERFACES-LEAN-AUDIT.json"
+    },
+    {
+      "id": "T2.2",
+      "statement": "Uniform perfect matching: Poisson comparison iff marked rank≤r−1",
+      "manuscript_location": "Theorem 2.2",
+      "status": "CERT_LEAN",
+      "endpoints": [
+        "PoissonRoute.perfect_pairing_poisson_iff_no_marked_perfect",
+        "PoissonRoute.equipartition_pushforward_uniform"
+      ],
+      "reduction": "No marked perfect matching is equivalent to rank≤r−1 because every matching on2r vertices has at mostr edges. Uniform permutation pushforward is proved uniform.",
+      "scope": "manuscript claim"
+    },
+    {
+      "id": "C2.3",
+      "statement": "Odd graph: arbitrary prescribed smaller marginals and weighted positive exponential moment",
+      "manuscript_location": "Corollary 2.3",
+      "status": "CERT_LEAN",
+      "endpoints": [
+        "PoissonRoute.odd_exact_rounding_exponential"
+      ],
+      "reduction": "Public endpoint retains the explicit normalized law, exact heterogeneous marginals and mass, and proves the weighted exponential inequality for every edge weight in[0,1] and every nonnegative parameter. All hypotheses are those of odd_exact_rounding; no scalar common marginal is imposed.",
+      "scope": "manuscript claim",
+      "receipt": "../auxiliary/AUXILIARY-LEAN-AUDIT.json",
+      "formal_revision": "2026-12-12"
+    },
+    {
+      "id": "U-K5",
+      "statement": "Positive covariance and nonreal hit-polynomial zeros on K5",
+      "manuscript_location": "After Corollary2.3",
+      "status": "CERT_LEAN",
+      "endpoints": [
+        "PoissonRoute.k5_positive_covariance_nonreal_hit_example"
+      ],
+      "reduction": "Uses the actual uniform-pairing model with one dummy vertex removed, concrete disjoint observed edges, both marginals1/5, joint1/15, covariance2/75, exact hit polynomial, discriminant−8/75, positivity on the real line, an explicit complex zero and proof every complex zero is nonreal; also full observed Poisson comparison.",
+      "scope": "manuscript claim",
+      "receipt": "../auxiliary/AUXILIARY-LEAN-AUDIT.json",
+      "formal_revision": "2026-12-12"
+    },
+    {
+      "id": "C2.4",
+      "statement": "Rank criteria for equipartitions and transversals",
+      "manuscript_location": "Corollary 2.4",
+      "status": "CERT_LEAN",
+      "endpoints": [
+        "PoissonRoute.equipartition_floor_iff",
+        "PoissonRoute.transversal_poisson_rank_iff",
+        "PoissonRoute.three_classes_half_iff"
+      ],
+      "reduction": "Natural division is the displayed floor. d=1 transversal case plus intrinsic rank bound gives threshold n; d=2 gives floor(n/2).",
+      "scope": "manuscript claim"
+    },
+    {
+      "id": "U-VERTEX",
+      "statement": "Common perfect-test means iff p_uv=b_u+b_v",
+      "manuscript_location": "Section3 introductory paragraphs",
+      "status": "CERT_LEAN",
+      "endpoints": [
+        "PoissonRoute.perfect_weight_constant_iff_vertex_potentials"
+      ],
+      "reduction": "Arbitrary real edge weights, r≥2; signed vertex potentials allowed. No uniform marginal assumption.",
+      "scope": "manuscript claim"
+    },
+    {
+      "id": "U-AVERAGE",
+      "statement": "Average perfect-test mean m/(2r−1) and binomial hit formula for a partial matching",
+      "manuscript_location": "Section3 equation(4)",
+      "status": "CERT_LEAN",
+      "endpoints": [
+        "PoissonRoute.uniform_test_binomial_moment_partial"
+      ],
+      "reduction": "Endpoint accepts any compatible partial matching, not only perfect matchings; j=1 yields the mean identity.",
+      "scope": "manuscript claim"
+    },
+    {
+      "id": "T3.1-EQUIV",
+      "statement": "All admissible laws iff scalar comparison iff adjacent-layer construction",
+      "manuscript_location": "Theorem3.1, parts1–3",
+      "status": "CERT_LEAN",
+      "endpoints": [
+        "PoissonRoute.general_common_mean_mass_iff",
+        "PoissonRoute.general_layer_poisson_iff"
+      ],
+      "reduction": "GeneralAdmitsMass quantifies arbitrary finite probability spaces and partial matching samples, actual edge marginals, common perfect-test means, and all nonnegative activities. No cap or uniform marginals is assumed of competitors.",
+      "scope": "manuscript claim"
+    },
+    {
+      "id": "T3.1-LAW",
+      "statement": "Explicit adjacent-layer law has stated mass, marginals and deletion probabilities",
+      "manuscript_location": "Theorem3.1 construction",
+      "status": "CERT_LEAN",
+      "endpoints": [
+        "PoissonRoute.general_layer_parameters",
+        "PoissonRoute.general_layer_full_card_iff_none",
+        "PoissonRoute.general_layer_retained_all_probability"
+      ],
+      "reduction": "The original law has the stated normalization, mass and marginals. The public event identity proves its probability of retaining all r edges is mu-(r-1). Each matching edge has two endpoints, so uniform vertex deletion chooses an edge uniformly.",
+      "scope": "manuscript claim",
+      "receipt": "../remaining-interfaces/REMAINING-INTERFACES-LEAN-AUDIT.json"
+    },
+    {
+      "id": "T3.1-OPT",
+      "statement": "Attained global optimum θr strictly between r−1 andr",
+      "manuscript_location": "Theorem3.1 final paragraph",
+      "status": "CERT_LEAN",
+      "endpoints": [
+        "PoissonRoute.general_common_mean_optimum"
+      ],
+      "reduction": "IsGreatest is over all GeneralAdmitsMass values, not merely the displayed top interval. The optimizer uses the same law and original actual marginals.",
+      "scope": "manuscript claim"
+    },
+    {
+      "id": "U-THIN",
+      "statement": "Independent thinning of a uniform perfect matching has maximal massr−1",
+      "manuscript_location": "After Theorem3.1",
+      "status": "CERT_LEAN",
+      "endpoints": [
+        "PoissonRoute.independent_thinning_sharp_mass"
+      ],
+      "reduction": "Arbitrary retention probabilities in[0,1], no common-mean premise. Gives universal bound and a vertex-deletion witness.",
+      "scope": "manuscript claim"
+    },
+    {
+      "id": "U-UNCAPPED",
+      "statement": "Without common means or cap, maximum massr is attained by a deterministic perfect matching",
+      "manuscript_location": "After Theorem3.1",
+      "status": "CERT_LEAN",
+      "endpoints": [
+        "PoissonRoute.unrestricted_mass_isGreatest"
+      ],
+      "reduction": "UnrestrictedAdmitsMass quantifies arbitrary finite matching laws with their actual marginals and full comparison, without common-test means or a cap. Endpoint proves IsGreatest at rankr and supplies a deterministic perfect matching witness.",
+      "scope": "manuscript claim",
+      "receipt": "../auxiliary/AUXILIARY-LEAN-AUDIT.json",
+      "formal_revision": "2026-12-12"
+    },
+    {
+      "id": "T3.2-K4",
+      "statement": "θ2=3−sqrt3 and strict scalar comparison at positive activity",
+      "manuscript_location": "Theorem3.2 first sentence",
+      "status": "CERT_LEAN",
+      "endpoints": [
+        "UnifiedPSD.PoissonManuscriptInterfaces.actual_four_vertex_optimum"
+      ],
+      "reduction": "Direct equality for the original global theta at rank 2 and strict comparison for every positive activity. Original maximality and scalar classification discharge all extra premises.",
+      "scope": "manuscript claim",
+      "receipt": "../remaining-interfaces/REMAINING-INTERFACES-LEAN-AUDIT.json"
+    },
+    {
+      "id": "T3.2-Q",
+      "statement": "Strict quadratic obstruction θr<qr forr≥3",
+      "manuscript_location": "Theorem3.2 final sentence",
+      "status": "CERT_LEAN",
+      "endpoints": [
+        "UnifiedPSD.PoissonManuscriptInterfaces.manuscript_quadratic_bound_identity",
+        "UnifiedPSD.PoissonManuscriptInterfaces.optimal_mass_lt_manuscript_quadratic_bound"
+      ],
+      "reduction": "The literal printed radical r-1+1/(2+sqrt(2+1/(r-1))) is identified with the previous radical form. The strict bound is applied to the original global theta for every r>=3.",
+      "scope": "manuscript claim",
+      "receipt": "../remaining-interfaces/REMAINING-INTERFACES-LEAN-AUDIT.json"
+    },
+    {
+      "id": "T3.2-EXIST",
+      "statement": "Existence and tangency of a positive contact for everyr≥3",
+      "manuscript_location": "Theorem3.2 general clause",
+      "status": "CERT_LEAN",
+      "endpoints": [
+        "UnifiedPSD.GeneralMassContact.exists_stationary_contact"
+      ],
+      "reduction": "Uses theta from general_common_mean_optimum; positive contact is derived by compactness of infeasible tests. Not assumed. This source belongs to frozen PaperIV sourceA, not original Poissonv1.0.",
+      "scope": "manuscript claim",
+      "formal_revision": "2026-12-12"
+    },
+    {
+      "id": "T3.2-UNIQUE",
+      "statement": "Exactly one positive contact for everyr≥3",
+      "manuscript_location": "Theorem3.2 general clause",
+      "status": "CERT_LEAN",
+      "endpoints": [
+        "UnifiedPSD.GeneralContactUniqueness.existsUniqueTheta",
+        "UnifiedPSD.GeneralContactUniqueness.theta_positive_contact_unique"
+      ],
+      "reduction": "Strict quadratic obstruction implies d>1/2, Descartes bounds positive stationary roots by2; Rolle plus two hypothetical positive contacts would give3. No numerical box or finite-rank restriction.",
+      "scope": "manuscript claim",
+      "formal_revision": "2026-12-12"
+    },
+    {
+      "id": "T3.2-TRANS",
+      "statement": "Both θr andtr transcendental for everyr≥3",
+      "manuscript_location": "Theorem3.2 general clause",
+      "status": "CERT_LEAN",
+      "endpoints": [
+        "UnifiedPSD.GeneralActivityContact.contact_coordinates_transcendental",
+        "UnifiedPSD.GeneralActivityContact.exists_optimal_contact_transcendental",
+        "UnifiedPSD.PoissonGeneralContactClosure.unique_tangent_transcendental_contact"
+      ],
+      "reduction": "Algebraicity of t makes stationary relation a nonzero quadratic with algebraic coefficients in m, forcing m algebraic and contradicting mass transcendence. Joint endpoint assumes only r≥3, not existence or stationarity.",
+      "scope": "manuscript claim",
+      "formal_revision": "2026-12-12"
+    },
+    {
+      "id": "C3.3-BOUNDS",
+      "statement": "Both finite lower bounds and explicit upper bound",
+      "manuscript_location": "Corollary3.3",
+      "status": "CERT_LEAN",
+      "endpoints": [
+        "PoissonRoute.common_mean_gain_bounds"
+      ],
+      "reduction": "Bounds apply to supremum over all GeneralAdmitsMass laws; lower forr≥2, upper forr≥5. quarterGain=1/(32sqrt(sqrt r)).",
+      "scope": "manuscript claim"
+    },
+    {
+      "id": "C3.3-ORDER",
+      "statement": "Optimal excess has orderr^(−1/4)",
+      "manuscript_location": "Corollary3.3 final sentence",
+      "status": "CERT_LEAN",
+      "endpoints": [
+        "PoissonRoute.common_mean_gain_order",
+        "PoissonRoute.optimalCommonMass_isGreatest"
+      ],
+      "reduction": "Actual asymptotic Θ predicate with atTop on naturalr; no need for general contact uniqueness/transcendence.",
+      "scope": "manuscript claim"
+    },
+    {
+      "id": "U-ASYM-LIMIT",
+      "statement": "Rescaled explicit upper bound tends8/3",
+      "manuscript_location": "After Corollary3.3",
+      "status": "CERT_LEAN",
+      "endpoints": [
+        "PoissonRoute.rescaled_common_mean_upper_tendsto"
+      ],
+      "reduction": "Exact Filter.Tendsto statement for the displayed upper bound multiplied bysqrt(sqrt r), along natural ranks, with limit8/3. Does not assert convergence of the actual optimal excess.",
+      "scope": "manuscript claim",
+      "receipt": "../auxiliary/AUXILIARY-LEAN-AUDIT.json",
+      "formal_revision": "2026-12-12"
+    },
+    {
+      "id": "U-CAP",
+      "statement": "Under marginals≤1/7 and full comparison, K8mass<3.460241 without common means",
+      "manuscript_location": "Section3.2",
+      "status": "CERT_LEAN",
+      "endpoints": [
+        "PoissonRoute.eight_capped_mass_residual_tuned"
+      ],
+      "reduction": "Endpoint assumes arbitrary finite law and only perfect tests at21/10 and25/12; full comparison implies those two tests. No common-mean premise.",
+      "scope": "manuscript claim"
+    },
+    {
+      "id": "U-CAP-RATIONAL",
+      "statement": "Exact105-test counts and >4×10^(−7) contradiction at m0",
+      "manuscript_location": "Section3.2 displayed bound",
+      "status": "CERT_LEAN",
+      "endpoints": [
+        "PoissonRoute.eight_perfect_residual_laplace",
+        "PoissonRoute.eight_three_caps_laplace_bound",
+        "UnifiedPSD.PoissonNumericalAuxiliary.capAffine_profile_identity",
+        "UnifiedPSD.PoissonNumericalAuxiliary.cap_profile_printed_margin"
+      ],
+      "reduction": "Original public profile theorems certify the exact 105-test expression. The bridge identifies capAffine with literal H4 at 25/12; the final public theorem proves the strict margin >4*10^-7 at m0=3.460241 against the exact envelope.",
+      "scope": "manuscript claim",
+      "receipt": "../cap-profile-bridge/CAP-PROFILE-BRIDGE-AUDIT.json"
+    },
+    {
+      "id": "U-CAP-ROOT",
+      "statement": "One-activity envelope equality near3.4602400615266592",
+      "manuscript_location": "EndSection3.2",
+      "status": "CERT_LEAN",
+      "endpoints": [
+        "UnifiedPSD.PoissonNumericalAuxiliary.capEnvelope_identity",
+        "UnifiedPSD.PoissonNumericalAuxiliary.capGap_strictMono",
+        "UnifiedPSD.PoissonNumericalAuxiliary.cap_envelope_unique_root",
+        "UnifiedPSD.PoissonNumericalAuxiliary.cap_root_printed_precision"
+      ],
+      "reduction": "The exact envelope has one equality point on [24/7,25/7], strictly inside (3.46024006152665915,3.46024006152665925). The printed 16-decimal rounding follows. This is not the open cap-only optimum.",
+      "scope": "manuscript claim",
+      "receipt": "../numerical-auxiliary/AUXILIARY-NUMERICAL-LEAN-AUDIT.json"
+    },
+    {
+      "id": "U-K6-SHAPE",
+      "statement": "Six-vertex stationary polynomial: full printed interval signs and mass derivative; contact localization",
+      "manuscript_location": "Section4 six-vertex analysis",
+      "status": "CERT_LEAN",
+      "endpoints": [
+        "UnifiedPSD.PoissonSixWideSigns.sixPrintedStationary_eq_original",
+        "UnifiedPSD.PoissonSixWideSigns.six_printed_wide_interval_signs",
+        "UnifiedPSD.PoissonSixWideSigns.six_original_wide_interval_signs",
+        "UnifiedPSD.PoissonSixWideSigns.six_printed_mass_hasDerivAt",
+        "UnifiedPSD.PoissonSixWideSigns.six_printed_mass_derivative_positive",
+        "PoissonRoute.six_common_mean_optimum_contact",
+        "UnifiedPSD.PoissonNumerical.actual_k6_printed_precision"
+      ],
+      "reduction": "The new public polynomial equals exactly 75 times the original sixStationary. Its signs at 0,1/2,3/5 are negative, positive, negative for every mass in the full closed printed interval [2.264,2.265]. The actual mass derivative has the printed formula and is strictly greater than 5 throughout [2.264,2.265] x [0,3/5], including endpoints. These literal calculations accompany the already complete public proofs of the contact and precise cells; the root-isolation proof is unchanged.",
+      "scope": "literal manuscript polynomial calculation and certified contact localization",
+      "receipt": "../k6-wide-signs/K6-WIDE-SIGNS-LEAN-AUDIT.json"
+    },
+    {
+      "id": "U-K6-FINE",
+      "statement": "Printed36-place mass and30-place contact intervals",
+      "manuscript_location": "Section4 six-vertex numerical paragraph",
+      "status": "CERT_LEAN",
+      "endpoints": [
+        "UnifiedPSD.PoissonNumerical.actual_k6_printed_precision",
+        "UnifiedPSD.PoissonNumerical.printed_interval_widths"
+      ],
+      "reduction": "The new actual_k6_printed_precision proves the literal36/30-place cells for the original GraphEvenClique.theta. The source and receipt are matched in NUMERICAL-SEMANTIC-REVIEW.json; the old coarser boxes are no longer the only formal evidence.",
+      "scope": "manuscript claim",
+      "formal_revision": "2026-12-12"
+    },
+    {
+      "id": "U-TABLE",
+      "statement": "Six-place rounded comparison table forK4,K6,K8",
+      "manuscript_location": "Table1",
+      "status": "CERT_LEAN",
+      "endpoints": [
+        "UnifiedPSD.PoissonManuscriptInterfaces.actual_four_vertex_optimum",
+        "UnifiedPSD.PoissonManuscriptInterfaces.quadratic_bound_two",
+        "UnifiedPSD.PoissonManuscriptInterfaces.six_and_eight_mass_contact_rounding",
+        "UnifiedPSD.PoissonManuscriptInterfaces.quadratic_bound_table_rounding"
+      ],
+      "reduction": "Every table entry has an explicit conclusion: exact K4 mass and quadratic bound, no positive K4 contact by strict comparison, actual K6/K8 optimal masses and contacts, and the two quadratic bounds. All six decimals have absolute error strictly below 1/(2*10^6).",
+      "scope": "manuscript claim",
+      "receipt": "../remaining-interfaces/REMAINING-INTERFACES-LEAN-AUDIT.json"
+    },
+    {
+      "id": "T4.1",
+      "statement": "K8actual optimum: unique tangent contact, displayed wide boxes, both transcendental",
+      "manuscript_location": "Theorem4.1",
+      "status": "CERT_LEAN",
+      "endpoints": [
+        "PoissonRoute.eight_common_mean_optimum_contact",
+        "PoissonRoute.eight_threshold_contact_transcendental"
+      ],
+      "reduction": "Covers arbitrary laws with common means, explicit feasible witness and unique positive contact. Contact theorem's threshold-iff premise is discharged by the threshold construction.",
+      "scope": "manuscript claim"
+    },
+    {
+      "id": "U-K8-SIGNS",
+      "statement": "Quartic stationary polynomial, six exact signs and3simple roots",
+      "manuscript_location": "Theorem4.1 proof",
+      "status": "INTERNAL_LEAN_STEP",
+      "endpoints": [
+        "PoissonRoute.eight_threshold_unique_contact"
+      ],
+      "reduction": "Private critical_points and Bernstein-sign lemmas in Contact prove all six signs throughout the printed mass interval and isolate three distinct roots. These are kernel-checked internal steps of the complete public contact proof. They are not represented as independently exported endpoints.",
+      "scope": "internal proof steps of the public eight-vertex contact theorem"
+    },
+    {
+      "id": "U-K8-MARGINS",
+      "statement": "Degree20 exponential margins after32root bisections",
+      "manuscript_location": "Theorem4.1 proof, Isolating the mass",
+      "status": "CERT_LEAN",
+      "endpoints": [
+        "UnifiedPSD.PoissonNumericalAuxiliary.quartic_dyadic32_lower_bracket",
+        "UnifiedPSD.PoissonNumericalAuxiliary.quartic_dyadic32_upper_bracket",
+        "UnifiedPSD.PoissonNumericalAuxiliary.quartic_dyadic32_width",
+        "UnifiedPSD.PoissonNumericalAuxiliary.quartic_printed_lower_margin",
+        "UnifiedPSD.PoissonNumericalAuxiliary.quartic_printed_upper_margin"
+      ],
+      "reduction": "Exact original 32-step dyadic indices, containment, signs and widths are certified. The literal S20 and geometric T20 give margins >10^-13 and >4*10^-14. taylorLower21 sums degrees zero through twenty.",
+      "scope": "manuscript claim",
+      "receipt": "../numerical-auxiliary/AUXILIARY-NUMERICAL-LEAN-AUDIT.json"
+    },
+    {
+      "id": "U-K8-ELIM",
+      "statement": "P(m,t)=0 polynomial elimination at positive stationary contact",
+      "manuscript_location": "Theorem4.1 final proof paragraph",
+      "status": "CERT_LEAN",
+      "endpoints": [
+        "UnifiedPSD.PoissonNumericalAuxiliary.stationary_identity",
+        "UnifiedPSD.PoissonNumericalAuxiliary.stationary_derivative_identity"
+      ],
+      "reduction": "Public identities for every real m,t give stationary8=-P/735 and Ht-(m/7)H=-tP/735 with the exact printed C2,C1,C0. At a positive tangent contact these identities give P=0.",
+      "scope": "manuscript claim",
+      "receipt": "../numerical-auxiliary/AUXILIARY-NUMERICAL-LEAN-AUDIT.json"
+    },
+    {
+      "id": "U-BISECTION",
+      "statement": "Nested rational bounds, gap10^(−12)2^(−n), limitsθ",
+      "manuscript_location": "Section4.1 first paragraph",
+      "status": "CERT_LEAN",
+      "endpoints": [
+        "PoissonRoute.eight_common_mean_bisection"
+      ],
+      "reduction": "Formal bracket is a noncomputable classical recursive definition with proved enclosure, gap and convergence. It is not an extracted executable sign algorithm.",
+      "scope": "manuscript claim"
+    },
+    {
+      "id": "U-SIGN-DECISION",
+      "statement": "Finite-precision sign decisions at rational bisection midpoints",
+      "manuscript_location": "Section4.1 first paragraph",
+      "status": "CERT_LEAN",
+      "endpoints": [
+        "UnifiedPSD.PoissonSignPrecision.finite_precision_decision",
+        "UnifiedPSD.PoissonSignPrecision.rational_stationary_separating_enclosures",
+        "UnifiedPSD.PoissonSignPrecision.eight_midpoint_finite_sign_decision"
+      ],
+      "reduction": "For every actual rational midpoint, the unique stationary root and a finite N are derived. For all n>=N, every rational approximation pair with errors <=2^-n yields a defined correct Option Bool: true iff eightOuterTest and false iff its negation. Suitable rational centers exist. No external approximation program or complexity bound is claimed verified.",
+      "scope": "manuscript claim",
+      "receipt": "../sign-precision/SIGN-PRECISION-LEAN-AUDIT.json"
+    },
+    {
+      "id": "U-NEWTON",
+      "statement": "Smaller quadratic root branch, Pm<−90, Pt>9/10 and derivative identities",
+      "manuscript_location": "Section4.1 numerical iteration",
+      "status": "CERT_LEAN",
+      "endpoints": [
+        "UnifiedPSD.PoissonNumericalAuxiliary.newton_rectangle_partials",
+        "UnifiedPSD.PoissonNumericalAuxiliary.newton_branch_spec",
+        "UnifiedPSD.PoissonNumericalAuxiliary.newton_smaller_root_formula",
+        "UnifiedPSD.PoissonNumericalAuxiliary.massBranch_hasDerivAt",
+        "UnifiedPSD.PoissonNumericalAuxiliary.contactBranch_hasDerivAt"
+      ],
+      "reduction": "Pm<-90 and Pt>9/10 hold throughout the closed rectangle. The explicit smaller root has positive discriminant and denominator and lies in (3.256,3.257) for t in [1.581,1.582]. Both printed derivative identities include endpoints; existence, branch and differentiability are derived.",
+      "scope": "manuscript claim",
+      "receipt": "../numerical-auxiliary/AUXILIARY-NUMERICAL-LEAN-AUDIT.json"
+    },
+    {
+      "id": "U-RESIDUAL",
+      "statement": "sup||I−JDF||∞<1/10 and residual error≤10/9||JF(x0)||∞",
+      "manuscript_location": "Section4.1 residual paragraph",
+      "status": "CERT_LEAN",
+      "endpoints": [
+        "UnifiedPSD.PoissonNumericalAuxiliary.hasFDerivAt_contactF",
+        "UnifiedPSD.PoissonNumericalAuxiliary.remainderDF_identity",
+        "UnifiedPSD.PoissonNumericalAuxiliary.contact_jacobian_entries",
+        "UnifiedPSD.PoissonNumericalAuxiliary.remainderDF_norm_bound",
+        "UnifiedPSD.PoissonNumericalAuxiliary.printed_jacobian_sup_bound",
+        "UnifiedPSD.PoissonNumericalAuxiliary.contact_residual_error_bound",
+        "UnifiedPSD.PoissonNumericalAuxiliary.exists_optimal_contact_residual_certificate"
+      ],
+      "reduction": "The actual Frechet derivative of printed F and exact J gives entries bounded by 1/25, maximum operator norm <=2/25, and strict supremum <1/10. The residual estimate with factor 10/9 holds for any zero and initial point in the box; the actual optimal contact witness is derived from certified cells and classification.",
+      "scope": "manuscript claim",
+      "receipt": "../numerical-auxiliary/AUXILIARY-NUMERICAL-LEAN-AUDIT.json"
+    },
+    {
+      "id": "U-K8-FINE",
+      "statement": "K8rounded24digits and105-place enclosures",
+      "manuscript_location": "Section4.1 final numerical paragraph",
+      "status": "CERT_LEAN",
+      "endpoints": [
+        "UnifiedPSD.PoissonNumerical.actual_k8_printed_precision",
+        "UnifiedPSD.PoissonNumerical.printed_interval_widths",
+        "UnifiedPSD.PoissonNumerical.k8_printed_rounding"
+      ],
+      "reduction": "The new actual_k8_printed_precision proves both literal105-place cells for the original GraphEvenClique.theta. printed_interval_widths and k8_printed_rounding certify widths and24-place rounding. Independent direct root/Taylor proof; does not claim formalization of the matrix residual route.",
+      "scope": "manuscript claim",
+      "formal_revision": "2026-12-12"
+    },
+    {
+      "id": "L5.1-LAPLACE",
+      "statement": "Scale-two lower Laplace bound",
+      "manuscript_location": "Lemma5.1 first sentence",
+      "status": "CERT_LEAN",
+      "endpoints": [
+        "PoissonRoute.perfect_weight_lower_laplace"
+      ],
+      "reduction": "Allw∈[0,1], allt≥0, uniform perfect pairing, original mean. Direct switching proof; Roos is not a premise.",
+      "scope": "manuscript claim"
+    },
+    {
+      "id": "L5.1-CHERNOFF",
+      "statement": "Lower Chernoff bound includingq=0 and zero-score probability",
+      "manuscript_location": "Lemma5.1 remaining assertions",
+      "status": "CERT_LEAN",
+      "endpoints": [
+        "PoissonRoute.perfect_weight_lower_chernoff",
+        "PoissonRoute.perfect_weight_zero_score_bound"
+      ],
+      "reduction": "The first quantified endpoint gives the estimate for 0<q<=1. The second directly bounds the event X<=0 and covers q=0. These complementary public conclusions use the direct switching proof.",
+      "scope": "manuscript claim"
+    },
+    {
+      "id": "U-GAUSSIAN",
+      "statement": "Gaussian comparison and transfer to unthinned odd matching",
+      "manuscript_location": "Section5 afterLemma5.1",
+      "status": "CERT_LEAN",
+      "endpoints": [
+        "PoissonRoute.perfect_weight_lower_gaussian",
+        "PoissonRoute.perfect_weight_lower_laplace"
+      ],
+      "reduction": "The Gaussian estimate is a public theorem for arbitrary edge weights in [0,1]. The odd law is the restriction of the uniform perfect law; zero weight on dummy edges gives exactly its score and mean, so the same quantified theorem applies.",
+      "scope": "manuscript claim"
+    },
+    {
+      "id": "U-ROOS",
+      "statement": "Two-sided λ∈R scale-two moment bound with intermediate hafnian factor",
+      "manuscript_location": "Section5 comparison paragraph",
+      "status": "BIBLIOGRAPHIC_CONTEXT",
+      "endpoints": [],
+      "reduction": "Roos Cor2.1 Eq(42), arXiv1906.06176v2 printedp15: substitute z_uv=exp(λw_uv), divide by perfect matching count, then chord inw and1+x≤exp x. Independent external comparison, not needed by Lemma5.1 or any numbered theorem; no local Lean endpoint located.",
+      "scope": "explicitly attributed external comparison, not a local contribution or local coverage gate"
+    },
+    {
+      "id": "OPEN-ASYM",
+      "statement": "Whetherr^(1/4)x_r has a limit",
+      "manuscript_location": "AfterCorollary3.3",
+      "status": "OPEN_RESEARCH",
+      "endpoints": [],
+      "reduction": "Explicitly open research question. No claim of proof.",
+      "scope": "explicit research question"
+    },
+    {
+      "id": "OPEN-CAP",
+      "statement": "Exact optimum under marginal cap alone onK8",
+      "manuscript_location": "EndSection3.2",
+      "status": "OPEN_RESEARCH",
+      "endpoints": [],
+      "reduction": "Explicitly unknown;3.460241 is a strict upper bound and3.4602400615266592 belongs to one fixed-activity envelope.",
+      "scope": "explicit research question"
+    }
+  ],
+  "component_gate": "PASS",
+  "integrated_gate": "RECORDED_SEPARATELY_BY_INTEGRATED_REBUILD",
+  "status_definitions": {
+    "CERT_LEAN": "Public endpoints jointly have the required hypotheses and conclusions, with successful component receipts and semantic review.",
+    "INTERNAL_LEAN_STEP": "Private kernel-checked steps inside a public proof, not separate exported statements.",
+    "BIBLIOGRAPHIC_CONTEXT": "Explicitly attributed external result, independent of local contributions and the local coverage gate.",
+    "OPEN_RESEARCH": "Explicit research question, not an assertion of completed proof."
+  },
+  "status_counts": {
+    "CERT_LEAN": 37,
+    "INTERNAL_LEAN_STEP": 1,
+    "BIBLIOGRAPHIC_CONTEXT": 1,
+    "OPEN_RESEARCH": 2
+  },
+  "checked_component_receipts": {
+    "auxiliary/AUXILIARY-LEAN-AUDIT.json": "520fda62833331df895f18092b9a82fce3bc89d48c1b8aa98230bc2335e0be5e",
+    "numerical/NUMERICAL-LEAN-AUDIT.json": "10d53580e97583c299a5d04ee90e54c33d5be095d643dde4cce21672efa3f878",
+    "numerical-auxiliary/AUXILIARY-NUMERICAL-LEAN-AUDIT.json": "074de7bc9fab4bdb58e8a00a680a6a92b677d525a5c1b82e0dedef1074191312",
+    "cap-profile-bridge/CAP-PROFILE-BRIDGE-AUDIT.json": "ece1945f683cbedd2b2db09c59cab9d2c1d8ed745fb76466bd4abac8badd5580",
+    "sign-precision/SIGN-PRECISION-LEAN-AUDIT.json": "d4fa9229602a3f40974a9f327e64b38e56ca8584453fca783567f6b58c55e336",
+    "remaining-interfaces/REMAINING-INTERFACES-LEAN-AUDIT.json": "14bde2d157d8ab67f2f969075a65acfae1f96b5cd04be81bb3ffcce5dfaa6302",
+    "scope-review/GENERAL-CONTACT-SEMANTIC-RECEIPT.json": "0ec3e52a304fb5d8c58714510acd2572ceec1afec78174aa7f2c77eab839131e",
+    "scope-review/NUMERICAL-SEMANTIC-REVIEW.json": "e22e005ccff7e3230b1caf52419f3566bf66d02bf589213d8b3b3e524bfe13c8",
+    "scope-review/NUMERICAL-AUXILIARY-SEMANTIC-REVIEW.json": "83df34358da614087ee3deb414a3dc24185f8cc1133bdb0a3b8ec4d3f1a8fd7d",
+    "scope-review/SIGN-PRECISION-SEMANTIC-REVIEW.json": "55c5fd23c8a6a471fa1bc67b5676064fa92cc3b258402c54735ba1a6e0ecd900",
+    "scope-review/REMAINING-INTERFACES-SEMANTIC-REVIEW.json": "59e796201b32eab5841297e8a7c642422d0f71c23f207b1173f8c33f8d46faf8",
+    "k6-wide-signs/K6-WIDE-SIGNS-LEAN-AUDIT.json": "81413d719e2b48cfe5ff16e9cee3cccb569b8e1344fb7a2ee9dbde4d4c63bbe1",
+    "scope-review/K6-WIDE-SIGNS-SEMANTIC-REVIEW.json": "8fe146679bc9840be5d120a19e48feaa9d591c94bc44148bb3dfbb575c7adb0c"
+  }
+}

@@ -1,9 +1,20 @@
-/-! Public entry point for the unchanged v1.0 source and verified supplement. -/
+/- Public entry point for the unchanged v1.0 source and verified supplement. -/
 import AllocationPrinciple
 import BookEdges
 import BookGraphCoordinates
+import CapEnvelopeCertificates
+import CapEnvelopeModels
+import CapEnvelopeRoot
+import CapProfileBridge
+import CoefficientAttainment
+import ContactDerivatives
+import ContactExponential
+import ContactIntervals
+import ContactModels
+import ContactResidualWitness
 import DiagonalCouplingMaximum
 import DiagonalCouplingSupport
+import DyadicSignSeparation
 import EdgeLawTransport
 import EightPrintedPrecision
 import ExpPolynomialTangency
@@ -26,7 +37,11 @@ import GraphPoweredRetention
 import GraphReciprocal
 import GraphRetention
 import GraphTriangle
+import IntervalCertificates
 import K5Example
+import LayerRetention
+import ManuscriptNumericalTable
+import NewtonBranch
 import NumericalArithmetic
 import NumericalConstants
 import NumericalOptima
@@ -121,16 +136,16 @@ import PoissonGeneralActivity
 import PoissonGeneralContactClosure
 import PoissonGeneralUniqueness
 import PoissonGraphBridge
+import PoissonMidpointSign
 import PositiveContactCompact
 import QuadraticAlgebraicity
+import QuarticMargins
 import ReciprocalProposals
 import RescaledUpperLimit
+import ResidualJacobian
 import SixPrintedPrecision
+import SixWideStationarySigns
 import Solution
-import Specification.Bisection
-import Specification.LayerProfile
-import Specification.Ray
-import Specification.SixStationary
 import TwoMomentReduction
 import UnifiedPSD.BlockComposition
 import UnifiedPSD.BookPoisson

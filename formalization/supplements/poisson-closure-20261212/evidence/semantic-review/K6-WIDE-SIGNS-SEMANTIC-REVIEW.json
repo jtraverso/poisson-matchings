@@ -1,0 +1,27 @@
+{
+  "schema": "poisson-k6-wide-signs-semantic-review-v1",
+  "status": "PASS",
+  "date": "2026-12-12",
+  "claim": "U-K6-SHAPE",
+  "component_audit_sha256": "81413d719e2b48cfe5ff16e9cee3cccb569b8e1344fb7a2ee9dbde4d4c63bbe1",
+  "component_frozen_manifest_sha256": "571792010dbc8bf0d05add8cb22d6820d72c3fc78f797297bda3da15dd116f86",
+  "manuscript_sha256": "748dc14f6d372514ace20add4375f67ed716e091164c377cec94303cceb4c686",
+  "checked_file_count": 32,
+  "public_declarations": 11,
+  "public_theorems": 10,
+  "public_definitions": 1,
+  "semantic_findings": [
+    "The literal manuscript polynomial is exactly 75 times the original PoissonRoute.sixStationary; the positive normalization preserves all signs.",
+    "All three signs at zero, one half and three fifths hold for every mass in the full closed printed interval [2.264,2.265], not just at its endpoints or in the narrower contact box.",
+    "HasDerivAt proves the actual mass derivative with exactly the printed formula for all real mass and activity.",
+    "The derivative is strictly greater than 5 throughout the complete closed rectangle [2.264,2.265] x [0,3/5], including every boundary point. This is stronger than the printed positivity.",
+    "The public client imports only the new public module and checks every declaration and axiom closure, with three literal examples. No broad-interval sign premise remains.",
+    "This component certifies the literal wide polynomial calculation. The already certified root isolation, optimum and contact cells retain their existing proofs."
+  ],
+  "sufficient_public_endpoints": [
+    "UnifiedPSD.PoissonSixWideSigns.sixPrintedStationary_eq_original",
+    "UnifiedPSD.PoissonSixWideSigns.six_printed_wide_interval_signs",
+    "UnifiedPSD.PoissonSixWideSigns.six_printed_mass_derivative_positive"
+  ],
+  "errors": []
+}

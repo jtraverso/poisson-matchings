@@ -1,0 +1,15 @@
+{
+  "schema": "poisson-strict-source-build-v1",
+  "status": "PASS_SOURCE_BUILD",
+  "source_manifest_sha256": "ab78006377e734481452978a660da8ab1ebf49d8e33cceec78bcfcfc4c12e312",
+  "rebuild_script_sha256": "e8ddc2a3b104886013600eaac3efae221ac879a142228f454aadc220fcc10d84",
+  "lean_version": "Lean (version 4.35.0-rc3, x86_64-unknown-linux-gnu, commit 470d5ce1400764999581fd26d5d72b00d990b0f4, Release)",
+  "lean_binary_sha256": "bf8d54e4714cc4b03d3f6bb34c83b7202b87e49c8bfcbff6895c085bb90ceb38",
+  "mathlib_commit": "c55e6e786f49471c72fbddbec5415808896aec1e",
+  "source_modules": 165,
+  "source_modules_freshly_compiled": 1,
+  "source_modules_reused_from_this_output": 164,
+  "source_a_modules_reused": 0,
+  "all_sources_compiled_in_this_output": true,
+  "module_receipts_sha256": "a817bbf4efaf67399a759cbbec99acdf0a9d0d032930d5393b087bcfe7cb49ea"
+}

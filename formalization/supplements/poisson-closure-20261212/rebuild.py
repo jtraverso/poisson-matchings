@@ -36,6 +36,7 @@ def main():
     ap.add_argument('--jobs',type=int,default=2)
     ap.add_argument('--resume',action='store_true',help='Continue this isolated output, reusing only individually passed modules whose sources, dependency objects, logs, and output hashes still match.')
     ap.add_argument('--prepare-only',action='store_true')
+    ap.add_argument('--compile-only',action='store_true',help='Produce a strict source-build checkpoint; leave the aggregate export and public-import gates explicitly pending.')
     args=ap.parse_args();require(1<=args.jobs<=16,'jobs must be between 1 and 16')
     out=args.output_dir.resolve();cache=args.dependency_cache.resolve() if args.dependency_cache else None
     reuse=args.reuse_source_a_build.resolve() if args.reuse_source_a_build else None
@@ -44,6 +45,12 @@ def main():
         require(not out.is_relative_to(protected) and not protected.is_relative_to(out),'Output overlaps a read-only cache')
     subprocess.run([sys.executable,'-B',str(ROOT/'verify_package.py')],check=True)
     identity={'source_manifest_sha256':sha(ROOT/'SOURCE-MANIFEST.json'),'rebuild_script_sha256':sha(Path(__file__))}
+    expected_packages={p['name']:p['rev'] for p in json.loads((ROOT/'lean/lake-manifest.json').read_text())['packages']}
+    require(expected_packages.get('mathlib')==SPEC['mathlib_commit'],'Dependency manifest and declared Mathlib pin disagree')
+    build_environment={'schema':'poisson-build-environment-v1','lean_toolchain':SPEC['lean_toolchain'],
+        'lean_binary_sha256':SPEC['lean_linux_x86_64_sha256'],'lean_commit':SPEC['lean_commit'],
+        'mathlib_commit':SPEC['mathlib_commit'],'dependency_revisions':expected_packages,
+        'compiler_options':['-j1','-DwarningAsError=true']}
     marker=out/'BUILD-IDENTITY.json'
     previous={};previous_sources={}
     if out.exists() and any(out.iterdir()):
@@ -54,10 +61,17 @@ def main():
     if args.resume and marker.exists():
         prior_identity=json.loads(marker.read_text())
         history=inside(out/'history'/prior_identity['source_manifest_sha256'],out);history.mkdir(parents=True,exist_ok=True)
-        for name in ['BUILD-IDENTITY.json','PREPARATION.json','REBUILD-RECEIPT.json','MODULE-RECEIPTS.json','NAMED-ENDPOINTS.json','KERNEL-DECLARATIONS.jsonl','EXPORT-SUMMARY.json']:
+        for name in ['BUILD-IDENTITY.json','ENVIRONMENT-IDENTITY.json','PREPARATION.json','REBUILD-RECEIPT.json','SOURCE-BUILD-RECEIPT.json','MODULE-RECEIPTS.json','NAMED-ENDPOINTS.json','KERNEL-DECLARATIONS.jsonl','EXPORT-SUMMARY.json']:
             if (out/name).is_file():shutil.copyfile(out/name,history/name)
         if (out/'MODULE-RECEIPTS.json').is_file():previous=json.loads((out/'MODULE-RECEIPTS.json').read_text())
         if (out/'PREPARATION.json').is_file():previous_sources=json.loads((out/'PREPARATION.json').read_text())['source_hashes']
+        if previous:
+            prior_environment=out/'ENVIRONMENT-IDENTITY.json'
+            require(prior_environment.is_file(),'Continuation lacks a recorded prior build environment; use a fresh output directory')
+            require(json.loads(prior_environment.read_text())==build_environment,'Continuation environment differs from the prior strict build')
+            require((out/'project/lean-toolchain').read_text().strip()==SPEC['lean_toolchain'],'Prior output toolchain differs from the requested pin')
+            prior_packages={p['name']:p['rev'] for p in json.loads((out/'project/lake-manifest.json').read_text())['packages']}
+            require(prior_packages==expected_packages,'Prior output dependency revisions differ from the requested pins')
     dump(marker,identity)
     dump(out/'REBUILD-RECEIPT.json',{'status':'RUNNING',**identity})
     project=inside(out/'project',out);project.mkdir(exist_ok=True)
@@ -88,7 +102,6 @@ def main():
     require(SPEC['lean_commit'] in version and '4.35.0-rc3' in version,'Wrong Lean version')
     env=os.environ.copy();env['PATH']=str(prefix/'bin')+os.pathsep+env.get('PATH','');env.pop('LEAN_PATH',None)
     env['MATHLIB_NO_CACHE_ON_UPDATE']='1'
-    expected_packages={p['name']:p['rev'] for p in json.loads((ROOT/'lean/lake-manifest.json').read_text())['packages']}
     if cache:
         packages=cache
     elif reuse:
@@ -107,8 +120,10 @@ def main():
         require(actual==rev,'Dependency revision mismatch: '+name)
         clean=subprocess.run(['git','-C',str(packages/name),'diff','--quiet','HEAD','--'],stdout=subprocess.DEVNULL,stderr=subprocess.DEVNULL)
         require(clean.returncode==0,'Dependency has modified tracked sources: '+name)
+    dump(out/'ENVIRONMENT-IDENTITY.json',build_environment)
     objects=inside(project/'.lake/build/lib/lean',out);objects.mkdir(parents=True,exist_ok=True)
-    package_outputs=sorted(packages.glob('*/.lake/build/lib/lean'))
+    package_outputs=[packages/name/'.lake/build/lib/lean' for name in sorted(expected_packages)
+                     if (packages/name/'.lake/build/lib/lean').is_dir()]
     require(bool(package_outputs),'Missing dependency object directories')
     env['LEAN_PATH']=':'.join(map(str,[objects]+package_outputs))
     search_roots=package_outputs+[prefix/'lib/lean']
@@ -151,7 +166,7 @@ def main():
             if not all(d in reused or d in continued for d in graph[module]):continue
             if not object_path(module).is_file() or sha(object_path(module))!=old.get('olean_sha256'):continue
             current_artifacts=artifact_hashes(module)
-            if old.get('artifacts_sha256') and current_artifacts!=old['artifacts_sha256']:continue
+            if not old.get('artifacts_sha256') or current_artifacts!=old['artifacts_sha256']:continue
             if re.match(r'^\s*module\b',sources[module].read_text()):
                 stem=object_path(module).relative_to(out).as_posix().removesuffix('.olean')
                 if not all(stem+suffix in current_artifacts for suffix in ['.olean','.olean.private','.olean.server','.ir','.ir.sig']):continue
@@ -196,6 +211,19 @@ def main():
                 else:failure=True
     dump(out/'MODULE-RECEIPTS.json',receipts)
     require(not failure and not pending and len(done)==len(sources),'Strict source build is incomplete; inspect module receipts and logs')
+    for name,entry in SPEC['modules'].items():require(sha(sources[name])==entry['sha256'],'Source changed during build: '+name)
+    if args.compile_only:
+        require(sha(ROOT/'SOURCE-MANIFEST.json')==identity['source_manifest_sha256'] and sha(Path(__file__))==identity['rebuild_script_sha256'],'Source specification or wrapper changed during verification')
+        source_result={'schema':'poisson-strict-source-build-v1','status':'PASS_SOURCE_BUILD',**identity,
+            'lean_version':version,'lean_binary_sha256':sha(lean),'mathlib_commit':SPEC['mathlib_commit'],
+            'environment_identity_sha256':sha(out/'ENVIRONMENT-IDENTITY.json'),'dependency_revisions':expected_packages,
+            'source_modules':len(SPEC['modules']),'source_modules_freshly_compiled':len(SPEC['modules'])-len(reused)-len(continued),
+            'source_modules_reused_from_this_output':len(continued),'source_a_modules_reused':len(reused),
+            'all_sources_compiled_in_this_output':not bool(reused),'module_receipts_sha256':sha(out/'MODULE-RECEIPTS.json')}
+        dump(out/'SOURCE-BUILD-RECEIPT.json',source_result)
+        dump(out/'REBUILD-RECEIPT.json',{'schema':'poisson-self-contained-rebuild-v1','status':'PENDING_EXPORT_AUDIT',**identity,'source_build_receipt_sha256':sha(out/'SOURCE-BUILD-RECEIPT.json'),'source_modules':len(SPEC['modules'])})
+        print(json.dumps({'status':'PASS_SOURCE_BUILD','source_modules':len(SPEC['modules']),'aggregate_status':'PENDING_EXPORT_AUDIT'}),flush=True)
+        return
     generated=[]
     def generated_module(name,text):
         path=inside(project/(name+'.lean'),out);path.write_text(text)
@@ -241,6 +269,23 @@ def main():
         require(row['type'] and '⋯' not in row['type'] and '…' not in row['type'],'Truncated selected endpoint type')
     dump(out/'NAMED-ENDPOINTS.json',named)
     named_by_name={r['name']:r for r in named}
+    manuscript_receipt=None
+    if SPEC.get('manuscript_correspondence'):
+        correspondence=SPEC['manuscript_correspondence']
+        coverage_path=ROOT/relative(correspondence['path'])
+        require(sha(coverage_path)==correspondence['sha256'],'Manuscript correspondence changed during the build')
+        coverage=json.loads(coverage_path.read_text())
+        claims=[]
+        for row in coverage['rows']:
+            if row['status']=='CERT_LEAN':
+                require(bool(row['endpoints']) and all(n in named_by_name for n in row['endpoints']),'Reviewed claim lacks a public interface: '+row['id'])
+                claims.append({'id':row['id'],'status':'PASS_PUBLIC_ACCESS','endpoints':row['endpoints']})
+        manuscript_receipt={'schema':'poisson-manuscript-public-interfaces-v1','status':'PASS',
+            'scope':'Public access, kernel types, and axiom checks for the independently reviewed correspondence.',
+            'coverage_sha256':correspondence['sha256'],'numbered_statements':coverage['numbered_statements'],
+            'certified_claim_rows':len(claims),'distinct_public_interfaces':len(correspondence['public_endpoint_names']),
+            'coverage_status_counts':coverage['status_counts'],'claims':claims}
+        dump(out/'MANUSCRIPT-EXPORT-RECEIPT.json',manuscript_receipt)
     component_results={}
     for key,component in SPEC['components'].items():
         rows=[named_by_name[n] for n in component['public_names']]
@@ -252,6 +297,7 @@ def main():
         'original_repository':SPEC['original_repository'],'original_commit':SPEC['original_commit'],
         'paper_iv_repository':SPEC['paper_iv_repository'],'paper_iv_source_commit':SPEC['paper_iv_source_commit'],
         'lean_version':version,'lean_binary_sha256':sha(lean),'mathlib_commit':SPEC['mathlib_commit'],
+        'environment_identity_sha256':sha(out/'ENVIRONMENT-IDENTITY.json'),
         'dependency_revisions':expected_packages,'source_modules':len(SPEC['modules']),
         'source_modules_freshly_compiled':len(SPEC['modules'])-len(reused)-len(continued),'source_a_modules_reused':len(reused),
         'source_modules_reused_from_this_output':len(continued),'all_sources_compiled_in_this_output':not bool(reused),
@@ -264,6 +310,7 @@ def main():
         'kernel_catalog_sha256':sha(catalog),'public_proof_input_sha256':sha(public_input),
         'named_endpoint_catalog_sha256':sha(out/'NAMED-ENDPOINTS.json'),'module_receipts_sha256':sha(out/'MODULE-RECEIPTS.json'),
         'build_mode':'verified_source_A_cache' if reuse else 'fresh_source_compilation_with_checked_continuation' if continued else 'fresh_source_compilation'}
+    if manuscript_receipt:result['manuscript_export_receipt_sha256']=sha(out/'MANUSCRIPT-EXPORT-RECEIPT.json')
     dump(out/'REBUILD-RECEIPT.json',result)
     print(json.dumps({k:result[k] for k in ['status','build_mode','source_modules','kernel_declarations','public_proofs','named_endpoints','components','pending_claims']}),flush=True)
 

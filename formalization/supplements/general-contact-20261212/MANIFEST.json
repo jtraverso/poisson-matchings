@@ -2,7 +2,7 @@
   "schema": "poisson-supplement-package-files-v1",
   "files": {
     "COVERAGE.md": "27bdc5114cf50da9a63b7c897b05a4d3b3eb64215bb0208a985a6aff49efacdc",
-    "README.md": "43795149b989074bc25b6a797fc7b9364c85e50bda7cfd23aa214ac995bbb362",
+    "README.md": "16a6c166f29d33d2fb6156ec6386d19e24ab27ce9bd0693986ca34e6bc5a7854",
     "REPRODUCE.md": "9e43b66f6880da597f46f0adb205b24f553bcf6b734d2ebdabd771d3ed66233b",
     "SUPPLEMENT.json": "1304e79200f2b418b5911ab53fb4b85f38b8efc55adf3178deb2b5c0be51c972",
     "activity/ACTIVITY-CLOSURE-RECEIPT.json": "f760c32235dc5ee2f58f4c5205342079cf2fe141e3701c43615bf8451f59119f",

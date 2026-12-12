@@ -59,3 +59,7 @@ The scope of this supplement is the general contact part of Theorem 3.2. The fou
 Mathematical author: Juan Pablo Traverso Gianini. ChatGPT/Codex assisted with the Lean extension, verification tooling, and this supplement. The author remains responsible for the mathematical statements and presentation. The repository's [licensing terms](../../../LICENSE.md) apply; original Lean and Python code is under Apache License 2.0. Source A's Poisson and Mathlib attributions are preserved by the pinned-source acquisition.
 
 This directory is a scoped formal supplement prepared on a review branch. Version tags, the published v1.0 assets, and DOI metadata are managed separately by the author.
+
+## Completed unified replay
+
+The [self-contained Poisson integration](../poisson-closure-20261212/README.md) bundles the complete required source closure and this component, with a separate PASS aggregate build, exhaustive export audit, and ordinary-import clients. Its README gives the portable reproduction command. The original component receipt above retains its narrower scope.

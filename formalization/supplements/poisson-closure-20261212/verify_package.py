@@ -48,9 +48,24 @@ def main():
         require(json.loads(path.read_text())['status']=='PASS','Component is not certified: '+key)
     names=spec['named_endpoints']
     require(len(names)==len(set(names)),'Duplicate selected public endpoint')
+    correspondence=spec.get('manuscript_correspondence')
+    if correspondence:
+        path=ROOT/relative(correspondence['path'])
+        require(sha(path.read_bytes())==correspondence['sha256'],'Manuscript correspondence changed')
+        inventory=json.loads(path.read_text())
+        required=list(dict.fromkeys(n for row in inventory['rows'] if row['status']=='CERT_LEAN' for n in row['endpoints']))
+        require(required==correspondence['public_endpoint_names'] and set(required)<=set(names),'A reviewed manuscript endpoint is missing from the named client')
+        for statement in inventory['numbered_statement_names']:
+            match=re.fullmatch(r'(Lemma|Theorem|Corollary)([0-9]+\.[0-9]+)',statement)
+            require(match is not None,'Unsupported numbered statement identifier')
+            key={'Lemma':'L','Theorem':'T','Corollary':'C'}[match[1]]+match[2]
+            rows=[row for row in inventory['rows'] if row['id']==key or row['id'].startswith(key+'-')]
+            require(bool(rows) and all(row['status']=='CERT_LEAN' for row in rows),'Numbered statement has an uncertified component: '+statement)
     require(set(spec['census_modules'])=={m for m,e in spec['modules'].items() if e['role']=='mathematics'},'Mathematics census scope is incomplete')
     require(set(spec['allowed_axioms'])=={'propext','Classical.choice','Quot.sound'},'Unexpected axiom policy')
     require((ROOT/'lean/lean-toolchain').read_text().strip()==spec['lean_toolchain'],'Toolchain pin mismatch')
+    packages={p['name']:p['rev'] for p in json.loads((ROOT/'lean/lake-manifest.json').read_text())['packages']}
+    require(packages.get('mathlib')==spec['mathlib_commit'],'Dependency manifest and declared Mathlib pin disagree')
     print(json.dumps({'status':'PASS_PACKAGE_INTEGRITY','files':len(actual),'source_modules':len(spec['modules']),'census_modules':len(spec['census_modules']),'selected_endpoints':len(names),'pending_claims':spec['pending_claims']}))
 
 if __name__=='__main__':main()

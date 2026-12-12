@@ -76,7 +76,8 @@
           "component": "auxiliary",
           "certified_receipt": "evidence/auxiliary/AUXILIARY-LEAN-AUDIT.json",
           "receipt_sha256": "520fda62833331df895f18092b9a82fce3bc89d48c1b8aa98230bc2335e0be5e",
-          "source_sha256": "7e560599358ca05dfb40617423a0b365ee6a39fc3a4a552c8742ebba757cdd02"
+          "source_sha256": "7e560599358ca05dfb40617423a0b365ee6a39fc3a4a552c8742ebba757cdd02",
+          "original_certified_module_name": "AuxiliaryPublicClient"
         }
       ]
     },
@@ -116,6 +117,165 @@
         "lean/.lake/build/lib/lean/BookGraphCoordinates.olean": "4ab4cd6e9a8cc3314e56f4b8857987c64ca043e1ed0d54d9d3050ec159d0978c"
       }
     },
+    "CapEnvelopeCertificates": {
+      "path": "lean/CapEnvelopeCertificates.lean",
+      "sha256": "55a5e4e177f0f9736f1b05cc8d5ab83ace9af8972c769bf6be1accbb006bf386",
+      "bytes": 7002,
+      "role": "mathematics",
+      "component": "numerical_auxiliary",
+      "origins": [
+        {
+          "component": "numerical_auxiliary",
+          "certified_receipt": "evidence/numerical_auxiliary/AUXILIARY-NUMERICAL-LEAN-AUDIT.json",
+          "receipt_sha256": "074de7bc9fab4bdb58e8a00a680a6a92b677d525a5c1b82e0dedef1074191312",
+          "source_sha256": "55a5e4e177f0f9736f1b05cc8d5ab83ace9af8972c769bf6be1accbb006bf386",
+          "original_certified_module_name": "CapEnvelopeCertificates"
+        }
+      ]
+    },
+    "CapEnvelopeModels": {
+      "path": "lean/CapEnvelopeModels.lean",
+      "sha256": "e328acf97afdbc6cb3fbede78d6b1d5b1e130434d6311413bc143defa44d7004",
+      "bytes": 2729,
+      "role": "mathematics",
+      "component": "numerical_auxiliary",
+      "origins": [
+        {
+          "component": "numerical_auxiliary",
+          "certified_receipt": "evidence/numerical_auxiliary/AUXILIARY-NUMERICAL-LEAN-AUDIT.json",
+          "receipt_sha256": "074de7bc9fab4bdb58e8a00a680a6a92b677d525a5c1b82e0dedef1074191312",
+          "source_sha256": "e328acf97afdbc6cb3fbede78d6b1d5b1e130434d6311413bc143defa44d7004",
+          "original_certified_module_name": "CapEnvelopeModels"
+        }
+      ]
+    },
+    "CapEnvelopeRoot": {
+      "path": "lean/CapEnvelopeRoot.lean",
+      "sha256": "9f856a147c2c944493a51ad6092f5fa631430bee4a88e6273b8eca14bcfe967d",
+      "bytes": 4465,
+      "role": "mathematics",
+      "component": "numerical_auxiliary",
+      "origins": [
+        {
+          "component": "numerical_auxiliary",
+          "certified_receipt": "evidence/numerical_auxiliary/AUXILIARY-NUMERICAL-LEAN-AUDIT.json",
+          "receipt_sha256": "074de7bc9fab4bdb58e8a00a680a6a92b677d525a5c1b82e0dedef1074191312",
+          "source_sha256": "9f856a147c2c944493a51ad6092f5fa631430bee4a88e6273b8eca14bcfe967d",
+          "original_certified_module_name": "CapEnvelopeRoot"
+        }
+      ]
+    },
+    "CapProfileBridge": {
+      "path": "lean/CapProfileBridge.lean",
+      "sha256": "89f9a35ab201cbe16f88f076cf14b362568c7ec0e13724f8e0dd6a80ad154453",
+      "bytes": 749,
+      "role": "mathematics",
+      "component": "cap_profile_bridge",
+      "origins": [
+        {
+          "component": "cap_profile_bridge",
+          "certified_receipt": "evidence/cap_profile_bridge/CAP-PROFILE-BRIDGE-AUDIT.json",
+          "receipt_sha256": "ece1945f683cbedd2b2db09c59cab9d2c1d8ed745fb76466bd4abac8badd5580",
+          "source_sha256": "89f9a35ab201cbe16f88f076cf14b362568c7ec0e13724f8e0dd6a80ad154453"
+        }
+      ]
+    },
+    "CoefficientAttainment": {
+      "path": "lean/CoefficientAttainment.lean",
+      "sha256": "367f694c907f6a3c8b2d93356f890c31f6a6f7d62849572f2a919e4ec13922d9",
+      "bytes": 3044,
+      "role": "mathematics",
+      "component": "manuscript_interfaces",
+      "origins": [
+        {
+          "component": "manuscript_interfaces",
+          "certified_receipt": "evidence/manuscript_interfaces/REMAINING-INTERFACES-LEAN-AUDIT.json",
+          "receipt_sha256": "14bde2d157d8ab67f2f969075a65acfae1f96b5cd04be81bb3ffcce5dfaa6302",
+          "source_sha256": "367f694c907f6a3c8b2d93356f890c31f6a6f7d62849572f2a919e4ec13922d9",
+          "original_certified_module_name": "CoefficientAttainment"
+        }
+      ]
+    },
+    "ContactDerivatives": {
+      "path": "lean/ContactDerivatives.lean",
+      "sha256": "fa205eb4c644caef2cbac911ad2d3ad9f3d30489e9f23e0330b50a55b72befcb",
+      "bytes": 3014,
+      "role": "mathematics",
+      "component": "numerical_auxiliary",
+      "origins": [
+        {
+          "component": "numerical_auxiliary",
+          "certified_receipt": "evidence/numerical_auxiliary/AUXILIARY-NUMERICAL-LEAN-AUDIT.json",
+          "receipt_sha256": "074de7bc9fab4bdb58e8a00a680a6a92b677d525a5c1b82e0dedef1074191312",
+          "source_sha256": "fa205eb4c644caef2cbac911ad2d3ad9f3d30489e9f23e0330b50a55b72befcb",
+          "original_certified_module_name": "ContactDerivatives"
+        }
+      ]
+    },
+    "ContactExponential": {
+      "path": "lean/ContactExponential.lean",
+      "sha256": "5028aaac9e885d53480c2a1c0bff33b5b7a957f74429873f71058c008c06b495",
+      "bytes": 2290,
+      "role": "mathematics",
+      "component": "numerical_auxiliary",
+      "origins": [
+        {
+          "component": "numerical_auxiliary",
+          "certified_receipt": "evidence/numerical_auxiliary/AUXILIARY-NUMERICAL-LEAN-AUDIT.json",
+          "receipt_sha256": "074de7bc9fab4bdb58e8a00a680a6a92b677d525a5c1b82e0dedef1074191312",
+          "source_sha256": "5028aaac9e885d53480c2a1c0bff33b5b7a957f74429873f71058c008c06b495",
+          "original_certified_module_name": "ContactExponential"
+        }
+      ]
+    },
+    "ContactIntervals": {
+      "path": "lean/ContactIntervals.lean",
+      "sha256": "65c0d727e8c3d2bc72b6767aa5f514f39443807e9ecf45464db3cca459f3de08",
+      "bytes": 59597,
+      "role": "mathematics",
+      "component": "numerical_auxiliary",
+      "origins": [
+        {
+          "component": "numerical_auxiliary",
+          "certified_receipt": "evidence/numerical_auxiliary/AUXILIARY-NUMERICAL-LEAN-AUDIT.json",
+          "receipt_sha256": "074de7bc9fab4bdb58e8a00a680a6a92b677d525a5c1b82e0dedef1074191312",
+          "source_sha256": "65c0d727e8c3d2bc72b6767aa5f514f39443807e9ecf45464db3cca459f3de08",
+          "original_certified_module_name": "ContactIntervals"
+        }
+      ]
+    },
+    "ContactModels": {
+      "path": "lean/ContactModels.lean",
+      "sha256": "23bc7e61baf9ec95f4ecbe781423ff2b0f2e015179af8bfa92c49c719873a62f",
+      "bytes": 1839,
+      "role": "mathematics",
+      "component": "numerical_auxiliary",
+      "origins": [
+        {
+          "component": "numerical_auxiliary",
+          "certified_receipt": "evidence/numerical_auxiliary/AUXILIARY-NUMERICAL-LEAN-AUDIT.json",
+          "receipt_sha256": "074de7bc9fab4bdb58e8a00a680a6a92b677d525a5c1b82e0dedef1074191312",
+          "source_sha256": "23bc7e61baf9ec95f4ecbe781423ff2b0f2e015179af8bfa92c49c719873a62f",
+          "original_certified_module_name": "ContactModels"
+        }
+      ]
+    },
+    "ContactResidualWitness": {
+      "path": "lean/ContactResidualWitness.lean",
+      "sha256": "50d00ab21a60891252777b2bb61a29213e22d4445f2e5e7102698d0de3645fff",
+      "bytes": 2314,
+      "role": "mathematics",
+      "component": "numerical_auxiliary",
+      "origins": [
+        {
+          "component": "numerical_auxiliary",
+          "certified_receipt": "evidence/numerical_auxiliary/AUXILIARY-NUMERICAL-LEAN-AUDIT.json",
+          "receipt_sha256": "074de7bc9fab4bdb58e8a00a680a6a92b677d525a5c1b82e0dedef1074191312",
+          "source_sha256": "50d00ab21a60891252777b2bb61a29213e22d4445f2e5e7102698d0de3645fff",
+          "original_certified_module_name": "ContactResidualWitness"
+        }
+      ]
+    },
     "DiagonalCouplingMaximum": {
       "path": "lean/DiagonalCouplingMaximum.lean",
       "sha256": "d762f802c818e19dc0ed2b40e68023719e4f7f6f1dd3e94df3f95a318e995f38",
@@ -152,6 +312,22 @@
         "lean/.lake/build/lib/lean/DiagonalCouplingSupport.olean": "d12270debec30d6ccce0d71d320c9dbc2f8eae85f37e79b0c106b5c77c97aff9"
       }
     },
+    "DyadicSignSeparation": {
+      "path": "lean/DyadicSignSeparation.lean",
+      "sha256": "a46d34a50b94deaaf7e9f3fb17b3808fdfe0e68476cba5363b1d2625287166a4",
+      "bytes": 5118,
+      "role": "mathematics",
+      "component": "sign_precision",
+      "origins": [
+        {
+          "component": "sign_precision",
+          "certified_receipt": "evidence/sign_precision/SIGN-PRECISION-LEAN-AUDIT.json",
+          "receipt_sha256": "d4fa9229602a3f40974a9f327e64b38e56ca8584453fca783567f6b58c55e336",
+          "source_sha256": "a46d34a50b94deaaf7e9f3fb17b3808fdfe0e68476cba5363b1d2625287166a4",
+          "original_certified_module_name": "DyadicSignSeparation"
+        }
+      ]
+    },
     "EdgeLawTransport": {
       "path": "lean/EdgeLawTransport.lean",
       "sha256": "e48382676c61f839492beef740c5cab818a1dd5874ae82efffa0072357936c87",
@@ -181,7 +357,8 @@
           "component": "printed_precision",
           "certified_receipt": "evidence/printed_precision/NUMERICAL-LEAN-AUDIT.json",
           "receipt_sha256": "10d53580e97583c299a5d04ee90e54c33d5be095d643dde4cce21672efa3f878",
-          "source_sha256": "8fccb8ef03d27b0954d93d4d11fa59f6bf6166c2ae339d932dab542781126f88"
+          "source_sha256": "8fccb8ef03d27b0954d93d4d11fa59f6bf6166c2ae339d932dab542781126f88",
+          "original_certified_module_name": "EightPrintedPrecision"
         }
       ]
     },
@@ -232,7 +409,8 @@
           "component": "uniqueness",
           "certified_receipt": "evidence/uniqueness/GENERAL-UNIQUENESS-AUDIT.json",
           "receipt_sha256": "14870305c03274d27e54075e4b9a3bcc9a6c164940041f7a035d0c6bea4a171f",
-          "source_sha256": "59f150248dc16c491b593a171ca5ca2cf0a82e8e89434df02110dedffd3d6413"
+          "source_sha256": "59f150248dc16c491b593a171ca5ca2cf0a82e8e89434df02110dedffd3d6413",
+          "original_certified_module_name": "GeneralContactUniqueness"
         }
       ]
     },
@@ -542,6 +720,22 @@
         "lean/.lake/build/lib/lean/GraphTriangle.olean": "0fd989faf82bed4c2c9366665fdc95d3818aee13d9994fd1f3f2f55980bd7d3d"
       }
     },
+    "IntervalCertificates": {
+      "path": "lean/IntervalCertificates.lean",
+      "sha256": "8b539a1b206c34ace4f1d761c8a10b58dd653576f12ff186ac3e286897ac4ec0",
+      "bytes": 1874,
+      "role": "mathematics",
+      "component": "numerical_auxiliary",
+      "origins": [
+        {
+          "component": "numerical_auxiliary",
+          "certified_receipt": "evidence/numerical_auxiliary/AUXILIARY-NUMERICAL-LEAN-AUDIT.json",
+          "receipt_sha256": "074de7bc9fab4bdb58e8a00a680a6a92b677d525a5c1b82e0dedef1074191312",
+          "source_sha256": "8b539a1b206c34ace4f1d761c8a10b58dd653576f12ff186ac3e286897ac4ec0",
+          "original_certified_module_name": "IntervalCertificates"
+        }
+      ]
+    },
     "K5Example": {
       "path": "lean/K5Example.lean",
       "sha256": "d02fcd3eae80d548c5152ef87b45f15860f833913dea318630004f84896edf69",
@@ -553,7 +747,56 @@
           "component": "auxiliary",
           "certified_receipt": "evidence/auxiliary/AUXILIARY-LEAN-AUDIT.json",
           "receipt_sha256": "520fda62833331df895f18092b9a82fce3bc89d48c1b8aa98230bc2335e0be5e",
-          "source_sha256": "d02fcd3eae80d548c5152ef87b45f15860f833913dea318630004f84896edf69"
+          "source_sha256": "d02fcd3eae80d548c5152ef87b45f15860f833913dea318630004f84896edf69",
+          "original_certified_module_name": "K5Example"
+        }
+      ]
+    },
+    "LayerRetention": {
+      "path": "lean/LayerRetention.lean",
+      "sha256": "6940518086a9d67bd62b74de29d3243ba9d610bf78ea598ddfb912c776913896",
+      "bytes": 1805,
+      "role": "mathematics",
+      "component": "manuscript_interfaces",
+      "origins": [
+        {
+          "component": "manuscript_interfaces",
+          "certified_receipt": "evidence/manuscript_interfaces/REMAINING-INTERFACES-LEAN-AUDIT.json",
+          "receipt_sha256": "14bde2d157d8ab67f2f969075a65acfae1f96b5cd04be81bb3ffcce5dfaa6302",
+          "source_sha256": "6940518086a9d67bd62b74de29d3243ba9d610bf78ea598ddfb912c776913896",
+          "original_certified_module_name": "LayerRetention"
+        }
+      ]
+    },
+    "ManuscriptNumericalTable": {
+      "path": "lean/ManuscriptNumericalTable.lean",
+      "sha256": "252c6e410722b33b7c7507bc10a3194b9bf6597cd6b187d6ee9129fd18912586",
+      "bytes": 6440,
+      "role": "mathematics",
+      "component": "manuscript_interfaces",
+      "origins": [
+        {
+          "component": "manuscript_interfaces",
+          "certified_receipt": "evidence/manuscript_interfaces/REMAINING-INTERFACES-LEAN-AUDIT.json",
+          "receipt_sha256": "14bde2d157d8ab67f2f969075a65acfae1f96b5cd04be81bb3ffcce5dfaa6302",
+          "source_sha256": "252c6e410722b33b7c7507bc10a3194b9bf6597cd6b187d6ee9129fd18912586",
+          "original_certified_module_name": "ManuscriptNumericalTable"
+        }
+      ]
+    },
+    "NewtonBranch": {
+      "path": "lean/NewtonBranch.lean",
+      "sha256": "772cf0a09265aee428bc05e1e103da3134009b37e4ddd02096ac5b3bdf4deef2",
+      "bytes": 7667,
+      "role": "mathematics",
+      "component": "numerical_auxiliary",
+      "origins": [
+        {
+          "component": "numerical_auxiliary",
+          "certified_receipt": "evidence/numerical_auxiliary/AUXILIARY-NUMERICAL-LEAN-AUDIT.json",
+          "receipt_sha256": "074de7bc9fab4bdb58e8a00a680a6a92b677d525a5c1b82e0dedef1074191312",
+          "source_sha256": "772cf0a09265aee428bc05e1e103da3134009b37e4ddd02096ac5b3bdf4deef2",
+          "original_certified_module_name": "NewtonBranch"
         }
       ]
     },
@@ -568,7 +811,24 @@
           "component": "printed_precision",
           "certified_receipt": "evidence/printed_precision/NUMERICAL-LEAN-AUDIT.json",
           "receipt_sha256": "10d53580e97583c299a5d04ee90e54c33d5be095d643dde4cce21672efa3f878",
-          "source_sha256": "cdb43d884e1c4d600efe2b3193e2899183978b7aa4c7081b8663359a2716bc27"
+          "source_sha256": "cdb43d884e1c4d600efe2b3193e2899183978b7aa4c7081b8663359a2716bc27",
+          "original_certified_module_name": "NumericalArithmetic"
+        }
+      ]
+    },
+    "NumericalAuxiliaryPublicClient": {
+      "path": "lean/NumericalAuxiliaryPublicClient.lean",
+      "sha256": "b5d5b64567d248bcdb30ccb45c0fcd97c0b21617e81bcc7bba8449b882bc6c6c",
+      "bytes": 16671,
+      "role": "client",
+      "component": "numerical_auxiliary",
+      "origins": [
+        {
+          "component": "numerical_auxiliary",
+          "certified_receipt": "evidence/numerical_auxiliary/AUXILIARY-NUMERICAL-LEAN-AUDIT.json",
+          "receipt_sha256": "074de7bc9fab4bdb58e8a00a680a6a92b677d525a5c1b82e0dedef1074191312",
+          "source_sha256": "b5d5b64567d248bcdb30ccb45c0fcd97c0b21617e81bcc7bba8449b882bc6c6c",
+          "original_certified_module_name": "AuxiliaryPublicClient"
         }
       ]
     },
@@ -583,7 +843,8 @@
           "component": "printed_precision",
           "certified_receipt": "evidence/printed_precision/NUMERICAL-LEAN-AUDIT.json",
           "receipt_sha256": "10d53580e97583c299a5d04ee90e54c33d5be095d643dde4cce21672efa3f878",
-          "source_sha256": "bda512c6e79cbd1f2a815a90355545f6dfb2666186ca89e9daf04c1038ef0fd5"
+          "source_sha256": "bda512c6e79cbd1f2a815a90355545f6dfb2666186ca89e9daf04c1038ef0fd5",
+          "original_certified_module_name": "NumericalConstants"
         }
       ]
     },
@@ -598,7 +859,8 @@
           "component": "printed_precision",
           "certified_receipt": "evidence/printed_precision/NUMERICAL-LEAN-AUDIT.json",
           "receipt_sha256": "10d53580e97583c299a5d04ee90e54c33d5be095d643dde4cce21672efa3f878",
-          "source_sha256": "176d105787ba5ea28eff18cd04bbaa6f9809c286deadc49dc83e2e8913866b3c"
+          "source_sha256": "176d105787ba5ea28eff18cd04bbaa6f9809c286deadc49dc83e2e8913866b3c",
+          "original_certified_module_name": "NumericalOptima"
         }
       ]
     },
@@ -613,7 +875,8 @@
           "component": "printed_precision",
           "certified_receipt": "evidence/printed_precision/NUMERICAL-LEAN-AUDIT.json",
           "receipt_sha256": "10d53580e97583c299a5d04ee90e54c33d5be095d643dde4cce21672efa3f878",
-          "source_sha256": "1e97ea9d905b6e80aeab411a3e969dfff4f16ae92f46856755b473bdc934fbce"
+          "source_sha256": "1e97ea9d905b6e80aeab411a3e969dfff4f16ae92f46856755b473bdc934fbce",
+          "original_certified_module_name": "NumericalPublicClient"
         }
       ]
     },
@@ -628,7 +891,8 @@
           "component": "auxiliary",
           "certified_receipt": "evidence/auxiliary/AUXILIARY-LEAN-AUDIT.json",
           "receipt_sha256": "520fda62833331df895f18092b9a82fce3bc89d48c1b8aa98230bc2335e0be5e",
-          "source_sha256": "8113d80a5b5b59b9dbc8d0f09733c8774a455837a715607d0a73ee6b173a908d"
+          "source_sha256": "8113d80a5b5b59b9dbc8d0f09733c8774a455837a715607d0a73ee6b173a908d",
+          "original_certified_module_name": "OddHeterogeneous"
         }
       ]
     },
@@ -2344,14 +2608,15 @@
           "component": "auxiliary",
           "certified_receipt": "evidence/auxiliary/AUXILIARY-LEAN-AUDIT.json",
           "receipt_sha256": "520fda62833331df895f18092b9a82fce3bc89d48c1b8aa98230bc2335e0be5e",
-          "source_sha256": "24e3eec33e944b1abf7fd47f638d6baf20b83a045b7650be3006a360e0005a84"
+          "source_sha256": "24e3eec33e944b1abf7fd47f638d6baf20b83a045b7650be3006a360e0005a84",
+          "original_certified_module_name": "PoissonAuxiliary"
         }
       ]
     },
     "PoissonFormalSupplement": {
       "path": "lean/PoissonFormalSupplement.lean",
-      "sha256": "d4b56a69fb2216317661acec820db0373e1802082171c732b3a477ae2e3ffc88",
-      "bytes": 4044,
+      "sha256": "ed7d0313fb7385d46add6fca5f1206676ae722097bb5ae01a0fbaa2f93efb0b7",
+      "bytes": 4410,
       "role": "barrel",
       "component": "integration",
       "origins": [
@@ -2371,7 +2636,8 @@
           "component": "activity",
           "certified_receipt": "evidence/activity/ACTIVITY-CLOSURE-RECEIPT.json",
           "receipt_sha256": "f760c32235dc5ee2f58f4c5205342079cf2fe141e3701c43615bf8451f59119f",
-          "source_sha256": "7a9a9878d787e1590a1f02f6e4949e8694e4cb5c649c22d2081cc36039fb2107"
+          "source_sha256": "7a9a9878d787e1590a1f02f6e4949e8694e4cb5c649c22d2081cc36039fb2107",
+          "original_certified_module_name": "PoissonGeneralActivity"
         }
       ]
     },
@@ -2386,7 +2652,8 @@
           "component": "activity",
           "certified_receipt": "evidence/activity/ACTIVITY-CLOSURE-RECEIPT.json",
           "receipt_sha256": "f760c32235dc5ee2f58f4c5205342079cf2fe141e3701c43615bf8451f59119f",
-          "source_sha256": "d45b6140e2702dc98ab18e4b7301f393e7568204fe0b17bfa1c6591221b2cfeb"
+          "source_sha256": "d45b6140e2702dc98ab18e4b7301f393e7568204fe0b17bfa1c6591221b2cfeb",
+          "original_certified_module_name": "PoissonGeneralActivityPublicClient"
         }
       ]
     },
@@ -2429,7 +2696,8 @@
           "component": "uniqueness",
           "certified_receipt": "evidence/uniqueness/GENERAL-UNIQUENESS-AUDIT.json",
           "receipt_sha256": "14870305c03274d27e54075e4b9a3bcc9a6c164940041f7a035d0c6bea4a171f",
-          "source_sha256": "15bddc552575491a05194726588639c5c0d300f3c29716881987a9a569aaef59"
+          "source_sha256": "15bddc552575491a05194726588639c5c0d300f3c29716881987a9a569aaef59",
+          "original_certified_module_name": "PoissonGeneralUniqueness"
         }
       ]
     },
@@ -2450,6 +2718,22 @@
       "source_a_cache": {
         "lean/.lake/build/lib/lean/PoissonGraphBridge.olean": "3e77979269174ef22f55e0d43dc6c53ff10f274cd6dd3cd28501919391560e98"
       }
+    },
+    "PoissonMidpointSign": {
+      "path": "lean/PoissonMidpointSign.lean",
+      "sha256": "d290bb3dbc34317fedf9a2f9d00788d7de6cde3be87a250bbdf0792d5b951608",
+      "bytes": 5258,
+      "role": "mathematics",
+      "component": "sign_precision",
+      "origins": [
+        {
+          "component": "sign_precision",
+          "certified_receipt": "evidence/sign_precision/SIGN-PRECISION-LEAN-AUDIT.json",
+          "receipt_sha256": "d4fa9229602a3f40974a9f327e64b38e56ca8584453fca783567f6b58c55e336",
+          "source_sha256": "d290bb3dbc34317fedf9a2f9d00788d7de6cde3be87a250bbdf0792d5b951608",
+          "original_certified_module_name": "PoissonMidpointSign"
+        }
+      ]
     },
     "PositiveContactCompact": {
       "path": "lean/PositiveContactCompact.lean",
@@ -2480,7 +2764,24 @@
           "component": "activity",
           "certified_receipt": "evidence/activity/ACTIVITY-CLOSURE-RECEIPT.json",
           "receipt_sha256": "f760c32235dc5ee2f58f4c5205342079cf2fe141e3701c43615bf8451f59119f",
-          "source_sha256": "5e44343e8bb3ef92fab607c7fdc472e2f65496f7bb5dd34696c8360256c57a8b"
+          "source_sha256": "5e44343e8bb3ef92fab607c7fdc472e2f65496f7bb5dd34696c8360256c57a8b",
+          "original_certified_module_name": "QuadraticAlgebraicity"
+        }
+      ]
+    },
+    "QuarticMargins": {
+      "path": "lean/QuarticMargins.lean",
+      "sha256": "0ae561e805ba26c186333c1e93caadcac5c638849cf87d39104ca3c0b0d82f84",
+      "bytes": 2505,
+      "role": "mathematics",
+      "component": "numerical_auxiliary",
+      "origins": [
+        {
+          "component": "numerical_auxiliary",
+          "certified_receipt": "evidence/numerical_auxiliary/AUXILIARY-NUMERICAL-LEAN-AUDIT.json",
+          "receipt_sha256": "074de7bc9fab4bdb58e8a00a680a6a92b677d525a5c1b82e0dedef1074191312",
+          "source_sha256": "0ae561e805ba26c186333c1e93caadcac5c638849cf87d39104ca3c0b0d82f84",
+          "original_certified_module_name": "QuarticMargins"
         }
       ]
     },
@@ -2502,6 +2803,22 @@
         "lean/.lake/build/lib/lean/ReciprocalProposals.olean": "fc628939bfee5a7085a0c6269a617a75ed71c50ff9f43d50860e0491a526d4d0"
       }
     },
+    "RemainingInterfacesClient": {
+      "path": "lean/RemainingInterfacesClient.lean",
+      "sha256": "e002cb92287f1f2f75933df4073f7f606f1dcaf6dbb3dfbe903aefe19cb8a3e2",
+      "bytes": 2140,
+      "role": "client",
+      "component": "manuscript_interfaces",
+      "origins": [
+        {
+          "component": "manuscript_interfaces",
+          "certified_receipt": "evidence/manuscript_interfaces/REMAINING-INTERFACES-LEAN-AUDIT.json",
+          "receipt_sha256": "14bde2d157d8ab67f2f969075a65acfae1f96b5cd04be81bb3ffcce5dfaa6302",
+          "source_sha256": "e002cb92287f1f2f75933df4073f7f606f1dcaf6dbb3dfbe903aefe19cb8a3e2",
+          "original_certified_module_name": "RemainingInterfacesClient"
+        }
+      ]
+    },
     "RescaledUpperLimit": {
       "path": "lean/RescaledUpperLimit.lean",
       "sha256": "a2152cd2f74ee09f637af78f35982b4d23ee4f7b083ecb841d43f887df648e2b",
@@ -2513,7 +2830,40 @@
           "component": "auxiliary",
           "certified_receipt": "evidence/auxiliary/AUXILIARY-LEAN-AUDIT.json",
           "receipt_sha256": "520fda62833331df895f18092b9a82fce3bc89d48c1b8aa98230bc2335e0be5e",
-          "source_sha256": "a2152cd2f74ee09f637af78f35982b4d23ee4f7b083ecb841d43f887df648e2b"
+          "source_sha256": "a2152cd2f74ee09f637af78f35982b4d23ee4f7b083ecb841d43f887df648e2b",
+          "original_certified_module_name": "RescaledUpperLimit"
+        }
+      ]
+    },
+    "ResidualJacobian": {
+      "path": "lean/ResidualJacobian.lean",
+      "sha256": "4cedf2ad239ca5648784239df06299e7324650b760e5ba7c73069dfea17c2c69",
+      "bytes": 5077,
+      "role": "mathematics",
+      "component": "numerical_auxiliary",
+      "origins": [
+        {
+          "component": "numerical_auxiliary",
+          "certified_receipt": "evidence/numerical_auxiliary/AUXILIARY-NUMERICAL-LEAN-AUDIT.json",
+          "receipt_sha256": "074de7bc9fab4bdb58e8a00a680a6a92b677d525a5c1b82e0dedef1074191312",
+          "source_sha256": "4cedf2ad239ca5648784239df06299e7324650b760e5ba7c73069dfea17c2c69",
+          "original_certified_module_name": "ResidualJacobian"
+        }
+      ]
+    },
+    "SignPrecisionPublicClient": {
+      "path": "lean/SignPrecisionPublicClient.lean",
+      "sha256": "3e946aa5d7cb5f02df769a06f2b86a4ba5528206c2ce4ab8bd294ff934bf1017",
+      "bytes": 4018,
+      "role": "client",
+      "component": "sign_precision",
+      "origins": [
+        {
+          "component": "sign_precision",
+          "certified_receipt": "evidence/sign_precision/SIGN-PRECISION-LEAN-AUDIT.json",
+          "receipt_sha256": "d4fa9229602a3f40974a9f327e64b38e56ca8584453fca783567f6b58c55e336",
+          "source_sha256": "3e946aa5d7cb5f02df769a06f2b86a4ba5528206c2ce4ab8bd294ff934bf1017",
+          "original_certified_module_name": "SignPrecisionPublicClient"
         }
       ]
     },
@@ -2528,7 +2878,40 @@
           "component": "printed_precision",
           "certified_receipt": "evidence/printed_precision/NUMERICAL-LEAN-AUDIT.json",
           "receipt_sha256": "10d53580e97583c299a5d04ee90e54c33d5be095d643dde4cce21672efa3f878",
-          "source_sha256": "4452ad87c91fe4bf8283508436b8f90f55550952a00a0456180ecb9390238e7b"
+          "source_sha256": "4452ad87c91fe4bf8283508436b8f90f55550952a00a0456180ecb9390238e7b",
+          "original_certified_module_name": "SixPrintedPrecision"
+        }
+      ]
+    },
+    "SixWideSignsPublicClient": {
+      "path": "lean/SixWideSignsPublicClient.lean",
+      "sha256": "8811cf08093366824afa3768f4f0fa7ba4f3845aeb272d8124712f517d1d1309",
+      "bytes": 2522,
+      "role": "client",
+      "component": "k6_wide_signs",
+      "origins": [
+        {
+          "component": "k6_wide_signs",
+          "certified_receipt": "evidence/k6_wide_signs/K6-WIDE-SIGNS-LEAN-AUDIT.json",
+          "receipt_sha256": "81413d719e2b48cfe5ff16e9cee3cccb569b8e1344fb7a2ee9dbde4d4c63bbe1",
+          "source_sha256": "8811cf08093366824afa3768f4f0fa7ba4f3845aeb272d8124712f517d1d1309",
+          "original_certified_module_name": "SixWideSignsPublicClient"
+        }
+      ]
+    },
+    "SixWideStationarySigns": {
+      "path": "lean/SixWideStationarySigns.lean",
+      "sha256": "fbb4a7453e9f0d1c1e178a9eec789b22bb60381e51b44fa5dcdf938ea7368c03",
+      "bytes": 3983,
+      "role": "mathematics",
+      "component": "k6_wide_signs",
+      "origins": [
+        {
+          "component": "k6_wide_signs",
+          "certified_receipt": "evidence/k6_wide_signs/K6-WIDE-SIGNS-LEAN-AUDIT.json",
+          "receipt_sha256": "81413d719e2b48cfe5ff16e9cee3cccb569b8e1344fb7a2ee9dbde4d4c63bbe1",
+          "source_sha256": "fbb4a7453e9f0d1c1e178a9eec789b22bb60381e51b44fa5dcdf938ea7368c03",
+          "original_certified_module_name": "SixWideStationarySigns"
         }
       ]
     },
@@ -2551,7 +2934,7 @@
       "path": "lean/Specification/Bisection.lean",
       "sha256": "5b050acf0847e219d596199a02d7907982c86c3232201fd39fad0e0aeddd978e",
       "bytes": 767,
-      "role": "mathematics",
+      "role": "registry_specification",
       "component": "original_v1",
       "origins": [
         {
@@ -2566,7 +2949,7 @@
       "path": "lean/Specification/LayerProfile.lean",
       "sha256": "ce75bafb9753b8f6f25fe7b1e833ece523fa7de0adbb05cbe3d6f274adac8b10",
       "bytes": 574,
-      "role": "mathematics",
+      "role": "registry_specification",
       "component": "original_v1",
       "origins": [
         {
@@ -2581,7 +2964,7 @@
       "path": "lean/Specification/Ray.lean",
       "sha256": "5b71792ed1f0b85ec62f311d0f7ed168519c89e711099eb8fb60ed5c77a25ab2",
       "bytes": 254,
-      "role": "mathematics",
+      "role": "registry_specification",
       "component": "original_v1",
       "origins": [
         {
@@ -2596,7 +2979,7 @@
       "path": "lean/Specification/SixStationary.lean",
       "sha256": "d5acfcd75b797fab7a884e3e0b745f13ad3b9c5b854a361ab60822698af73e07",
       "bytes": 300,
-      "role": "mathematics",
+      "role": "registry_specification",
       "component": "original_v1",
       "origins": [
         {
@@ -2744,7 +3127,8 @@
           "component": "uniqueness",
           "certified_receipt": "evidence/uniqueness/GENERAL-UNIQUENESS-AUDIT.json",
           "receipt_sha256": "14870305c03274d27e54075e4b9a3bcc9a6c164940041f7a035d0c6bea4a171f",
-          "source_sha256": "35bf19b6cfb417ecd21d2a724a22b7a3a5f6a81bc2c87663bef26b32965d9ba3"
+          "source_sha256": "35bf19b6cfb417ecd21d2a724a22b7a3a5f6a81bc2c87663bef26b32965d9ba3",
+          "original_certified_module_name": "UniquenessPublicClient"
         }
       ]
     },
@@ -2759,7 +3143,8 @@
           "component": "auxiliary",
           "certified_receipt": "evidence/auxiliary/AUXILIARY-LEAN-AUDIT.json",
           "receipt_sha256": "520fda62833331df895f18092b9a82fce3bc89d48c1b8aa98230bc2335e0be5e",
-          "source_sha256": "2d481024843881aeff74a85ebb6336207bb862b41c55508c77523e6922d318d5"
+          "source_sha256": "2d481024843881aeff74a85ebb6336207bb862b41c55508c77523e6922d318d5",
+          "original_certified_module_name": "UnrestrictedMass"
         }
       ]
     }
@@ -2949,6 +3334,388 @@
         "PoissonRoute.k5_hit_complex_roots",
         "PoissonRoute.k5_positive_covariance_nonreal_hit_example"
       ]
+    },
+    "numerical_auxiliary": {
+      "receipt": "evidence/numerical_auxiliary/AUXILIARY-NUMERICAL-LEAN-AUDIT.json",
+      "receipt_sha256": "074de7bc9fab4bdb58e8a00a680a6a92b677d525a5c1b82e0dedef1074191312",
+      "mathematics_modules": [
+        "IntervalCertificates",
+        "ContactModels",
+        "ContactIntervals",
+        "ContactDerivatives",
+        "ContactExponential",
+        "NewtonBranch",
+        "ResidualJacobian",
+        "CapEnvelopeModels",
+        "CapEnvelopeCertificates",
+        "CapEnvelopeRoot",
+        "QuarticMargins",
+        "ContactResidualWitness"
+      ],
+      "client_modules": [
+        "NumericalAuxiliaryPublicClient"
+      ],
+      "barrel_modules": [],
+      "public_names": [
+        "UnifiedPSD.PoissonNumericalAuxiliary.affine_interval",
+        "UnifiedPSD.PoissonNumericalAuxiliary.interval_mul",
+        "UnifiedPSD.PoissonNumericalAuxiliary.interval_abs_le",
+        "UnifiedPSD.PoissonNumericalAuxiliary.exp_double",
+        "UnifiedPSD.PoissonNumericalAuxiliary.C2",
+        "UnifiedPSD.PoissonNumericalAuxiliary.C1",
+        "UnifiedPSD.PoissonNumericalAuxiliary.C0",
+        "UnifiedPSD.PoissonNumericalAuxiliary.C2t",
+        "UnifiedPSD.PoissonNumericalAuxiliary.C1t",
+        "UnifiedPSD.PoissonNumericalAuxiliary.C0t",
+        "UnifiedPSD.PoissonNumericalAuxiliary.P",
+        "UnifiedPSD.PoissonNumericalAuxiliary.Pm",
+        "UnifiedPSD.PoissonNumericalAuxiliary.Pt",
+        "UnifiedPSD.PoissonNumericalAuxiliary.H",
+        "UnifiedPSD.PoissonNumericalAuxiliary.Hm",
+        "UnifiedPSD.PoissonNumericalAuxiliary.Ht",
+        "UnifiedPSD.PoissonNumericalAuxiliary.A00",
+        "UnifiedPSD.PoissonNumericalAuxiliary.A01",
+        "UnifiedPSD.PoissonNumericalAuxiliary.A10",
+        "UnifiedPSD.PoissonNumericalAuxiliary.A11",
+        "UnifiedPSD.PoissonNumericalAuxiliary.newtonBox",
+        "UnifiedPSD.PoissonNumericalAuxiliary.contactBox",
+        "UnifiedPSD.PoissonNumericalAuxiliary.Hm_identity",
+        "UnifiedPSD.PoissonNumericalAuxiliary.stationary_identity",
+        "UnifiedPSD.PoissonNumericalAuxiliary.stationary_derivative_identity",
+        "UnifiedPSD.PoissonNumericalAuxiliary.newton_Pm_lt",
+        "UnifiedPSD.PoissonNumericalAuxiliary.newton_Pt_gt",
+        "UnifiedPSD.PoissonNumericalAuxiliary.A00_bound_rational",
+        "UnifiedPSD.PoissonNumericalAuxiliary.A01_bound_rational",
+        "UnifiedPSD.PoissonNumericalAuxiliary.A10_bound_rational",
+        "UnifiedPSD.PoissonNumericalAuxiliary.A11_bound_rational",
+        "UnifiedPSD.PoissonNumericalAuxiliary.row",
+        "UnifiedPSD.PoissonNumericalAuxiliary.row_apply",
+        "UnifiedPSD.PoissonNumericalAuxiliary.hasFDerivAt_P",
+        "UnifiedPSD.PoissonNumericalAuxiliary.hasFDerivAt_H",
+        "UnifiedPSD.PoissonNumericalAuxiliary.hasFDerivAt_contact_exp",
+        "UnifiedPSD.PoissonNumericalAuxiliary.hasDerivAt_P_mass",
+        "UnifiedPSD.PoissonNumericalAuxiliary.hasDerivAt_P_activity",
+        "UnifiedPSD.PoissonNumericalAuxiliary.contact_exp_lower_rational",
+        "UnifiedPSD.PoissonNumericalAuxiliary.contact_exp_upper_rational",
+        "UnifiedPSD.PoissonNumericalAuxiliary.contact_exp_bounds",
+        "UnifiedPSD.PoissonNumericalAuxiliary.contact_jacobian_entries",
+        "UnifiedPSD.PoissonNumericalAuxiliary.discriminant",
+        "UnifiedPSD.PoissonNumericalAuxiliary.massBranch",
+        "UnifiedPSD.PoissonNumericalAuxiliary.contactBranch",
+        "UnifiedPSD.PoissonNumericalAuxiliary.newton_rectangle_partials",
+        "UnifiedPSD.PoissonNumericalAuxiliary.newton_C2_positive",
+        "UnifiedPSD.PoissonNumericalAuxiliary.newton_corner_signs",
+        "UnifiedPSD.PoissonNumericalAuxiliary.newton_activity_strictMono",
+        "UnifiedPSD.PoissonNumericalAuxiliary.newton_root_exists",
+        "UnifiedPSD.PoissonNumericalAuxiliary.newton_smaller_root_formula",
+        "UnifiedPSD.PoissonNumericalAuxiliary.newton_branch_spec",
+        "UnifiedPSD.PoissonNumericalAuxiliary.massBranch_differentiableAt",
+        "UnifiedPSD.PoissonNumericalAuxiliary.rationalized_quadratic_root",
+        "UnifiedPSD.PoissonNumericalAuxiliary.massBranch_polynomial",
+        "UnifiedPSD.PoissonNumericalAuxiliary.massBranch_hasDerivAt",
+        "UnifiedPSD.PoissonNumericalAuxiliary.contactBranch_hasDerivAt",
+        "UnifiedPSD.PoissonNumericalAuxiliary.matrix2",
+        "UnifiedPSD.PoissonNumericalAuxiliary.newtonJ",
+        "UnifiedPSD.PoissonNumericalAuxiliary.contactF",
+        "UnifiedPSD.PoissonNumericalAuxiliary.residualMap",
+        "UnifiedPSD.PoissonNumericalAuxiliary.contactDF",
+        "UnifiedPSD.PoissonNumericalAuxiliary.remainderDF",
+        "UnifiedPSD.PoissonNumericalAuxiliary.hasFDerivAt_contactF",
+        "UnifiedPSD.PoissonNumericalAuxiliary.remainderDF_identity",
+        "UnifiedPSD.PoissonNumericalAuxiliary.hasFDerivAt_residualMap",
+        "UnifiedPSD.PoissonNumericalAuxiliary.row_norm_bound",
+        "UnifiedPSD.PoissonNumericalAuxiliary.matrix2_norm_bound",
+        "UnifiedPSD.PoissonNumericalAuxiliary.remainderDF_norm_bound",
+        "UnifiedPSD.PoissonNumericalAuxiliary.printed_jacobian_bound",
+        "UnifiedPSD.PoissonNumericalAuxiliary.printed_jacobian_sup_bound",
+        "UnifiedPSD.PoissonNumericalAuxiliary.contact_residual_error_bound",
+        "UnifiedPSD.PoissonNumericalAuxiliary.capEnvelope",
+        "UnifiedPSD.PoissonNumericalAuxiliary.capAffine",
+        "UnifiedPSD.PoissonNumericalAuxiliary.capGap",
+        "UnifiedPSD.PoissonNumericalAuxiliary.capEnvelopeOriginal",
+        "UnifiedPSD.PoissonNumericalAuxiliary.capRootLower",
+        "UnifiedPSD.PoissonNumericalAuxiliary.capRootUpper",
+        "UnifiedPSD.PoissonNumericalAuxiliary.capRootRounded",
+        "UnifiedPSD.PoissonNumericalAuxiliary.exp_square_enclosure",
+        "UnifiedPSD.PoissonNumericalAuxiliary.capEnvelope_identity",
+        "UnifiedPSD.PoissonNumericalAuxiliary.cap_exp_0",
+        "UnifiedPSD.PoissonNumericalAuxiliary.cap_exp_1",
+        "UnifiedPSD.PoissonNumericalAuxiliary.cap_exp_2",
+        "UnifiedPSD.PoissonNumericalAuxiliary.cap_exp_3",
+        "UnifiedPSD.PoissonNumericalAuxiliary.cap_exp_4",
+        "UnifiedPSD.PoissonNumericalAuxiliary.cap_exp_5",
+        "UnifiedPSD.PoissonNumericalAuxiliary.cap_exp_6",
+        "UnifiedPSD.PoissonNumericalAuxiliary.cap_exp_7",
+        "UnifiedPSD.PoissonNumericalAuxiliary.cap_exp_8",
+        "UnifiedPSD.PoissonNumericalAuxiliary.cap_exp_9",
+        "UnifiedPSD.PoissonNumericalAuxiliary.cap_exp_10",
+        "UnifiedPSD.PoissonNumericalAuxiliary.cap_exp_11",
+        "UnifiedPSD.PoissonNumericalAuxiliary.cap_lower_certificate",
+        "UnifiedPSD.PoissonNumericalAuxiliary.cap_upper_certificate",
+        "UnifiedPSD.PoissonNumericalAuxiliary.cap_margin_certificate",
+        "UnifiedPSD.PoissonNumericalAuxiliary.cap_exponential_coarse_bound",
+        "UnifiedPSD.PoissonNumericalAuxiliary.capEnvelopeSlope",
+        "UnifiedPSD.PoissonNumericalAuxiliary.hasDerivAt_capEnvelope",
+        "UnifiedPSD.PoissonNumericalAuxiliary.hasDerivAt_capGap",
+        "UnifiedPSD.PoissonNumericalAuxiliary.capEnvelopeSlope_bound",
+        "UnifiedPSD.PoissonNumericalAuxiliary.capGap_strictMono",
+        "UnifiedPSD.PoissonNumericalAuxiliary.cap_envelope_unique_root",
+        "UnifiedPSD.PoissonNumericalAuxiliary.cap_root_printed_precision",
+        "UnifiedPSD.PoissonNumericalAuxiliary.cap_rational_printed_margin",
+        "UnifiedPSD.PoissonNumericalAuxiliary.quarticMassLower",
+        "UnifiedPSD.PoissonNumericalAuxiliary.quarticMassUpper",
+        "UnifiedPSD.PoissonNumericalAuxiliary.quarticTimeLower",
+        "UnifiedPSD.PoissonNumericalAuxiliary.quarticTimeUpper",
+        "UnifiedPSD.PoissonNumericalAuxiliary.quarticDyadic32",
+        "UnifiedPSD.PoissonNumericalAuxiliary.geometricTaylor20",
+        "UnifiedPSD.PoissonNumericalAuxiliary.quartic_dyadic32_lower_bracket",
+        "UnifiedPSD.PoissonNumericalAuxiliary.quartic_dyadic32_upper_bracket",
+        "UnifiedPSD.PoissonNumericalAuxiliary.quartic_dyadic32_width",
+        "UnifiedPSD.PoissonNumericalAuxiliary.quartic_printed_lower_margin",
+        "UnifiedPSD.PoissonNumericalAuxiliary.quartic_printed_upper_margin",
+        "UnifiedPSD.PoissonNumericalAuxiliary.exists_optimal_contact_residual_certificate"
+      ],
+      "client_filename_aliases": {
+        "AuxiliaryPublicClient": "NumericalAuxiliaryPublicClient"
+      },
+      "claims": {
+        "U-NEWTON": {
+          "status": "CERT_LEAN",
+          "endpoints": [
+            "newton_rectangle_partials",
+            "newton_C2_positive",
+            "newton_corner_signs",
+            "newton_root_exists",
+            "newton_smaller_root_formula",
+            "newton_branch_spec",
+            "massBranch_hasDerivAt",
+            "contactBranch_hasDerivAt"
+          ],
+          "scope": "Closed rectangle [3.256,3.257] x [1.581,1.582]; explicit smaller root branch, Pm<-90, Pt>9/10, positive discriminant and denominator, both printed derivative identities including interval endpoints."
+        },
+        "U-RESIDUAL": {
+          "status": "CERT_LEAN",
+          "endpoints": [
+            "contact_jacobian_entries",
+            "remainderDF_identity",
+            "remainderDF_norm_bound",
+            "printed_jacobian_bound",
+            "printed_jacobian_sup_bound",
+            "contact_residual_error_bound",
+            "exists_optimal_contact_residual_certificate"
+          ],
+          "scope": "Actual Frechet derivative of F on the printed closed contact rectangle. Each entry <=1/25 in absolute value gives operator norm <=2/25<1/10. The real product norm is the maximum norm. The 10/9 estimate applies to every approximate point in the box and the existing optimal contact."
+        },
+        "U-CAP-ROOT": {
+          "status": "CERT_LEAN",
+          "endpoints": [
+            "capEnvelope_identity",
+            "cap_lower_certificate",
+            "cap_upper_certificate",
+            "capGap_strictMono",
+            "cap_envelope_unique_root",
+            "cap_root_printed_precision"
+          ],
+          "scope": "Unique envelope equality on the three-full-plus-one-residual branch [24/7,25/7], bracket (3.46024006152665915,3.46024006152665925), rounding 3.4602400615266592. This is the manuscript envelope root, not an identification of the open capped optimum."
+        },
+        "U-CAP-RATIONAL": {
+          "status": "CERT_LEAN",
+          "endpoints": [
+            "capEnvelope_identity",
+            "cap_margin_certificate",
+            "cap_rational_printed_margin"
+          ],
+          "original_endpoints": [
+            "PoissonRoute.eight_perfect_residual_laplace",
+            "PoissonRoute.eight_three_caps_laplace_bound"
+          ],
+          "scope": "New strict margin H(3.460241)-E(3.460241)>4/10^7. Original public theorems certify the exact 105-test expression and coefficients (1,6,6,24,8,60); the new model spells out that same expression."
+        },
+        "U-K8-MARGINS": {
+          "status": "CERT_LEAN",
+          "endpoints": [
+            "quartic_dyadic32_lower_bracket",
+            "quartic_dyadic32_upper_bracket",
+            "quartic_dyadic32_width",
+            "quartic_printed_lower_margin",
+            "quartic_printed_upper_margin"
+          ],
+          "scope": "Exact printed degree20 margins >10^-13 and >4*10^-14 at the original verifier dyadic brackets of level32. taylorLower21 is S20 (terms0..20), and geometricTaylor20 is the displayed geometric-remainder T20. Endpoint signs, containment and width are proved; no empirical floating-point test is used."
+        }
+      },
+      "scope": "Closes the printed mathematical claims listed above. Does not assert a Newton convergence rate or optimality of the capped-envelope root."
+    },
+    "cap_profile_bridge": {
+      "receipt": "evidence/cap_profile_bridge/CAP-PROFILE-BRIDGE-AUDIT.json",
+      "receipt_sha256": "ece1945f683cbedd2b2db09c59cab9d2c1d8ed745fb76466bd4abac8badd5580",
+      "mathematics_modules": [
+        "CapProfileBridge"
+      ],
+      "client_modules": [],
+      "barrel_modules": [],
+      "public_names": [
+        "UnifiedPSD.PoissonNumericalAuxiliary.capAffine_profile_identity",
+        "UnifiedPSD.PoissonNumericalAuxiliary.cap_profile_printed_margin"
+      ],
+      "scope": "Exact affine/quartic identity and printed cap margin stated directly with the manuscript profile."
+    },
+    "sign_precision": {
+      "receipt": "evidence/sign_precision/SIGN-PRECISION-LEAN-AUDIT.json",
+      "receipt_sha256": "d4fa9229602a3f40974a9f327e64b38e56ca8584453fca783567f6b58c55e336",
+      "mathematics_modules": [
+        "DyadicSignSeparation",
+        "PoissonMidpointSign"
+      ],
+      "client_modules": [
+        "SignPrecisionPublicClient"
+      ],
+      "barrel_modules": [],
+      "public_names": [
+        "UnifiedPSD.PoissonSignPrecision.dyadicRadius",
+        "UnifiedPSD.PoissonSignPrecision.enclosureDecision",
+        "UnifiedPSD.PoissonSignPrecision.dyadicRadius_cast",
+        "UnifiedPSD.PoissonSignPrecision.dyadicRadius_positive",
+        "UnifiedPSD.PoissonSignPrecision.dyadicRadius_antitone",
+        "UnifiedPSD.PoissonSignPrecision.exists_dyadic_gap",
+        "UnifiedPSD.PoissonSignPrecision.rational_enclosure_sign_sound",
+        "UnifiedPSD.PoissonSignPrecision.rational_enclosure_sign_complete",
+        "UnifiedPSD.PoissonSignPrecision.enclosureDecision_complete",
+        "UnifiedPSD.PoissonSignPrecision.exists_rational_dyadic_approximation",
+        "UnifiedPSD.PoissonSignPrecision.exists_rational_separating_enclosures",
+        "UnifiedPSD.PoissonSignPrecision.finite_precision_decision",
+        "UnifiedPSD.PoissonSignPrecision.midpointMass",
+        "UnifiedPSD.PoissonSignPrecision.rational_stationary_finite_precision",
+        "UnifiedPSD.PoissonSignPrecision.rational_stationary_separating_enclosures",
+        "UnifiedPSD.PoissonSignPrecision.eightMassBracket_initial_bounds",
+        "UnifiedPSD.PoissonSignPrecision.midpointMass_mem_interval",
+        "UnifiedPSD.PoissonSignPrecision.eight_midpoint_finite_sign_decision"
+      ],
+      "claims": {
+        "U-SIGN-DECISION": {
+          "status": "CERT_LEAN",
+          "endpoints": [
+            "UnifiedPSD.PoissonSignPrecision.exists_dyadic_gap",
+            "UnifiedPSD.PoissonSignPrecision.rational_enclosure_sign_sound",
+            "UnifiedPSD.PoissonSignPrecision.rational_enclosure_sign_complete",
+            "UnifiedPSD.PoissonSignPrecision.enclosureDecision_complete",
+            "UnifiedPSD.PoissonSignPrecision.exists_rational_dyadic_approximation",
+            "UnifiedPSD.PoissonSignPrecision.exists_rational_separating_enclosures",
+            "UnifiedPSD.PoissonSignPrecision.finite_precision_decision",
+            "UnifiedPSD.PoissonSignPrecision.rational_stationary_finite_precision",
+            "UnifiedPSD.PoissonSignPrecision.rational_stationary_separating_enclosures",
+            "UnifiedPSD.PoissonSignPrecision.eightMassBracket_initial_bounds",
+            "UnifiedPSD.PoissonSignPrecision.midpointMass_mem_interval",
+            "UnifiedPSD.PoissonSignPrecision.eight_midpoint_finite_sign_decision"
+          ],
+          "original_endpoints": [
+            "PoissonRoute.eight_rational_stationary_separation",
+            "PoissonRoute.eight_outer_root_unique"
+          ],
+          "scope": "For distinct real values, rational enclosures of dyadic radius 2^-n are strictly disjoint at every sufficiently large n. A rational Option Bool decision certifies the correct strict sign for every pair of valid approximations, with eventual exclusion of none. Rational centers satisfying the errors exist. The application is to every actual rational midpoint of eightMassBracket and the unique root of the manuscript stationary cubic in its isolating interval; some true is equivalent to eightOuterTest and some false to its negation.",
+          "precision": "Existence of a finite N, with correctness for every n >= N; no quantitative complexity bound is asserted.",
+          "implementation_scope": "The decision on supplied rational enclosures is defined in Lean. This certificate does not claim verification of the external Python approximation/refinement program."
+        }
+      }
+    },
+    "manuscript_interfaces": {
+      "receipt": "evidence/manuscript_interfaces/REMAINING-INTERFACES-LEAN-AUDIT.json",
+      "receipt_sha256": "14bde2d157d8ab67f2f969075a65acfae1f96b5cd04be81bb3ffcce5dfaa6302",
+      "mathematics_modules": [
+        "CoefficientAttainment",
+        "LayerRetention",
+        "ManuscriptNumericalTable"
+      ],
+      "client_modules": [
+        "RemainingInterfacesClient"
+      ],
+      "barrel_modules": [],
+      "public_names": [
+        "PoissonMatching.compatibleWeight_masked_uniform",
+        "PoissonMatching.weighted_coefficient_simultaneous_attainment",
+        "PoissonRoute.general_layer_full_card_iff_none",
+        "PoissonRoute.general_layer_retained_all_probability",
+        "UnifiedPSD.PoissonManuscriptInterfaces.manuscriptQuadraticBound",
+        "UnifiedPSD.PoissonManuscriptInterfaces.manuscript_quadratic_bound_identity",
+        "UnifiedPSD.PoissonManuscriptInterfaces.optimal_mass_lt_manuscript_quadratic_bound",
+        "UnifiedPSD.PoissonManuscriptInterfaces.general_ray_two",
+        "UnifiedPSD.PoissonManuscriptInterfaces.actual_four_vertex_optimum",
+        "UnifiedPSD.PoissonManuscriptInterfaces.quadratic_bound_two",
+        "UnifiedPSD.PoissonManuscriptInterfaces.decimal_rounding_of_enclosure",
+        "UnifiedPSD.PoissonManuscriptInterfaces.six_and_eight_mass_contact_rounding",
+        "UnifiedPSD.PoissonManuscriptInterfaces.quadratic_bound_table_rounding"
+      ],
+      "claims": {
+        "L2.1": {
+          "endpoint": "PoissonMatching.weighted_coefficient_simultaneous_attainment",
+          "scope": "One nonnegative activity of total A attains every coefficient on any nonempty compatible K. Taking K to be a maximum matching attains the existing weighted_clique_bound simultaneously."
+        },
+        "T3.1-LAW": {
+          "endpoint": "PoissonRoute.general_layer_retained_all_probability",
+          "scope": "The actual probability that the constructed partial matching has r edges equals mu-(r-1), using the original generalLayerWeight and generalLayerEdges."
+        },
+        "T3.2-K4": {
+          "endpoint": "UnifiedPSD.PoissonManuscriptInterfaces.actual_four_vertex_optimum",
+          "scope": "The original GraphEvenClique.theta at rank 2 equals 3-sqrt(3), with strict scalar comparison for every positive activity."
+        },
+        "T3.2-Q": {
+          "endpoint": "UnifiedPSD.PoissonManuscriptInterfaces.optimal_mass_lt_manuscript_quadratic_bound",
+          "scope": "The actual global optimum is strictly below the literal printed radical expression for every rank at least 3. The equivalent older radical expression is identified by manuscript_quadratic_bound_identity."
+        },
+        "U-TABLE": {
+          "endpoints": [
+            "UnifiedPSD.PoissonManuscriptInterfaces.actual_four_vertex_optimum",
+            "UnifiedPSD.PoissonManuscriptInterfaces.quadratic_bound_two",
+            "UnifiedPSD.PoissonManuscriptInterfaces.six_and_eight_mass_contact_rounding",
+            "UnifiedPSD.PoissonManuscriptInterfaces.quadratic_bound_table_rounding"
+          ],
+          "scope": "The exact four-vertex value and quadratic bound, actual six/eight-vertex optimal masses and positive contacts, and both quadratic bounds produce every entry of the six-decimal comparison table. Each decimal assertion has absolute error strictly less than 1/(2*10^6)."
+        }
+      }
+    },
+    "k6_wide_signs": {
+      "receipt": "evidence/k6_wide_signs/K6-WIDE-SIGNS-LEAN-AUDIT.json",
+      "receipt_sha256": "81413d719e2b48cfe5ff16e9cee3cccb569b8e1344fb7a2ee9dbde4d4c63bbe1",
+      "mathematics_modules": [
+        "SixWideStationarySigns"
+      ],
+      "client_modules": [
+        "SixWideSignsPublicClient"
+      ],
+      "barrel_modules": [],
+      "public_names": [
+        "UnifiedPSD.PoissonSixWideSigns.sixPrintedStationary",
+        "UnifiedPSD.PoissonSixWideSigns.sixPrintedStationary_eq_original",
+        "UnifiedPSD.PoissonSixWideSigns.six_printed_at_zero_negative",
+        "UnifiedPSD.PoissonSixWideSigns.six_printed_at_half_positive",
+        "UnifiedPSD.PoissonSixWideSigns.six_printed_at_three_fifths_negative",
+        "UnifiedPSD.PoissonSixWideSigns.six_printed_wide_interval_signs",
+        "UnifiedPSD.PoissonSixWideSigns.six_original_wide_interval_signs",
+        "UnifiedPSD.PoissonSixWideSigns.six_printed_mass_hasDerivAt",
+        "UnifiedPSD.PoissonSixWideSigns.six_printed_mass_derivative_formula",
+        "UnifiedPSD.PoissonSixWideSigns.six_printed_mass_derivative_bound",
+        "UnifiedPSD.PoissonSixWideSigns.six_printed_mass_derivative_positive"
+      ],
+      "claims": {
+        "U-K6-SHAPE": {
+          "status": "CERT_LEAN",
+          "endpoints": [
+            "UnifiedPSD.PoissonSixWideSigns.sixPrintedStationary_eq_original",
+            "UnifiedPSD.PoissonSixWideSigns.six_printed_at_zero_negative",
+            "UnifiedPSD.PoissonSixWideSigns.six_printed_at_half_positive",
+            "UnifiedPSD.PoissonSixWideSigns.six_printed_at_three_fifths_negative",
+            "UnifiedPSD.PoissonSixWideSigns.six_printed_wide_interval_signs",
+            "UnifiedPSD.PoissonSixWideSigns.six_original_wide_interval_signs",
+            "UnifiedPSD.PoissonSixWideSigns.six_printed_mass_hasDerivAt",
+            "UnifiedPSD.PoissonSixWideSigns.six_printed_mass_derivative_formula",
+            "UnifiedPSD.PoissonSixWideSigns.six_printed_mass_derivative_bound",
+            "UnifiedPSD.PoissonSixWideSigns.six_printed_mass_derivative_positive"
+          ],
+          "original_definition": "PoissonRoute.sixStationary",
+          "normalization": "sixPrintedStationary m t = 75 * PoissonRoute.sixStationary m t",
+          "scope": "For every real m in the full closed interval [2.264,2.265], the literal manuscript polynomial Q_m has Q_m(0)<0, Q_m(1/2)>0 and Q_m(3/5)<0. The actual derivative in m has the printed polynomial formula and is strictly positive for every (m,t) in [2.264,2.265] x [0,3/5], including all endpoints. A stronger uniform bound >5 is proved.",
+          "scope_boundary": "This component certifies the printed wide-interval polynomial calculation. It leaves the previously certified root isolation, optimum, contact precision and table proofs unchanged."
+        }
+      }
     }
   },
   "original_module_count": 92,
@@ -3139,15 +3906,195 @@
     "PoissonRoute.k5ObservedEdges",
     "PoissonRoute.k5_hit_polynomial_positive",
     "PoissonRoute.k5_hit_complex_roots",
-    "PoissonRoute.k5_positive_covariance_nonreal_hit_example"
+    "PoissonRoute.k5_positive_covariance_nonreal_hit_example",
+    "UnifiedPSD.PoissonNumericalAuxiliary.affine_interval",
+    "UnifiedPSD.PoissonNumericalAuxiliary.interval_mul",
+    "UnifiedPSD.PoissonNumericalAuxiliary.interval_abs_le",
+    "UnifiedPSD.PoissonNumericalAuxiliary.exp_double",
+    "UnifiedPSD.PoissonNumericalAuxiliary.C2",
+    "UnifiedPSD.PoissonNumericalAuxiliary.C1",
+    "UnifiedPSD.PoissonNumericalAuxiliary.C0",
+    "UnifiedPSD.PoissonNumericalAuxiliary.C2t",
+    "UnifiedPSD.PoissonNumericalAuxiliary.C1t",
+    "UnifiedPSD.PoissonNumericalAuxiliary.C0t",
+    "UnifiedPSD.PoissonNumericalAuxiliary.P",
+    "UnifiedPSD.PoissonNumericalAuxiliary.Pm",
+    "UnifiedPSD.PoissonNumericalAuxiliary.Pt",
+    "UnifiedPSD.PoissonNumericalAuxiliary.H",
+    "UnifiedPSD.PoissonNumericalAuxiliary.Hm",
+    "UnifiedPSD.PoissonNumericalAuxiliary.Ht",
+    "UnifiedPSD.PoissonNumericalAuxiliary.A00",
+    "UnifiedPSD.PoissonNumericalAuxiliary.A01",
+    "UnifiedPSD.PoissonNumericalAuxiliary.A10",
+    "UnifiedPSD.PoissonNumericalAuxiliary.A11",
+    "UnifiedPSD.PoissonNumericalAuxiliary.newtonBox",
+    "UnifiedPSD.PoissonNumericalAuxiliary.contactBox",
+    "UnifiedPSD.PoissonNumericalAuxiliary.Hm_identity",
+    "UnifiedPSD.PoissonNumericalAuxiliary.stationary_identity",
+    "UnifiedPSD.PoissonNumericalAuxiliary.stationary_derivative_identity",
+    "UnifiedPSD.PoissonNumericalAuxiliary.newton_Pm_lt",
+    "UnifiedPSD.PoissonNumericalAuxiliary.newton_Pt_gt",
+    "UnifiedPSD.PoissonNumericalAuxiliary.A00_bound_rational",
+    "UnifiedPSD.PoissonNumericalAuxiliary.A01_bound_rational",
+    "UnifiedPSD.PoissonNumericalAuxiliary.A10_bound_rational",
+    "UnifiedPSD.PoissonNumericalAuxiliary.A11_bound_rational",
+    "UnifiedPSD.PoissonNumericalAuxiliary.row",
+    "UnifiedPSD.PoissonNumericalAuxiliary.row_apply",
+    "UnifiedPSD.PoissonNumericalAuxiliary.hasFDerivAt_P",
+    "UnifiedPSD.PoissonNumericalAuxiliary.hasFDerivAt_H",
+    "UnifiedPSD.PoissonNumericalAuxiliary.hasFDerivAt_contact_exp",
+    "UnifiedPSD.PoissonNumericalAuxiliary.hasDerivAt_P_mass",
+    "UnifiedPSD.PoissonNumericalAuxiliary.hasDerivAt_P_activity",
+    "UnifiedPSD.PoissonNumericalAuxiliary.contact_exp_lower_rational",
+    "UnifiedPSD.PoissonNumericalAuxiliary.contact_exp_upper_rational",
+    "UnifiedPSD.PoissonNumericalAuxiliary.contact_exp_bounds",
+    "UnifiedPSD.PoissonNumericalAuxiliary.contact_jacobian_entries",
+    "UnifiedPSD.PoissonNumericalAuxiliary.discriminant",
+    "UnifiedPSD.PoissonNumericalAuxiliary.massBranch",
+    "UnifiedPSD.PoissonNumericalAuxiliary.contactBranch",
+    "UnifiedPSD.PoissonNumericalAuxiliary.newton_rectangle_partials",
+    "UnifiedPSD.PoissonNumericalAuxiliary.newton_C2_positive",
+    "UnifiedPSD.PoissonNumericalAuxiliary.newton_corner_signs",
+    "UnifiedPSD.PoissonNumericalAuxiliary.newton_activity_strictMono",
+    "UnifiedPSD.PoissonNumericalAuxiliary.newton_root_exists",
+    "UnifiedPSD.PoissonNumericalAuxiliary.newton_smaller_root_formula",
+    "UnifiedPSD.PoissonNumericalAuxiliary.newton_branch_spec",
+    "UnifiedPSD.PoissonNumericalAuxiliary.massBranch_differentiableAt",
+    "UnifiedPSD.PoissonNumericalAuxiliary.rationalized_quadratic_root",
+    "UnifiedPSD.PoissonNumericalAuxiliary.massBranch_polynomial",
+    "UnifiedPSD.PoissonNumericalAuxiliary.massBranch_hasDerivAt",
+    "UnifiedPSD.PoissonNumericalAuxiliary.contactBranch_hasDerivAt",
+    "UnifiedPSD.PoissonNumericalAuxiliary.matrix2",
+    "UnifiedPSD.PoissonNumericalAuxiliary.newtonJ",
+    "UnifiedPSD.PoissonNumericalAuxiliary.contactF",
+    "UnifiedPSD.PoissonNumericalAuxiliary.residualMap",
+    "UnifiedPSD.PoissonNumericalAuxiliary.contactDF",
+    "UnifiedPSD.PoissonNumericalAuxiliary.remainderDF",
+    "UnifiedPSD.PoissonNumericalAuxiliary.hasFDerivAt_contactF",
+    "UnifiedPSD.PoissonNumericalAuxiliary.remainderDF_identity",
+    "UnifiedPSD.PoissonNumericalAuxiliary.hasFDerivAt_residualMap",
+    "UnifiedPSD.PoissonNumericalAuxiliary.row_norm_bound",
+    "UnifiedPSD.PoissonNumericalAuxiliary.matrix2_norm_bound",
+    "UnifiedPSD.PoissonNumericalAuxiliary.remainderDF_norm_bound",
+    "UnifiedPSD.PoissonNumericalAuxiliary.printed_jacobian_bound",
+    "UnifiedPSD.PoissonNumericalAuxiliary.printed_jacobian_sup_bound",
+    "UnifiedPSD.PoissonNumericalAuxiliary.contact_residual_error_bound",
+    "UnifiedPSD.PoissonNumericalAuxiliary.capEnvelope",
+    "UnifiedPSD.PoissonNumericalAuxiliary.capAffine",
+    "UnifiedPSD.PoissonNumericalAuxiliary.capGap",
+    "UnifiedPSD.PoissonNumericalAuxiliary.capEnvelopeOriginal",
+    "UnifiedPSD.PoissonNumericalAuxiliary.capRootLower",
+    "UnifiedPSD.PoissonNumericalAuxiliary.capRootUpper",
+    "UnifiedPSD.PoissonNumericalAuxiliary.capRootRounded",
+    "UnifiedPSD.PoissonNumericalAuxiliary.exp_square_enclosure",
+    "UnifiedPSD.PoissonNumericalAuxiliary.capEnvelope_identity",
+    "UnifiedPSD.PoissonNumericalAuxiliary.cap_exp_0",
+    "UnifiedPSD.PoissonNumericalAuxiliary.cap_exp_1",
+    "UnifiedPSD.PoissonNumericalAuxiliary.cap_exp_2",
+    "UnifiedPSD.PoissonNumericalAuxiliary.cap_exp_3",
+    "UnifiedPSD.PoissonNumericalAuxiliary.cap_exp_4",
+    "UnifiedPSD.PoissonNumericalAuxiliary.cap_exp_5",
+    "UnifiedPSD.PoissonNumericalAuxiliary.cap_exp_6",
+    "UnifiedPSD.PoissonNumericalAuxiliary.cap_exp_7",
+    "UnifiedPSD.PoissonNumericalAuxiliary.cap_exp_8",
+    "UnifiedPSD.PoissonNumericalAuxiliary.cap_exp_9",
+    "UnifiedPSD.PoissonNumericalAuxiliary.cap_exp_10",
+    "UnifiedPSD.PoissonNumericalAuxiliary.cap_exp_11",
+    "UnifiedPSD.PoissonNumericalAuxiliary.cap_lower_certificate",
+    "UnifiedPSD.PoissonNumericalAuxiliary.cap_upper_certificate",
+    "UnifiedPSD.PoissonNumericalAuxiliary.cap_margin_certificate",
+    "UnifiedPSD.PoissonNumericalAuxiliary.cap_exponential_coarse_bound",
+    "UnifiedPSD.PoissonNumericalAuxiliary.capEnvelopeSlope",
+    "UnifiedPSD.PoissonNumericalAuxiliary.hasDerivAt_capEnvelope",
+    "UnifiedPSD.PoissonNumericalAuxiliary.hasDerivAt_capGap",
+    "UnifiedPSD.PoissonNumericalAuxiliary.capEnvelopeSlope_bound",
+    "UnifiedPSD.PoissonNumericalAuxiliary.capGap_strictMono",
+    "UnifiedPSD.PoissonNumericalAuxiliary.cap_envelope_unique_root",
+    "UnifiedPSD.PoissonNumericalAuxiliary.cap_root_printed_precision",
+    "UnifiedPSD.PoissonNumericalAuxiliary.cap_rational_printed_margin",
+    "UnifiedPSD.PoissonNumericalAuxiliary.quarticMassLower",
+    "UnifiedPSD.PoissonNumericalAuxiliary.quarticMassUpper",
+    "UnifiedPSD.PoissonNumericalAuxiliary.quarticTimeLower",
+    "UnifiedPSD.PoissonNumericalAuxiliary.quarticTimeUpper",
+    "UnifiedPSD.PoissonNumericalAuxiliary.quarticDyadic32",
+    "UnifiedPSD.PoissonNumericalAuxiliary.geometricTaylor20",
+    "UnifiedPSD.PoissonNumericalAuxiliary.quartic_dyadic32_lower_bracket",
+    "UnifiedPSD.PoissonNumericalAuxiliary.quartic_dyadic32_upper_bracket",
+    "UnifiedPSD.PoissonNumericalAuxiliary.quartic_dyadic32_width",
+    "UnifiedPSD.PoissonNumericalAuxiliary.quartic_printed_lower_margin",
+    "UnifiedPSD.PoissonNumericalAuxiliary.quartic_printed_upper_margin",
+    "UnifiedPSD.PoissonNumericalAuxiliary.exists_optimal_contact_residual_certificate",
+    "UnifiedPSD.PoissonNumericalAuxiliary.capAffine_profile_identity",
+    "UnifiedPSD.PoissonNumericalAuxiliary.cap_profile_printed_margin",
+    "UnifiedPSD.PoissonSignPrecision.dyadicRadius",
+    "UnifiedPSD.PoissonSignPrecision.enclosureDecision",
+    "UnifiedPSD.PoissonSignPrecision.dyadicRadius_cast",
+    "UnifiedPSD.PoissonSignPrecision.dyadicRadius_positive",
+    "UnifiedPSD.PoissonSignPrecision.dyadicRadius_antitone",
+    "UnifiedPSD.PoissonSignPrecision.exists_dyadic_gap",
+    "UnifiedPSD.PoissonSignPrecision.rational_enclosure_sign_sound",
+    "UnifiedPSD.PoissonSignPrecision.rational_enclosure_sign_complete",
+    "UnifiedPSD.PoissonSignPrecision.enclosureDecision_complete",
+    "UnifiedPSD.PoissonSignPrecision.exists_rational_dyadic_approximation",
+    "UnifiedPSD.PoissonSignPrecision.exists_rational_separating_enclosures",
+    "UnifiedPSD.PoissonSignPrecision.finite_precision_decision",
+    "UnifiedPSD.PoissonSignPrecision.midpointMass",
+    "UnifiedPSD.PoissonSignPrecision.rational_stationary_finite_precision",
+    "UnifiedPSD.PoissonSignPrecision.rational_stationary_separating_enclosures",
+    "UnifiedPSD.PoissonSignPrecision.eightMassBracket_initial_bounds",
+    "UnifiedPSD.PoissonSignPrecision.midpointMass_mem_interval",
+    "UnifiedPSD.PoissonSignPrecision.eight_midpoint_finite_sign_decision",
+    "PoissonMatching.compatibleWeight_masked_uniform",
+    "PoissonMatching.weighted_coefficient_simultaneous_attainment",
+    "PoissonRoute.general_layer_full_card_iff_none",
+    "PoissonRoute.general_layer_retained_all_probability",
+    "UnifiedPSD.PoissonManuscriptInterfaces.manuscriptQuadraticBound",
+    "UnifiedPSD.PoissonManuscriptInterfaces.manuscript_quadratic_bound_identity",
+    "UnifiedPSD.PoissonManuscriptInterfaces.optimal_mass_lt_manuscript_quadratic_bound",
+    "UnifiedPSD.PoissonManuscriptInterfaces.general_ray_two",
+    "UnifiedPSD.PoissonManuscriptInterfaces.actual_four_vertex_optimum",
+    "UnifiedPSD.PoissonManuscriptInterfaces.quadratic_bound_two",
+    "UnifiedPSD.PoissonManuscriptInterfaces.decimal_rounding_of_enclosure",
+    "UnifiedPSD.PoissonManuscriptInterfaces.six_and_eight_mass_contact_rounding",
+    "UnifiedPSD.PoissonManuscriptInterfaces.quadratic_bound_table_rounding",
+    "UnifiedPSD.PoissonSixWideSigns.sixPrintedStationary",
+    "UnifiedPSD.PoissonSixWideSigns.sixPrintedStationary_eq_original",
+    "UnifiedPSD.PoissonSixWideSigns.six_printed_at_zero_negative",
+    "UnifiedPSD.PoissonSixWideSigns.six_printed_at_half_positive",
+    "UnifiedPSD.PoissonSixWideSigns.six_printed_at_three_fifths_negative",
+    "UnifiedPSD.PoissonSixWideSigns.six_printed_wide_interval_signs",
+    "UnifiedPSD.PoissonSixWideSigns.six_original_wide_interval_signs",
+    "UnifiedPSD.PoissonSixWideSigns.six_printed_mass_hasDerivAt",
+    "UnifiedPSD.PoissonSixWideSigns.six_printed_mass_derivative_formula",
+    "UnifiedPSD.PoissonSixWideSigns.six_printed_mass_derivative_bound",
+    "UnifiedPSD.PoissonSixWideSigns.six_printed_mass_derivative_positive",
+    "PoissonRoute.general_layer_poisson_iff",
+    "PoissonRoute.general_layer_parameters",
+    "PoissonRoute.independent_thinning_sharp_mass",
+    "UnifiedPSD.GeneralMassContact.exists_stationary_contact",
+    "PoissonRoute.optimalCommonMass_isGreatest",
+    "PoissonRoute.eight_perfect_residual_laplace",
+    "PoissonRoute.eight_three_caps_laplace_bound",
+    "PoissonRoute.perfect_weight_lower_gaussian"
   ],
   "public_module": "PoissonFormalSupplement",
   "census_modules": [
     "AllocationPrinciple",
     "BookEdges",
     "BookGraphCoordinates",
+    "CapEnvelopeCertificates",
+    "CapEnvelopeModels",
+    "CapEnvelopeRoot",
+    "CapProfileBridge",
+    "CoefficientAttainment",
+    "ContactDerivatives",
+    "ContactExponential",
+    "ContactIntervals",
+    "ContactModels",
+    "ContactResidualWitness",
     "DiagonalCouplingMaximum",
     "DiagonalCouplingSupport",
+    "DyadicSignSeparation",
     "EdgeLawTransport",
     "EightPrintedPrecision",
     "ExpPolynomialTangency",
@@ -3170,7 +4117,11 @@
     "GraphReciprocal",
     "GraphRetention",
     "GraphTriangle",
+    "IntervalCertificates",
     "K5Example",
+    "LayerRetention",
+    "ManuscriptNumericalTable",
+    "NewtonBranch",
     "NumericalArithmetic",
     "NumericalConstants",
     "NumericalOptima",
@@ -3265,16 +4216,16 @@
     "PoissonGeneralContactClosure",
     "PoissonGeneralUniqueness",
     "PoissonGraphBridge",
+    "PoissonMidpointSign",
     "PositiveContactCompact",
     "QuadraticAlgebraicity",
+    "QuarticMargins",
     "ReciprocalProposals",
     "RescaledUpperLimit",
+    "ResidualJacobian",
     "SixPrintedPrecision",
+    "SixWideStationarySigns",
     "Solution",
-    "Specification.Bisection",
-    "Specification.LayerProfile",
-    "Specification.Ray",
-    "Specification.SixStationary",
     "TwoMomentReduction",
     "UnifiedPSD.BlockComposition",
     "UnifiedPSD.BookPoisson",
@@ -3284,7 +4235,109 @@
     "UnifiedPSD.PoissonRankTwo",
     "UnrestrictedMass"
   ],
-  "pending_claims": [
-    "independent Newton/Jacobian/envelope auxiliary claims"
-  ]
+  "pending_claims": [],
+  "registry_specification_modules": [
+    "Specification.Bisection",
+    "Specification.LayerProfile",
+    "Specification.Ray",
+    "Specification.SixStationary"
+  ],
+  "registry_specification_scope": "The four original Specification modules contain registry definitions, not theorems. They are compiled independently and retain their original bytes. The public proof module imports the implementations in Poisson; importing the duplicate registry definitions into that environment would create name conflicts.",
+  "manuscript_correspondence": {
+    "path": "MANUSCRIPT-COVERAGE.json",
+    "sha256": "4230f016559fa5580f28bd1f86a883fffcd53b115aa44bd9e65f83251c54c7f8",
+    "numbered_statements": 9,
+    "status_counts": {
+      "CERT_LEAN": 37,
+      "INTERNAL_LEAN_STEP": 1,
+      "BIBLIOGRAPHIC_CONTEXT": 1,
+      "OPEN_RESEARCH": 2
+    },
+    "public_endpoint_names": [
+      "PoissonMatching.weighted_clique_bound",
+      "PoissonMatching.weighted_coefficient_simultaneous_attainment",
+      "PoissonRoute.perfect_pairing_poisson_iff_no_marked_perfect",
+      "PoissonRoute.equipartition_pushforward_uniform",
+      "PoissonRoute.odd_exact_rounding_exponential",
+      "PoissonRoute.k5_positive_covariance_nonreal_hit_example",
+      "PoissonRoute.equipartition_floor_iff",
+      "PoissonRoute.transversal_poisson_rank_iff",
+      "PoissonRoute.three_classes_half_iff",
+      "PoissonRoute.perfect_weight_constant_iff_vertex_potentials",
+      "PoissonRoute.uniform_test_binomial_moment_partial",
+      "PoissonRoute.general_common_mean_mass_iff",
+      "PoissonRoute.general_layer_poisson_iff",
+      "PoissonRoute.general_layer_parameters",
+      "PoissonRoute.general_layer_full_card_iff_none",
+      "PoissonRoute.general_layer_retained_all_probability",
+      "PoissonRoute.general_common_mean_optimum",
+      "PoissonRoute.independent_thinning_sharp_mass",
+      "PoissonRoute.unrestricted_mass_isGreatest",
+      "UnifiedPSD.PoissonManuscriptInterfaces.actual_four_vertex_optimum",
+      "UnifiedPSD.PoissonManuscriptInterfaces.manuscript_quadratic_bound_identity",
+      "UnifiedPSD.PoissonManuscriptInterfaces.optimal_mass_lt_manuscript_quadratic_bound",
+      "UnifiedPSD.GeneralMassContact.exists_stationary_contact",
+      "UnifiedPSD.GeneralContactUniqueness.existsUniqueTheta",
+      "UnifiedPSD.GeneralContactUniqueness.theta_positive_contact_unique",
+      "UnifiedPSD.GeneralActivityContact.contact_coordinates_transcendental",
+      "UnifiedPSD.GeneralActivityContact.exists_optimal_contact_transcendental",
+      "UnifiedPSD.PoissonGeneralContactClosure.unique_tangent_transcendental_contact",
+      "PoissonRoute.common_mean_gain_bounds",
+      "PoissonRoute.common_mean_gain_order",
+      "PoissonRoute.optimalCommonMass_isGreatest",
+      "PoissonRoute.rescaled_common_mean_upper_tendsto",
+      "PoissonRoute.eight_capped_mass_residual_tuned",
+      "PoissonRoute.eight_perfect_residual_laplace",
+      "PoissonRoute.eight_three_caps_laplace_bound",
+      "UnifiedPSD.PoissonNumericalAuxiliary.capAffine_profile_identity",
+      "UnifiedPSD.PoissonNumericalAuxiliary.cap_profile_printed_margin",
+      "UnifiedPSD.PoissonNumericalAuxiliary.capEnvelope_identity",
+      "UnifiedPSD.PoissonNumericalAuxiliary.capGap_strictMono",
+      "UnifiedPSD.PoissonNumericalAuxiliary.cap_envelope_unique_root",
+      "UnifiedPSD.PoissonNumericalAuxiliary.cap_root_printed_precision",
+      "UnifiedPSD.PoissonSixWideSigns.sixPrintedStationary_eq_original",
+      "UnifiedPSD.PoissonSixWideSigns.six_printed_wide_interval_signs",
+      "UnifiedPSD.PoissonSixWideSigns.six_original_wide_interval_signs",
+      "UnifiedPSD.PoissonSixWideSigns.six_printed_mass_hasDerivAt",
+      "UnifiedPSD.PoissonSixWideSigns.six_printed_mass_derivative_positive",
+      "PoissonRoute.six_common_mean_optimum_contact",
+      "UnifiedPSD.PoissonNumerical.actual_k6_printed_precision",
+      "UnifiedPSD.PoissonNumerical.printed_interval_widths",
+      "UnifiedPSD.PoissonManuscriptInterfaces.quadratic_bound_two",
+      "UnifiedPSD.PoissonManuscriptInterfaces.six_and_eight_mass_contact_rounding",
+      "UnifiedPSD.PoissonManuscriptInterfaces.quadratic_bound_table_rounding",
+      "PoissonRoute.eight_common_mean_optimum_contact",
+      "PoissonRoute.eight_threshold_contact_transcendental",
+      "UnifiedPSD.PoissonNumericalAuxiliary.quartic_dyadic32_lower_bracket",
+      "UnifiedPSD.PoissonNumericalAuxiliary.quartic_dyadic32_upper_bracket",
+      "UnifiedPSD.PoissonNumericalAuxiliary.quartic_dyadic32_width",
+      "UnifiedPSD.PoissonNumericalAuxiliary.quartic_printed_lower_margin",
+      "UnifiedPSD.PoissonNumericalAuxiliary.quartic_printed_upper_margin",
+      "UnifiedPSD.PoissonNumericalAuxiliary.stationary_identity",
+      "UnifiedPSD.PoissonNumericalAuxiliary.stationary_derivative_identity",
+      "PoissonRoute.eight_common_mean_bisection",
+      "UnifiedPSD.PoissonSignPrecision.finite_precision_decision",
+      "UnifiedPSD.PoissonSignPrecision.rational_stationary_separating_enclosures",
+      "UnifiedPSD.PoissonSignPrecision.eight_midpoint_finite_sign_decision",
+      "UnifiedPSD.PoissonNumericalAuxiliary.newton_rectangle_partials",
+      "UnifiedPSD.PoissonNumericalAuxiliary.newton_branch_spec",
+      "UnifiedPSD.PoissonNumericalAuxiliary.newton_smaller_root_formula",
+      "UnifiedPSD.PoissonNumericalAuxiliary.massBranch_hasDerivAt",
+      "UnifiedPSD.PoissonNumericalAuxiliary.contactBranch_hasDerivAt",
+      "UnifiedPSD.PoissonNumericalAuxiliary.hasFDerivAt_contactF",
+      "UnifiedPSD.PoissonNumericalAuxiliary.remainderDF_identity",
+      "UnifiedPSD.PoissonNumericalAuxiliary.contact_jacobian_entries",
+      "UnifiedPSD.PoissonNumericalAuxiliary.remainderDF_norm_bound",
+      "UnifiedPSD.PoissonNumericalAuxiliary.printed_jacobian_sup_bound",
+      "UnifiedPSD.PoissonNumericalAuxiliary.contact_residual_error_bound",
+      "UnifiedPSD.PoissonNumericalAuxiliary.exists_optimal_contact_residual_certificate",
+      "UnifiedPSD.PoissonNumerical.actual_k8_printed_precision",
+      "UnifiedPSD.PoissonNumerical.k8_printed_rounding",
+      "PoissonRoute.perfect_weight_lower_laplace",
+      "PoissonRoute.perfect_weight_lower_chernoff",
+      "PoissonRoute.perfect_weight_zero_score_bound",
+      "PoissonRoute.perfect_weight_lower_gaussian"
+    ],
+    "scope": "Independently reviewed statement-to-interface correspondence; public access is checked by the integrated named client."
+  }
 }

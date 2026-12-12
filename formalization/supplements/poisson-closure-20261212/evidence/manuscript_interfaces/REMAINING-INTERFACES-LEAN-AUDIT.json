@@ -1,0 +1,327 @@
+{
+  "schema": "poisson-remaining-interfaces-audit-v1",
+  "status": "PASS",
+  "date": "2026-12-12",
+  "errors": [],
+  "poisson_anchor": "b36f9d30eed01e28f190079b8a2dd646171d9695",
+  "paper_iv_source_anchor": "6b69e4838e5e7d8d45680404d9a174fc4eefe6a1",
+  "lean_binary_sha256": "bf8d54e4714cc4b03d3f6bb34c83b7202b87e49c8bfcbff6895c085bb90ceb38",
+  "mathlib_commit": "c55e6e786f49471c72fbddbec5415808896aec1e",
+  "source_modules": 3,
+  "public_declarations": 13,
+  "public_theorems": 12,
+  "public_definitions": 1,
+  "allowed_axioms": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "receipts": {
+    "CoefficientAttainment": {
+      "status": "PASS",
+      "exit_code": 0,
+      "warnings": 0,
+      "module": "CoefficientAttainment",
+      "source": "CoefficientAttainment.lean",
+      "source_sha256": "367f694c907f6a3c8b2d93356f890c31f6a6f7d62849572f2a919e4ec13922d9",
+      "command": [
+        "/workspace/scratch/47a7184177c0/paper-iv-freeze-20261212/formal-closure-20261210/runtime/lean-4.35.0-rc3-linux/bin/lean",
+        "-j1",
+        "-DwarningAsError=true",
+        "-o",
+        "/workspace/scratch/47a7184177c0/paper-iv-freeze-20261212/poisson-general-closure/remaining-interfaces/.build/CoefficientAttainment.olean",
+        "/workspace/scratch/47a7184177c0/paper-iv-freeze-20261212/poisson-general-closure/remaining-interfaces/CoefficientAttainment.lean"
+      ],
+      "log_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "elapsed_seconds": 2.966,
+      "time_utc": "2026-12-12T14:06:55.250141+00:00",
+      "olean_sha256": "91b67efadfbdc2dbf3f1526157e78c84b41000af624301e4fd456267641e476b"
+    },
+    "LayerRetention": {
+      "status": "PASS",
+      "exit_code": 0,
+      "warnings": 0,
+      "module": "LayerRetention",
+      "source": "LayerRetention.lean",
+      "source_sha256": "6940518086a9d67bd62b74de29d3243ba9d610bf78ea598ddfb912c776913896",
+      "command": [
+        "/workspace/scratch/47a7184177c0/paper-iv-freeze-20261212/formal-closure-20261210/runtime/lean-4.35.0-rc3-linux/bin/lean",
+        "-j1",
+        "-DwarningAsError=true",
+        "-o",
+        "/workspace/scratch/47a7184177c0/paper-iv-freeze-20261212/poisson-general-closure/remaining-interfaces/.build/LayerRetention.olean",
+        "/workspace/scratch/47a7184177c0/paper-iv-freeze-20261212/poisson-general-closure/remaining-interfaces/LayerRetention.lean"
+      ],
+      "log_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "elapsed_seconds": 3.155,
+      "time_utc": "2026-12-12T14:06:55.446692+00:00",
+      "olean_sha256": "8564b10266140f619ef2b7e50ca9e883a2fc4e75bf4a22e9bb985d719f4ac661"
+    },
+    "ManuscriptNumericalTable": {
+      "status": "PASS",
+      "exit_code": 0,
+      "warnings": 0,
+      "module": "ManuscriptNumericalTable",
+      "source": "ManuscriptNumericalTable.lean",
+      "source_sha256": "252c6e410722b33b7c7507bc10a3194b9bf6597cd6b187d6ee9129fd18912586",
+      "command": [
+        "/workspace/scratch/47a7184177c0/paper-iv-freeze-20261212/formal-closure-20261210/runtime/lean-4.35.0-rc3-linux/bin/lean",
+        "-j1",
+        "-DwarningAsError=true",
+        "-o",
+        "/workspace/scratch/47a7184177c0/paper-iv-freeze-20261212/poisson-general-closure/remaining-interfaces/.build/ManuscriptNumericalTable.olean",
+        "/workspace/scratch/47a7184177c0/paper-iv-freeze-20261212/poisson-general-closure/remaining-interfaces/ManuscriptNumericalTable.lean"
+      ],
+      "log_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "elapsed_seconds": 48.891,
+      "time_utc": "2026-12-12T14:17:47.750630+00:00",
+      "olean_sha256": "7ffcb8a0e79f9235c07ba62f40e145cd0342e261898a2b220554664a0a415d3d"
+    },
+    "RemainingInterfacesClient": {
+      "status": "PASS",
+      "exit_code": 0,
+      "warnings": 0,
+      "module": "RemainingInterfacesClient",
+      "source": "RemainingInterfacesClient.lean",
+      "source_sha256": "e002cb92287f1f2f75933df4073f7f606f1dcaf6dbb3dfbe903aefe19cb8a3e2",
+      "command": [
+        "/workspace/scratch/47a7184177c0/paper-iv-freeze-20261212/formal-closure-20261210/runtime/lean-4.35.0-rc3-linux/bin/lean",
+        "-j1",
+        "-DwarningAsError=true",
+        "-o",
+        "/workspace/scratch/47a7184177c0/paper-iv-freeze-20261212/poisson-general-closure/remaining-interfaces/.build/RemainingInterfacesClient.olean",
+        "/workspace/scratch/47a7184177c0/paper-iv-freeze-20261212/poisson-general-closure/remaining-interfaces/RemainingInterfacesClient.lean"
+      ],
+      "log_sha256": "10e45ccbeb8ef4a2d24319d2d10abe355bbf1874f2b469fe0d7e10be06f235a0",
+      "elapsed_seconds": 87.538,
+      "time_utc": "2026-12-12T14:19:18.641930+00:00",
+      "olean_sha256": "950aca9610f223669c8eb3f7ed6ec1c0166bbf09de34eb0be417660140326777"
+    }
+  },
+  "compiled_artifacts": {
+    "CoefficientAttainment": {
+      ".build/CoefficientAttainment.ir": "7b23416d732ea507ed9bb1d87e649403ae208a5d225246c17e0ab2126e8f49a4",
+      ".build/CoefficientAttainment.ir.sig": "e401607cb048716ed0bc2a807e5a309b32f633f27f580ce414d5ffbd788a1044",
+      ".build/CoefficientAttainment.olean": "91b67efadfbdc2dbf3f1526157e78c84b41000af624301e4fd456267641e476b",
+      ".build/CoefficientAttainment.olean.private": "6e821cd79174a8b97478e5e9829cc39fb4b0c1ac2e121df6bca18664c3b59d98",
+      ".build/CoefficientAttainment.olean.server": "88805d98034735d01ae5679ed3ce679bb92333387d83ebeaa946e15f219f930e"
+    },
+    "LayerRetention": {
+      ".build/LayerRetention.ir": "04eb31bf5b9a833cd33f9fd095e3e023e46e3b162e42c91dc420b3198952e885",
+      ".build/LayerRetention.ir.sig": "54f023f68626da908ee9995b3dffe4b9a174a99e18a25598be0bfea9a51166e0",
+      ".build/LayerRetention.olean": "8564b10266140f619ef2b7e50ca9e883a2fc4e75bf4a22e9bb985d719f4ac661",
+      ".build/LayerRetention.olean.private": "69dac501b3cf535bb746e9c1685be135ac13176a91dca1169d947e99502eb913",
+      ".build/LayerRetention.olean.server": "13fd8f8c02791f5c3035de6a176820cfdf799b02e8f2e1cc043f5e8d1203593b"
+    },
+    "ManuscriptNumericalTable": {
+      ".build/ManuscriptNumericalTable.olean": "7ffcb8a0e79f9235c07ba62f40e145cd0342e261898a2b220554664a0a415d3d"
+    },
+    "RemainingInterfacesClient": {
+      ".build/RemainingInterfacesClient.olean": "950aca9610f223669c8eb3f7ed6ec1c0166bbf09de34eb0be417660140326777"
+    }
+  },
+  "direct_dependencies": {
+    "Poisson.Envelope": {
+      "source_sha256": "cacdc283746d164d6684e98b2d51503ae9408e0995e4fa38917c38da2407c432",
+      "olean_sha256": "99b91f38906ce19e607098ed44f065b558e7b662ae7ddf94e2a7adeddc00a147"
+    },
+    "Poisson.GeneralMassLaw": {
+      "source_sha256": "09b84ae510795eb15c4f5414c0eaa47d2d91a54660778eb85bf2826f3e7b16a7",
+      "olean_sha256": "b6245817b5a5588079838b5919e6bbb69def2ac7fd430e583a00763ae62e5131"
+    },
+    "Poisson.UniformPartition": {
+      "source_sha256": "4f76fbad3940c7309ead613b76ecccff9b4c8a2bc2baac4f9ab1600ed0d5ff3b",
+      "olean_sha256": "38ce4c0151f51f21c1d676afc2c6f49fd19c3320b02fa416992d3aec5c713240"
+    },
+    "NumericalOptima": {
+      "source_sha256": "176d105787ba5ea28eff18cd04bbaa6f9809c286deadc49dc83e2e8913866b3c",
+      "olean_sha256": "7e04464ad59058016f0acea582d59f418ec928d84144c30aba2cdedb81c7558a"
+    },
+    "Poisson.FourMass": {
+      "source_sha256": "2b42711286891133b14c252105e97a724f279c3eec2e1bb5704b79e0e97610b3",
+      "olean_sha256": "640da6ee49da6df8ae283c325cd8e944b2b9b3af8c5e6ec7289c907593e999a7"
+    },
+    "Poisson.GeneralMassProfile": {
+      "source_sha256": "4a2e9e0af6d8faa1e1bb4d9dbccf98d8adbd65a0372c2411cce41eb2718230ae",
+      "olean_sha256": "6cbc22fcb9d6ab6053985f03c74c6947955f116d12ea087e70b55df49b1f5609"
+    }
+  },
+  "declarations": [
+    {
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "kind": "theorem",
+      "module": "CoefficientAttainment",
+      "name": "PoissonMatching.compatibleWeight_masked_uniform",
+      "type": "\u2200 {E : Type u_1} [inst : DecidableEq.{u_1 + 1} E] (R : E \u2192 E \u2192 Prop)\n  [inst_1 : @DecidablePred.{u_1 + 1} (Finset.{u_1} E) (@PoissonMatching.pairCompatible.{u_1} E R)]\n  {H K : Finset.{u_1} E}\n  (hKH :\n    @LE.le.{u_1} (Finset.{u_1} E)\n      (@Preorder.toLE.{u_1} (Finset.{u_1} E)\n        (@PartialOrder.toPreorder.{u_1} (Finset.{u_1} E) (@Finset.instPartialOrder.{u_1} E)))\n      K H)\n  (hK : @PoissonMatching.pairCompatible.{u_1} E R K) (u : Real) (j : Nat),\n  @Eq.{1} Real\n    (@PoissonMatching.compatibleWeight.{u_1} E H (@PoissonMatching.pairCompatible.{u_1} E R) inst_1\n      (fun (e : E) =>\n        @ite.{1} Real\n          (@Membership.mem.{u_1, u_1} E (Finset.{u_1} E)\n            (@SetLike.instMembership.{u_1, u_1} (Finset.{u_1} E) E (@Finset.instSetLike.{u_1} E)) K e)\n          (@Finset.decidableMem.{u_1} E inst e K) u\n          (@OfNat.ofNat.{0} Real (nat_lit 0) (@Zero.toOfNat0.{0} Real Real.instZero)))\n      j)\n    (@HMul.hMul.{0, 0, 0} Real Real Real (@instHMul.{0} Real Real.instMul)\n      (@Nat.cast.{0} Real Real.instNatCast (Nat.choose (@Finset.card.{u_1} E K) j))\n      (@HPow.hPow.{0, 0, 0} Real Nat Real\n        (@instHPow.{0, 0} Real Nat (@NPow.toPow.{0} Real (@Monoid.toNPow.{0} Real Real.instMonoid))) u j))"
+    },
+    {
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "kind": "theorem",
+      "module": "CoefficientAttainment",
+      "name": "PoissonMatching.weighted_coefficient_simultaneous_attainment",
+      "type": "\u2200 {E : Type u_1} [DecidableEq.{u_1 + 1} E] (R : E \u2192 E \u2192 Prop)\n  [inst : @DecidablePred.{u_1 + 1} (Finset.{u_1} E) (@PoissonMatching.pairCompatible.{u_1} E R)] {H K : Finset.{u_1} E}\n  (hKH :\n    @LE.le.{u_1} (Finset.{u_1} E)\n      (@Preorder.toLE.{u_1} (Finset.{u_1} E)\n        (@PartialOrder.toPreorder.{u_1} (Finset.{u_1} E) (@Finset.instPartialOrder.{u_1} E)))\n      K H)\n  (hK : @PoissonMatching.pairCompatible.{u_1} E R K)\n  (hcard :\n    @LT.lt.{0} Nat instLTNat (@OfNat.ofNat.{0} Nat (nat_lit 0) (instOfNatNat (nat_lit 0))) (@Finset.card.{u_1} E K))\n  (A : Real)\n  (hA : @LE.le.{0} Real Real.instLE (@OfNat.ofNat.{0} Real (nat_lit 0) (@Zero.toOfNat0.{0} Real Real.instZero)) A),\n  @Exists.{u_1 + 1} (E \u2192 Real) fun (a : E \u2192 Real) =>\n    And\n      (\u2200 (e : E),\n        @LE.le.{0} Real Real.instLE (@OfNat.ofNat.{0} Real (nat_lit 0) (@Zero.toOfNat0.{0} Real Real.instZero)) (a e))\n      (And (@Eq.{1} Real (@Finset.sum.{u_1, 0} E Real Real.instAddCommMonoid H fun (e : E) => a e) A)\n        (\u2200 (j : Nat),\n          @Eq.{1} Real\n            (@PoissonMatching.compatibleWeight.{u_1} E H (@PoissonMatching.pairCompatible.{u_1} E R) inst a j)\n            (@HMul.hMul.{0, 0, 0} Real Real Real (@instHMul.{0} Real Real.instMul)\n              (@Nat.cast.{0} Real Real.instNatCast (Nat.choose (@Finset.card.{u_1} E K) j))\n              (@HPow.hPow.{0, 0, 0} Real Nat Real\n                (@instHPow.{0, 0} Real Nat (@NPow.toPow.{0} Real (@Monoid.toNPow.{0} Real Real.instMonoid)))\n                (@HDiv.hDiv.{0, 0, 0} Real Real Real\n                  (@instHDiv.{0} Real (@DivInvMonoid.toDiv.{0} Real Real.instDivInvMonoid)) A\n                  (@Nat.cast.{0} Real Real.instNatCast (@Finset.card.{u_1} E K)))\n                j))))"
+    },
+    {
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "kind": "theorem",
+      "module": "LayerRetention",
+      "name": "PoissonRoute.general_layer_full_card_iff_none",
+      "type": "\u2200 {r : Nat} (\u03c9 : PoissonRoute.LayerSample r),\n  Iff\n    (@Eq.{1} Nat\n      (@Finset.card.{0} (PoissonRoute.Block r (@OfNat.ofNat.{0} Nat (nat_lit 2) (instOfNatNat (nat_lit 2))))\n        (@PoissonRoute.generalLayerEdges r \u03c9))\n      r)\n    (@Eq.{1} (Option.{0} (Prod.{0, 0} (Fin r) (Fin (@OfNat.ofNat.{0} Nat (nat_lit 2) (instOfNatNat (nat_lit 2))))))\n      (@Prod.snd.{0, 0}\n        (Equiv.Perm.{1} (Prod.{0, 0} (Fin r) (Fin (@OfNat.ofNat.{0} Nat (nat_lit 2) (instOfNatNat (nat_lit 2))))))\n        (Option.{0} (Prod.{0, 0} (Fin r) (Fin (@OfNat.ofNat.{0} Nat (nat_lit 2) (instOfNatNat (nat_lit 2)))))) \u03c9)\n      (@Option.none.{0} (Prod.{0, 0} (Fin r) (Fin (@OfNat.ofNat.{0} Nat (nat_lit 2) (instOfNatNat (nat_lit 2)))))))"
+    },
+    {
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "kind": "theorem",
+      "module": "LayerRetention",
+      "name": "PoissonRoute.general_layer_retained_all_probability",
+      "type": "\u2200 {r : Nat} (\u03bc : Real),\n  @Eq.{1} Real\n    (@Finset.sum.{0, 0} (PoissonRoute.LayerSample r) Real Real.instAddCommMonoid\n      (@Finset.univ.{0} (PoissonRoute.LayerSample r)\n        (@instFintypeProd.{0, 0}\n          (Equiv.Perm.{1} (Prod.{0, 0} (Fin r) (Fin (@OfNat.ofNat.{0} Nat (nat_lit 2) (instOfNatNat (nat_lit 2))))))\n          (Option.{0} (Prod.{0, 0} (Fin r) (Fin (@OfNat.ofNat.{0} Nat (nat_lit 2) (instOfNatNat (nat_lit 2))))))\n          (@Equiv.instFintype.{0, 0}\n            (Prod.{0, 0} (Fin r) (Fin (@OfNat.ofNat.{0} Nat (nat_lit 2) (instOfNatNat (nat_lit 2)))))\n            (Prod.{0, 0} (Fin r) (Fin (@OfNat.ofNat.{0} Nat (nat_lit 2) (instOfNatNat (nat_lit 2)))))\n            (fun (a b : Prod.{0, 0} (Fin r) (Fin (@OfNat.ofNat.{0} Nat (nat_lit 2) (instOfNatNat (nat_lit 2))))) =>\n              @instDecidableEqProd.{0, 0} (Fin r) (Fin (@OfNat.ofNat.{0} Nat (nat_lit 2) (instOfNatNat (nat_lit 2))))\n                (instDecidableEqFin r)\n                (instDecidableEqFin (@OfNat.ofNat.{0} Nat (nat_lit 2) (instOfNatNat (nat_lit 2)))) a b)\n            (fun (a b : Prod.{0, 0} (Fin r) (Fin (@OfNat.ofNat.{0} Nat (nat_lit 2) (instOfNatNat (nat_lit 2))))) =>\n              @instDecidableEqProd.{0, 0} (Fin r) (Fin (@OfNat.ofNat.{0} Nat (nat_lit 2) (instOfNatNat (nat_lit 2))))\n                (instDecidableEqFin r)\n                (instDecidableEqFin (@OfNat.ofNat.{0} Nat (nat_lit 2) (instOfNatNat (nat_lit 2)))) a b)\n            (@instFintypeProd.{0, 0} (Fin r) (Fin (@OfNat.ofNat.{0} Nat (nat_lit 2) (instOfNatNat (nat_lit 2))))\n              (Fin.fintype r) (Fin.fintype (@OfNat.ofNat.{0} Nat (nat_lit 2) (instOfNatNat (nat_lit 2)))))\n            (@instFintypeProd.{0, 0} (Fin r) (Fin (@OfNat.ofNat.{0} Nat (nat_lit 2) (instOfNatNat (nat_lit 2))))\n              (Fin.fintype r) (Fin.fintype (@OfNat.ofNat.{0} Nat (nat_lit 2) (instOfNatNat (nat_lit 2))))))\n          (@instFintypeOption.{0}\n            (Prod.{0, 0} (Fin r) (Fin (@OfNat.ofNat.{0} Nat (nat_lit 2) (instOfNatNat (nat_lit 2)))))\n            (@instFintypeProd.{0, 0} (Fin r) (Fin (@OfNat.ofNat.{0} Nat (nat_lit 2) (instOfNatNat (nat_lit 2))))\n              (Fin.fintype r) (Fin.fintype (@OfNat.ofNat.{0} Nat (nat_lit 2) (instOfNatNat (nat_lit 2))))))))\n      fun (\u03c9 : PoissonRoute.LayerSample r) =>\n      @ite.{1} Real\n        (@Eq.{1} Nat\n          (@Finset.card.{0} (PoissonRoute.Block r (@OfNat.ofNat.{0} Nat (nat_lit 2) (instOfNatNat (nat_lit 2))))\n            (@PoissonRoute.generalLayerEdges r \u03c9))\n          r)\n        (instDecidableEqNat\n          (@Finset.card.{0} (PoissonRoute.Block r (@OfNat.ofNat.{0} Nat (nat_lit 2) (instOfNatNat (nat_lit 2))))\n            (@PoissonRoute.generalLayerEdges r \u03c9))\n          r)\n        (@PoissonRoute.generalLayerWeight r \u03bc \u03c9)\n        (@OfNat.ofNat.{0} Real (nat_lit 0) (@Zero.toOfNat0.{0} Real Real.instZero)))\n    (@HSub.hSub.{0, 0, 0} Real Real Real (@instHSub.{0} Real Real.instSub) \u03bc\n      (@HSub.hSub.{0, 0, 0} Real Real Real (@instHSub.{0} Real Real.instSub) (@Nat.cast.{0} Real Real.instNatCast r)\n        (@OfNat.ofNat.{0} Real (nat_lit 1) (@One.toOfNat1.{0} Real Real.instOne))))"
+    },
+    {
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "kind": "definition",
+      "module": "ManuscriptNumericalTable",
+      "name": "UnifiedPSD.PoissonManuscriptInterfaces.manuscriptQuadraticBound",
+      "type": "(r : Nat) \u2192 Real"
+    },
+    {
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "kind": "theorem",
+      "module": "ManuscriptNumericalTable",
+      "name": "UnifiedPSD.PoissonManuscriptInterfaces.manuscript_quadratic_bound_identity",
+      "type": "\u2200 {r : Nat} (hr : @LE.le.{0} Nat instLENat (@OfNat.ofNat.{0} Nat (nat_lit 2) (instOfNatNat (nat_lit 2))) r),\n  @Eq.{1} Real (UnifiedPSD.PoissonManuscriptInterfaces.manuscriptQuadraticBound r)\n    (@HSub.hSub.{0, 0, 0} Real Real Real (@instHSub.{0} Real Real.instSub) (@Nat.cast.{0} Real Real.instNatCast r)\n      (@HDiv.hDiv.{0, 0, 0} Real Real Real (@instHDiv.{0} Real (@DivInvMonoid.toDiv.{0} Real Real.instDivInvMonoid))\n        (@HSub.hSub.{0, 0, 0} Real Real Real (@instHSub.{0} Real Real.instSub)\n          (Real.sqrt\n            (@HMul.hMul.{0, 0, 0} Real Real Real (@instHMul.{0} Real Real.instMul)\n              (@HSub.hSub.{0, 0, 0} Real Real Real (@instHSub.{0} Real Real.instSub)\n                (@Nat.cast.{0} Real Real.instNatCast r)\n                (@OfNat.ofNat.{0} Real (nat_lit 1) (@One.toOfNat1.{0} Real Real.instOne)))\n              (@HSub.hSub.{0, 0, 0} Real Real Real (@instHSub.{0} Real Real.instSub)\n                (@HMul.hMul.{0, 0, 0} Real Real Real (@instHMul.{0} Real Real.instMul)\n                  (@OfNat.ofNat.{0} Real (nat_lit 2)\n                    (@instOfNatAtLeastTwo.{0} Real (nat_lit 2) Real.instNatCast\n                      (@Nat.instAtLeastTwoHAddOfNat (@OfNat.ofNat.{0} Nat (nat_lit 1) (instOfNatNat (nat_lit 1)))\n                        (@Nat.instNeZeroSucc (@OfNat.ofNat.{0} Nat (nat_lit 0) (instOfNatNat (nat_lit 0)))))))\n                  (@Nat.cast.{0} Real Real.instNatCast r))\n                (@OfNat.ofNat.{0} Real (nat_lit 1) (@One.toOfNat1.{0} Real Real.instOne)))))\n          (@OfNat.ofNat.{0} Real (nat_lit 1) (@One.toOfNat1.{0} Real Real.instOne)))\n        (@HSub.hSub.{0, 0, 0} Real Real Real (@instHSub.{0} Real Real.instSub)\n          (@HMul.hMul.{0, 0, 0} Real Real Real (@instHMul.{0} Real Real.instMul)\n            (@OfNat.ofNat.{0} Real (nat_lit 2)\n              (@instOfNatAtLeastTwo.{0} Real (nat_lit 2) Real.instNatCast\n                (@Nat.instAtLeastTwoHAddOfNat (@OfNat.ofNat.{0} Nat (nat_lit 1) (instOfNatNat (nat_lit 1)))\n                  (@Nat.instNeZeroSucc (@OfNat.ofNat.{0} Nat (nat_lit 0) (instOfNatNat (nat_lit 0)))))))\n            (@Nat.cast.{0} Real Real.instNatCast r))\n          (@OfNat.ofNat.{0} Real (nat_lit 3)\n            (@instOfNatAtLeastTwo.{0} Real (nat_lit 3) Real.instNatCast\n              (@Nat.instAtLeastTwoHAddOfNat (@OfNat.ofNat.{0} Nat (nat_lit 2) (instOfNatNat (nat_lit 2)))\n                (@Nat.instNeZeroSucc (@OfNat.ofNat.{0} Nat (nat_lit 1) (instOfNatNat (nat_lit 1))))))))))"
+    },
+    {
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "kind": "theorem",
+      "module": "ManuscriptNumericalTable",
+      "name": "UnifiedPSD.PoissonManuscriptInterfaces.optimal_mass_lt_manuscript_quadratic_bound",
+      "type": "\u2200 {r : Nat} (hr : @LE.le.{0} Nat instLENat (@OfNat.ofNat.{0} Nat (nat_lit 3) (instOfNatNat (nat_lit 3))) r),\n  @LT.lt.{0} Real Real.instLT\n    (UnifiedPSD.GraphEvenClique.theta r\n      (@Decidable.byContradiction\n        (@LE.le.{0} Nat instLENat (@OfNat.ofNat.{0} Nat (nat_lit 2) (instOfNatNat (nat_lit 2))) r)\n        (Nat.decLe (@OfNat.ofNat.{0} Nat (nat_lit 2) (instOfNatNat (nat_lit 2))) r)\n        fun (a : Not (@LE.le.{0} Nat instLENat (@OfNat.ofNat.{0} Nat (nat_lit 2) (instOfNatNat (nat_lit 2))) r)) =>\n        @UnifiedPSD.PoissonManuscriptInterfaces.optimal_mass_lt_manuscript_quadratic_bound._proof_1 r hr a))\n    (UnifiedPSD.PoissonManuscriptInterfaces.manuscriptQuadraticBound r)"
+    },
+    {
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "kind": "theorem",
+      "module": "ManuscriptNumericalTable",
+      "name": "UnifiedPSD.PoissonManuscriptInterfaces.general_ray_two",
+      "type": "\u2200 (m t : Real),\n  @Eq.{1} Real (PoissonRoute.generalLayerRay (@OfNat.ofNat.{0} Nat (nat_lit 2) (instOfNatNat (nat_lit 2))) m t)\n    (@HAdd.hAdd.{0, 0, 0} Real Real Real (@instHAdd.{0} Real Real.instAdd)\n      (@HAdd.hAdd.{0, 0, 0} Real Real Real (@instHAdd.{0} Real Real.instAdd)\n        (@OfNat.ofNat.{0} Real (nat_lit 1) (@One.toOfNat1.{0} Real Real.instOne))\n        (@HDiv.hDiv.{0, 0, 0} Real Real Real (@instHDiv.{0} Real (@DivInvMonoid.toDiv.{0} Real Real.instDivInvMonoid))\n          (@HMul.hMul.{0, 0, 0} Real Real Real (@instHMul.{0} Real Real.instMul) m t)\n          (@OfNat.ofNat.{0} Real (nat_lit 3)\n            (@instOfNatAtLeastTwo.{0} Real (nat_lit 3) Real.instNatCast\n              (@Nat.instAtLeastTwoHAddOfNat (@OfNat.ofNat.{0} Nat (nat_lit 2) (instOfNatNat (nat_lit 2)))\n                (@Nat.instNeZeroSucc (@OfNat.ofNat.{0} Nat (nat_lit 1) (instOfNatNat (nat_lit 1)))))))))\n      (@HDiv.hDiv.{0, 0, 0} Real Real Real (@instHDiv.{0} Real (@DivInvMonoid.toDiv.{0} Real Real.instDivInvMonoid))\n        (@HMul.hMul.{0, 0, 0} Real Real Real (@instHMul.{0} Real Real.instMul)\n          (@HSub.hSub.{0, 0, 0} Real Real Real (@instHSub.{0} Real Real.instSub) m\n            (@OfNat.ofNat.{0} Real (nat_lit 1) (@One.toOfNat1.{0} Real Real.instOne)))\n          (@HPow.hPow.{0, 0, 0} Real Nat Real\n            (@instHPow.{0, 0} Real Nat (@NPow.toPow.{0} Real (@Monoid.toNPow.{0} Real Real.instMonoid))) t\n            (@OfNat.ofNat.{0} Nat (nat_lit 2) (instOfNatNat (nat_lit 2)))))\n        (@OfNat.ofNat.{0} Real (nat_lit 3)\n          (@instOfNatAtLeastTwo.{0} Real (nat_lit 3) Real.instNatCast\n            (@Nat.instAtLeastTwoHAddOfNat (@OfNat.ofNat.{0} Nat (nat_lit 2) (instOfNatNat (nat_lit 2)))\n              (@Nat.instNeZeroSucc (@OfNat.ofNat.{0} Nat (nat_lit 1) (instOfNatNat (nat_lit 1)))))))))"
+    },
+    {
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "kind": "theorem",
+      "module": "ManuscriptNumericalTable",
+      "name": "UnifiedPSD.PoissonManuscriptInterfaces.actual_four_vertex_optimum",
+      "type": "And\n  (@Eq.{1} Real\n    (UnifiedPSD.GraphEvenClique.theta (@OfNat.ofNat.{0} Nat (nat_lit 2) (instOfNatNat (nat_lit 2)))\n      (@of_decide_eq_true\n        (@LE.le.{0} Nat instLENat (@OfNat.ofNat.{0} Nat (nat_lit 2) (instOfNatNat (nat_lit 2)))\n          (@OfNat.ofNat.{0} Nat (nat_lit 2) (instOfNatNat (nat_lit 2))))\n        (Nat.decLe (@OfNat.ofNat.{0} Nat (nat_lit 2) (instOfNatNat (nat_lit 2)))\n          (@OfNat.ofNat.{0} Nat (nat_lit 2) (instOfNatNat (nat_lit 2))))\n        (@id.{0}\n          (@Eq.{1} Bool\n            (@Decidable.decide\n              (@LE.le.{0} Nat instLENat (@OfNat.ofNat.{0} Nat (nat_lit 2) (instOfNatNat (nat_lit 2)))\n                (@OfNat.ofNat.{0} Nat (nat_lit 2) (instOfNatNat (nat_lit 2))))\n              (Nat.decLe (@OfNat.ofNat.{0} Nat (nat_lit 2) (instOfNatNat (nat_lit 2)))\n                (@OfNat.ofNat.{0} Nat (nat_lit 2) (instOfNatNat (nat_lit 2)))))\n            Bool.true)\n          (@Eq.refl.{1} Bool Bool.true))))\n    (@HSub.hSub.{0, 0, 0} Real Real Real (@instHSub.{0} Real Real.instSub)\n      (@OfNat.ofNat.{0} Real (nat_lit 3)\n        (@instOfNatAtLeastTwo.{0} Real (nat_lit 3) Real.instNatCast\n          (@Nat.instAtLeastTwoHAddOfNat (@OfNat.ofNat.{0} Nat (nat_lit 2) (instOfNatNat (nat_lit 2)))\n            (@Nat.instNeZeroSucc (@OfNat.ofNat.{0} Nat (nat_lit 1) (instOfNatNat (nat_lit 1)))))))\n      (Real.sqrt\n        (@OfNat.ofNat.{0} Real (nat_lit 3)\n          (@instOfNatAtLeastTwo.{0} Real (nat_lit 3) Real.instNatCast\n            (@Nat.instAtLeastTwoHAddOfNat (@OfNat.ofNat.{0} Nat (nat_lit 2) (instOfNatNat (nat_lit 2)))\n              (@Nat.instNeZeroSucc (@OfNat.ofNat.{0} Nat (nat_lit 1) (instOfNatNat (nat_lit 1))))))))))\n  (\u2200 (t : Real),\n    @LT.lt.{0} Real Real.instLT (@OfNat.ofNat.{0} Real (nat_lit 0) (@Zero.toOfNat0.{0} Real Real.instZero)) t \u2192\n      @LT.lt.{0} Real Real.instLT\n        (PoissonRoute.generalLayerRay (@OfNat.ofNat.{0} Nat (nat_lit 2) (instOfNatNat (nat_lit 2)))\n          (UnifiedPSD.GraphEvenClique.theta (@OfNat.ofNat.{0} Nat (nat_lit 2) (instOfNatNat (nat_lit 2)))\n            (@of_decide_eq_true\n              (@LE.le.{0} Nat instLENat (@OfNat.ofNat.{0} Nat (nat_lit 2) (instOfNatNat (nat_lit 2)))\n                (@OfNat.ofNat.{0} Nat (nat_lit 2) (instOfNatNat (nat_lit 2))))\n              (Nat.decLe (@OfNat.ofNat.{0} Nat (nat_lit 2) (instOfNatNat (nat_lit 2)))\n                (@OfNat.ofNat.{0} Nat (nat_lit 2) (instOfNatNat (nat_lit 2))))\n              (@id.{0}\n                (@Eq.{1} Bool\n                  (@Decidable.decide\n                    (@LE.le.{0} Nat instLENat (@OfNat.ofNat.{0} Nat (nat_lit 2) (instOfNatNat (nat_lit 2)))\n                      (@OfNat.ofNat.{0} Nat (nat_lit 2) (instOfNatNat (nat_lit 2))))\n                    (Nat.decLe (@OfNat.ofNat.{0} Nat (nat_lit 2) (instOfNatNat (nat_lit 2)))\n                      (@OfNat.ofNat.{0} Nat (nat_lit 2) (instOfNatNat (nat_lit 2)))))\n                  Bool.true)\n                (@Eq.refl.{1} Bool Bool.true))))\n          t)\n        (Real.exp\n          (@HDiv.hDiv.{0, 0, 0} Real Real Real (@instHDiv.{0} Real (@DivInvMonoid.toDiv.{0} Real Real.instDivInvMonoid))\n            (@HMul.hMul.{0, 0, 0} Real Real Real (@instHMul.{0} Real Real.instMul)\n              (UnifiedPSD.GraphEvenClique.theta (@OfNat.ofNat.{0} Nat (nat_lit 2) (instOfNatNat (nat_lit 2)))\n                (@of_decide_eq_true\n                  (@LE.le.{0} Nat instLENat (@OfNat.ofNat.{0} Nat (nat_lit 2) (instOfNatNat (nat_lit 2)))\n                    (@OfNat.ofNat.{0} Nat (nat_lit 2) (instOfNatNat (nat_lit 2))))\n                  (Nat.decLe (@OfNat.ofNat.{0} Nat (nat_lit 2) (instOfNatNat (nat_lit 2)))\n                    (@OfNat.ofNat.{0} Nat (nat_lit 2) (instOfNatNat (nat_lit 2))))\n                  (@id.{0}\n                    (@Eq.{1} Bool\n                      (@Decidable.decide\n                        (@LE.le.{0} Nat instLENat (@OfNat.ofNat.{0} Nat (nat_lit 2) (instOfNatNat (nat_lit 2)))\n                          (@OfNat.ofNat.{0} Nat (nat_lit 2) (instOfNatNat (nat_lit 2))))\n                        (Nat.decLe (@OfNat.ofNat.{0} Nat (nat_lit 2) (instOfNatNat (nat_lit 2)))\n                          (@OfNat.ofNat.{0} Nat (nat_lit 2) (instOfNatNat (nat_lit 2)))))\n                      Bool.true)\n                    (@Eq.refl.{1} Bool Bool.true))))\n              t)\n            (@OfNat.ofNat.{0} Real (nat_lit 3)\n              (@instOfNatAtLeastTwo.{0} Real (nat_lit 3) Real.instNatCast\n                (@Nat.instAtLeastTwoHAddOfNat (@OfNat.ofNat.{0} Nat (nat_lit 2) (instOfNatNat (nat_lit 2)))\n                  (@Nat.instNeZeroSucc (@OfNat.ofNat.{0} Nat (nat_lit 1) (instOfNatNat (nat_lit 1))))))))))"
+    },
+    {
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "kind": "theorem",
+      "module": "ManuscriptNumericalTable",
+      "name": "UnifiedPSD.PoissonManuscriptInterfaces.quadratic_bound_two",
+      "type": "@Eq.{1} Real\n  (UnifiedPSD.PoissonManuscriptInterfaces.manuscriptQuadraticBound\n    (@OfNat.ofNat.{0} Nat (nat_lit 2) (instOfNatNat (nat_lit 2))))\n  (@HSub.hSub.{0, 0, 0} Real Real Real (@instHSub.{0} Real Real.instSub)\n    (@OfNat.ofNat.{0} Real (nat_lit 3)\n      (@instOfNatAtLeastTwo.{0} Real (nat_lit 3) Real.instNatCast\n        (@Nat.instAtLeastTwoHAddOfNat (@OfNat.ofNat.{0} Nat (nat_lit 2) (instOfNatNat (nat_lit 2)))\n          (@Nat.instNeZeroSucc (@OfNat.ofNat.{0} Nat (nat_lit 1) (instOfNatNat (nat_lit 1)))))))\n    (Real.sqrt\n      (@OfNat.ofNat.{0} Real (nat_lit 3)\n        (@instOfNatAtLeastTwo.{0} Real (nat_lit 3) Real.instNatCast\n          (@Nat.instAtLeastTwoHAddOfNat (@OfNat.ofNat.{0} Nat (nat_lit 2) (instOfNatNat (nat_lit 2)))\n            (@Nat.instNeZeroSucc (@OfNat.ofNat.{0} Nat (nat_lit 1) (instOfNatNat (nat_lit 1)))))))))"
+    },
+    {
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "kind": "theorem",
+      "module": "ManuscriptNumericalTable",
+      "name": "UnifiedPSD.PoissonManuscriptInterfaces.decimal_rounding_of_enclosure",
+      "type": "\u2200 {x l u c \u03b5 : Real} (hl : @LT.lt.{0} Real Real.instLT l x) (hu : @LT.lt.{0} Real Real.instLT x u)\n  (hcl : @LT.lt.{0} Real Real.instLT (@HSub.hSub.{0, 0, 0} Real Real Real (@instHSub.{0} Real Real.instSub) c \u03b5) l)\n  (hcu : @LT.lt.{0} Real Real.instLT u (@HAdd.hAdd.{0, 0, 0} Real Real Real (@instHAdd.{0} Real Real.instAdd) c \u03b5)),\n  @LT.lt.{0} Real Real.instLT\n    (@abs.{0} Real Real.lattice Real.instAddGroup\n      (@HSub.hSub.{0, 0, 0} Real Real Real (@instHSub.{0} Real Real.instSub) x c))\n    \u03b5"
+    },
+    {
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "kind": "theorem",
+      "module": "ManuscriptNumericalTable",
+      "name": "UnifiedPSD.PoissonManuscriptInterfaces.six_and_eight_mass_contact_rounding",
+      "type": "@Exists.{1} Real fun (t\u2083 : Real) =>\n  @Exists.{1} Real fun (t\u2084 : Real) =>\n    And (@LT.lt.{0} Real Real.instLT (@OfNat.ofNat.{0} Real (nat_lit 0) (@Zero.toOfNat0.{0} Real Real.instZero)) t\u2083)\n      (And (@LT.lt.{0} Real Real.instLT (@OfNat.ofNat.{0} Real (nat_lit 0) (@Zero.toOfNat0.{0} Real Real.instZero)) t\u2084)\n        (And\n          (@Eq.{1} Real\n            (PoissonRoute.generalLayerRay (@OfNat.ofNat.{0} Nat (nat_lit 3) (instOfNatNat (nat_lit 3)))\n              (UnifiedPSD.GraphEvenClique.theta (@OfNat.ofNat.{0} Nat (nat_lit 3) (instOfNatNat (nat_lit 3)))\n                (@of_decide_eq_true\n                  (@LE.le.{0} Nat instLENat (@OfNat.ofNat.{0} Nat (nat_lit 2) (instOfNatNat (nat_lit 2)))\n                    (@OfNat.ofNat.{0} Nat (nat_lit 3) (instOfNatNat (nat_lit 3))))\n                  (Nat.decLe (@OfNat.ofNat.{0} Nat (nat_lit 2) (instOfNatNat (nat_lit 2)))\n                    (@OfNat.ofNat.{0} Nat (nat_lit 3) (instOfNatNat (nat_lit 3))))\n                  (@id.{0}\n                    (@Eq.{1} Bool\n                      (@Decidable.decide\n                        (@LE.le.{0} Nat instLENat (@OfNat.ofNat.{0} Nat (nat_lit 2) (instOfNatNat (nat_lit 2)))\n                          (@OfNat.ofNat.{0} Nat (nat_lit 3) (instOfNatNat (nat_lit 3))))\n                        (Nat.decLe (@OfNat.ofNat.{0} Nat (nat_lit 2) (instOfNatNat (nat_lit 2)))\n                          (@OfNat.ofNat.{0} Nat (nat_lit 3) (instOfNatNat (nat_lit 3)))))\n                      Bool.true)\n                    (@Eq.refl.{1} Bool Bool.true))))\n              t\u2083)\n            (Real.exp\n              (@HMul.hMul.{0, 0, 0} Real Real Real (@instHMul.{0} Real Real.instMul)\n                (@HDiv.hDiv.{0, 0, 0} Real Real Real\n                  (@instHDiv.{0} Real (@DivInvMonoid.toDiv.{0} Real Real.instDivInvMonoid))\n                  (UnifiedPSD.GraphEvenClique.theta (@OfNat.ofNat.{0} Nat (nat_lit 3) (instOfNatNat (nat_lit 3)))\n                    (@of_decide_eq_true\n                      (@LE.le.{0} Nat instLENat (@OfNat.ofNat.{0} Nat (nat_lit 2) (instOfNatNat (nat_lit 2)))\n                        (@OfNat.ofNat.{0} Nat (nat_lit 3) (instOfNatNat (nat_lit 3))))\n                      (Nat.decLe (@OfNat.ofNat.{0} Nat (nat_lit 2) (instOfNatNat (nat_lit 2)))\n                        (@OfNat.ofNat.{0} Nat (nat_lit 3) (instOfNatNat (nat_lit 3))))\n                      (@id.{0}\n                        (@Eq.{1} Bool\n                          (@Decidable.decide\n                            (@LE.le.{0} Nat instLENat (@OfNat.ofNat.{0} Nat (nat_lit 2) (instOfNatNat (nat_lit 2)))\n                              (@OfNat.ofNat.{0} Nat (nat_lit 3) (instOfNatNat (nat_lit 3))))\n                            (Nat.decLe (@OfNat.ofNat.{0} Nat (nat_lit 2) (instOfNatNat (nat_lit 2)))\n                              (@OfNat.ofNat.{0} Nat (nat_lit 3) (instOfNatNat (nat_lit 3)))))\n                          Bool.true)\n                        (@Eq.refl.{1} Bool Bool.true))))\n                  (@OfNat.ofNat.{0} Real (nat_lit 5)\n                    (@instOfNatAtLeastTwo.{0} Real (nat_lit 5) Real.instNatCast\n                      (@Nat.instAtLeastTwoHAddOfNat (@OfNat.ofNat.{0} Nat (nat_lit 4) (instOfNatNat (nat_lit 4)))\n                        (@Nat.instNeZeroSucc (@OfNat.ofNat.{0} Nat (nat_lit 3) (instOfNatNat (nat_lit 3))))))))\n                t\u2083)))\n          (And\n            (@Eq.{1} Real\n              (PoissonRoute.generalLayerRay (@OfNat.ofNat.{0} Nat (nat_lit 4) (instOfNatNat (nat_lit 4)))\n                (UnifiedPSD.GraphEvenClique.theta (@OfNat.ofNat.{0} Nat (nat_lit 4) (instOfNatNat (nat_lit 4)))\n                  (@of_decide_eq_true\n                    (@LE.le.{0} Nat instLENat (@OfNat.ofNat.{0} Nat (nat_lit 2) (instOfNatNat (nat_lit 2)))\n                      (@OfNat.ofNat.{0} Nat (nat_lit 4) (instOfNatNat (nat_lit 4))))\n                    (Nat.decLe (@OfNat.ofNat.{0} Nat (nat_lit 2) (instOfNatNat (nat_lit 2)))\n                      (@OfNat.ofNat.{0} Nat (nat_lit 4) (instOfNatNat (nat_lit 4))))\n                    (@id.{0}\n                      (@Eq.{1} Bool\n                        (@Decidable.decide\n                          (@LE.le.{0} Nat instLENat (@OfNat.ofNat.{0} Nat (nat_lit 2) (instOfNatNat (nat_lit 2)))\n                            (@OfNat.ofNat.{0} Nat (nat_lit 4) (instOfNatNat (nat_lit 4))))\n                          (Nat.decLe (@OfNat.ofNat.{0} Nat (nat_lit 2) (instOfNatNat (nat_lit 2)))\n                            (@OfNat.ofNat.{0} Nat (nat_lit 4) (instOfNatNat (nat_lit 4)))))\n                        Bool.true)\n                      (@Eq.refl.{1} Bool Bool.true))))\n                t\u2084)\n              (Real.exp\n                (@HMul.hMul.{0, 0, 0} Real Real Real (@instHMul.{0} Real Real.instMul)\n                  (@HDiv.hDiv.{0, 0, 0} Real Real Real\n                    (@instHDiv.{0} Real (@DivInvMonoid.toDiv.{0} Real Real.instDivInvMonoid))\n                    (UnifiedPSD.GraphEvenClique.theta (@OfNat.ofNat.{0} Nat (nat_lit 4) (instOfNatNat (nat_lit 4)))\n                      (@of_decide_eq_true\n                        (@LE.le.{0} Nat instLENat (@OfNat.ofNat.{0} Nat (nat_lit 2) (instOfNatNat (nat_lit 2)))\n                          (@OfNat.ofNat.{0} Nat (nat_lit 4) (instOfNatNat (nat_lit 4))))\n                        (Nat.decLe (@OfNat.ofNat.{0} Nat (nat_lit 2) (instOfNatNat (nat_lit 2)))\n                          (@OfNat.ofNat.{0} Nat (nat_lit 4) (instOfNatNat (nat_lit 4))))\n                        (@id.{0}\n                          (@Eq.{1} Bool\n                            (@Decidable.decide\n                              (@LE.le.{0} Nat instLENat (@OfNat.ofNat.{0} Nat (nat_lit 2) (instOfNatNat (nat_lit 2)))\n                                (@OfNat.ofNat.{0} Nat (nat_lit 4) (instOfNatNat (nat_lit 4))))\n                              (Nat.decLe (@OfNat.ofNat.{0} Nat (nat_lit 2) (instOfNatNat (nat_lit 2)))\n                                (@OfNat.ofNat.{0} Nat (nat_lit 4) (instOfNatNat (nat_lit 4)))))\n                            Bool.true)\n                          (@Eq.refl.{1} Bool Bool.true))))\n                    (@OfNat.ofNat.{0} Real (nat_lit 7)\n                      (@instOfNatAtLeastTwo.{0} Real (nat_lit 7) Real.instNatCast\n                        (@Nat.instAtLeastTwoHAddOfNat (@OfNat.ofNat.{0} Nat (nat_lit 6) (instOfNatNat (nat_lit 6)))\n                          (@Nat.instNeZeroSucc (@OfNat.ofNat.{0} Nat (nat_lit 5) (instOfNatNat (nat_lit 5))))))))\n                  t\u2084)))\n            (And\n              (@LT.lt.{0} Real Real.instLT\n                (@abs.{0} Real Real.lattice Real.instAddGroup\n                  (@HSub.hSub.{0, 0, 0} Real Real Real (@instHSub.{0} Real Real.instSub)\n                    (UnifiedPSD.GraphEvenClique.theta (@OfNat.ofNat.{0} Nat (nat_lit 3) (instOfNatNat (nat_lit 3)))\n                      (@of_decide_eq_true\n                        (@LE.le.{0} Nat instLENat (@OfNat.ofNat.{0} Nat (nat_lit 2) (instOfNatNat (nat_lit 2)))\n                          (@OfNat.ofNat.{0} Nat (nat_lit 3) (instOfNatNat (nat_lit 3))))\n                        (Nat.decLe (@OfNat.ofNat.{0} Nat (nat_lit 2) (instOfNatNat (nat_lit 2)))\n                          (@OfNat.ofNat.{0} Nat (nat_lit 3) (instOfNatNat (nat_lit 3))))\n                        (@id.{0}\n                          (@Eq.{1} Bool\n                            (@Decidable.decide\n                              (@LE.le.{0} Nat instLENat (@OfNat.ofNat.{0} Nat (nat_lit 2) (instOfNatNat (nat_lit 2)))\n                                (@OfNat.ofNat.{0} Nat (nat_lit 3) (instOfNatNat (nat_lit 3))))\n                              (Nat.decLe (@OfNat.ofNat.{0} Nat (nat_lit 2) (instOfNatNat (nat_lit 2)))\n                                (@OfNat.ofNat.{0} Nat (nat_lit 3) (instOfNatNat (nat_lit 3)))))\n                            Bool.true)\n                          (@Eq.refl.{1} Bool Bool.true))))\n                    (@HDiv.hDiv.{0, 0, 0} Real Real Real\n                      (@instHDiv.{0} Real (@DivInvMonoid.toDiv.{0} Real Real.instDivInvMonoid))\n                      (@OfNat.ofNat.{0} Real (nat_lit 2264507)\n                        (@instOfNatAtLeastTwo.{0} Real (nat_lit 2264507) Real.instNatCast\n                          (@Nat.instAtLeastTwoHAddOfNat\n                            (@OfNat.ofNat.{0} Nat (nat_lit 2264506) (instOfNatNat (nat_lit 2264506)))\n                            (@Nat.instNeZeroSucc\n                              (@OfNat.ofNat.{0} Nat (nat_lit 2264505) (instOfNatNat (nat_lit 2264505)))))))\n                      (@HPow.hPow.{0, 0, 0} Real Nat Real\n                        (@instHPow.{0, 0} Real Nat (@NPow.toPow.{0} Real (@Monoid.toNPow.{0} Real Real.instMonoid)))\n                        (@OfNat.ofNat.{0} Real (nat_lit 10)\n                          (@instOfNatAtLeastTwo.{0} Real (nat_lit 10) Real.instNatCast\n                            (@Nat.instAtLeastTwoHAddOfNat (@OfNat.ofNat.{0} Nat (nat_lit 9) (instOfNatNat (nat_lit 9)))\n                              (@Nat.instNeZeroSucc (@OfNat.ofNat.{0} Nat (nat_lit 8) (instOfNatNat (nat_lit 8)))))))\n                        (@OfNat.ofNat.{0} Nat (nat_lit 6) (instOfNatNat (nat_lit 6)))))))\n                (@HDiv.hDiv.{0, 0, 0} Real Real Real\n                  (@instHDiv.{0} Real (@DivInvMonoid.toDiv.{0} Real Real.instDivInvMonoid))\n                  (@OfNat.ofNat.{0} Real (nat_lit 1) (@One.toOfNat1.{0} Real Real.instOne))\n                  (@HMul.hMul.{0, 0, 0} Real Real Real (@instHMul.{0} Real Real.instMul)\n                    (@OfNat.ofNat.{0} Real (nat_lit 2)\n                      (@instOfNatAtLeastTwo.{0} Real (nat_lit 2) Real.instNatCast\n                        (@Nat.instAtLeastTwoHAddOfNat (@OfNat.ofNat.{0} Nat (nat_lit 1) (instOfNatNat (nat_lit 1)))\n                          (@Nat.instNeZeroSucc (@OfNat.ofNat.{0} Nat (nat_lit 0) (instOfNatNat (nat_lit 0)))))))\n                    (@HPow.hPow.{0, 0, 0} Real Nat Real\n                      (@instHPow.{0, 0} Real Nat (@NPow.toPow.{0} Real (@Monoid.toNPow.{0} Real Real.instMonoid)))\n                      (@OfNat.ofNat.{0} Real (nat_lit 10)\n                        (@instOfNatAtLeastTwo.{0} Real (nat_lit 10) Real.instNatCast\n                          (@Nat.instAtLeastTwoHAddOfNat (@OfNat.ofNat.{0} Nat (nat_lit 9) (instOfNatNat (nat_lit 9)))\n                            (@Nat.instNeZeroSucc (@OfNat.ofNat.{0} Nat (nat_lit 8) (instOfNatNat (nat_lit 8)))))))\n                      (@OfNat.ofNat.{0} Nat (nat_lit 6) (instOfNatNat (nat_lit 6)))))))\n              (And\n                (@LT.lt.{0} Real Real.instLT\n                  (@abs.{0} Real Real.lattice Real.instAddGroup\n                    (@HSub.hSub.{0, 0, 0} Real Real Real (@instHSub.{0} Real Real.instSub) t\u2083\n                      (@HDiv.hDiv.{0, 0, 0} Real Real Real\n                        (@instHDiv.{0} Real (@DivInvMonoid.toDiv.{0} Real Real.instDivInvMonoid))\n                        (@OfNat.ofNat.{0} Real (nat_lit 567078)\n                          (@instOfNatAtLeastTwo.{0} Real (nat_lit 567078) Real.instNatCast\n                            (@Nat.instAtLeastTwoHAddOfNat\n                              (@OfNat.ofNat.{0} Nat (nat_lit 567077) (instOfNatNat (nat_lit 567077)))\n                              (@Nat.instNeZeroSucc\n                                (@OfNat.ofNat.{0} Nat (nat_lit 567076) (instOfNatNat (nat_lit 567076)))))))\n                        (@HPow.hPow.{0, 0, 0} Real Nat Real\n                          (@instHPow.{0, 0} Real Nat (@NPow.toPow.{0} Real (@Monoid.toNPow.{0} Real Real.instMonoid)))\n                          (@OfNat.ofNat.{0} Real (nat_lit 10)\n                            (@instOfNatAtLeastTwo.{0} Real (nat_lit 10) Real.instNatCast\n                              (@Nat.instAtLeastTwoHAddOfNat\n                                (@OfNat.ofNat.{0} Nat (nat_lit 9) (instOfNatNat (nat_lit 9)))\n                                (@Nat.instNeZeroSucc (@OfNat.ofNat.{0} Nat (nat_lit 8) (instOfNatNat (nat_lit 8)))))))\n                          (@OfNat.ofNat.{0} Nat (nat_lit 6) (instOfNatNat (nat_lit 6)))))))\n                  (@HDiv.hDiv.{0, 0, 0} Real Real Real\n                    (@instHDiv.{0} Real (@DivInvMonoid.toDiv.{0} Real Real.instDivInvMonoid))\n                    (@OfNat.ofNat.{0} Real (nat_lit 1) (@One.toOfNat1.{0} Real Real.instOne))\n                    (@HMul.hMul.{0, 0, 0} Real Real Real (@instHMul.{0} Real Real.instMul)\n                      (@OfNat.ofNat.{0} Real (nat_lit 2)\n                        (@instOfNatAtLeastTwo.{0} Real (nat_lit 2) Real.instNatCast\n                          (@Nat.instAtLeastTwoHAddOfNat (@OfNat.ofNat.{0} Nat (nat_lit 1) (instOfNatNat (nat_lit 1)))\n                            (@Nat.instNeZeroSucc (@OfNat.ofNat.{0} Nat (nat_lit 0) (instOfNatNat (nat_lit 0)))))))\n                      (@HPow.hPow.{0, 0, 0} Real Nat Real\n                        (@instHPow.{0, 0} Real Nat (@NPow.toPow.{0} Real (@Monoid.toNPow.{0} Real Real.instMonoid)))\n                        (@OfNat.ofNat.{0} Real (nat_lit 10)\n                          (@instOfNatAtLeastTwo.{0} Real (nat_lit 10) Real.instNatCast\n                            (@Nat.instAtLeastTwoHAddOfNat (@OfNat.ofNat.{0} Nat (nat_lit 9) (instOfNatNat (nat_lit 9)))\n                              (@Nat.instNeZeroSucc (@OfNat.ofNat.{0} Nat (nat_lit 8) (instOfNatNat (nat_lit 8)))))))\n                        (@OfNat.ofNat.{0} Nat (nat_lit 6) (instOfNatNat (nat_lit 6)))))))\n                (And\n                  (@LT.lt.{0} Real Real.instLT\n                    (@abs.{0} Real Real.lattice Real.instAddGroup\n                      (@HSub.hSub.{0, 0, 0} Real Real Real (@instHSub.{0} Real Real.instSub)\n                        (UnifiedPSD.GraphEvenClique.theta (@OfNat.ofNat.{0} Nat (nat_lit 4) (instOfNatNat (nat_lit 4)))\n                          (@of_decide_eq_true\n                            (@LE.le.{0} Nat instLENat (@OfNat.ofNat.{0} Nat (nat_lit 2) (instOfNatNat (nat_lit 2)))\n                              (@OfNat.ofNat.{0} Nat (nat_lit 4) (instOfNatNat (nat_lit 4))))\n                            (Nat.decLe (@OfNat.ofNat.{0} Nat (nat_lit 2) (instOfNatNat (nat_lit 2)))\n                              (@OfNat.ofNat.{0} Nat (nat_lit 4) (instOfNatNat (nat_lit 4))))\n                            (@id.{0}\n                              (@Eq.{1} Bool\n                                (@Decidable.decide\n                                  (@LE.le.{0} Nat instLENat\n                                    (@OfNat.ofNat.{0} Nat (nat_lit 2) (instOfNatNat (nat_lit 2)))\n                                    (@OfNat.ofNat.{0} Nat (nat_lit 4) (instOfNatNat (nat_lit 4))))\n                                  (Nat.decLe (@OfNat.ofNat.{0} Nat (nat_lit 2) (instOfNatNat (nat_lit 2)))\n                                    (@OfNat.ofNat.{0} Nat (nat_lit 4) (instOfNatNat (nat_lit 4)))))\n                                Bool.true)\n                              (@Eq.refl.{1} Bool Bool.true))))\n                        (@HDiv.hDiv.{0, 0, 0} Real Real Real\n                          (@instHDiv.{0} Real (@DivInvMonoid.toDiv.{0} Real Real.instDivInvMonoid))\n                          (@OfNat.ofNat.{0} Real (nat_lit 3256263)\n                            (@instOfNatAtLeastTwo.{0} Real (nat_lit 3256263) Real.instNatCast\n                              (@Nat.instAtLeastTwoHAddOfNat\n                                (@OfNat.ofNat.{0} Nat (nat_lit 3256262) (instOfNatNat (nat_lit 3256262)))\n                                (@Nat.instNeZeroSucc\n                                  (@OfNat.ofNat.{0} Nat (nat_lit 3256261) (instOfNatNat (nat_lit 3256261)))))))\n                          (@HPow.hPow.{0, 0, 0} Real Nat Real\n                            (@instHPow.{0, 0} Real Nat (@NPow.toPow.{0} Real (@Monoid.toNPow.{0} Real Real.instMonoid)))\n                            (@OfNat.ofNat.{0} Real (nat_lit 10)\n                              (@instOfNatAtLeastTwo.{0} Real (nat_lit 10) Real.instNatCast\n                                (@Nat.instAtLeastTwoHAddOfNat\n                                  (@OfNat.ofNat.{0} Nat (nat_lit 9) (instOfNatNat (nat_lit 9)))\n                                  (@Nat.instNeZeroSucc (@OfNat.ofNat.{0} Nat (nat_lit 8) (instOfNatNat (nat_lit 8)))))))\n                            (@OfNat.ofNat.{0} Nat (nat_lit 6) (instOfNatNat (nat_lit 6)))))))\n                    (@HDiv.hDiv.{0, 0, 0} Real Real Real\n                      (@instHDiv.{0} Real (@DivInvMonoid.toDiv.{0} Real Real.instDivInvMonoid))\n                      (@OfNat.ofNat.{0} Real (nat_lit 1) (@One.toOfNat1.{0} Real Real.instOne))\n                      (@HMul.hMul.{0, 0, 0} Real Real Real (@instHMul.{0} Real Real.instMul)\n                        (@OfNat.ofNat.{0} Real (nat_lit 2)\n                          (@instOfNatAtLeastTwo.{0} Real (nat_lit 2) Real.instNatCast\n                            (@Nat.instAtLeastTwoHAddOfNat (@OfNat.ofNat.{0} Nat (nat_lit 1) (instOfNatNat (nat_lit 1)))\n                              (@Nat.instNeZeroSucc (@OfNat.ofNat.{0} Nat (nat_lit 0) (instOfNatNat (nat_lit 0)))))))\n                        (@HPow.hPow.{0, 0, 0} Real Nat Real\n                          (@instHPow.{0, 0} Real Nat (@NPow.toPow.{0} Real (@Monoid.toNPow.{0} Real Real.instMonoid)))\n                          (@OfNat.ofNat.{0} Real (nat_lit 10)\n                            (@instOfNatAtLeastTwo.{0} Real (nat_lit 10) Real.instNatCast\n                              (@Nat.instAtLeastTwoHAddOfNat\n                                (@OfNat.ofNat.{0} Nat (nat_lit 9) (instOfNatNat (nat_lit 9)))\n                                (@Nat.instNeZeroSucc (@OfNat.ofNat.{0} Nat (nat_lit 8) (instOfNatNat (nat_lit 8)))))))\n                          (@OfNat.ofNat.{0} Nat (nat_lit 6) (instOfNatNat (nat_lit 6)))))))\n                  (@LT.lt.{0} Real Real.instLT\n                    (@abs.{0} Real Real.lattice Real.instAddGroup\n                      (@HSub.hSub.{0, 0, 0} Real Real Real (@instHSub.{0} Real Real.instSub) t\u2084\n                        (@HDiv.hDiv.{0, 0, 0} Real Real Real\n                          (@instHDiv.{0} Real (@DivInvMonoid.toDiv.{0} Real Real.instDivInvMonoid))\n                          (@OfNat.ofNat.{0} Real (nat_lit 1581110)\n                            (@instOfNatAtLeastTwo.{0} Real (nat_lit 1581110) Real.instNatCast\n                              (@Nat.instAtLeastTwoHAddOfNat\n                                (@OfNat.ofNat.{0} Nat (nat_lit 1581109) (instOfNatNat (nat_lit 1581109)))\n                                (@Nat.instNeZeroSucc\n                                  (@OfNat.ofNat.{0} Nat (nat_lit 1581108) (instOfNatNat (nat_lit 1581108)))))))\n                          (@HPow.hPow.{0, 0, 0} Real Nat Real\n                            (@instHPow.{0, 0} Real Nat (@NPow.toPow.{0} Real (@Monoid.toNPow.{0} Real Real.instMonoid)))\n                            (@OfNat.ofNat.{0} Real (nat_lit 10)\n                              (@instOfNatAtLeastTwo.{0} Real (nat_lit 10) Real.instNatCast\n                                (@Nat.instAtLeastTwoHAddOfNat\n                                  (@OfNat.ofNat.{0} Nat (nat_lit 9) (instOfNatNat (nat_lit 9)))\n                                  (@Nat.instNeZeroSucc (@OfNat.ofNat.{0} Nat (nat_lit 8) (instOfNatNat (nat_lit 8)))))))\n                            (@OfNat.ofNat.{0} Nat (nat_lit 6) (instOfNatNat (nat_lit 6)))))))\n                    (@HDiv.hDiv.{0, 0, 0} Real Real Real\n                      (@instHDiv.{0} Real (@DivInvMonoid.toDiv.{0} Real Real.instDivInvMonoid))\n                      (@OfNat.ofNat.{0} Real (nat_lit 1) (@One.toOfNat1.{0} Real Real.instOne))\n                      (@HMul.hMul.{0, 0, 0} Real Real Real (@instHMul.{0} Real Real.instMul)\n                        (@OfNat.ofNat.{0} Real (nat_lit 2)\n                          (@instOfNatAtLeastTwo.{0} Real (nat_lit 2) Real.instNatCast\n                            (@Nat.instAtLeastTwoHAddOfNat (@OfNat.ofNat.{0} Nat (nat_lit 1) (instOfNatNat (nat_lit 1)))\n                              (@Nat.instNeZeroSucc (@OfNat.ofNat.{0} Nat (nat_lit 0) (instOfNatNat (nat_lit 0)))))))\n                        (@HPow.hPow.{0, 0, 0} Real Nat Real\n                          (@instHPow.{0, 0} Real Nat (@NPow.toPow.{0} Real (@Monoid.toNPow.{0} Real Real.instMonoid)))\n                          (@OfNat.ofNat.{0} Real (nat_lit 10)\n                            (@instOfNatAtLeastTwo.{0} Real (nat_lit 10) Real.instNatCast\n                              (@Nat.instAtLeastTwoHAddOfNat\n                                (@OfNat.ofNat.{0} Nat (nat_lit 9) (instOfNatNat (nat_lit 9)))\n                                (@Nat.instNeZeroSucc (@OfNat.ofNat.{0} Nat (nat_lit 8) (instOfNatNat (nat_lit 8)))))))\n                          (@OfNat.ofNat.{0} Nat (nat_lit 6) (instOfNatNat (nat_lit 6)))))))))))))"
+    },
+    {
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "kind": "theorem",
+      "module": "ManuscriptNumericalTable",
+      "name": "UnifiedPSD.PoissonManuscriptInterfaces.quadratic_bound_table_rounding",
+      "type": "And\n  (@LT.lt.{0} Real Real.instLT\n    (@abs.{0} Real Real.lattice Real.instAddGroup\n      (@HSub.hSub.{0, 0, 0} Real Real Real (@instHSub.{0} Real Real.instSub)\n        (UnifiedPSD.PoissonManuscriptInterfaces.manuscriptQuadraticBound\n          (@OfNat.ofNat.{0} Nat (nat_lit 3) (instOfNatNat (nat_lit 3))))\n        (@HDiv.hDiv.{0, 0, 0} Real Real Real (@instHDiv.{0} Real (@DivInvMonoid.toDiv.{0} Real Real.instDivInvMonoid))\n          (@OfNat.ofNat.{0} Real (nat_lit 2279241)\n            (@instOfNatAtLeastTwo.{0} Real (nat_lit 2279241) Real.instNatCast\n              (@Nat.instAtLeastTwoHAddOfNat (@OfNat.ofNat.{0} Nat (nat_lit 2279240) (instOfNatNat (nat_lit 2279240)))\n                (@Nat.instNeZeroSucc (@OfNat.ofNat.{0} Nat (nat_lit 2279239) (instOfNatNat (nat_lit 2279239)))))))\n          (@HPow.hPow.{0, 0, 0} Real Nat Real\n            (@instHPow.{0, 0} Real Nat (@NPow.toPow.{0} Real (@Monoid.toNPow.{0} Real Real.instMonoid)))\n            (@OfNat.ofNat.{0} Real (nat_lit 10)\n              (@instOfNatAtLeastTwo.{0} Real (nat_lit 10) Real.instNatCast\n                (@Nat.instAtLeastTwoHAddOfNat (@OfNat.ofNat.{0} Nat (nat_lit 9) (instOfNatNat (nat_lit 9)))\n                  (@Nat.instNeZeroSucc (@OfNat.ofNat.{0} Nat (nat_lit 8) (instOfNatNat (nat_lit 8)))))))\n            (@OfNat.ofNat.{0} Nat (nat_lit 6) (instOfNatNat (nat_lit 6)))))))\n    (@HDiv.hDiv.{0, 0, 0} Real Real Real (@instHDiv.{0} Real (@DivInvMonoid.toDiv.{0} Real Real.instDivInvMonoid))\n      (@OfNat.ofNat.{0} Real (nat_lit 1) (@One.toOfNat1.{0} Real Real.instOne))\n      (@HMul.hMul.{0, 0, 0} Real Real Real (@instHMul.{0} Real Real.instMul)\n        (@OfNat.ofNat.{0} Real (nat_lit 2)\n          (@instOfNatAtLeastTwo.{0} Real (nat_lit 2) Real.instNatCast\n            (@Nat.instAtLeastTwoHAddOfNat (@OfNat.ofNat.{0} Nat (nat_lit 1) (instOfNatNat (nat_lit 1)))\n              (@Nat.instNeZeroSucc (@OfNat.ofNat.{0} Nat (nat_lit 0) (instOfNatNat (nat_lit 0)))))))\n        (@HPow.hPow.{0, 0, 0} Real Nat Real\n          (@instHPow.{0, 0} Real Nat (@NPow.toPow.{0} Real (@Monoid.toNPow.{0} Real Real.instMonoid)))\n          (@OfNat.ofNat.{0} Real (nat_lit 10)\n            (@instOfNatAtLeastTwo.{0} Real (nat_lit 10) Real.instNatCast\n              (@Nat.instAtLeastTwoHAddOfNat (@OfNat.ofNat.{0} Nat (nat_lit 9) (instOfNatNat (nat_lit 9)))\n                (@Nat.instNeZeroSucc (@OfNat.ofNat.{0} Nat (nat_lit 8) (instOfNatNat (nat_lit 8)))))))\n          (@OfNat.ofNat.{0} Nat (nat_lit 6) (instOfNatNat (nat_lit 6)))))))\n  (@LT.lt.{0} Real Real.instLT\n    (@abs.{0} Real Real.lattice Real.instAddGroup\n      (@HSub.hSub.{0, 0, 0} Real Real Real (@instHSub.{0} Real Real.instSub)\n        (UnifiedPSD.PoissonManuscriptInterfaces.manuscriptQuadraticBound\n          (@OfNat.ofNat.{0} Nat (nat_lit 4) (instOfNatNat (nat_lit 4))))\n        (@HDiv.hDiv.{0, 0, 0} Real Real Real (@instHDiv.{0} Real (@DivInvMonoid.toDiv.{0} Real Real.instDivInvMonoid))\n          (@OfNat.ofNat.{0} Real (nat_lit 3283485)\n            (@instOfNatAtLeastTwo.{0} Real (nat_lit 3283485) Real.instNatCast\n              (@Nat.instAtLeastTwoHAddOfNat (@OfNat.ofNat.{0} Nat (nat_lit 3283484) (instOfNatNat (nat_lit 3283484)))\n                (@Nat.instNeZeroSucc (@OfNat.ofNat.{0} Nat (nat_lit 3283483) (instOfNatNat (nat_lit 3283483)))))))\n          (@HPow.hPow.{0, 0, 0} Real Nat Real\n            (@instHPow.{0, 0} Real Nat (@NPow.toPow.{0} Real (@Monoid.toNPow.{0} Real Real.instMonoid)))\n            (@OfNat.ofNat.{0} Real (nat_lit 10)\n              (@instOfNatAtLeastTwo.{0} Real (nat_lit 10) Real.instNatCast\n                (@Nat.instAtLeastTwoHAddOfNat (@OfNat.ofNat.{0} Nat (nat_lit 9) (instOfNatNat (nat_lit 9)))\n                  (@Nat.instNeZeroSucc (@OfNat.ofNat.{0} Nat (nat_lit 8) (instOfNatNat (nat_lit 8)))))))\n            (@OfNat.ofNat.{0} Nat (nat_lit 6) (instOfNatNat (nat_lit 6)))))))\n    (@HDiv.hDiv.{0, 0, 0} Real Real Real (@instHDiv.{0} Real (@DivInvMonoid.toDiv.{0} Real Real.instDivInvMonoid))\n      (@OfNat.ofNat.{0} Real (nat_lit 1) (@One.toOfNat1.{0} Real Real.instOne))\n      (@HMul.hMul.{0, 0, 0} Real Real Real (@instHMul.{0} Real Real.instMul)\n        (@OfNat.ofNat.{0} Real (nat_lit 2)\n          (@instOfNatAtLeastTwo.{0} Real (nat_lit 2) Real.instNatCast\n            (@Nat.instAtLeastTwoHAddOfNat (@OfNat.ofNat.{0} Nat (nat_lit 1) (instOfNatNat (nat_lit 1)))\n              (@Nat.instNeZeroSucc (@OfNat.ofNat.{0} Nat (nat_lit 0) (instOfNatNat (nat_lit 0)))))))\n        (@HPow.hPow.{0, 0, 0} Real Nat Real\n          (@instHPow.{0, 0} Real Nat (@NPow.toPow.{0} Real (@Monoid.toNPow.{0} Real Real.instMonoid)))\n          (@OfNat.ofNat.{0} Real (nat_lit 10)\n            (@instOfNatAtLeastTwo.{0} Real (nat_lit 10) Real.instNatCast\n              (@Nat.instAtLeastTwoHAddOfNat (@OfNat.ofNat.{0} Nat (nat_lit 9) (instOfNatNat (nat_lit 9)))\n                (@Nat.instNeZeroSucc (@OfNat.ofNat.{0} Nat (nat_lit 8) (instOfNatNat (nat_lit 8)))))))\n          (@OfNat.ofNat.{0} Nat (nat_lit 6) (instOfNatNat (nat_lit 6)))))))"
+    }
+  ],
+  "source_manifest": {
+    "CoefficientAttainment.lean": "367f694c907f6a3c8b2d93356f890c31f6a6f7d62849572f2a919e4ec13922d9",
+    "LayerRetention.lean": "6940518086a9d67bd62b74de29d3243ba9d610bf78ea598ddfb912c776913896",
+    "ManuscriptNumericalTable.lean": "252c6e410722b33b7c7507bc10a3194b9bf6597cd6b187d6ee9129fd18912586",
+    "RemainingInterfacesClient.lean": "e002cb92287f1f2f75933df4073f7f606f1dcaf6dbb3dfbe903aefe19cb8a3e2"
+  },
+  "claims": {
+    "L2.1": {
+      "endpoint": "PoissonMatching.weighted_coefficient_simultaneous_attainment",
+      "scope": "One nonnegative activity of total A attains every coefficient on any nonempty compatible K. Taking K to be a maximum matching attains the existing weighted_clique_bound simultaneously."
+    },
+    "T3.1-LAW": {
+      "endpoint": "PoissonRoute.general_layer_retained_all_probability",
+      "scope": "The actual probability that the constructed partial matching has r edges equals mu-(r-1), using the original generalLayerWeight and generalLayerEdges."
+    },
+    "T3.2-K4": {
+      "endpoint": "UnifiedPSD.PoissonManuscriptInterfaces.actual_four_vertex_optimum",
+      "scope": "The original GraphEvenClique.theta at rank 2 equals 3-sqrt(3), with strict scalar comparison for every positive activity."
+    },
+    "T3.2-Q": {
+      "endpoint": "UnifiedPSD.PoissonManuscriptInterfaces.optimal_mass_lt_manuscript_quadratic_bound",
+      "scope": "The actual global optimum is strictly below the literal printed radical expression for every rank at least 3. The equivalent older radical expression is identified by manuscript_quadratic_bound_identity."
+    },
+    "U-TABLE": {
+      "endpoints": [
+        "UnifiedPSD.PoissonManuscriptInterfaces.actual_four_vertex_optimum",
+        "UnifiedPSD.PoissonManuscriptInterfaces.quadratic_bound_two",
+        "UnifiedPSD.PoissonManuscriptInterfaces.six_and_eight_mass_contact_rounding",
+        "UnifiedPSD.PoissonManuscriptInterfaces.quadratic_bound_table_rounding"
+      ],
+      "scope": "The exact four-vertex value and quadratic bound, actual six/eight-vertex optimal masses and positive contacts, and both quadratic bounds produce every entry of the six-decimal comparison table. Each decimal assertion has absolute error strictly less than 1/(2*10^6)."
+    }
+  }
+}

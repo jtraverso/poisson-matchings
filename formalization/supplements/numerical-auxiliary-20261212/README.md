@@ -4,6 +4,6 @@ This checkpoint preserves 12 mathematical modules and their original public clie
 
 The component certifies the printed implicit root branch and derivative identities, the actual Jacobian bound on the contact rectangle, the residual factor 10/9 and optimal-contact witness, the capped-envelope root bracket and rational margin, and the quartic Taylor margins. Exact statements and scope are recorded in the receipt. It does not assert a Newton convergence rate or identify the capped-envelope root as the capped optimum.
 
-The original mathematical source bytes and their local strict-build receipts are preserved. Historical drivers refer to the audited local environment. Portable replay is provided by the separate self-contained `poisson-closure-20261212` project once this component has been integrated and its aggregate verification has passed. This checkpoint does not claim that the aggregate is complete.
+The original mathematical source bytes and their local strict-build receipts are preserved. Historical drivers refer to the audited local environment. Portable replay is provided by the completed [self-contained integration](../poisson-closure-20261212/README.md). Its separate PASS aggregate receipt covers this component together with the original source graph and the other certified supplements.
 
 The manuscript remains Preprint 1.0. No release, tag, manuscript PDF, or DOI changes are part of this branch checkpoint.

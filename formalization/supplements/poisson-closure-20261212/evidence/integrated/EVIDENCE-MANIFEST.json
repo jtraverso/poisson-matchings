@@ -1,0 +1,1578 @@
+{
+  "schema": "poisson-integrated-evidence-files-v1",
+  "status": "PASS",
+  "scope": "Exact final strict-build receipts, complete kernel census, public-client inputs, named-interface catalog, generated clients, and current successful logs. Compressed files preserve the original bytes.",
+  "source_manifest_sha256": "1a291047fd499f3e0431da10e99b881d97fe0ed5ee8af4687576ac5f4729d57c",
+  "rebuild_receipt_sha256": "3bbff653449bd516ef6982c655e52202dd7c3d96bfa0f8b7309292724fd70c64",
+  "source_modules": 174,
+  "compiled_artifacts_rechecked": 662,
+  "files": {
+    "ENVIRONMENT-IDENTITY.json": {
+      "encoding": "identity",
+      "bytes": 958,
+      "sha256": "c249ebb12c8b8f55ba4e4c63ca43b73ca2cbf4e1011102fa141c43821f60bf66",
+      "uncompressed_bytes": 958,
+      "uncompressed_sha256": "c249ebb12c8b8f55ba4e4c63ca43b73ca2cbf4e1011102fa141c43821f60bf66",
+      "build_output_relative": "ENVIRONMENT-IDENTITY.json"
+    },
+    "ENVIRONMENT-MIGRATION-RECEIPT.json": {
+      "encoding": "identity",
+      "bytes": 1394,
+      "sha256": "6b4d7d67d3f0a9ba9190aed65acc5cd8fabc4f4234b811584b99a4d3e3f134d0",
+      "uncompressed_bytes": 1394,
+      "uncompressed_sha256": "6b4d7d67d3f0a9ba9190aed65acc5cd8fabc4f4234b811584b99a4d3e3f134d0",
+      "build_output_relative": "ENVIRONMENT-MIGRATION-RECEIPT.json"
+    },
+    "EXPORT-SUMMARY.json": {
+      "encoding": "identity",
+      "bytes": 3693,
+      "sha256": "e6c6b28f132efaa1f21e75906f3a4500ca74a65f5f449842ed9d34691604baff",
+      "uncompressed_bytes": 3693,
+      "uncompressed_sha256": "e6c6b28f132efaa1f21e75906f3a4500ca74a65f5f449842ed9d34691604baff",
+      "build_output_relative": "EXPORT-SUMMARY.json"
+    },
+    "KERNEL-DECLARATIONS.jsonl.gz": {
+      "encoding": "gzip",
+      "bytes": 1015152,
+      "sha256": "2eead3bc63e8fcbc61fb968059ee03e34173c608b3ccc2488a4225f6ddcad2ba",
+      "uncompressed_bytes": 16361958,
+      "uncompressed_sha256": "b31e01dd89f6c3505d7fb42b4365c899331e795e5c880125266922f02d7ed355",
+      "build_output_relative": "KERNEL-DECLARATIONS.jsonl"
+    },
+    "MANUSCRIPT-EXPORT-RECEIPT.json": {
+      "encoding": "identity",
+      "bytes": 10193,
+      "sha256": "116930205a85ce3b318946098e9a9c301085750a38bc27d62c995e741187bb09",
+      "uncompressed_bytes": 10193,
+      "uncompressed_sha256": "116930205a85ce3b318946098e9a9c301085750a38bc27d62c995e741187bb09",
+      "build_output_relative": "MANUSCRIPT-EXPORT-RECEIPT.json"
+    },
+    "MODULE-RECEIPTS.json.gz": {
+      "encoding": "gzip",
+      "bytes": 64549,
+      "sha256": "33bda628b474a2c4a3b4525e9a009ad9fb1d53b591df3d3f9fa9ee615b0071d5",
+      "uncompressed_bytes": 358156,
+      "uncompressed_sha256": "83d5c190c54116ef75a6f7a87dc9ac0b2681063ba665a49201a6dc5cd1ec5e9e",
+      "build_output_relative": "MODULE-RECEIPTS.json"
+    },
+    "NAMED-ENDPOINTS.json.gz": {
+      "encoding": "gzip",
+      "bytes": 67279,
+      "sha256": "892b0b96eec7ab014776facbe7dd5fb0fff197ad31e99c240707128ba862ccdd",
+      "uncompressed_bytes": 1460830,
+      "uncompressed_sha256": "21bb4fc69b17ea24b18e82b98a0cc7eef07930e0b7b4d17a7d0cdcb7aaa7f839",
+      "build_output_relative": "NAMED-ENDPOINTS.json"
+    },
+    "PoissonSupplementKernelExport-receipt.json": {
+      "encoding": "identity",
+      "bytes": 881,
+      "sha256": "318561d7f670121d6d957e55b6285d60c7ca442f3e76466c50c6e994c5f94fdf",
+      "uncompressed_bytes": 881,
+      "uncompressed_sha256": "318561d7f670121d6d957e55b6285d60c7ca442f3e76466c50c6e994c5f94fdf",
+      "build_output_relative": "PoissonSupplementKernelExport-receipt.json"
+    },
+    "PoissonSupplementNamedClient-receipt.json": {
+      "encoding": "identity",
+      "bytes": 885,
+      "sha256": "13099c7c9b2468e0701265a70e92365b2a5d7c66733177f3fb79575b070a7097",
+      "uncompressed_bytes": 885,
+      "uncompressed_sha256": "13099c7c9b2468e0701265a70e92365b2a5d7c66733177f3fb79575b070a7097",
+      "build_output_relative": "PoissonSupplementNamedClient-receipt.json"
+    },
+    "PoissonSupplementPublicClient-receipt.json": {
+      "encoding": "identity",
+      "bytes": 881,
+      "sha256": "2b0eb0f26cc5ed750924b0d9651465a01bbaf38de097e07ce4a529e4387fa8ee",
+      "uncompressed_bytes": 881,
+      "uncompressed_sha256": "2b0eb0f26cc5ed750924b0d9651465a01bbaf38de097e07ce4a529e4387fa8ee",
+      "build_output_relative": "PoissonSupplementPublicClient-receipt.json"
+    },
+    "REBUILD-RECEIPT.json": {
+      "encoding": "identity",
+      "bytes": 6084,
+      "sha256": "3bbff653449bd516ef6982c655e52202dd7c3d96bfa0f8b7309292724fd70c64",
+      "uncompressed_bytes": 6084,
+      "uncompressed_sha256": "3bbff653449bd516ef6982c655e52202dd7c3d96bfa0f8b7309292724fd70c64",
+      "build_output_relative": "REBUILD-RECEIPT.json"
+    },
+    "continuation-provenance/MODULE-RECEIPTS.json.gz": {
+      "encoding": "gzip",
+      "bytes": 56741,
+      "sha256": "4d24b6c01cab3bcd7c14a64418d7a3d137c50487115b6d8d3f35ec4b18fe274d",
+      "uncompressed_bytes": 334955,
+      "uncompressed_sha256": "a817bbf4efaf67399a759cbbec99acdf0a9d0d032930d5393b087bcfe7cb49ea",
+      "build_output_relative": "history/ab78006377e734481452978a660da8ab1ebf49d8e33cceec78bcfcfc4c12e312/MODULE-RECEIPTS.json"
+    },
+    "continuation-provenance/SOURCE-BUILD-RECEIPT.json": {
+      "encoding": "identity",
+      "bytes": 849,
+      "sha256": "7fa52dd3eeae0e48b72a4dca05e781bdbdc4f2b978b3aeea0e33f5e9eafdcc40",
+      "uncompressed_bytes": 849,
+      "uncompressed_sha256": "7fa52dd3eeae0e48b72a4dca05e781bdbdc4f2b978b3aeea0e33f5e9eafdcc40",
+      "build_output_relative": "history/ab78006377e734481452978a660da8ab1ebf49d8e33cceec78bcfcfc4c12e312/SOURCE-BUILD-RECEIPT.json"
+    },
+    "continuation-provenance/record_known_build_environment.py": {
+      "encoding": "identity",
+      "bytes": 4245,
+      "sha256": "d29c7c732dc14811e56346d7a59d5d5b94b49ea53f0188a72c61467fc7495c12",
+      "uncompressed_bytes": 4245,
+      "uncompressed_sha256": "d29c7c732dc14811e56346d7a59d5d5b94b49ea53f0188a72c61467fc7495c12"
+    },
+    "generated/CENSUS-SCOPE.json": {
+      "encoding": "identity",
+      "bytes": 4352,
+      "sha256": "29539fb5ee092628d37ccc440d524709661c97560f800986bbe0301ca0ef6f59",
+      "uncompressed_bytes": 4352,
+      "uncompressed_sha256": "29539fb5ee092628d37ccc440d524709661c97560f800986bbe0301ca0ef6f59",
+      "build_output_relative": "project/CENSUS-SCOPE.json"
+    },
+    "generated/PUBLIC-PROOFS.jsonl.gz": {
+      "encoding": "gzip",
+      "bytes": 650699,
+      "sha256": "844d91e4fca048aea484a911e020380dafe4693bc9c94d47da2548139a557fbb",
+      "uncompressed_bytes": 9448811,
+      "uncompressed_sha256": "3042857f72e3c23e4a5005ae97a7cb4fce849746a0154cff0c0bde1210f1a17c",
+      "build_output_relative": "project/PUBLIC-PROOFS.jsonl"
+    },
+    "generated/PoissonSupplementKernelExport.lean": {
+      "encoding": "identity",
+      "bytes": 163,
+      "sha256": "f6d4edd4f7ac3a32b241cc9ea5b46d130ef3b85be69b8e5234a3656f81824e58",
+      "uncompressed_bytes": 163,
+      "uncompressed_sha256": "f6d4edd4f7ac3a32b241cc9ea5b46d130ef3b85be69b8e5234a3656f81824e58",
+      "build_output_relative": "project/PoissonSupplementKernelExport.lean"
+    },
+    "generated/PoissonSupplementNamedClient.lean": {
+      "encoding": "identity",
+      "bytes": 66409,
+      "sha256": "2c050a7bdaf06f563e1c1981a32c9cf8c0d296495d277d5baa533dc593b30d83",
+      "uncompressed_bytes": 66409,
+      "uncompressed_sha256": "2c050a7bdaf06f563e1c1981a32c9cf8c0d296495d277d5baa533dc593b30d83",
+      "build_output_relative": "project/PoissonSupplementNamedClient.lean"
+    },
+    "generated/PoissonSupplementPublicClient.lean": {
+      "encoding": "identity",
+      "bytes": 173,
+      "sha256": "b38ffe8feca5a6387e753c653da82bc630a410a26e181eff1c7cee3e029f8fab",
+      "uncompressed_bytes": 173,
+      "uncompressed_sha256": "b38ffe8feca5a6387e753c653da82bc630a410a26e181eff1c7cee3e029f8fab",
+      "build_output_relative": "project/PoissonSupplementPublicClient.lean"
+    },
+    "logs/AllocationPrinciple.log": {
+      "encoding": "identity",
+      "bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "uncompressed_bytes": 0,
+      "uncompressed_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "build_output_relative": "logs/AllocationPrinciple.log"
+    },
+    "logs/AppendixAudit.log": {
+      "encoding": "identity",
+      "bytes": 3296,
+      "sha256": "d50030dc072fde30d9963e5a3d7a8f13eccc4e57d710bd482e15b6b4321b14d5",
+      "uncompressed_bytes": 3296,
+      "uncompressed_sha256": "d50030dc072fde30d9963e5a3d7a8f13eccc4e57d710bd482e15b6b4321b14d5",
+      "build_output_relative": "logs/AppendixAudit.log"
+    },
+    "logs/Audit.log": {
+      "encoding": "identity",
+      "bytes": 14257,
+      "sha256": "5ee36c8616dbe4f01fad2416babb519b87ba6b9929774b7e69ef6c53213c32f8",
+      "uncompressed_bytes": 14257,
+      "uncompressed_sha256": "5ee36c8616dbe4f01fad2416babb519b87ba6b9929774b7e69ef6c53213c32f8",
+      "build_output_relative": "logs/Audit.log"
+    },
+    "logs/AuxiliaryPublicClient.log.gz": {
+      "encoding": "gzip",
+      "bytes": 9229,
+      "sha256": "9b71f4196e754c9580a97d5d9e4bbf0f76f3facc277fdb00f7eded800c235683",
+      "uncompressed_bytes": 191961,
+      "uncompressed_sha256": "a8981e8615945883561076c24d6a2beab1ceaf226ca7e6d27a822a581b8f0136",
+      "build_output_relative": "logs/AuxiliaryPublicClient.log"
+    },
+    "logs/BookEdges.log": {
+      "encoding": "identity",
+      "bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "uncompressed_bytes": 0,
+      "uncompressed_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "build_output_relative": "logs/BookEdges.log"
+    },
+    "logs/BookGraphCoordinates.log": {
+      "encoding": "identity",
+      "bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "uncompressed_bytes": 0,
+      "uncompressed_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "build_output_relative": "logs/BookGraphCoordinates.log"
+    },
+    "logs/CapEnvelopeCertificates.log": {
+      "encoding": "identity",
+      "bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "uncompressed_bytes": 0,
+      "uncompressed_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "build_output_relative": "logs/CapEnvelopeCertificates.log"
+    },
+    "logs/CapEnvelopeModels.log": {
+      "encoding": "identity",
+      "bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "uncompressed_bytes": 0,
+      "uncompressed_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "build_output_relative": "logs/CapEnvelopeModels.log"
+    },
+    "logs/CapEnvelopeRoot.log": {
+      "encoding": "identity",
+      "bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "uncompressed_bytes": 0,
+      "uncompressed_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "build_output_relative": "logs/CapEnvelopeRoot.log"
+    },
+    "logs/CapProfileBridge.log": {
+      "encoding": "identity",
+      "bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "uncompressed_bytes": 0,
+      "uncompressed_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "build_output_relative": "logs/CapProfileBridge.log"
+    },
+    "logs/CoefficientAttainment.log": {
+      "encoding": "identity",
+      "bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "uncompressed_bytes": 0,
+      "uncompressed_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "build_output_relative": "logs/CoefficientAttainment.log"
+    },
+    "logs/ContactDerivatives.log": {
+      "encoding": "identity",
+      "bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "uncompressed_bytes": 0,
+      "uncompressed_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "build_output_relative": "logs/ContactDerivatives.log"
+    },
+    "logs/ContactExponential.log": {
+      "encoding": "identity",
+      "bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "uncompressed_bytes": 0,
+      "uncompressed_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "build_output_relative": "logs/ContactExponential.log"
+    },
+    "logs/ContactIntervals.log": {
+      "encoding": "identity",
+      "bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "uncompressed_bytes": 0,
+      "uncompressed_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "build_output_relative": "logs/ContactIntervals.log"
+    },
+    "logs/ContactModels.log": {
+      "encoding": "identity",
+      "bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "uncompressed_bytes": 0,
+      "uncompressed_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "build_output_relative": "logs/ContactModels.log"
+    },
+    "logs/ContactResidualWitness.log": {
+      "encoding": "identity",
+      "bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "uncompressed_bytes": 0,
+      "uncompressed_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "build_output_relative": "logs/ContactResidualWitness.log"
+    },
+    "logs/DiagonalCouplingMaximum.log": {
+      "encoding": "identity",
+      "bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "uncompressed_bytes": 0,
+      "uncompressed_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "build_output_relative": "logs/DiagonalCouplingMaximum.log"
+    },
+    "logs/DiagonalCouplingSupport.log": {
+      "encoding": "identity",
+      "bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "uncompressed_bytes": 0,
+      "uncompressed_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "build_output_relative": "logs/DiagonalCouplingSupport.log"
+    },
+    "logs/DyadicSignSeparation.log": {
+      "encoding": "identity",
+      "bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "uncompressed_bytes": 0,
+      "uncompressed_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "build_output_relative": "logs/DyadicSignSeparation.log"
+    },
+    "logs/EdgeLawTransport.log": {
+      "encoding": "identity",
+      "bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "uncompressed_bytes": 0,
+      "uncompressed_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "build_output_relative": "logs/EdgeLawTransport.log"
+    },
+    "logs/EightPrintedPrecision.log": {
+      "encoding": "identity",
+      "bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "uncompressed_bytes": 0,
+      "uncompressed_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "build_output_relative": "logs/EightPrintedPrecision.log"
+    },
+    "logs/ExpPolynomialTangency.log": {
+      "encoding": "identity",
+      "bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "uncompressed_bytes": 0,
+      "uncompressed_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "build_output_relative": "logs/ExpPolynomialTangency.log"
+    },
+    "logs/FinitePowerPolynomial.log": {
+      "encoding": "identity",
+      "bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "uncompressed_bytes": 0,
+      "uncompressed_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "build_output_relative": "logs/FinitePowerPolynomial.log"
+    },
+    "logs/GeneralContactUniqueness.log": {
+      "encoding": "identity",
+      "bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "uncompressed_bytes": 0,
+      "uncompressed_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "build_output_relative": "logs/GeneralContactUniqueness.log"
+    },
+    "logs/GeneralMassContact.log": {
+      "encoding": "identity",
+      "bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "uncompressed_bytes": 0,
+      "uncompressed_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "build_output_relative": "logs/GeneralMassContact.log"
+    },
+    "logs/GeneralMassTranscendence.log": {
+      "encoding": "identity",
+      "bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "uncompressed_bytes": 0,
+      "uncompressed_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "build_output_relative": "logs/GeneralMassTranscendence.log"
+    },
+    "logs/GeneralPairCapacity.log": {
+      "encoding": "identity",
+      "bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "uncompressed_bytes": 0,
+      "uncompressed_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "build_output_relative": "logs/GeneralPairCapacity.log"
+    },
+    "logs/GraphAllocation.log": {
+      "encoding": "identity",
+      "bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "uncompressed_bytes": 0,
+      "uncompressed_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "build_output_relative": "logs/GraphAllocation.log"
+    },
+    "logs/GraphBookRetention.log": {
+      "encoding": "identity",
+      "bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "uncompressed_bytes": 0,
+      "uncompressed_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "build_output_relative": "logs/GraphBookRetention.log"
+    },
+    "logs/GraphCliqueRetention.log": {
+      "encoding": "identity",
+      "bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "uncompressed_bytes": 0,
+      "uncompressed_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "build_output_relative": "logs/GraphCliqueRetention.log"
+    },
+    "logs/GraphEmbeddingTransport.log": {
+      "encoding": "identity",
+      "bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "uncompressed_bytes": 0,
+      "uncompressed_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "build_output_relative": "logs/GraphEmbeddingTransport.log"
+    },
+    "logs/GraphEvenClique.log": {
+      "encoding": "identity",
+      "bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "uncompressed_bytes": 0,
+      "uncompressed_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "build_output_relative": "logs/GraphEvenClique.log"
+    },
+    "logs/GraphGramCut.log": {
+      "encoding": "identity",
+      "bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "uncompressed_bytes": 0,
+      "uncompressed_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "build_output_relative": "logs/GraphGramCut.log"
+    },
+    "logs/GraphNormalization.log": {
+      "encoding": "identity",
+      "bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "uncompressed_bytes": 0,
+      "uncompressed_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "build_output_relative": "logs/GraphNormalization.log"
+    },
+    "logs/GraphPairCapacity.log": {
+      "encoding": "identity",
+      "bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "uncompressed_bytes": 0,
+      "uncompressed_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "build_output_relative": "logs/GraphPairCapacity.log"
+    },
+    "logs/GraphPoissonThinning.log": {
+      "encoding": "identity",
+      "bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "uncompressed_bytes": 0,
+      "uncompressed_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "build_output_relative": "logs/GraphPoissonThinning.log"
+    },
+    "logs/GraphPoissonTopology.log": {
+      "encoding": "identity",
+      "bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "uncompressed_bytes": 0,
+      "uncompressed_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "build_output_relative": "logs/GraphPoissonTopology.log"
+    },
+    "logs/GraphPoweredRetention.log": {
+      "encoding": "identity",
+      "bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "uncompressed_bytes": 0,
+      "uncompressed_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "build_output_relative": "logs/GraphPoweredRetention.log"
+    },
+    "logs/GraphReciprocal.log": {
+      "encoding": "identity",
+      "bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "uncompressed_bytes": 0,
+      "uncompressed_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "build_output_relative": "logs/GraphReciprocal.log"
+    },
+    "logs/GraphRetention.log": {
+      "encoding": "identity",
+      "bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "uncompressed_bytes": 0,
+      "uncompressed_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "build_output_relative": "logs/GraphRetention.log"
+    },
+    "logs/GraphTriangle.log": {
+      "encoding": "identity",
+      "bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "uncompressed_bytes": 0,
+      "uncompressed_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "build_output_relative": "logs/GraphTriangle.log"
+    },
+    "logs/IntervalCertificates.log": {
+      "encoding": "identity",
+      "bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "uncompressed_bytes": 0,
+      "uncompressed_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "build_output_relative": "logs/IntervalCertificates.log"
+    },
+    "logs/K5Example.log": {
+      "encoding": "identity",
+      "bytes": 117,
+      "sha256": "006e103e3bf9908bb3c04caf3077077ace0051032aa9529a4af37273cc593ab9",
+      "uncompressed_bytes": 117,
+      "uncompressed_sha256": "006e103e3bf9908bb3c04caf3077077ace0051032aa9529a4af37273cc593ab9",
+      "build_output_relative": "logs/K5Example.log"
+    },
+    "logs/LayerRetention.log": {
+      "encoding": "identity",
+      "bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "uncompressed_bytes": 0,
+      "uncompressed_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "build_output_relative": "logs/LayerRetention.log"
+    },
+    "logs/ManuscriptNumericalTable.log": {
+      "encoding": "identity",
+      "bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "uncompressed_bytes": 0,
+      "uncompressed_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "build_output_relative": "logs/ManuscriptNumericalTable.log"
+    },
+    "logs/NewtonBranch.log": {
+      "encoding": "identity",
+      "bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "uncompressed_bytes": 0,
+      "uncompressed_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "build_output_relative": "logs/NewtonBranch.log"
+    },
+    "logs/NumericalArithmetic.log": {
+      "encoding": "identity",
+      "bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "uncompressed_bytes": 0,
+      "uncompressed_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "build_output_relative": "logs/NumericalArithmetic.log"
+    },
+    "logs/NumericalAuxiliaryPublicClient.log": {
+      "encoding": "identity",
+      "bytes": 31429,
+      "sha256": "eebe381557088f7dd60263bb4d362ba52e541bb5638cea3aa09c41f9d00d59af",
+      "uncompressed_bytes": 31429,
+      "uncompressed_sha256": "eebe381557088f7dd60263bb4d362ba52e541bb5638cea3aa09c41f9d00d59af",
+      "build_output_relative": "logs/NumericalAuxiliaryPublicClient.log"
+    },
+    "logs/NumericalConstants.log": {
+      "encoding": "identity",
+      "bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "uncompressed_bytes": 0,
+      "uncompressed_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "build_output_relative": "logs/NumericalConstants.log"
+    },
+    "logs/NumericalOptima.log": {
+      "encoding": "identity",
+      "bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "uncompressed_bytes": 0,
+      "uncompressed_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "build_output_relative": "logs/NumericalOptima.log"
+    },
+    "logs/NumericalPublicClient.log": {
+      "encoding": "identity",
+      "bytes": 11924,
+      "sha256": "aa3243e632cc2dc87c3b841e37229c70c4a6d0201949b41ac050a52c4120b3a6",
+      "uncompressed_bytes": 11924,
+      "uncompressed_sha256": "aa3243e632cc2dc87c3b841e37229c70c4a6d0201949b41ac050a52c4120b3a6",
+      "build_output_relative": "logs/NumericalPublicClient.log"
+    },
+    "logs/OddHeterogeneous.log": {
+      "encoding": "identity",
+      "bytes": 105,
+      "sha256": "051237810f91ebb3235710149aa77917c65d79bc9085019ff41a1d55e4a4b9b7",
+      "uncompressed_bytes": 105,
+      "uncompressed_sha256": "051237810f91ebb3235710149aa77917c65d79bc9085019ff41a1d55e4a4b9b7",
+      "build_output_relative": "logs/OddHeterogeneous.log"
+    },
+    "logs/PairCapacityTransport.log": {
+      "encoding": "identity",
+      "bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "uncompressed_bytes": 0,
+      "uncompressed_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "build_output_relative": "logs/PairCapacityTransport.log"
+    },
+    "logs/PaperIVEndpointAuditTools.log": {
+      "encoding": "identity",
+      "bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "uncompressed_bytes": 0,
+      "uncompressed_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "build_output_relative": "logs/PaperIVEndpointAuditTools.log"
+    },
+    "logs/PaperIVExportTools.log": {
+      "encoding": "identity",
+      "bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "uncompressed_bytes": 0,
+      "uncompressed_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "build_output_relative": "logs/PaperIVExportTools.log"
+    },
+    "logs/Poisson-ActivityOptimization.log": {
+      "encoding": "identity",
+      "bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "uncompressed_bytes": 0,
+      "uncompressed_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "build_output_relative": "logs/Poisson-ActivityOptimization.log"
+    },
+    "logs/Poisson-Adaptive.log": {
+      "encoding": "identity",
+      "bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "uncompressed_bytes": 0,
+      "uncompressed_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "build_output_relative": "logs/Poisson-Adaptive.log"
+    },
+    "logs/Poisson-Analytic.log": {
+      "encoding": "identity",
+      "bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "uncompressed_bytes": 0,
+      "uncompressed_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "build_output_relative": "logs/Poisson-Analytic.log"
+    },
+    "logs/Poisson-AsymmetricMass.log": {
+      "encoding": "identity",
+      "bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "uncompressed_bytes": 0,
+      "uncompressed_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "build_output_relative": "logs/Poisson-AsymmetricMass.log"
+    },
+    "logs/Poisson-AsymptoticOrder.log": {
+      "encoding": "identity",
+      "bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "uncompressed_bytes": 0,
+      "uncompressed_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "build_output_relative": "logs/Poisson-AsymptoticOrder.log"
+    },
+    "logs/Poisson-AsymptoticProfile.log": {
+      "encoding": "identity",
+      "bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "uncompressed_bytes": 0,
+      "uncompressed_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "build_output_relative": "logs/Poisson-AsymptoticProfile.log"
+    },
+    "logs/Poisson-AsymptoticSmallRank.log": {
+      "encoding": "identity",
+      "bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "uncompressed_bytes": 0,
+      "uncompressed_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "build_output_relative": "logs/Poisson-AsymptoticSmallRank.log"
+    },
+    "logs/Poisson-AsymptoticUpper.log": {
+      "encoding": "identity",
+      "bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "uncompressed_bytes": 0,
+      "uncompressed_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "build_output_relative": "logs/Poisson-AsymptoticUpper.log"
+    },
+    "logs/Poisson-BlockLaw.log": {
+      "encoding": "identity",
+      "bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "uncompressed_bytes": 0,
+      "uncompressed_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "build_output_relative": "logs/Poisson-BlockLaw.log"
+    },
+    "logs/Poisson-CertoArithmetic.log": {
+      "encoding": "identity",
+      "bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "uncompressed_bytes": 0,
+      "uncompressed_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "build_output_relative": "logs/Poisson-CertoArithmetic.log"
+    },
+    "logs/Poisson-Closure.log": {
+      "encoding": "identity",
+      "bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "uncompressed_bytes": 0,
+      "uncompressed_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "build_output_relative": "logs/Poisson-Closure.log"
+    },
+    "logs/Poisson-ClosureStability.log": {
+      "encoding": "identity",
+      "bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "uncompressed_bytes": 0,
+      "uncompressed_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "build_output_relative": "logs/Poisson-ClosureStability.log"
+    },
+    "logs/Poisson-ClosureUpper.log": {
+      "encoding": "identity",
+      "bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "uncompressed_bytes": 0,
+      "uncompressed_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "build_output_relative": "logs/Poisson-ClosureUpper.log"
+    },
+    "logs/Poisson-Contact.log": {
+      "encoding": "identity",
+      "bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "uncompressed_bytes": 0,
+      "uncompressed_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "build_output_relative": "logs/Poisson-Contact.log"
+    },
+    "logs/Poisson-ContactTranscendence.log": {
+      "encoding": "identity",
+      "bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "uncompressed_bytes": 0,
+      "uncompressed_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "build_output_relative": "logs/Poisson-ContactTranscendence.log"
+    },
+    "logs/Poisson-DeficitMoment.log": {
+      "encoding": "identity",
+      "bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "uncompressed_bytes": 0,
+      "uncompressed_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "build_output_relative": "logs/Poisson-DeficitMoment.log"
+    },
+    "logs/Poisson-Eight.log": {
+      "encoding": "identity",
+      "bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "uncompressed_bytes": 0,
+      "uncompressed_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "build_output_relative": "logs/Poisson-Eight.log"
+    },
+    "logs/Poisson-EightMoments.log": {
+      "encoding": "identity",
+      "bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "uncompressed_bytes": 0,
+      "uncompressed_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "build_output_relative": "logs/Poisson-EightMoments.log"
+    },
+    "logs/Poisson-Envelope.log": {
+      "encoding": "identity",
+      "bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "uncompressed_bytes": 0,
+      "uncompressed_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "build_output_relative": "logs/Poisson-Envelope.log"
+    },
+    "logs/Poisson-Equality.log": {
+      "encoding": "identity",
+      "bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "uncompressed_bytes": 0,
+      "uncompressed_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "build_output_relative": "logs/Poisson-Equality.log"
+    },
+    "logs/Poisson-Equipartition.log": {
+      "encoding": "identity",
+      "bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "uncompressed_bytes": 0,
+      "uncompressed_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "build_output_relative": "logs/Poisson-Equipartition.log"
+    },
+    "logs/Poisson-ExponentialTests.log": {
+      "encoding": "identity",
+      "bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "uncompressed_bytes": 0,
+      "uncompressed_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "build_output_relative": "logs/Poisson-ExponentialTests.log"
+    },
+    "logs/Poisson-FactorialComposition.log": {
+      "encoding": "identity",
+      "bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "uncompressed_bytes": 0,
+      "uncompressed_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "build_output_relative": "logs/Poisson-FactorialComposition.log"
+    },
+    "logs/Poisson-FinalConstruction.log": {
+      "encoding": "identity",
+      "bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "uncompressed_bytes": 0,
+      "uncompressed_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "build_output_relative": "logs/Poisson-FinalConstruction.log"
+    },
+    "logs/Poisson-FinalMinimax.log": {
+      "encoding": "identity",
+      "bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "uncompressed_bytes": 0,
+      "uncompressed_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "build_output_relative": "logs/Poisson-FinalMinimax.log"
+    },
+    "logs/Poisson-FinalNegative.log": {
+      "encoding": "identity",
+      "bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "uncompressed_bytes": 0,
+      "uncompressed_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "build_output_relative": "logs/Poisson-FinalNegative.log"
+    },
+    "logs/Poisson-FinalUpper.log": {
+      "encoding": "identity",
+      "bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "uncompressed_bytes": 0,
+      "uncompressed_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "build_output_relative": "logs/Poisson-FinalUpper.log"
+    },
+    "logs/Poisson-FixedEight.log": {
+      "encoding": "identity",
+      "bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "uncompressed_bytes": 0,
+      "uncompressed_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "build_output_relative": "logs/Poisson-FixedEight.log"
+    },
+    "logs/Poisson-FourMass.log": {
+      "encoding": "identity",
+      "bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "uncompressed_bytes": 0,
+      "uncompressed_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "build_output_relative": "logs/Poisson-FourMass.log"
+    },
+    "logs/Poisson-GeneralContactAlgebra.log": {
+      "encoding": "identity",
+      "bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "uncompressed_bytes": 0,
+      "uncompressed_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "build_output_relative": "logs/Poisson-GeneralContactAlgebra.log"
+    },
+    "logs/Poisson-GeneralMassCriterion.log": {
+      "encoding": "identity",
+      "bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "uncompressed_bytes": 0,
+      "uncompressed_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "build_output_relative": "logs/Poisson-GeneralMassCriterion.log"
+    },
+    "logs/Poisson-GeneralMassEquivalence.log": {
+      "encoding": "identity",
+      "bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "uncompressed_bytes": 0,
+      "uncompressed_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "build_output_relative": "logs/Poisson-GeneralMassEquivalence.log"
+    },
+    "logs/Poisson-GeneralMassLaw.log": {
+      "encoding": "identity",
+      "bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "uncompressed_bytes": 0,
+      "uncompressed_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "build_output_relative": "logs/Poisson-GeneralMassLaw.log"
+    },
+    "logs/Poisson-GeneralMassOptimum.log": {
+      "encoding": "identity",
+      "bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "uncompressed_bytes": 0,
+      "uncompressed_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "build_output_relative": "logs/Poisson-GeneralMassOptimum.log"
+    },
+    "logs/Poisson-GeneralMassProfile.log": {
+      "encoding": "identity",
+      "bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "uncompressed_bytes": 0,
+      "uncompressed_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "build_output_relative": "logs/Poisson-GeneralMassProfile.log"
+    },
+    "logs/Poisson-GeneralMassRay.log": {
+      "encoding": "identity",
+      "bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "uncompressed_bytes": 0,
+      "uncompressed_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "build_output_relative": "logs/Poisson-GeneralMassRay.log"
+    },
+    "logs/Poisson-GeneralMassThreshold.log": {
+      "encoding": "identity",
+      "bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "uncompressed_bytes": 0,
+      "uncompressed_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "build_output_relative": "logs/Poisson-GeneralMassThreshold.log"
+    },
+    "logs/Poisson-HypothesisOptimization.log": {
+      "encoding": "identity",
+      "bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "uncompressed_bytes": 0,
+      "uncompressed_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "build_output_relative": "logs/Poisson-HypothesisOptimization.log"
+    },
+    "logs/Poisson-K8Coverage.log": {
+      "encoding": "identity",
+      "bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "uncompressed_bytes": 0,
+      "uncompressed_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "build_output_relative": "logs/Poisson-K8Coverage.log"
+    },
+    "logs/Poisson-LawCriterion.log": {
+      "encoding": "identity",
+      "bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "uncompressed_bytes": 0,
+      "uncompressed_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "build_output_relative": "logs/Poisson-LawCriterion.log"
+    },
+    "logs/Poisson-LindemannAlgebraic.log": {
+      "encoding": "identity",
+      "bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "uncompressed_bytes": 0,
+      "uncompressed_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "build_output_relative": "logs/Poisson-LindemannAlgebraic.log"
+    },
+    "logs/Poisson-LindemannBasic.log": {
+      "encoding": "identity",
+      "bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "uncompressed_bytes": 0,
+      "uncompressed_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "build_output_relative": "logs/Poisson-LindemannBasic.log"
+    },
+    "logs/Poisson-LindemannCompat.log": {
+      "encoding": "identity",
+      "bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "uncompressed_bytes": 0,
+      "uncompressed_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "build_output_relative": "logs/Poisson-LindemannCompat.log"
+    },
+    "logs/Poisson-LowerEndpoint.log": {
+      "encoding": "identity",
+      "bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "uncompressed_bytes": 0,
+      "uncompressed_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "build_output_relative": "logs/Poisson-LowerEndpoint.log"
+    },
+    "logs/Poisson-MassConstruction.log": {
+      "encoding": "identity",
+      "bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "uncompressed_bytes": 0,
+      "uncompressed_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "build_output_relative": "logs/Poisson-MassConstruction.log"
+    },
+    "logs/Poisson-MassOptimization.log": {
+      "encoding": "identity",
+      "bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "uncompressed_bytes": 0,
+      "uncompressed_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "build_output_relative": "logs/Poisson-MassOptimization.log"
+    },
+    "logs/Poisson-MassSecant.log": {
+      "encoding": "identity",
+      "bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "uncompressed_bytes": 0,
+      "uncompressed_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "build_output_relative": "logs/Poisson-MassSecant.log"
+    },
+    "logs/Poisson-MassThreshold.log": {
+      "encoding": "identity",
+      "bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "uncompressed_bytes": 0,
+      "uncompressed_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "build_output_relative": "logs/Poisson-MassThreshold.log"
+    },
+    "logs/Poisson-NoteBisection.log": {
+      "encoding": "identity",
+      "bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "uncompressed_bytes": 0,
+      "uncompressed_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "build_output_relative": "logs/Poisson-NoteBisection.log"
+    },
+    "logs/Poisson-NoteBranch.log": {
+      "encoding": "identity",
+      "bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "uncompressed_bytes": 0,
+      "uncompressed_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "build_output_relative": "logs/Poisson-NoteBranch.log"
+    },
+    "logs/Poisson-NoteTheorems.log": {
+      "encoding": "identity",
+      "bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "uncompressed_bytes": 0,
+      "uncompressed_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "build_output_relative": "logs/Poisson-NoteTheorems.log"
+    },
+    "logs/Poisson-Odd.log": {
+      "encoding": "identity",
+      "bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "uncompressed_bytes": 0,
+      "uncompressed_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "build_output_relative": "logs/Poisson-Odd.log"
+    },
+    "logs/Poisson-OptimalEight.log": {
+      "encoding": "identity",
+      "bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "uncompressed_bytes": 0,
+      "uncompressed_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "build_output_relative": "logs/Poisson-OptimalEight.log"
+    },
+    "logs/Poisson-PairSwitch.log": {
+      "encoding": "identity",
+      "bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "uncompressed_bytes": 0,
+      "uncompressed_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "build_output_relative": "logs/Poisson-PairSwitch.log"
+    },
+    "logs/Poisson-Pairings.log": {
+      "encoding": "identity",
+      "bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "uncompressed_bytes": 0,
+      "uncompressed_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "build_output_relative": "logs/Poisson-Pairings.log"
+    },
+    "logs/Poisson-PerfectMeans.log": {
+      "encoding": "identity",
+      "bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "uncompressed_bytes": 0,
+      "uncompressed_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "build_output_relative": "logs/Poisson-PerfectMeans.log"
+    },
+    "logs/Poisson-PoissonSmoothing.log": {
+      "encoding": "identity",
+      "bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "uncompressed_bytes": 0,
+      "uncompressed_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "build_output_relative": "logs/Poisson-PoissonSmoothing.log"
+    },
+    "logs/Poisson-PoissonWindow.log": {
+      "encoding": "identity",
+      "bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "uncompressed_bytes": 0,
+      "uncompressed_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "build_output_relative": "logs/Poisson-PoissonWindow.log"
+    },
+    "logs/Poisson-Polynomial.log": {
+      "encoding": "identity",
+      "bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "uncompressed_bytes": 0,
+      "uncompressed_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "build_output_relative": "logs/Poisson-Polynomial.log"
+    },
+    "logs/Poisson-Precision.log": {
+      "encoding": "identity",
+      "bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "uncompressed_bytes": 0,
+      "uncompressed_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "build_output_relative": "logs/Poisson-Precision.log"
+    },
+    "logs/Poisson-ProfileCrossing.log": {
+      "encoding": "identity",
+      "bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "uncompressed_bytes": 0,
+      "uncompressed_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "build_output_relative": "logs/Poisson-ProfileCrossing.log"
+    },
+    "logs/Poisson-QuarterLower.log": {
+      "encoding": "identity",
+      "bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "uncompressed_bytes": 0,
+      "uncompressed_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "build_output_relative": "logs/Poisson-QuarterLower.log"
+    },
+    "logs/Poisson-Rank.log": {
+      "encoding": "identity",
+      "bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "uncompressed_bytes": 0,
+      "uncompressed_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "build_output_relative": "logs/Poisson-Rank.log"
+    },
+    "logs/Poisson-RankOptimization.log": {
+      "encoding": "identity",
+      "bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "uncompressed_bytes": 0,
+      "uncompressed_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "build_output_relative": "logs/Poisson-RankOptimization.log"
+    },
+    "logs/Poisson-ReleaseMass.log": {
+      "encoding": "identity",
+      "bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "uncompressed_bytes": 0,
+      "uncompressed_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "build_output_relative": "logs/Poisson-ReleaseMass.log"
+    },
+    "logs/Poisson-ResidualMass.log": {
+      "encoding": "identity",
+      "bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "uncompressed_bytes": 0,
+      "uncompressed_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "build_output_relative": "logs/Poisson-ResidualMass.log"
+    },
+    "logs/Poisson-ResidualProfile.log": {
+      "encoding": "identity",
+      "bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "uncompressed_bytes": 0,
+      "uncompressed_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "build_output_relative": "logs/Poisson-ResidualProfile.log"
+    },
+    "logs/Poisson-ResidualShape.log": {
+      "encoding": "identity",
+      "bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "uncompressed_bytes": 0,
+      "uncompressed_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "build_output_relative": "logs/Poisson-ResidualShape.log"
+    },
+    "logs/Poisson-ResidualTuning.log": {
+      "encoding": "identity",
+      "bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "uncompressed_bytes": 0,
+      "uncompressed_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "build_output_relative": "logs/Poisson-ResidualTuning.log"
+    },
+    "logs/Poisson-SharpObstruction.log": {
+      "encoding": "identity",
+      "bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "uncompressed_bytes": 0,
+      "uncompressed_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "build_output_relative": "logs/Poisson-SharpObstruction.log"
+    },
+    "logs/Poisson-SixContact.log": {
+      "encoding": "identity",
+      "bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "uncompressed_bytes": 0,
+      "uncompressed_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "build_output_relative": "logs/Poisson-SixContact.log"
+    },
+    "logs/Poisson-SixCriterion.log": {
+      "encoding": "identity",
+      "bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "uncompressed_bytes": 0,
+      "uncompressed_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "build_output_relative": "logs/Poisson-SixCriterion.log"
+    },
+    "logs/Poisson-SixOptimum.log": {
+      "encoding": "identity",
+      "bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "uncompressed_bytes": 0,
+      "uncompressed_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "build_output_relative": "logs/Poisson-SixOptimum.log"
+    },
+    "logs/Poisson-SixRay.log": {
+      "encoding": "identity",
+      "bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "uncompressed_bytes": 0,
+      "uncompressed_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "build_output_relative": "logs/Poisson-SixRay.log"
+    },
+    "logs/Poisson-SparseTests.log": {
+      "encoding": "identity",
+      "bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "uncompressed_bytes": 0,
+      "uncompressed_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "build_output_relative": "logs/Poisson-SparseTests.log"
+    },
+    "logs/Poisson-Stationary.log": {
+      "encoding": "identity",
+      "bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "uncompressed_bytes": 0,
+      "uncompressed_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "build_output_relative": "logs/Poisson-Stationary.log"
+    },
+    "logs/Poisson-ThinningSupport.log": {
+      "encoding": "identity",
+      "bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "uncompressed_bytes": 0,
+      "uncompressed_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "build_output_relative": "logs/Poisson-ThinningSupport.log"
+    },
+    "logs/Poisson-Threshold.log": {
+      "encoding": "identity",
+      "bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "uncompressed_bytes": 0,
+      "uncompressed_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "build_output_relative": "logs/Poisson-Threshold.log"
+    },
+    "logs/Poisson-Transport.log": {
+      "encoding": "identity",
+      "bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "uncompressed_bytes": 0,
+      "uncompressed_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "build_output_relative": "logs/Poisson-Transport.log"
+    },
+    "logs/Poisson-Transversal.log": {
+      "encoding": "identity",
+      "bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "uncompressed_bytes": 0,
+      "uncompressed_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "build_output_relative": "logs/Poisson-Transversal.log"
+    },
+    "logs/Poisson-UniformEight.log": {
+      "encoding": "identity",
+      "bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "uncompressed_bytes": 0,
+      "uncompressed_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "build_output_relative": "logs/Poisson-UniformEight.log"
+    },
+    "logs/Poisson-UniformPartition.log": {
+      "encoding": "identity",
+      "bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "uncompressed_bytes": 0,
+      "uncompressed_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "build_output_relative": "logs/Poisson-UniformPartition.log"
+    },
+    "logs/Poisson-VarianceBridge.log": {
+      "encoding": "identity",
+      "bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "uncompressed_bytes": 0,
+      "uncompressed_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "build_output_relative": "logs/Poisson-VarianceBridge.log"
+    },
+    "logs/Poisson-VarianceMass.log": {
+      "encoding": "identity",
+      "bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "uncompressed_bytes": 0,
+      "uncompressed_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "build_output_relative": "logs/Poisson-VarianceMass.log"
+    },
+    "logs/Poisson.log": {
+      "encoding": "identity",
+      "bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "uncompressed_bytes": 0,
+      "uncompressed_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "build_output_relative": "logs/Poisson.log"
+    },
+    "logs/PoissonAuxiliary.log": {
+      "encoding": "identity",
+      "bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "uncompressed_bytes": 0,
+      "uncompressed_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "build_output_relative": "logs/PoissonAuxiliary.log"
+    },
+    "logs/PoissonFormalSupplement.log": {
+      "encoding": "identity",
+      "bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "uncompressed_bytes": 0,
+      "uncompressed_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "build_output_relative": "logs/PoissonFormalSupplement.log"
+    },
+    "logs/PoissonGeneralActivity.log": {
+      "encoding": "identity",
+      "bytes": 528,
+      "sha256": "2a25388546452e850ce2e3786c7087e4a72d115aac3bdbea4c0ddb2a3a97e7f2",
+      "uncompressed_bytes": 528,
+      "uncompressed_sha256": "2a25388546452e850ce2e3786c7087e4a72d115aac3bdbea4c0ddb2a3a97e7f2",
+      "build_output_relative": "logs/PoissonGeneralActivity.log"
+    },
+    "logs/PoissonGeneralActivityPublicClient.log.gz": {
+      "encoding": "gzip",
+      "bytes": 9191,
+      "sha256": "3fb3f2d3238bb8d91747eb09ac42cfdc31d31c571d92e13f035d7df5a914b33f",
+      "uncompressed_bytes": 214902,
+      "uncompressed_sha256": "6bd99ed39abc76cdc85e66ce729f3214978b7d513935f83c8fff0c1aa8aad1c8",
+      "build_output_relative": "logs/PoissonGeneralActivityPublicClient.log"
+    },
+    "logs/PoissonGeneralContactClosure.log": {
+      "encoding": "identity",
+      "bytes": 141,
+      "sha256": "c831a7ae54cba7677d44f042b3344e4d1380362809f10f8648c3933acb6a25f4",
+      "uncompressed_bytes": 141,
+      "uncompressed_sha256": "c831a7ae54cba7677d44f042b3344e4d1380362809f10f8648c3933acb6a25f4",
+      "build_output_relative": "logs/PoissonGeneralContactClosure.log"
+    },
+    "logs/PoissonGeneralContactClosureClient.log": {
+      "encoding": "identity",
+      "bytes": 17936,
+      "sha256": "b7c3db2a2910c0526a38234955e242dad76a2da03334f3747f8fa60ea1c0fbf7",
+      "uncompressed_bytes": 17936,
+      "uncompressed_sha256": "b7c3db2a2910c0526a38234955e242dad76a2da03334f3747f8fa60ea1c0fbf7",
+      "build_output_relative": "logs/PoissonGeneralContactClosureClient.log"
+    },
+    "logs/PoissonGeneralUniqueness.log": {
+      "encoding": "identity",
+      "bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "uncompressed_bytes": 0,
+      "uncompressed_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "build_output_relative": "logs/PoissonGeneralUniqueness.log"
+    },
+    "logs/PoissonGraphBridge.log": {
+      "encoding": "identity",
+      "bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "uncompressed_bytes": 0,
+      "uncompressed_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "build_output_relative": "logs/PoissonGraphBridge.log"
+    },
+    "logs/PoissonMidpointSign.log": {
+      "encoding": "identity",
+      "bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "uncompressed_bytes": 0,
+      "uncompressed_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "build_output_relative": "logs/PoissonMidpointSign.log"
+    },
+    "logs/PoissonSupplementKernelExport.log.gz": {
+      "encoding": "gzip",
+      "bytes": 1015997,
+      "sha256": "e72858e64caaa9ae4bd4285e99b4693b13f736a2a6a908aa15c245a2d771068f",
+      "uncompressed_bytes": 16362811,
+      "uncompressed_sha256": "c0bc4a30fe52c87daa10d5d6e31740e855f2c5bf1b63f9a99653440807556bfc",
+      "build_output_relative": "logs/PoissonSupplementKernelExport.log"
+    },
+    "logs/PoissonSupplementNamedClient.log.gz": {
+      "encoding": "gzip",
+      "bytes": 83956,
+      "sha256": "17c294c6e3e7205c411ea4e577ead284e66cc977f04d77bd86d7296bf2714644",
+      "uncompressed_bytes": 1561273,
+      "uncompressed_sha256": "a8032e9018d204ad05f78378234ffd663b43c6df2abc1d67266ef764dca18b1a",
+      "build_output_relative": "logs/PoissonSupplementNamedClient.log"
+    },
+    "logs/PoissonSupplementPublicClient.log": {
+      "encoding": "identity",
+      "bytes": 525,
+      "sha256": "527f4c4eb72f811042668655cb5097f7ccac538b7ce56ec29941105cd48c870a",
+      "uncompressed_bytes": 525,
+      "uncompressed_sha256": "527f4c4eb72f811042668655cb5097f7ccac538b7ce56ec29941105cd48c870a",
+      "build_output_relative": "logs/PoissonSupplementPublicClient.log"
+    },
+    "logs/PositiveContactCompact.log": {
+      "encoding": "identity",
+      "bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "uncompressed_bytes": 0,
+      "uncompressed_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "build_output_relative": "logs/PositiveContactCompact.log"
+    },
+    "logs/QuadraticAlgebraicity.log": {
+      "encoding": "identity",
+      "bytes": 126,
+      "sha256": "3a8761352be16624040c7dcb5a6fae3ca5f69c8204d32807fd38da451944b570",
+      "uncompressed_bytes": 126,
+      "uncompressed_sha256": "3a8761352be16624040c7dcb5a6fae3ca5f69c8204d32807fd38da451944b570",
+      "build_output_relative": "logs/QuadraticAlgebraicity.log"
+    },
+    "logs/QuarticMargins.log": {
+      "encoding": "identity",
+      "bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "uncompressed_bytes": 0,
+      "uncompressed_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "build_output_relative": "logs/QuarticMargins.log"
+    },
+    "logs/ReciprocalProposals.log": {
+      "encoding": "identity",
+      "bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "uncompressed_bytes": 0,
+      "uncompressed_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "build_output_relative": "logs/ReciprocalProposals.log"
+    },
+    "logs/RemainingInterfacesClient.log": {
+      "encoding": "identity",
+      "bytes": 51693,
+      "sha256": "10e45ccbeb8ef4a2d24319d2d10abe355bbf1874f2b469fe0d7e10be06f235a0",
+      "uncompressed_bytes": 51693,
+      "uncompressed_sha256": "10e45ccbeb8ef4a2d24319d2d10abe355bbf1874f2b469fe0d7e10be06f235a0",
+      "build_output_relative": "logs/RemainingInterfacesClient.log"
+    },
+    "logs/RescaledUpperLimit.log": {
+      "encoding": "identity",
+      "bytes": 109,
+      "sha256": "64bc36be4a5bebb1b084da64d218d624246cf5d6da94a0c10a62dd4854efe7da",
+      "uncompressed_bytes": 109,
+      "uncompressed_sha256": "64bc36be4a5bebb1b084da64d218d624246cf5d6da94a0c10a62dd4854efe7da",
+      "build_output_relative": "logs/RescaledUpperLimit.log"
+    },
+    "logs/ResidualJacobian.log": {
+      "encoding": "identity",
+      "bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "uncompressed_bytes": 0,
+      "uncompressed_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "build_output_relative": "logs/ResidualJacobian.log"
+    },
+    "logs/SignPrecisionPublicClient.log": {
+      "encoding": "identity",
+      "bytes": 6903,
+      "sha256": "4025208c1dd112297d617cd4f01606b615c4e0ba4c64d5bd3fb387adb7c5f555",
+      "uncompressed_bytes": 6903,
+      "uncompressed_sha256": "4025208c1dd112297d617cd4f01606b615c4e0ba4c64d5bd3fb387adb7c5f555",
+      "build_output_relative": "logs/SignPrecisionPublicClient.log"
+    },
+    "logs/SixPrintedPrecision.log": {
+      "encoding": "identity",
+      "bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "uncompressed_bytes": 0,
+      "uncompressed_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "build_output_relative": "logs/SixPrintedPrecision.log"
+    },
+    "logs/SixWideSignsPublicClient.log": {
+      "encoding": "identity",
+      "bytes": 3249,
+      "sha256": "e5ed5bfea260e99e38c1e4fb873a203aef7bff792d94db8564fb4c5698979644",
+      "uncompressed_bytes": 3249,
+      "uncompressed_sha256": "e5ed5bfea260e99e38c1e4fb873a203aef7bff792d94db8564fb4c5698979644",
+      "build_output_relative": "logs/SixWideSignsPublicClient.log"
+    },
+    "logs/SixWideStationarySigns.log": {
+      "encoding": "identity",
+      "bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "uncompressed_bytes": 0,
+      "uncompressed_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "build_output_relative": "logs/SixWideStationarySigns.log"
+    },
+    "logs/Solution.log": {
+      "encoding": "identity",
+      "bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "uncompressed_bytes": 0,
+      "uncompressed_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "build_output_relative": "logs/Solution.log"
+    },
+    "logs/Specification-Bisection.log": {
+      "encoding": "identity",
+      "bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "uncompressed_bytes": 0,
+      "uncompressed_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "build_output_relative": "logs/Specification-Bisection.log"
+    },
+    "logs/Specification-LayerProfile.log": {
+      "encoding": "identity",
+      "bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "uncompressed_bytes": 0,
+      "uncompressed_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "build_output_relative": "logs/Specification-LayerProfile.log"
+    },
+    "logs/Specification-Ray.log": {
+      "encoding": "identity",
+      "bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "uncompressed_bytes": 0,
+      "uncompressed_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "build_output_relative": "logs/Specification-Ray.log"
+    },
+    "logs/Specification-SixStationary.log": {
+      "encoding": "identity",
+      "bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "uncompressed_bytes": 0,
+      "uncompressed_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "build_output_relative": "logs/Specification-SixStationary.log"
+    },
+    "logs/TwoMomentReduction.log": {
+      "encoding": "identity",
+      "bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "uncompressed_bytes": 0,
+      "uncompressed_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "build_output_relative": "logs/TwoMomentReduction.log"
+    },
+    "logs/UnifiedPSD-BlockComposition.log": {
+      "encoding": "identity",
+      "bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "uncompressed_bytes": 0,
+      "uncompressed_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "build_output_relative": "logs/UnifiedPSD-BlockComposition.log"
+    },
+    "logs/UnifiedPSD-BookPoisson.log": {
+      "encoding": "identity",
+      "bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "uncompressed_bytes": 0,
+      "uncompressed_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "build_output_relative": "logs/UnifiedPSD-BookPoisson.log"
+    },
+    "logs/UnifiedPSD-DeterministicSelection.log": {
+      "encoding": "identity",
+      "bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "uncompressed_bytes": 0,
+      "uncompressed_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "build_output_relative": "logs/UnifiedPSD-DeterministicSelection.log"
+    },
+    "logs/UnifiedPSD-GramSplit.log": {
+      "encoding": "identity",
+      "bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "uncompressed_bytes": 0,
+      "uncompressed_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "build_output_relative": "logs/UnifiedPSD-GramSplit.log"
+    },
+    "logs/UnifiedPSD-MatchingGenerating.log": {
+      "encoding": "identity",
+      "bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "uncompressed_bytes": 0,
+      "uncompressed_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "build_output_relative": "logs/UnifiedPSD-MatchingGenerating.log"
+    },
+    "logs/UnifiedPSD-PoissonRankTwo.log": {
+      "encoding": "identity",
+      "bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "uncompressed_bytes": 0,
+      "uncompressed_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "build_output_relative": "logs/UnifiedPSD-PoissonRankTwo.log"
+    },
+    "logs/UniquenessPublicClient.log": {
+      "encoding": "identity",
+      "bytes": 9681,
+      "sha256": "1145d5bb062c5ff96fe2efb19d2562ffba18dd321304e6f79057e5683f203c0a",
+      "uncompressed_bytes": 9681,
+      "uncompressed_sha256": "1145d5bb062c5ff96fe2efb19d2562ffba18dd321304e6f79057e5683f203c0a",
+      "build_output_relative": "logs/UniquenessPublicClient.log"
+    },
+    "logs/UnrestrictedMass.log": {
+      "encoding": "identity",
+      "bytes": 103,
+      "sha256": "7dd12339bfbc5ff0b408f55f088f1e9a2a8bd0787c6d12e1f57a3389860282a5",
+      "uncompressed_bytes": 103,
+      "uncompressed_sha256": "7dd12339bfbc5ff0b408f55f088f1e9a2a8bd0787c6d12e1f57a3389860282a5",
+      "build_output_relative": "logs/UnrestrictedMass.log"
+    }
+  }
+}

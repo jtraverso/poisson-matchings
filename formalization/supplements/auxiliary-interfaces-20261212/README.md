@@ -76,3 +76,7 @@ imports are `Poisson.Odd`, `Poisson.UniformPartition` and Mathlib. The audit
 client additionally uses `PaperIVEndpointAuditTools`, which contributes no
 mathematical theorem or axiom. Each source module uses Lean's public module
 interface and exposes its named declarations explicitly.
+
+## Completed unified replay
+
+The [self-contained Poisson integration](../poisson-closure-20261212/README.md) bundles the complete required source closure and this component, with a separate PASS aggregate build, exhaustive export audit, and ordinary-import clients. Its README gives the portable reproduction command. The original component receipt above retains its narrower scope.

@@ -1,0 +1,17 @@
+{
+  "schema": "poisson-historical-template-scope-v1",
+  "status": "PASS",
+  "template": {
+    "path": "provenance/original-v1/Challenge.lean",
+    "sha256": "d94618d2f8862ed0d601595fabad8bed5974d4a9dc079291db74bc62503da1e0",
+    "git_blob_sha": "44dc6a029b8a97128a41b280476478aaf61ceeb9",
+    "original_path": "formalization/Challenge.lean",
+    "role": "statement-only registry template",
+    "reason": "Original README and REPRODUCE identify its 89 sorry placeholders as target statements; Solution imports their implementations. No certified module imports this template."
+  },
+  "template_sorry_tokens": 89,
+  "certified_imports_of_template": [],
+  "certified_source_sorry_tokens_by_module": [],
+  "scope": "Original statement-only registry template is preserved under provenance, excluded from lean/, mathematical closure and all certification counts. Its placeholders are not proof dependencies. Final integrated kernel audit remains a separate gate.",
+  "source_manifest_sha256": "dafa8e8a7ae52de0fed45e06787e5f3099c7c20b009ce1752985608806c35c48"
+}

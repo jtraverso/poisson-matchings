@@ -1,0 +1,244 @@
+{
+  "schema": "poisson-k6-wide-signs-closure-v1",
+  "status": "PASS",
+  "time_utc": "2026-12-12T14:33:24.605852+00:00",
+  "lean_version": "Lean (version 4.35.0-rc3, x86_64-unknown-linux-gnu, commit 470d5ce1400764999581fd26d5d72b00d990b0f4, Release)",
+  "lean_binary_sha256": "bf8d54e4714cc4b03d3f6bb34c83b7202b87e49c8bfcbff6895c085bb90ceb38",
+  "mathlib_commit": "c55e6e786f49471c72fbddbec5415808896aec1e",
+  "poisson_source_anchor": "b36f9d30eed01e28f190079b8a2dd646171d9695",
+  "paper_iv_source_anchor": "6b69e4838e5e7d8d45680404d9a174fc4eefe6a1",
+  "manuscript": {
+    "path": "/workspace/scratch/47a7184177c0/paper-iv-freeze-20261212/poisson-general-closure/scope-review/inputs/poisson-matchings-en.md",
+    "sha256": "748dc14f6d372514ace20add4375f67ed716e091164c377cec94303cceb4c686",
+    "url": "https://github.com/jtraverso/poisson-matchings/blob/b36f9d30eed01e28f190079b8a2dd646171d9695/preprints/POISSON/01_manuscript/poisson-matchings-en.md"
+  },
+  "new_modules": {
+    "SixWideStationarySigns": {
+      "status": "PASS",
+      "exit_code": 0,
+      "warnings": 0,
+      "module": "SixWideStationarySigns",
+      "source": "SixWideStationarySigns.lean",
+      "source_sha256": "fbb4a7453e9f0d1c1e178a9eec789b22bb60381e51b44fa5dcdf938ea7368c03",
+      "command": [
+        "/workspace/scratch/47a7184177c0/paper-iv-freeze-20261212/formal-closure-20261210/runtime/lean-4.35.0-rc3-linux/bin/lean",
+        "-j1",
+        "-DwarningAsError=true",
+        "-o",
+        "/workspace/scratch/47a7184177c0/paper-iv-freeze-20261212/poisson-general-closure/k6-wide-signs/.build/SixWideStationarySigns.olean",
+        "/workspace/scratch/47a7184177c0/paper-iv-freeze-20261212/poisson-general-closure/k6-wide-signs/SixWideStationarySigns.lean"
+      ],
+      "log_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "elapsed_seconds": 54.028,
+      "time_utc": "2026-12-12T14:32:32.878245+00:00",
+      "olean_sha256": "7bc2a4628831a87143c1650091572123266e3f0a7b7a1dfd67790822ad2a6c55"
+    },
+    "SixWideSignsPublicClient": {
+      "status": "PASS",
+      "exit_code": 0,
+      "warnings": 0,
+      "module": "SixWideSignsPublicClient",
+      "source": "SixWideSignsPublicClient.lean",
+      "source_sha256": "8811cf08093366824afa3768f4f0fa7ba4f3845aeb272d8124712f517d1d1309",
+      "command": [
+        "/workspace/scratch/47a7184177c0/paper-iv-freeze-20261212/formal-closure-20261210/runtime/lean-4.35.0-rc3-linux/bin/lean",
+        "-j1",
+        "-DwarningAsError=true",
+        "-o",
+        "/workspace/scratch/47a7184177c0/paper-iv-freeze-20261212/poisson-general-closure/k6-wide-signs/.build/SixWideSignsPublicClient.olean",
+        "/workspace/scratch/47a7184177c0/paper-iv-freeze-20261212/poisson-general-closure/k6-wide-signs/SixWideSignsPublicClient.lean"
+      ],
+      "log_sha256": "e5ed5bfea260e99e38c1e4fb873a203aef7bff792d94db8564fb4c5698979644",
+      "elapsed_seconds": 24.339,
+      "time_utc": "2026-12-12T14:33:07.892531+00:00",
+      "olean_sha256": "45c86a5dc405746dfd60cd0bb98cf4d6dbf9218fb9d52a81a4055a2bcb542705"
+    }
+  },
+  "compiled_artifacts": {
+    "SixWideStationarySigns": {
+      ".build/SixWideStationarySigns.ir": "52f6629b5000ee9a6135558fd5f2ff4dc9c645c38506368d0b3dedc7a2f17d33",
+      ".build/SixWideStationarySigns.ir.sig": "e7d5030934c61608b985640320e59782613ac4812ce5bc8d5d11657b37ad9a7e",
+      ".build/SixWideStationarySigns.olean": "7bc2a4628831a87143c1650091572123266e3f0a7b7a1dfd67790822ad2a6c55",
+      ".build/SixWideStationarySigns.olean.private": "c2b875b13bee075d7dc868e34ea681eba29793093e6a1fb9d0105d69225ef729",
+      ".build/SixWideStationarySigns.olean.server": "8133f248d10e29c35943bb130c51d800a6024b8aeb94ff88f4a47354b8e92266"
+    },
+    "SixWideSignsPublicClient": {
+      ".build/SixWideSignsPublicClient.ir": "e8b6034aba3068c9d51b90acd712a6787639ac0ca11a46519440675961483e99",
+      ".build/SixWideSignsPublicClient.ir.sig": "c3e13291858225a7c688a1eb43ce051ad0e73d22c172e9a97ecda815a45508a8",
+      ".build/SixWideSignsPublicClient.olean": "45c86a5dc405746dfd60cd0bb98cf4d6dbf9218fb9d52a81a4055a2bcb542705",
+      ".build/SixWideSignsPublicClient.olean.private": "cc07c441191dfded029848ba24a5ac0503829ae5dd0da5d4aa96dc07a76330d9",
+      ".build/SixWideSignsPublicClient.olean.server": "300c460f0ca7e4449e9f79eebd3b72876631fe6cba40e8b1d2c9c87eff6e87de"
+    }
+  },
+  "public_declarations": 11,
+  "public_proofs": 10,
+  "public_definitions": 1,
+  "public_client": {
+    "path": "SixWideSignsPublicClient.lean",
+    "public_imports_only": true,
+    "checked_names": 11,
+    "axiom_reports": 11,
+    "literal_examples": 3
+  },
+  "allowed_axioms": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "axioms": {
+    "UnifiedPSD.PoissonSixWideSigns.sixPrintedStationary": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "UnifiedPSD.PoissonSixWideSigns.sixPrintedStationary_eq_original": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "UnifiedPSD.PoissonSixWideSigns.six_printed_at_zero_negative": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "UnifiedPSD.PoissonSixWideSigns.six_printed_at_half_positive": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "UnifiedPSD.PoissonSixWideSigns.six_printed_at_three_fifths_negative": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "UnifiedPSD.PoissonSixWideSigns.six_printed_wide_interval_signs": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "UnifiedPSD.PoissonSixWideSigns.six_original_wide_interval_signs": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "UnifiedPSD.PoissonSixWideSigns.six_printed_mass_hasDerivAt": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "UnifiedPSD.PoissonSixWideSigns.six_printed_mass_derivative_formula": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "UnifiedPSD.PoissonSixWideSigns.six_printed_mass_derivative_bound": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "UnifiedPSD.PoissonSixWideSigns.six_printed_mass_derivative_positive": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ]
+  },
+  "claims": {
+    "U-K6-SHAPE": {
+      "status": "CERT_LEAN",
+      "endpoints": [
+        "UnifiedPSD.PoissonSixWideSigns.sixPrintedStationary_eq_original",
+        "UnifiedPSD.PoissonSixWideSigns.six_printed_at_zero_negative",
+        "UnifiedPSD.PoissonSixWideSigns.six_printed_at_half_positive",
+        "UnifiedPSD.PoissonSixWideSigns.six_printed_at_three_fifths_negative",
+        "UnifiedPSD.PoissonSixWideSigns.six_printed_wide_interval_signs",
+        "UnifiedPSD.PoissonSixWideSigns.six_original_wide_interval_signs",
+        "UnifiedPSD.PoissonSixWideSigns.six_printed_mass_hasDerivAt",
+        "UnifiedPSD.PoissonSixWideSigns.six_printed_mass_derivative_formula",
+        "UnifiedPSD.PoissonSixWideSigns.six_printed_mass_derivative_bound",
+        "UnifiedPSD.PoissonSixWideSigns.six_printed_mass_derivative_positive"
+      ],
+      "original_definition": "PoissonRoute.sixStationary",
+      "normalization": "sixPrintedStationary m t = 75 * PoissonRoute.sixStationary m t",
+      "scope": "For every real m in the full closed interval [2.264,2.265], the literal manuscript polynomial Q_m has Q_m(0)<0, Q_m(1/2)>0 and Q_m(3/5)<0. The actual derivative in m has the printed polynomial formula and is strictly positive for every (m,t) in [2.264,2.265] x [0,3/5], including all endpoints. A stronger uniform bound >5 is proved.",
+      "scope_boundary": "This component certifies the printed wide-interval polynomial calculation. It leaves the previously certified root isolation, optimum, contact precision and table proofs unchanged."
+    }
+  },
+  "original_dependency": {
+    "receipt": "/workspace/scratch/47a7184177c0/paper-iv-freeze-20261212/poisson-general-closure/activity/integrated-rebuild/Poisson-SixContact-receipt.json",
+    "receipt_sha256": "a142635e379ac486b6f51e323a89064076104f826a3e5150606ed0b2562b79e3",
+    "receipt_contents": {
+      "module": "Poisson.SixContact",
+      "status": "PASS",
+      "exit_code": 0,
+      "warnings": 0,
+      "source_sha256": "9abfc831e5f73d46e9490bc049a6ef26d995b3012ff841c54b52044d95e3d95d",
+      "source_and_dependencies_unchanged": true,
+      "dependency_olean_sha256": {
+        "Poisson.SixRay": "81d17e814692b0fa6162507853960aac71c5b954f67c27bbd3d0b7a48e014488",
+        "Poisson.MassThreshold": "cd46d30051cc7414de994412ef42f221d714fa144cca497a00bcef3802a35579",
+        "Poisson.ContactTranscendence": "2dc726a64c4d37ed87a33c30d811e15fd6be3d03162886a5567444daf9618db9"
+      },
+      "log": "logs/Poisson-SixContact.log",
+      "log_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "elapsed_seconds": 8.658,
+      "olean_sha256": "10664fd81c08ca1d8041ec8d63f35c3a0e36518480ca51f315cedc7be2c16a97"
+    },
+    "sources": {
+      "Poisson.SixContact": {
+        "source": "/workspace/scratch/47a7184177c0/paper-iv-freeze-20261212/poisson-general-closure/activity/integrated-rebuild/project/Poisson/SixContact.lean",
+        "source_sha256": "9abfc831e5f73d46e9490bc049a6ef26d995b3012ff841c54b52044d95e3d95d",
+        "olean": "/workspace/scratch/47a7184177c0/paper-iv-freeze-20261212/poisson-general-closure/activity/integrated-rebuild/project/.lake/build/lib/lean/Poisson/SixContact.olean",
+        "olean_sha256": "10664fd81c08ca1d8041ec8d63f35c3a0e36518480ca51f315cedc7be2c16a97",
+        "origin": {
+          "repository": "jtraverso/poisson-matchings",
+          "commit": "b36f9d30eed01e28f190079b8a2dd646171d9695",
+          "path": "formalization/Poisson/SixContact.lean",
+          "git_blob_sha": "b9f08310f2368a6b6f6265b3f96a86105f7a0eb1"
+        }
+      },
+      "Poisson.SixRay": {
+        "source": "/workspace/scratch/47a7184177c0/paper-iv-freeze-20261212/poisson-general-closure/activity/integrated-rebuild/project/Poisson/SixRay.lean",
+        "source_sha256": "d56a3608f20ebde3728337d45926f308babaf030652daf5a5c5e3bff9e4043dd",
+        "olean": "/workspace/scratch/47a7184177c0/paper-iv-freeze-20261212/poisson-general-closure/activity/integrated-rebuild/project/.lake/build/lib/lean/Poisson/SixRay.olean",
+        "olean_sha256": "81d17e814692b0fa6162507853960aac71c5b954f67c27bbd3d0b7a48e014488",
+        "origin": {
+          "repository": "jtraverso/poisson-matchings",
+          "commit": "b36f9d30eed01e28f190079b8a2dd646171d9695",
+          "path": "formalization/Poisson/SixRay.lean",
+          "git_blob_sha": "675142ac144305b3fcbeeb624e3bf04366c11f24"
+        }
+      },
+      "Poisson.MassThreshold": {
+        "source": "/workspace/scratch/47a7184177c0/paper-iv-freeze-20261212/poisson-general-closure/activity/integrated-rebuild/project/Poisson/MassThreshold.lean",
+        "source_sha256": "0ec1c1063d5a083b596a17aabab7bc28f5b2a558c52ca6c9bcbc31d54add5ce7",
+        "olean": "/workspace/scratch/47a7184177c0/paper-iv-freeze-20261212/poisson-general-closure/activity/integrated-rebuild/project/.lake/build/lib/lean/Poisson/MassThreshold.olean",
+        "olean_sha256": "cd46d30051cc7414de994412ef42f221d714fa144cca497a00bcef3802a35579",
+        "origin": {
+          "repository": "jtraverso/poisson-matchings",
+          "commit": "b36f9d30eed01e28f190079b8a2dd646171d9695",
+          "path": "formalization/Poisson/MassThreshold.lean",
+          "git_blob_sha": "012f7f339797a1537e9ded3412087c80955f4b14"
+        }
+      },
+      "Poisson.ContactTranscendence": {
+        "source": "/workspace/scratch/47a7184177c0/paper-iv-freeze-20261212/poisson-general-closure/activity/integrated-rebuild/project/Poisson/ContactTranscendence.lean",
+        "source_sha256": "4e9cd89f40367f0cf0cdcc59c1a8ad115ca3800733341c0f92a13b6cb212f5b3",
+        "olean": "/workspace/scratch/47a7184177c0/paper-iv-freeze-20261212/poisson-general-closure/activity/integrated-rebuild/project/.lake/build/lib/lean/Poisson/ContactTranscendence.olean",
+        "olean_sha256": "2dc726a64c4d37ed87a33c30d811e15fd6be3d03162886a5567444daf9618db9",
+        "origin": {
+          "repository": "jtraverso/poisson-matchings",
+          "commit": "b36f9d30eed01e28f190079b8a2dd646171d9695",
+          "path": "formalization/Poisson/ContactTranscendence.lean",
+          "git_blob_sha": "7749c6ae3b7282e83b6e602cfb23d9688dd7b364"
+        }
+      }
+    },
+    "scope": "Individual Poisson.SixContact receipt and its recorded direct dependencies are verified here. No assertion about completion of the separate entire integrated rebuild is made."
+  },
+  "method": "Exact rational polynomial identities and inequalities, endpoint-difference factorization, and the actual HasDerivAt derivative of the manuscript polynomial. All arithmetic is checked by Lean.",
+  "files": {
+    "PUBLIC-DECLARATIONS.json": "d2351d3884b12c243e62572e11483d8a1486009df9619375810eaa6a227c90ee",
+    "compile.py": "d4462881fb99bea76397e7d078d57a44df7b10341d9a7a5d64d2567fb279776d",
+    "finalize_audit.py": "47448334da134e544f231c4b532dfefbbd765cb685d8105899b516ce9d19b484"
+  }
+}
