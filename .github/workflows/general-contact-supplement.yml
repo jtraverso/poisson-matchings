@@ -1,0 +1,58 @@
+name: General Poisson contact supplement
+'on':
+  push:
+    branches:
+    - main
+    - formal/general-contact-20261212
+    paths: &id001
+    - formalization/supplements/general-contact-20261212/**
+    - .github/workflows/general-contact-supplement.yml
+  pull_request:
+    paths: *id001
+  workflow_dispatch: null
+permissions:
+  contents: read
+concurrency:
+  group: poisson-general-contact-${{ github.ref }}
+  cancel-in-progress: true
+jobs:
+  strict-rebuild:
+    runs-on: ubuntu-latest
+    timeout-minutes: 180
+    steps:
+    - uses: actions/checkout@v4
+      with:
+        persist-credentials: false
+    - name: Install the pinned Lean toolchain
+      uses: leanprover/lean-action@v1
+      with:
+        lake-package-directory: formalization
+        auto-config: 'false'
+        build: 'false'
+        test: 'false'
+        lint: 'false'
+        use-mathlib-cache: 'false'
+        use-github-cache: 'false'
+    - name: Verify supplement integrity
+      run: python3 -B formalization/supplements/general-contact-20261212/verify_package.py
+    - name: Rebuild sources and public exports
+      shell: bash
+      run: 'set -euo pipefail
+
+        POISSON_LEAN_PREFIX=$(cd formalization && lean --print-prefix)
+
+        python3 -B formalization/supplements/general-contact-20261212/rebuild.py --lean-prefix "$POISSON_LEAN_PREFIX" --output-dir
+        "$RUNNER_TEMP/poisson-general-contact" --jobs 2
+
+        '
+    - uses: actions/upload-artifact@v4
+      if: always()
+      with:
+        name: poisson-general-contact-${{ github.sha }}
+        path: '${{ runner.temp }}/poisson-general-contact/*.json
+
+          ${{ runner.temp }}/poisson-general-contact/logs/*.log
+
+          '
+        if-no-files-found: warn
+        retention-days: 30

@@ -1,0 +1,489 @@
+{
+  "schema": "poisson-printed-numerical-closure-v1",
+  "status": "PASS",
+  "time_utc": "2026-12-12T13:16:22.759082+00:00",
+  "lean_version": "Lean (version 4.35.0-rc3, x86_64-unknown-linux-gnu, commit 470d5ce1400764999581fd26d5d72b00d990b0f4, Release)",
+  "lean_binary_sha256": "bf8d54e4714cc4b03d3f6bb34c83b7202b87e49c8bfcbff6895c085bb90ceb38",
+  "mathlib_commit": "c55e6e786f49471c72fbddbec5415808896aec1e",
+  "poisson_source_anchor": "b36f9d30eed01e28f190079b8a2dd646171d9695",
+  "paper_iv_source_anchor": "6b69e4838e5e7d8d45680404d9a174fc4eefe6a1",
+  "new_modules": {
+    "NumericalConstants": {
+      "status": "PASS",
+      "exit_code": 0,
+      "warnings": 0,
+      "module": "NumericalConstants",
+      "source": "NumericalConstants.lean",
+      "source_sha256": "bda512c6e79cbd1f2a815a90355545f6dfb2666186ca89e9daf04c1038ef0fd5",
+      "command": [
+        "/workspace/scratch/47a7184177c0/paper-iv-freeze-20261212/formal-closure-20261210/runtime/lean-4.35.0-rc3-linux/bin/lean",
+        "-j1",
+        "-DwarningAsError=true",
+        "-o",
+        "/workspace/scratch/47a7184177c0/paper-iv-freeze-20261212/poisson-general-closure/numerical/.build/NumericalConstants.olean",
+        "/workspace/scratch/47a7184177c0/paper-iv-freeze-20261212/poisson-general-closure/numerical/NumericalConstants.lean"
+      ],
+      "log_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "elapsed_seconds": 0.786,
+      "time_utc": "2026-12-12T13:11:17.284103+00:00",
+      "olean_sha256": "1b06452d66804eb507919593843076e851ff5264aaf02e3acd5ffd190cc53188"
+    },
+    "NumericalArithmetic": {
+      "status": "PASS",
+      "exit_code": 0,
+      "warnings": 0,
+      "module": "NumericalArithmetic",
+      "source": "NumericalArithmetic.lean",
+      "source_sha256": "cdb43d884e1c4d600efe2b3193e2899183978b7aa4c7081b8663359a2716bc27",
+      "command": [
+        "/workspace/scratch/47a7184177c0/paper-iv-freeze-20261212/formal-closure-20261210/runtime/lean-4.35.0-rc3-linux/bin/lean",
+        "-j1",
+        "-DwarningAsError=true",
+        "-o",
+        "/workspace/scratch/47a7184177c0/paper-iv-freeze-20261212/poisson-general-closure/numerical/.build/NumericalArithmetic.olean",
+        "/workspace/scratch/47a7184177c0/paper-iv-freeze-20261212/poisson-general-closure/numerical/NumericalArithmetic.lean"
+      ],
+      "log_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "elapsed_seconds": 3.522,
+      "time_utc": "2026-12-12T13:11:20.829737+00:00",
+      "olean_sha256": "afe228b84a0510faa715b15b09a9b5ac39a8454bf02e5614f5f0ece531a271d7"
+    },
+    "SixPrintedPrecision": {
+      "status": "PASS",
+      "exit_code": 0,
+      "warnings": 0,
+      "module": "SixPrintedPrecision",
+      "source": "SixPrintedPrecision.lean",
+      "source_sha256": "4452ad87c91fe4bf8283508436b8f90f55550952a00a0456180ecb9390238e7b",
+      "command": [
+        "/workspace/scratch/47a7184177c0/paper-iv-freeze-20261212/formal-closure-20261210/runtime/lean-4.35.0-rc3-linux/bin/lean",
+        "-j1",
+        "-DwarningAsError=true",
+        "-o",
+        "/workspace/scratch/47a7184177c0/paper-iv-freeze-20261212/poisson-general-closure/numerical/.build/SixPrintedPrecision.olean",
+        "/workspace/scratch/47a7184177c0/paper-iv-freeze-20261212/poisson-general-closure/numerical/SixPrintedPrecision.lean"
+      ],
+      "log_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "elapsed_seconds": 5.836,
+      "time_utc": "2026-12-12T13:11:26.689684+00:00",
+      "olean_sha256": "c9eed471b35fd7964daf84faae16a0cdbc303c8b5604a1956af5c543924a4706"
+    },
+    "EightPrintedPrecision": {
+      "status": "PASS",
+      "exit_code": 0,
+      "warnings": 0,
+      "module": "EightPrintedPrecision",
+      "source": "EightPrintedPrecision.lean",
+      "source_sha256": "8fccb8ef03d27b0954d93d4d11fa59f6bf6166c2ae339d932dab542781126f88",
+      "command": [
+        "/workspace/scratch/47a7184177c0/paper-iv-freeze-20261212/formal-closure-20261210/runtime/lean-4.35.0-rc3-linux/bin/lean",
+        "-j1",
+        "-DwarningAsError=true",
+        "-o",
+        "/workspace/scratch/47a7184177c0/paper-iv-freeze-20261212/poisson-general-closure/numerical/.build/EightPrintedPrecision.olean",
+        "/workspace/scratch/47a7184177c0/paper-iv-freeze-20261212/poisson-general-closure/numerical/EightPrintedPrecision.lean"
+      ],
+      "log_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "elapsed_seconds": 5.934,
+      "time_utc": "2026-12-12T13:12:43.289110+00:00",
+      "olean_sha256": "ebc37766d38fbb279e0c0d9f57729c0cbbf02011d37edde88b15ca2dee625087"
+    },
+    "NumericalOptima": {
+      "status": "PASS",
+      "exit_code": 0,
+      "warnings": 0,
+      "module": "NumericalOptima",
+      "source": "NumericalOptima.lean",
+      "source_sha256": "176d105787ba5ea28eff18cd04bbaa6f9809c286deadc49dc83e2e8913866b3c",
+      "command": [
+        "/workspace/scratch/47a7184177c0/paper-iv-freeze-20261212/formal-closure-20261210/runtime/lean-4.35.0-rc3-linux/bin/lean",
+        "-j1",
+        "-DwarningAsError=true",
+        "-o",
+        "/workspace/scratch/47a7184177c0/paper-iv-freeze-20261212/poisson-general-closure/numerical/.build/NumericalOptima.olean",
+        "/workspace/scratch/47a7184177c0/paper-iv-freeze-20261212/poisson-general-closure/numerical/NumericalOptima.lean"
+      ],
+      "log_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "elapsed_seconds": 39.951,
+      "time_utc": "2026-12-12T13:13:23.270030+00:00",
+      "olean_sha256": "7e04464ad59058016f0acea582d59f418ec928d84144c30aba2cdedb81c7558a"
+    },
+    "NumericalPublicClient": {
+      "status": "PASS",
+      "exit_code": 0,
+      "warnings": 0,
+      "module": "NumericalPublicClient",
+      "source": "NumericalPublicClient.lean",
+      "source_sha256": "1e97ea9d905b6e80aeab411a3e969dfff4f16ae92f46856755b473bdc934fbce",
+      "command": [
+        "/workspace/scratch/47a7184177c0/paper-iv-freeze-20261212/formal-closure-20261210/runtime/lean-4.35.0-rc3-linux/bin/lean",
+        "-j1",
+        "-DwarningAsError=true",
+        "-o",
+        "/workspace/scratch/47a7184177c0/paper-iv-freeze-20261212/poisson-general-closure/numerical/.build/NumericalPublicClient.olean",
+        "/workspace/scratch/47a7184177c0/paper-iv-freeze-20261212/poisson-general-closure/numerical/NumericalPublicClient.lean"
+      ],
+      "log_sha256": "aa3243e632cc2dc87c3b841e37229c70c4a6d0201949b41ac050a52c4120b3a6",
+      "elapsed_seconds": 37.447,
+      "time_utc": "2026-12-12T13:15:08.110692+00:00",
+      "olean_sha256": "5f9eaeca12349562827e3ed469dc1db6af49263698bbe5607756b148611781c0"
+    }
+  },
+  "compiled_artifacts": {
+    "NumericalConstants": {
+      ".build/NumericalConstants.ir.sig": "309cfc21b7ff098ba270a5a428262f2bd3df8ea6b4c24e462a2f09a35b86c39e",
+      ".build/NumericalConstants.olean": "1b06452d66804eb507919593843076e851ff5264aaf02e3acd5ffd190cc53188",
+      ".build/NumericalConstants.ir": "876ddc54447d68bdd8a7d831fffa17968f23ef7e65bb10825b4e5e7b81692885",
+      ".build/NumericalConstants.olean.private": "61725c3b70d5ec3889299eee3a7e0dfa0aa265d6e07ebdb3ca8a848309ab42cb",
+      ".build/NumericalConstants.olean.server": "98dfb5eeae87b474ef61468dc3d0e2b4cc46a88b2fab9972c1880fc5d70823b4"
+    },
+    "NumericalArithmetic": {
+      ".build/NumericalArithmetic.olean.server": "6fb57b37f46c0a9227f9d3f45f7a049d92f660598287f965bf2b0abf2702b7a9",
+      ".build/NumericalArithmetic.olean": "afe228b84a0510faa715b15b09a9b5ac39a8454bf02e5614f5f0ece531a271d7",
+      ".build/NumericalArithmetic.ir.sig": "171b7540bf719fbb869a337d376fd532c02d47d707aeb4b467b4c9c2d26d6d1b",
+      ".build/NumericalArithmetic.olean.private": "52d34d011cfe3faf73e7df018a6856c0ea0cc891f68aba1a32c44179ac56f601",
+      ".build/NumericalArithmetic.ir": "eb54afdd38376b15c6683c8e0e034d7f134a2f5e242bd4b7484c053143b80c1a"
+    },
+    "SixPrintedPrecision": {
+      ".build/SixPrintedPrecision.olean.private": "7285f7f5796d1411ce77362b7f44fa16b0055a0e9cff6e91a1edc2be5bb704dd",
+      ".build/SixPrintedPrecision.olean.server": "fb44f20d0ae2a6db1162b0b7fc4b5cc0c2ea1a493daf5ac1dbe7286deffb9e7e",
+      ".build/SixPrintedPrecision.olean": "c9eed471b35fd7964daf84faae16a0cdbc303c8b5604a1956af5c543924a4706",
+      ".build/SixPrintedPrecision.ir": "d1ff6e63a8618cb16fed82ea6b020d62bf9235a8229fd6c2d1411a26ad5ce9e4",
+      ".build/SixPrintedPrecision.ir.sig": "fd9c730d248c13bba9d25565b79c7baf2b1fbec5b505d4bcc0f6180d2f38568c"
+    },
+    "EightPrintedPrecision": {
+      ".build/EightPrintedPrecision.olean.private": "dc4081a5e5919a505c6c1d164314ab29fdd29dd12f4e5f3e8cfd14635d60d967",
+      ".build/EightPrintedPrecision.ir.sig": "63247546ce977fa5d5d481aff5f3409827376e4a223091f28d553abf63982f3f",
+      ".build/EightPrintedPrecision.ir": "86cd5406594f11a37a03fc8024d1fe61ec23fc9f85e9791f6bc32b6d385a0a99",
+      ".build/EightPrintedPrecision.olean.server": "3a8542222a542ee32f981b0ce7d7d07e716b90d42d85d593d78b69858d59f3ad",
+      ".build/EightPrintedPrecision.olean": "ebc37766d38fbb279e0c0d9f57729c0cbbf02011d37edde88b15ca2dee625087"
+    },
+    "NumericalOptima": {
+      ".build/NumericalOptima.olean": "7e04464ad59058016f0acea582d59f418ec928d84144c30aba2cdedb81c7558a"
+    },
+    "NumericalPublicClient": {
+      ".build/NumericalPublicClient.olean": "5f9eaeca12349562827e3ed469dc1db6af49263698bbe5607756b148611781c0"
+    }
+  },
+  "public_declarations": 51,
+  "public_proofs": 23,
+  "public_definitions": 28,
+  "allowed_axioms": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "axioms": {
+    "UnifiedPSD.PoissonNumerical.taylorLower_le_exp": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "UnifiedPSD.PoissonNumerical.exp_le_taylorUpper": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "UnifiedPSD.PoissonNumerical.six_peak_lower_certificate": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "UnifiedPSD.PoissonNumerical.six_obstruction_upper_certificate": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "UnifiedPSD.PoissonNumerical.eight_peak_lower_certificate": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "UnifiedPSD.PoissonNumerical.eight_obstruction_upper_certificate": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "UnifiedPSD.PoissonNumerical.quadratic_positive_on": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "UnifiedPSD.PoissonNumerical.six_lower_feasible": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "UnifiedPSD.PoissonNumerical.six_upper_infeasible": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "UnifiedPSD.PoissonNumerical.six_contact_printed_bounds": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "UnifiedPSD.PoissonNumerical.six_printed_precision": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "UnifiedPSD.PoissonNumerical.profile8_mono": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "UnifiedPSD.PoissonNumerical.eight_lower_feasible": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "UnifiedPSD.PoissonNumerical.eight_upper_infeasible": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "UnifiedPSD.PoissonNumerical.eight_contact_printed_bounds": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "UnifiedPSD.PoissonNumerical.eight_printed_precision": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "UnifiedPSD.PoissonNumerical.general_ray_three": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "UnifiedPSD.PoissonNumerical.general_ray_four": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "UnifiedPSD.PoissonNumerical.classification_eq_theta": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "UnifiedPSD.PoissonNumerical.actual_k6_printed_precision": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "UnifiedPSD.PoissonNumerical.actual_k8_printed_precision": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "UnifiedPSD.PoissonNumerical.printed_interval_widths": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "UnifiedPSD.PoissonNumerical.k8_printed_rounding": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ]
+  },
+  "certified_enclosures": {
+    "3": {
+      "mass": {
+        "lower_numerator": "2264506882751159879826397660778600671",
+        "upper_numerator": "2264506882751159879826397660778600672",
+        "denominator_power_of_10": 36,
+        "strict": true
+      },
+      "activity": {
+        "lower_numerator": "567078289836022917756530768538",
+        "upper_numerator": "567078289836022917756530768539",
+        "denominator_power_of_10": 30,
+        "strict": true
+      }
+    },
+    "4": {
+      "mass": {
+        "lower_numerator": "3256263243110708124369221482629113026424322478723144660593560541472726247568580844636942391508742977761046",
+        "upper_numerator": "3256263243110708124369221482629113026424322478723144660593560541472726247568580844636942391508742977761047",
+        "denominator_power_of_10": 105,
+        "strict": true
+      },
+      "activity": {
+        "lower_numerator": "1581109654157750614150658525788967852457624032567870317892261551229180158326647702234421127520456103104917",
+        "upper_numerator": "1581109654157750614150658525788967852457624032567870317892261551229180158326647702234421127520456103104918",
+        "denominator_power_of_10": 105,
+        "strict": true
+      }
+    }
+  },
+  "literal_endpoint_client": "The independent client elaborates the exact decimal-grid endpoints as explicit integers divided by powers of ten.",
+  "identification": "Both certificates are attached to GraphEvenClique.theta, defined by the greatest admissible Poisson mass.",
+  "other_verified_claims": [
+    "printed interval widths",
+    "K8 printed rounding to 24 decimal places"
+  ],
+  "method": "stationary-root isolation, exact rational Bernstein signs, Taylor bounds, and existing scalar threshold classification",
+  "untrusted_proposal_generation": "Python proposes rational data. The accepted inequalities and endpoints are independently proved in Lean.",
+  "scope_exclusion": "The Newton convergence and Jacobian residual-norm route in the manuscript is not used or newly certified by this numerical endpoint audit.",
+  "vendor": {
+    "fresh_original_modules": 7,
+    "reused_original_modules": 17,
+    "modules": {
+      "Poisson.Analytic": {
+        "git_blob_sha": "68a4114a6b1dbb32c00a653fa225c38d29037a75",
+        "source_sha256": "3217fe098a26d23f5053b71eb393045c8dfea37cbf53bd8418e3b7c7d4dc567b",
+        "olean_sha256": "421ff515ef9116123df907cc8061c78c37c7b7489ed4f626de15206c10b7a058",
+        "mode": "unchanged source and read-only compiled dependency from Paper IV source anchor A"
+      },
+      "Poisson.BlockLaw": {
+        "git_blob_sha": "fb498c75c9478992311e881f7b0dbdd0e20133ff",
+        "source_sha256": "ee2710b759a113cc633c72dc4b82a05aa43af2c3d5cf0814dc6c38733892e89b",
+        "olean_sha256": "ab6f7a9ce9f9d670de2c29e5ae9311c8b2b40e5a4a7bba1e4b9f479c0417959b",
+        "mode": "unchanged source and read-only compiled dependency from Paper IV source anchor A"
+      },
+      "Poisson.Closure": {
+        "git_blob_sha": "51c981435aaf020336e8df0ad91b914a2df90ada",
+        "source_sha256": "a7c5f5c811ffcc2e8918b5c8b77e6d90350bdfe862e03777005f8bd07eba6b71",
+        "olean_sha256": "f592a5317c2eb6f4e07c429330c49b87493bc354647c11dc40e75a30b81ff296",
+        "mode": "fresh strict compilation of unchanged original source"
+      },
+      "Poisson.Contact": {
+        "git_blob_sha": "a2fc28c3b0ed7693de27ffb406ad0883379d7362",
+        "source_sha256": "b5b4319a17026be7baaf260fa0a98a4e61dd8acca996f0c87b71cc50ef82ebab",
+        "olean_sha256": "6afd0a2adcc5625573820c923687abe1a2b0c34f0698ad606db0f39f8234a92e",
+        "mode": "fresh strict compilation of unchanged original source"
+      },
+      "Poisson.ContactTranscendence": {
+        "git_blob_sha": "7749c6ae3b7282e83b6e602cfb23d9688dd7b364",
+        "source_sha256": "4e9cd89f40367f0cf0cdcc59c1a8ad115ca3800733341c0f92a13b6cb212f5b3",
+        "olean_sha256": "2dc726a64c4d37ed87a33c30d811e15fd6be3d03162886a5567444daf9618db9",
+        "mode": "fresh strict compilation of unchanged original source"
+      },
+      "Poisson.Envelope": {
+        "git_blob_sha": "0f8ad15f0af7727d6104d0b46bdc592515da4f77",
+        "source_sha256": "cacdc283746d164d6684e98b2d51503ae9408e0995e4fa38917c38da2407c432",
+        "olean_sha256": "99b91f38906ce19e607098ed44f065b558e7b662ae7ddf94e2a7adeddc00a147",
+        "mode": "unchanged source and read-only compiled dependency from Paper IV source anchor A"
+      },
+      "Poisson.Equipartition": {
+        "git_blob_sha": "a3b940626653e32b2244d6852276766fcfb4e83d",
+        "source_sha256": "a9b3e06314b679816040592152005f4a424dff9b0d0b84f81d4744b356508db6",
+        "olean_sha256": "a5b0e40e0100598f6abeb1ab65c289f0320fda499506ec4deda5cd75816a1153",
+        "mode": "unchanged source and read-only compiled dependency from Paper IV source anchor A"
+      },
+      "Poisson.FinalConstruction": {
+        "git_blob_sha": "e4ed864545dbd627d1aabc58ed5cdad2372396b5",
+        "source_sha256": "7c0d524e18ed5f8601e064ef5f36780fa48dcf4d305c7090214e09703a46e96e",
+        "olean_sha256": "d38270578cc63c67d11b6c5919eb17a1c639cc31496f9d9f792d0c62a0ed16b2",
+        "mode": "unchanged source and read-only compiled dependency from Paper IV source anchor A"
+      },
+      "Poisson.HypothesisOptimization": {
+        "git_blob_sha": "b8f86b9efdbccc382ff017f62e17a3ccde556018",
+        "source_sha256": "5d04a4be8df2d1b286ed9569bf3dfd11bd56d3ebb930bdd33e0573691c65df20",
+        "olean_sha256": "4443104b481d7e9c7ac9a4d3129887cb6143c35a4796991cd0efccdde264763a",
+        "mode": "unchanged source and read-only compiled dependency from Paper IV source anchor A"
+      },
+      "Poisson.LawCriterion": {
+        "git_blob_sha": "2f5846cea470e43f996827043b1ac943b6dbb78a",
+        "source_sha256": "3b0c944f12c75bb486f408911f4e3a85a4057dafee0d07545ca2db49b3ce1af9",
+        "olean_sha256": "b3a64d53bc581992e16dd900b02550eab9679df9b9b34f879a2ee078e89baf95",
+        "mode": "unchanged source and read-only compiled dependency from Paper IV source anchor A"
+      },
+      "Poisson.LindemannAlgebraic": {
+        "git_blob_sha": "c09beb9c0a81f0ecef4c1acb1460b20d8e7064d6",
+        "source_sha256": "a9602e1d75a4b1a7c43a56362552c46e96f0947b2ee20264c76bc0d991517c78",
+        "olean_sha256": "a0565334e4d532306b463f02b3b42451bff81e15dd39a21a0d3130369116dadc",
+        "mode": "unchanged source and read-only compiled dependency from Paper IV source anchor A"
+      },
+      "Poisson.LindemannBasic": {
+        "git_blob_sha": "1f3341c7d855ae2a5bfa782bcbb8d6dbdbade4be",
+        "source_sha256": "6d1da8617c21a2ac980c44c2e8b8bf4eb3bc12828ccaf5015fc7ced0360a03f9",
+        "olean_sha256": "a77a6d0e157ca6092f6e48711e22d31662ee4c95cead9749f018d62ce91c67ef",
+        "mode": "unchanged source and read-only compiled dependency from Paper IV source anchor A"
+      },
+      "Poisson.LindemannCompat": {
+        "git_blob_sha": "0fcbef5732eda35c25fed0198021a8e3ffd17e93",
+        "source_sha256": "3e327f323778b9e22d92f821909b12bce2f5dc61b31e54c23066f717990eef87",
+        "olean_sha256": "dc0e9c99d8656988c3446da9e0940ade56c4ce9ce2f734e6e4cc921a423e6212",
+        "mode": "unchanged source and read-only compiled dependency from Paper IV source anchor A"
+      },
+      "Poisson.MassConstruction": {
+        "git_blob_sha": "95ba8673d1d2ab1ebda45ce082caea2a82ac8611",
+        "source_sha256": "3356f9325af05ab9cc3a88849ecdd8a17c2189bc11fbd4e5a61c97ce678cb264",
+        "olean_sha256": "f497751635e5e83d2be2f5bcaf1dc94b7f7c985814e27c6497a69662fa686bb1",
+        "mode": "unchanged source and read-only compiled dependency from Paper IV source anchor A"
+      },
+      "Poisson.MassOptimization": {
+        "git_blob_sha": "e74cd6974e89fb1878614ae78067d36b5a641b5d",
+        "source_sha256": "d5684ba58cb91d2ad7da70ff0c624718c263000b064f46b693d44898ee2e4d58",
+        "olean_sha256": "e3f55af44dbc5a40ea3ef84f149af51733f1d8cf296232288402f97911ff2d67",
+        "mode": "unchanged source and read-only compiled dependency from Paper IV source anchor A"
+      },
+      "Poisson.MassThreshold": {
+        "git_blob_sha": "012f7f339797a1537e9ded3412087c80955f4b14",
+        "source_sha256": "0ec1c1063d5a083b596a17aabab7bc28f5b2a558c52ca6c9bcbc31d54add5ce7",
+        "olean_sha256": "cd46d30051cc7414de994412ef42f221d714fa144cca497a00bcef3802a35579",
+        "mode": "unchanged source and read-only compiled dependency from Paper IV source anchor A"
+      },
+      "Poisson.Polynomial": {
+        "git_blob_sha": "93e169f1d4d43ac7b86149dd1bdb7f8cd6192704",
+        "source_sha256": "fdb8e37fabe609060f0c2be11ff7f6f6cafafa43251074263187388a77f122df",
+        "olean_sha256": "946ec45e37620f818b5aa1ddaf696e739de49d6ba63d4c30e243c08f646f798d",
+        "mode": "unchanged source and read-only compiled dependency from Paper IV source anchor A"
+      },
+      "Poisson.Precision": {
+        "git_blob_sha": "15142229231818c83bb24621d7b8b40c3bb58768",
+        "source_sha256": "1aefc42c9638329da065a4db5082e84a962b1e67bef94c47929efb9cd5cd6fc3",
+        "olean_sha256": "1316edcb7d2cad4e3d042ba66ab361670de1d644158637258a481bfd694b5c44",
+        "mode": "fresh strict compilation of unchanged original source"
+      },
+      "Poisson.SharpObstruction": {
+        "git_blob_sha": "62c7ca2b15cf58cc34d77a0f9a831f9b46e92293",
+        "source_sha256": "c746db7fdbcbcaeebff53d3c7479256f6bdc35e62cf9564f9aded2b72c575fee",
+        "olean_sha256": "ef7e711a7b81323aee1bda64a78c231c5bb199ac470d72dd1d23b81b9b9a7642",
+        "mode": "unchanged source and read-only compiled dependency from Paper IV source anchor A"
+      },
+      "Poisson.SixContact": {
+        "git_blob_sha": "b9f08310f2368a6b6f6265b3f96a86105f7a0eb1",
+        "source_sha256": "9abfc831e5f73d46e9490bc049a6ef26d995b3012ff841c54b52044d95e3d95d",
+        "olean_sha256": "10664fd81c08ca1d8041ec8d63f35c3a0e36518480ca51f315cedc7be2c16a97",
+        "mode": "fresh strict compilation of unchanged original source"
+      },
+      "Poisson.SixRay": {
+        "git_blob_sha": "675142ac144305b3fcbeeb624e3bf04366c11f24",
+        "source_sha256": "d56a3608f20ebde3728337d45926f308babaf030652daf5a5c5e3bff9e4043dd",
+        "olean_sha256": "81d17e814692b0fa6162507853960aac71c5b954f67c27bbd3d0b7a48e014488",
+        "mode": "fresh strict compilation of unchanged original source"
+      },
+      "Poisson.Stationary": {
+        "git_blob_sha": "d7bf7e24403a8ab0343ca55b13f23cab4babe025",
+        "source_sha256": "c1c9e4aa77d26e5c158a7bca155e5c83959dd79973c5c801732da228fb4be778",
+        "olean_sha256": "c89be014f157cb857093dd50804e2e62db3f50afa2a3038381d6bc4a186ebd57",
+        "mode": "fresh strict compilation of unchanged original source"
+      },
+      "Poisson.Threshold": {
+        "git_blob_sha": "ec076c7fc44e3e7b565bc470835d5efa58e12d3b",
+        "source_sha256": "00339984228fe49c72373c0ef802633d08140153f3eee90f0e5f29a741c9738a",
+        "olean_sha256": "371684ef279237bdbe5591c95220194978aba514b9ccec40cc87c6ffebd53a62",
+        "mode": "unchanged source and read-only compiled dependency from Paper IV source anchor A"
+      },
+      "Poisson.UniformPartition": {
+        "git_blob_sha": "7823f8270f4a98c7b726b158c7474dfe96b86a28",
+        "source_sha256": "4f76fbad3940c7309ead613b76ecccff9b4c8a2bc2baac4f9ab1600ed0d5ff3b",
+        "olean_sha256": "38ce4c0151f51f21c1d676afc2c6f49fd19c3320b02fa416992d3aec5c713240",
+        "mode": "unchanged source and read-only compiled dependency from Paper IV source anchor A"
+      }
+    }
+  },
+  "files": {
+    "PUBLIC-ENDPOINT-NAMES.json": "50ec09ddd080ba9e7e259118146bcb964c6938807077bd0ab7134be1151cacae",
+    "RATIONAL-CERTIFICATE-PROPOSALS.json": "ef0de0a8930bc8cec7765e323e56c7ccf8c508fca4cb426bda200dcf93d3e20f",
+    "compile.py": "4d724625c6a21fb1dd8bffd4ae971c4472a55e54ede1cc087bfcf01551b13b19",
+    "propose_certificates.py": "71c6aae04615bcbc754ad258c8b78eae1bd98c56dd68e1ba58d21984a0175d64",
+    "finalize_audit.py": "a38b85ac1402326080414584cebd52ba6052ebe4b601836c16281346f68964ac"
+  }
+}

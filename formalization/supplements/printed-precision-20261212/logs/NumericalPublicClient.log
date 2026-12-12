@@ -1,0 +1,178 @@
+UnifiedPSD.PoissonNumerical.mass_lo3 : ℝ
+UnifiedPSD.PoissonNumerical.mass_hi3 : ℝ
+UnifiedPSD.PoissonNumerical.mass_printed_lo3 : ℝ
+UnifiedPSD.PoissonNumerical.mass_printed_hi3 : ℝ
+UnifiedPSD.PoissonNumerical.time_lo3 : ℝ
+UnifiedPSD.PoissonNumerical.time_hi3 : ℝ
+UnifiedPSD.PoissonNumerical.root_lo3 : ℝ
+UnifiedPSD.PoissonNumerical.root_hi3 : ℝ
+UnifiedPSD.PoissonNumerical.obstruction_time3 : ℝ
+UnifiedPSD.PoissonNumerical.exp_lo3 : ℝ
+UnifiedPSD.PoissonNumerical.exp_hi3 : ℝ
+UnifiedPSD.PoissonNumerical.mass_lo4 : ℝ
+UnifiedPSD.PoissonNumerical.mass_hi4 : ℝ
+UnifiedPSD.PoissonNumerical.mass_printed_lo4 : ℝ
+UnifiedPSD.PoissonNumerical.mass_printed_hi4 : ℝ
+UnifiedPSD.PoissonNumerical.time_lo4 : ℝ
+UnifiedPSD.PoissonNumerical.time_hi4 : ℝ
+UnifiedPSD.PoissonNumerical.root_lo4 : ℝ
+UnifiedPSD.PoissonNumerical.root_hi4 : ℝ
+UnifiedPSD.PoissonNumerical.obstruction_time4 : ℝ
+UnifiedPSD.PoissonNumerical.exp_lo4 : ℝ
+UnifiedPSD.PoissonNumerical.exp_hi4 : ℝ
+UnifiedPSD.PoissonNumerical.profile6 (m t : ℝ) : ℝ
+UnifiedPSD.PoissonNumerical.profile8 (m t : ℝ) : ℝ
+UnifiedPSD.PoissonNumerical.stationary6 (m t : ℝ) : ℝ
+UnifiedPSD.PoissonNumerical.stationary8 (m t : ℝ) : ℝ
+UnifiedPSD.PoissonNumerical.taylorLower (n : ℕ) (x : ℝ) : ℝ
+UnifiedPSD.PoissonNumerical.taylorUpper (n : ℕ) (x : ℝ) : ℝ
+UnifiedPSD.PoissonNumerical.taylorLower_le_exp {x : ℝ} (hx : 0 ≤ x) (n : ℕ) :
+  UnifiedPSD.PoissonNumerical.taylorLower n x ≤ Real.exp x
+'UnifiedPSD.PoissonNumerical.taylorLower_le_exp' depends on axioms: [propext, Classical.choice, Quot.sound]
+UnifiedPSD.PoissonNumerical.exp_le_taylorUpper {x : ℝ} (hx0 : 0 ≤ x) (hx1 : x ≤ 1) {n : ℕ} (hn : 0 < n) :
+  Real.exp x ≤ UnifiedPSD.PoissonNumerical.taylorUpper n x
+'UnifiedPSD.PoissonNumerical.exp_le_taylorUpper' depends on axioms: [propext, Classical.choice, Quot.sound]
+UnifiedPSD.PoissonNumerical.six_peak_lower_certificate :
+  1 / 10 ^ 40 <
+    UnifiedPSD.PoissonNumerical.taylorLower 42 UnifiedPSD.PoissonNumerical.exp_lo3 -
+      UnifiedPSD.PoissonNumerical.profile6 UnifiedPSD.PoissonNumerical.mass_lo3 UnifiedPSD.PoissonNumerical.root_hi3
+'UnifiedPSD.PoissonNumerical.six_peak_lower_certificate' depends on axioms: [propext, Classical.choice, Quot.sound]
+UnifiedPSD.PoissonNumerical.six_obstruction_upper_certificate :
+  1 / 10 ^ 40 <
+    UnifiedPSD.PoissonNumerical.profile6 UnifiedPSD.PoissonNumerical.mass_hi3
+        UnifiedPSD.PoissonNumerical.obstruction_time3 -
+      UnifiedPSD.PoissonNumerical.taylorUpper 42 UnifiedPSD.PoissonNumerical.exp_hi3
+'UnifiedPSD.PoissonNumerical.six_obstruction_upper_certificate' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+UnifiedPSD.PoissonNumerical.eight_peak_lower_certificate :
+  UnifiedPSD.PoissonNumerical.profile8 UnifiedPSD.PoissonNumerical.mass_lo4 UnifiedPSD.PoissonNumerical.root_hi4 <
+    UnifiedPSD.PoissonNumerical.taylorLower 80 UnifiedPSD.PoissonNumerical.exp_lo4
+'UnifiedPSD.PoissonNumerical.eight_peak_lower_certificate' depends on axioms: [propext, Classical.choice, Quot.sound]
+UnifiedPSD.PoissonNumerical.eight_obstruction_upper_certificate :
+  UnifiedPSD.PoissonNumerical.taylorUpper 80 UnifiedPSD.PoissonNumerical.exp_hi4 <
+    UnifiedPSD.PoissonNumerical.profile8 UnifiedPSD.PoissonNumerical.mass_hi4
+      UnifiedPSD.PoissonNumerical.obstruction_time4
+'UnifiedPSD.PoissonNumerical.eight_obstruction_upper_certificate' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+UnifiedPSD.PoissonNumerical.quadratic_positive_on {lo hi m : ℝ} (hm : m ∈ Set.Icc lo hi) (f : ℝ → ℝ) (h0 : 0 < f lo)
+  (h1 : 0 ≤ 4 * f ((lo + hi) / 2) - f lo - f hi) (h2 : 0 < f hi)
+  (hid :
+    (hi - lo) ^ 2 * f m =
+      f lo * (hi - m) ^ 2 + (4 * f ((lo + hi) / 2) - f lo - f hi) * (hi - m) * (m - lo) + f hi * (m - lo) ^ 2) :
+  0 < f m
+'UnifiedPSD.PoissonNumerical.quadratic_positive_on' depends on axioms: [propext, Classical.choice, Quot.sound]
+UnifiedPSD.PoissonNumerical.six_lower_feasible (t : ℝ) :
+  0 ≤ t →
+    PoissonRoute.sixLayerRay UnifiedPSD.PoissonNumerical.mass_lo3 t ≤
+      Real.exp (UnifiedPSD.PoissonNumerical.mass_lo3 / 5 * t)
+'UnifiedPSD.PoissonNumerical.six_lower_feasible' depends on axioms: [propext, Classical.choice, Quot.sound]
+UnifiedPSD.PoissonNumerical.six_upper_infeasible :
+  ¬∀ (t : ℝ),
+      0 ≤ t →
+        PoissonRoute.sixLayerRay UnifiedPSD.PoissonNumerical.mass_hi3 t ≤
+          Real.exp (UnifiedPSD.PoissonNumerical.mass_hi3 / 5 * t)
+'UnifiedPSD.PoissonNumerical.six_upper_infeasible' depends on axioms: [propext, Classical.choice, Quot.sound]
+UnifiedPSD.PoissonNumerical.six_contact_printed_bounds {m t : ℝ}
+  (hm : m ∈ Set.Icc UnifiedPSD.PoissonNumerical.mass_lo3 UnifiedPSD.PoissonNumerical.mass_hi3)
+  (ht : t ∈ Set.Icc (56707828983602291775653076853799 / 10 ^ 32) (56707828983602291775653076853862 / 10 ^ 32))
+  (hs : PoissonRoute.sixStationary m t = 0) :
+  UnifiedPSD.PoissonNumerical.time_lo3 < t ∧ t < UnifiedPSD.PoissonNumerical.time_hi3
+'UnifiedPSD.PoissonNumerical.six_contact_printed_bounds' depends on axioms: [propext, Classical.choice, Quot.sound]
+UnifiedPSD.PoissonNumerical.six_printed_precision :
+  ∃ θ t,
+    UnifiedPSD.PoissonNumerical.mass_lo3 < θ ∧
+      θ < UnifiedPSD.PoissonNumerical.mass_hi3 ∧
+        UnifiedPSD.PoissonNumerical.time_lo3 < t ∧
+          t < UnifiedPSD.PoissonNumerical.time_hi3 ∧
+            Transcendental ℚ θ ∧
+              Transcendental ℚ t ∧
+                (∀ (m : ℝ),
+                    2 ≤ m →
+                      m ≤ 3 → ((∀ (u : ℝ), 0 ≤ u → PoissonRoute.sixLayerRay m u ≤ Real.exp (m / 5 * u)) ↔ m ≤ θ)) ∧
+                  (∀ (u : ℝ), 0 < u → (PoissonRoute.sixLayerRay θ u = Real.exp (θ / 5 * u) ↔ u = t)) ∧
+                    PoissonRoute.sixStationary θ t = 0
+'UnifiedPSD.PoissonNumerical.six_printed_precision' depends on axioms: [propext, Classical.choice, Quot.sound]
+UnifiedPSD.PoissonNumerical.profile8_mono {m n u v : ℝ} (hm : 3 ≤ m) (hn : m ≤ n) (hu : 0 ≤ u) (hv : u ≤ v) :
+  UnifiedPSD.PoissonNumerical.profile8 m u ≤ UnifiedPSD.PoissonNumerical.profile8 n v
+'UnifiedPSD.PoissonNumerical.profile8_mono' depends on axioms: [propext, Classical.choice, Quot.sound]
+UnifiedPSD.PoissonNumerical.eight_lower_feasible (t : ℝ) :
+  0 ≤ t →
+    UnifiedPSD.PoissonNumerical.profile8 UnifiedPSD.PoissonNumerical.mass_lo4 t ≤
+      Real.exp (UnifiedPSD.PoissonNumerical.mass_lo4 / 7 * t)
+'UnifiedPSD.PoissonNumerical.eight_lower_feasible' depends on axioms: [propext, Classical.choice, Quot.sound]
+UnifiedPSD.PoissonNumerical.eight_upper_infeasible :
+  ¬∀ (t : ℝ),
+      0 ≤ t →
+        UnifiedPSD.PoissonNumerical.profile8 UnifiedPSD.PoissonNumerical.mass_hi4 t ≤
+          Real.exp (UnifiedPSD.PoissonNumerical.mass_hi4 / 7 * t)
+'UnifiedPSD.PoissonNumerical.eight_upper_infeasible' depends on axioms: [propext, Classical.choice, Quot.sound]
+UnifiedPSD.PoissonNumerical.eight_contact_printed_bounds {m t : ℝ}
+  (hm : m ∈ Set.Icc UnifiedPSD.PoissonNumerical.mass_lo4 UnifiedPSD.PoissonNumerical.mass_hi4)
+  (ht : t ∈ Set.Icc (1581109654113 / 10 ^ 12) (1581109654177 / 10 ^ 12))
+  (hs : UnifiedPSD.PoissonNumerical.stationary8 m t = 0) :
+  UnifiedPSD.PoissonNumerical.time_lo4 < t ∧ t < UnifiedPSD.PoissonNumerical.time_hi4
+'UnifiedPSD.PoissonNumerical.eight_contact_printed_bounds' depends on axioms: [propext, Classical.choice, Quot.sound]
+UnifiedPSD.PoissonNumerical.eight_printed_precision :
+  ∃ θ t,
+    UnifiedPSD.PoissonNumerical.mass_printed_lo4 < θ ∧
+      θ < UnifiedPSD.PoissonNumerical.mass_printed_hi4 ∧
+        UnifiedPSD.PoissonNumerical.time_lo4 < t ∧
+          t < UnifiedPSD.PoissonNumerical.time_hi4 ∧
+            Transcendental ℚ θ ∧
+              Transcendental ℚ t ∧
+                (∀ (m : ℝ),
+                    3 ≤ m →
+                      m ≤ 4 →
+                        ((∀ (u : ℝ), 0 ≤ u → UnifiedPSD.PoissonNumerical.profile8 m u ≤ Real.exp (m / 7 * u)) ↔
+                          m ≤ θ)) ∧
+                  (∀ (u : ℝ), 0 < u → (UnifiedPSD.PoissonNumerical.profile8 θ u = Real.exp (θ / 7 * u) ↔ u = t)) ∧
+                    UnifiedPSD.PoissonNumerical.stationary8 θ t = 0
+'UnifiedPSD.PoissonNumerical.eight_printed_precision' depends on axioms: [propext, Classical.choice, Quot.sound]
+UnifiedPSD.PoissonNumerical.general_ray_three (m t : ℝ) :
+  PoissonRoute.generalLayerRay 3 m t = PoissonRoute.sixLayerRay m t
+'UnifiedPSD.PoissonNumerical.general_ray_three' depends on axioms: [propext, Classical.choice, Quot.sound]
+UnifiedPSD.PoissonNumerical.general_ray_four (m t : ℝ) :
+  PoissonRoute.generalLayerRay 4 m t = UnifiedPSD.PoissonNumerical.profile8 m t
+'UnifiedPSD.PoissonNumerical.general_ray_four' depends on axioms: [propext, Classical.choice, Quot.sound]
+UnifiedPSD.PoissonNumerical.classification_eq_theta (r : ℕ) (hr : 2 ≤ r) {m : ℝ} (hmlo : ↑r - 1 ≤ m) (hmhi : m ≤ ↑r)
+  (hclass :
+    ∀ (z : ℝ),
+      ↑r - 1 ≤ z →
+        z ≤ ↑r → ((∀ (t : ℝ), 0 ≤ t → PoissonRoute.generalLayerRay r z t ≤ Real.exp (z * t / (2 * ↑r - 1))) ↔ z ≤ m)) :
+  m = UnifiedPSD.GraphEvenClique.theta r hr
+'UnifiedPSD.PoissonNumerical.classification_eq_theta' depends on axioms: [propext, Classical.choice, Quot.sound]
+UnifiedPSD.PoissonNumerical.actual_k6_printed_precision :
+  ∃ t,
+    UnifiedPSD.PoissonNumerical.mass_lo3 < UnifiedPSD.GraphEvenClique.theta 3 ⋯ ∧
+      UnifiedPSD.GraphEvenClique.theta 3 ⋯ < UnifiedPSD.PoissonNumerical.mass_hi3 ∧
+        UnifiedPSD.PoissonNumerical.time_lo3 < t ∧
+          t < UnifiedPSD.PoissonNumerical.time_hi3 ∧
+            PoissonRoute.generalLayerRay 3 (UnifiedPSD.GraphEvenClique.theta 3 ⋯) t =
+                Real.exp (UnifiedPSD.GraphEvenClique.theta 3 ⋯ / 5 * t) ∧
+              Transcendental ℚ (UnifiedPSD.GraphEvenClique.theta 3 ⋯) ∧ Transcendental ℚ t
+'UnifiedPSD.PoissonNumerical.actual_k6_printed_precision' depends on axioms: [propext, Classical.choice, Quot.sound]
+UnifiedPSD.PoissonNumerical.actual_k8_printed_precision :
+  ∃ t,
+    UnifiedPSD.PoissonNumerical.mass_printed_lo4 < UnifiedPSD.GraphEvenClique.theta 4 ⋯ ∧
+      UnifiedPSD.GraphEvenClique.theta 4 ⋯ < UnifiedPSD.PoissonNumerical.mass_printed_hi4 ∧
+        UnifiedPSD.PoissonNumerical.time_lo4 < t ∧
+          t < UnifiedPSD.PoissonNumerical.time_hi4 ∧
+            PoissonRoute.generalLayerRay 4 (UnifiedPSD.GraphEvenClique.theta 4 ⋯) t =
+                Real.exp (UnifiedPSD.GraphEvenClique.theta 4 ⋯ / 7 * t) ∧
+              Transcendental ℚ (UnifiedPSD.GraphEvenClique.theta 4 ⋯) ∧ Transcendental ℚ t
+'UnifiedPSD.PoissonNumerical.actual_k8_printed_precision' depends on axioms: [propext, Classical.choice, Quot.sound]
+UnifiedPSD.PoissonNumerical.printed_interval_widths :
+  UnifiedPSD.PoissonNumerical.mass_hi3 - UnifiedPSD.PoissonNumerical.mass_lo3 = 1 / 10 ^ 36 ∧
+    UnifiedPSD.PoissonNumerical.time_hi3 - UnifiedPSD.PoissonNumerical.time_lo3 = 1 / 10 ^ 30 ∧
+      UnifiedPSD.PoissonNumerical.mass_printed_hi4 - UnifiedPSD.PoissonNumerical.mass_printed_lo4 = 1 / 10 ^ 105 ∧
+        UnifiedPSD.PoissonNumerical.time_hi4 - UnifiedPSD.PoissonNumerical.time_lo4 = 1 / 10 ^ 105
+'UnifiedPSD.PoissonNumerical.printed_interval_widths' depends on axioms: [propext, Classical.choice, Quot.sound]
+UnifiedPSD.PoissonNumerical.k8_printed_rounding :
+  ∃ t,
+    PoissonRoute.generalLayerRay 4 (UnifiedPSD.GraphEvenClique.theta 4 ⋯) t =
+        Real.exp (UnifiedPSD.GraphEvenClique.theta 4 ⋯ / 7 * t) ∧
+      |UnifiedPSD.GraphEvenClique.theta 4 ⋯ - 3256263243110708124369221 / 10 ^ 24| < 1 / (2 * 10 ^ 24) ∧
+        |t - 1581109654157750614150659 / 10 ^ 24| < 1 / (2 * 10 ^ 24)
+'UnifiedPSD.PoissonNumerical.k8_printed_rounding' depends on axioms: [propext, Classical.choice, Quot.sound]

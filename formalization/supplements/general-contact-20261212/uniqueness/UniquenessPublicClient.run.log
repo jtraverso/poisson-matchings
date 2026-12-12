@@ -1,0 +1,135 @@
+UnifiedPSD.GeneralContactUniqueness.signVariations_cons_nonpos (a : ℝ) (l : List ℝ) (ha : a ≤ 0) (hl : ∀ x ∈ l, x ≤ 0) :
+  (a :: l).signVariations = 0
+'UnifiedPSD.GeneralContactUniqueness.signVariations_cons_nonpos' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+UnifiedPSD.GeneralContactUniqueness.signVariations_nonpos (l : List ℝ) (hl : ∀ x ∈ l, x ≤ 0) : l.signVariations = 0
+'UnifiedPSD.GeneralContactUniqueness.signVariations_nonpos' depends on axioms: [propext, Classical.choice, Quot.sound]
+UnifiedPSD.GeneralContactUniqueness.signVariations_cons_le_one (a : ℝ) (l : List ℝ)
+  (h : List.Pairwise (fun x y => x < 0 → y ≤ 0) (a :: l)) : (a :: l).signVariations ≤ 1
+'UnifiedPSD.GeneralContactUniqueness.signVariations_cons_le_one' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+UnifiedPSD.GeneralContactUniqueness.signVariations_le_one (l : List ℝ)
+  (h : List.Pairwise (fun x y => x < 0 → y ≤ 0) l) : l.signVariations ≤ 1
+'UnifiedPSD.GeneralContactUniqueness.signVariations_le_one' depends on axioms: [propext, Classical.choice, Quot.sound]
+UnifiedPSD.GeneralContactUniqueness.polynomial_signVariations_le_one (P : Polynomial ℝ)
+  (h : ∀ (i j : ℕ), i < j → P.coeff j < 0 → P.coeff i ≤ 0) : P.signVariations ≤ 1
+'UnifiedPSD.GeneralContactUniqueness.polynomial_signVariations_le_one' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+UnifiedPSD.GeneralContactUniqueness.profilePolynomial (r : ℕ) (d : ℝ) : Polynomial ℝ
+UnifiedPSD.GeneralContactUniqueness.contactPolynomial (r : ℕ) (d : ℝ) : Polynomial ℝ
+UnifiedPSD.GeneralContactUniqueness.profilePolynomial_coeff (r j : ℕ) (d : ℝ) :
+  (UnifiedPSD.GeneralContactUniqueness.profilePolynomial r d).coeff j =
+    if j ≤ r then PoissonRoute.layerMoment r d j / ↑j.factorial else 0
+'UnifiedPSD.GeneralContactUniqueness.profilePolynomial_coeff' depends on axioms: [propext, Classical.choice, Quot.sound]
+UnifiedPSD.GeneralContactUniqueness.profilePolynomial_eval (r : ℕ) (d t : ℝ) :
+  Polynomial.eval t (UnifiedPSD.GeneralContactUniqueness.profilePolynomial r d) = PoissonRoute.layerProfile r d t
+'UnifiedPSD.GeneralContactUniqueness.profilePolynomial_eval' depends on axioms: [propext, Classical.choice, Quot.sound]
+UnifiedPSD.GeneralContactUniqueness.contactPolynomial_coeff_lt {r j : ℕ} (hj : j < r) (d : ℝ) :
+  (UnifiedPSD.GeneralContactUniqueness.contactPolynomial r d).coeff j =
+    (PoissonRoute.layerMoment r d (j + 1) - (↑r - d) / (2 * ↑r - 1) * PoissonRoute.layerMoment r d j) / ↑j.factorial
+'UnifiedPSD.GeneralContactUniqueness.contactPolynomial_coeff_lt' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+UnifiedPSD.GeneralContactUniqueness.contactPolynomial_coeff_top (r : ℕ) (d : ℝ) :
+  (UnifiedPSD.GeneralContactUniqueness.contactPolynomial r d).coeff r =
+    -((↑r - d) / (2 * ↑r - 1) * PoissonRoute.layerMoment r d r / ↑r.factorial)
+'UnifiedPSD.GeneralContactUniqueness.contactPolynomial_coeff_top' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+UnifiedPSD.GeneralContactUniqueness.contactPolynomial_degree_le (r : ℕ) (d : ℝ) :
+  (UnifiedPSD.GeneralContactUniqueness.contactPolynomial r d).natDegree ≤ r
+'UnifiedPSD.GeneralContactUniqueness.contactPolynomial_degree_le' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+UnifiedPSD.GeneralContactUniqueness.layerBase_positive {r j : ℕ} (hj : j ≤ r) : 0 < PoissonRoute.layerBase r j
+'UnifiedPSD.GeneralContactUniqueness.layerBase_positive' depends on axioms: [propext, Classical.choice, Quot.sound]
+UnifiedPSD.GeneralContactUniqueness.layerMoment_positive {r j : ℕ} (hr : 0 < r) (hj : j ≤ r) {d : ℝ} (hd0 : 0 ≤ d)
+  (hd1 : d < 1) : 0 < PoissonRoute.layerMoment r d j
+'UnifiedPSD.GeneralContactUniqueness.layerMoment_positive' depends on axioms: [propext, Classical.choice, Quot.sound]
+UnifiedPSD.GeneralContactUniqueness.contactPolynomial_top_negative {r : ℕ} (hr : 2 ≤ r) {d : ℝ} (hd0 : 0 ≤ d)
+  (hd1 : d < 1) : (UnifiedPSD.GeneralContactUniqueness.contactPolynomial r d).coeff r < 0
+'UnifiedPSD.GeneralContactUniqueness.contactPolynomial_top_negative' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+UnifiedPSD.GeneralContactUniqueness.contactPolynomial_natDegree {r : ℕ} (hr : 2 ≤ r) {d : ℝ} (hd0 : 0 ≤ d)
+  (hd1 : d < 1) : (UnifiedPSD.GeneralContactUniqueness.contactPolynomial r d).natDegree = r
+'UnifiedPSD.GeneralContactUniqueness.contactPolynomial_natDegree' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+UnifiedPSD.GeneralContactUniqueness.contactPolynomial_coeff_zero {r : ℕ} (hr : 2 ≤ r) (d : ℝ) :
+  (UnifiedPSD.GeneralContactUniqueness.contactPolynomial r d).coeff 0 = 0
+'UnifiedPSD.GeneralContactUniqueness.contactPolynomial_coeff_zero' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+UnifiedPSD.GeneralContactUniqueness.contactPolynomial_coeff_neg_iff {r j : ℕ} (hj0 : 0 < j) (hjr : j < r) (d : ℝ) :
+  (UnifiedPSD.GeneralContactUniqueness.contactPolynomial r d).coeff j < 0 ↔ PoissonRoute.layerSign (↑r) d ↑j < 0
+'UnifiedPSD.GeneralContactUniqueness.contactPolynomial_coeff_neg_iff' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+UnifiedPSD.GeneralContactUniqueness.contactPolynomial_signVariations_le_two {r : ℕ} (hr : 2 ≤ r) {d : ℝ}
+  (hdhalf : 1 / 2 < d) (hd1 : d < 1) : (UnifiedPSD.GeneralContactUniqueness.contactPolynomial r d).signVariations ≤ 2
+'UnifiedPSD.GeneralContactUniqueness.contactPolynomial_signVariations_le_two' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+UnifiedPSD.GeneralContactUniqueness.no_three_positive_roots {P : Polynomial ℝ} (hP : P ≠ 0)
+  (hcount : Multiset.countP (fun x => 0 < x) P.roots ≤ 2) {x y z : ℝ} (hx : 0 < x) (hxy : x < y) (hyz : y < z)
+  (hxe : Polynomial.eval x P = 0) (hye : Polynomial.eval y P = 0) (hze : Polynomial.eval z P = 0) : False
+'UnifiedPSD.GeneralContactUniqueness.no_three_positive_roots' depends on axioms: [propext, Classical.choice, Quot.sound]
+UnifiedPSD.GeneralContactUniqueness.normalizedProfile (P : Polynomial ℝ) (a x : ℝ) : ℝ
+UnifiedPSD.GeneralContactUniqueness.normalizedProfile_hasDerivAt (P : Polynomial ℝ) (a x : ℝ) :
+  HasDerivAt (UnifiedPSD.GeneralContactUniqueness.normalizedProfile P a)
+    (Real.exp (-a * x) * Polynomial.eval x (Polynomial.derivative P - Polynomial.C a * P)) x
+'UnifiedPSD.GeneralContactUniqueness.normalizedProfile_hasDerivAt' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+UnifiedPSD.GeneralContactUniqueness.normalizedProfile_contact {P : Polynomial ℝ} {a x : ℝ}
+  (h : Polynomial.eval x P = Real.exp (a * x)) : UnifiedPSD.GeneralContactUniqueness.normalizedProfile P a x = 1
+'UnifiedPSD.GeneralContactUniqueness.normalizedProfile_contact' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+UnifiedPSD.GeneralContactUniqueness.no_two_positive_contacts {P : Polynomial ℝ} {a : ℝ}
+  (hzero : Polynomial.eval 0 P = 1) (hpass : ∀ (x : ℝ), 0 < x → Polynomial.eval x P ≤ Real.exp (a * x))
+  (hQ : Polynomial.derivative P - Polynomial.C a * P ≠ 0)
+  (hcount : Multiset.countP (fun x => 0 < x) (Polynomial.derivative P - Polynomial.C a * P).roots ≤ 2) {x y : ℝ}
+  (hx : 0 < x) (hxy : x < y) (hxe : Polynomial.eval x P = Real.exp (a * x))
+  (hye : Polynomial.eval y P = Real.exp (a * y)) : False
+'UnifiedPSD.GeneralContactUniqueness.no_two_positive_contacts' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+UnifiedPSD.GeneralContactUniqueness.layerProfile_contact_unique {r : ℕ} (hr : 3 ≤ r) {d : ℝ} (hd0 : 0 ≤ d) (hd1 : d < 1)
+  (hpass : ∀ (t : ℝ), 0 < t → PoissonRoute.layerProfile r d t ≤ Real.exp ((↑r - d) / (2 * ↑r - 1) * t)) {u v : ℝ}
+  (hu : 0 < u) (hv : 0 < v) (hue : PoissonRoute.layerProfile r d u = Real.exp ((↑r - d) / (2 * ↑r - 1) * u))
+  (hve : PoissonRoute.layerProfile r d v = Real.exp ((↑r - d) / (2 * ↑r - 1) * v)) : u = v
+'UnifiedPSD.GeneralContactUniqueness.layerProfile_contact_unique' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+UnifiedPSD.GeneralContactUniqueness.general_mass_positive_contact_unique {r : ℕ} (hr : 3 ≤ r) {m : ℝ}
+  (hmlo : ↑r - 1 < m) (hmhi : m ≤ ↑r)
+  (hpass : ∀ (t : ℝ), 0 < t → PoissonRoute.generalLayerRay r m t ≤ Real.exp (m / (2 * ↑r - 1) * t)) {u v : ℝ}
+  (hu : 0 < u) (hv : 0 < v) (hue : PoissonRoute.generalLayerRay r m u = Real.exp (m / (2 * ↑r - 1) * u))
+  (hve : PoissonRoute.generalLayerRay r m v = Real.exp (m / (2 * ↑r - 1) * v)) : u = v
+'UnifiedPSD.GeneralContactUniqueness.general_mass_positive_contact_unique' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+UnifiedPSD.GeneralContactUniqueness.theta_positive_contact_unique (r : ℕ) (hr : 3 ≤ r) {u v : ℝ} (hu : 0 < u)
+  (hv : 0 < v)
+  (hue :
+    PoissonRoute.generalLayerRay r (UnifiedPSD.GraphEvenClique.theta r ⋯) u =
+      Real.exp (UnifiedPSD.GraphEvenClique.theta r ⋯ / (2 * ↑r - 1) * u))
+  (hve :
+    PoissonRoute.generalLayerRay r (UnifiedPSD.GraphEvenClique.theta r ⋯) v =
+      Real.exp (UnifiedPSD.GraphEvenClique.theta r ⋯ / (2 * ↑r - 1) * v)) :
+  u = v
+'UnifiedPSD.GeneralContactUniqueness.theta_positive_contact_unique' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+UnifiedPSD.GeneralContactUniqueness.existsUniqueTheta (r : ℕ) (hr : 3 ≤ r) :
+  ∃! t,
+    0 < t ∧
+      PoissonRoute.generalLayerRay r (UnifiedPSD.GraphEvenClique.theta r ⋯) t =
+        Real.exp (UnifiedPSD.GraphEvenClique.theta r ⋯ / (2 * ↑r - 1) * t)
+'UnifiedPSD.GeneralContactUniqueness.existsUniqueTheta' depends on axioms: [propext, Classical.choice, Quot.sound]
+{"time_utc": "2026-12-12T12:56:47.606864+00:00", "status": "PASS", "exit_code": 0, "source": "UniquenessPublicClient.lean", "source_sha256": "35bf19b6cfb417ecd21d2a724a22b7a3a5f6a81bc2c87663bef26b32965d9ba3", "command": ["/workspace/scratch/47a7184177c0/paper-iv-freeze-20261212/formal-closure-20261210/runtime/lean-4.35.0-rc3-linux/bin/lean", "-j1", "-DwarningAsError=true", "-o", "/workspace/scratch/47a7184177c0/paper-iv-freeze-20261212/poisson-general-closure/uniqueness/UniquenessPublicClient.olean", "/workspace/scratch/47a7184177c0/paper-iv-freeze-20261212/poisson-general-closure/uniqueness/UniquenessPublicClient.lean"], "log_sha256": "1145d5bb062c5ff96fe2efb19d2562ffba18dd321304e6f79057e5683f203c0a", "olean_sha256": "424229d79518444d2ca1ee34b7f5160361dd7527c0f51b8ccbb34b12250e7f04"}

@@ -1,0 +1,257 @@
+[
+  {
+    "name": "UnifiedPSD.PoissonNumerical.mass_lo3",
+    "kind": "def",
+    "module": "NumericalConstants"
+  },
+  {
+    "name": "UnifiedPSD.PoissonNumerical.mass_hi3",
+    "kind": "def",
+    "module": "NumericalConstants"
+  },
+  {
+    "name": "UnifiedPSD.PoissonNumerical.mass_printed_lo3",
+    "kind": "def",
+    "module": "NumericalConstants"
+  },
+  {
+    "name": "UnifiedPSD.PoissonNumerical.mass_printed_hi3",
+    "kind": "def",
+    "module": "NumericalConstants"
+  },
+  {
+    "name": "UnifiedPSD.PoissonNumerical.time_lo3",
+    "kind": "def",
+    "module": "NumericalConstants"
+  },
+  {
+    "name": "UnifiedPSD.PoissonNumerical.time_hi3",
+    "kind": "def",
+    "module": "NumericalConstants"
+  },
+  {
+    "name": "UnifiedPSD.PoissonNumerical.root_lo3",
+    "kind": "def",
+    "module": "NumericalConstants"
+  },
+  {
+    "name": "UnifiedPSD.PoissonNumerical.root_hi3",
+    "kind": "def",
+    "module": "NumericalConstants"
+  },
+  {
+    "name": "UnifiedPSD.PoissonNumerical.obstruction_time3",
+    "kind": "def",
+    "module": "NumericalConstants"
+  },
+  {
+    "name": "UnifiedPSD.PoissonNumerical.exp_lo3",
+    "kind": "def",
+    "module": "NumericalConstants"
+  },
+  {
+    "name": "UnifiedPSD.PoissonNumerical.exp_hi3",
+    "kind": "def",
+    "module": "NumericalConstants"
+  },
+  {
+    "name": "UnifiedPSD.PoissonNumerical.mass_lo4",
+    "kind": "def",
+    "module": "NumericalConstants"
+  },
+  {
+    "name": "UnifiedPSD.PoissonNumerical.mass_hi4",
+    "kind": "def",
+    "module": "NumericalConstants"
+  },
+  {
+    "name": "UnifiedPSD.PoissonNumerical.mass_printed_lo4",
+    "kind": "def",
+    "module": "NumericalConstants"
+  },
+  {
+    "name": "UnifiedPSD.PoissonNumerical.mass_printed_hi4",
+    "kind": "def",
+    "module": "NumericalConstants"
+  },
+  {
+    "name": "UnifiedPSD.PoissonNumerical.time_lo4",
+    "kind": "def",
+    "module": "NumericalConstants"
+  },
+  {
+    "name": "UnifiedPSD.PoissonNumerical.time_hi4",
+    "kind": "def",
+    "module": "NumericalConstants"
+  },
+  {
+    "name": "UnifiedPSD.PoissonNumerical.root_lo4",
+    "kind": "def",
+    "module": "NumericalConstants"
+  },
+  {
+    "name": "UnifiedPSD.PoissonNumerical.root_hi4",
+    "kind": "def",
+    "module": "NumericalConstants"
+  },
+  {
+    "name": "UnifiedPSD.PoissonNumerical.obstruction_time4",
+    "kind": "def",
+    "module": "NumericalConstants"
+  },
+  {
+    "name": "UnifiedPSD.PoissonNumerical.exp_lo4",
+    "kind": "def",
+    "module": "NumericalConstants"
+  },
+  {
+    "name": "UnifiedPSD.PoissonNumerical.exp_hi4",
+    "kind": "def",
+    "module": "NumericalConstants"
+  },
+  {
+    "name": "UnifiedPSD.PoissonNumerical.profile6",
+    "kind": "def",
+    "module": "NumericalArithmetic"
+  },
+  {
+    "name": "UnifiedPSD.PoissonNumerical.profile8",
+    "kind": "def",
+    "module": "NumericalArithmetic"
+  },
+  {
+    "name": "UnifiedPSD.PoissonNumerical.stationary6",
+    "kind": "def",
+    "module": "NumericalArithmetic"
+  },
+  {
+    "name": "UnifiedPSD.PoissonNumerical.stationary8",
+    "kind": "def",
+    "module": "NumericalArithmetic"
+  },
+  {
+    "name": "UnifiedPSD.PoissonNumerical.taylorLower",
+    "kind": "def",
+    "module": "NumericalArithmetic"
+  },
+  {
+    "name": "UnifiedPSD.PoissonNumerical.taylorUpper",
+    "kind": "def",
+    "module": "NumericalArithmetic"
+  },
+  {
+    "name": "UnifiedPSD.PoissonNumerical.taylorLower_le_exp",
+    "kind": "theorem",
+    "module": "NumericalArithmetic"
+  },
+  {
+    "name": "UnifiedPSD.PoissonNumerical.exp_le_taylorUpper",
+    "kind": "theorem",
+    "module": "NumericalArithmetic"
+  },
+  {
+    "name": "UnifiedPSD.PoissonNumerical.six_peak_lower_certificate",
+    "kind": "theorem",
+    "module": "NumericalArithmetic"
+  },
+  {
+    "name": "UnifiedPSD.PoissonNumerical.six_obstruction_upper_certificate",
+    "kind": "theorem",
+    "module": "NumericalArithmetic"
+  },
+  {
+    "name": "UnifiedPSD.PoissonNumerical.eight_peak_lower_certificate",
+    "kind": "theorem",
+    "module": "NumericalArithmetic"
+  },
+  {
+    "name": "UnifiedPSD.PoissonNumerical.eight_obstruction_upper_certificate",
+    "kind": "theorem",
+    "module": "NumericalArithmetic"
+  },
+  {
+    "name": "UnifiedPSD.PoissonNumerical.quadratic_positive_on",
+    "kind": "theorem",
+    "module": "SixPrintedPrecision"
+  },
+  {
+    "name": "UnifiedPSD.PoissonNumerical.six_lower_feasible",
+    "kind": "theorem",
+    "module": "SixPrintedPrecision"
+  },
+  {
+    "name": "UnifiedPSD.PoissonNumerical.six_upper_infeasible",
+    "kind": "theorem",
+    "module": "SixPrintedPrecision"
+  },
+  {
+    "name": "UnifiedPSD.PoissonNumerical.six_contact_printed_bounds",
+    "kind": "theorem",
+    "module": "SixPrintedPrecision"
+  },
+  {
+    "name": "UnifiedPSD.PoissonNumerical.six_printed_precision",
+    "kind": "theorem",
+    "module": "SixPrintedPrecision"
+  },
+  {
+    "name": "UnifiedPSD.PoissonNumerical.profile8_mono",
+    "kind": "theorem",
+    "module": "EightPrintedPrecision"
+  },
+  {
+    "name": "UnifiedPSD.PoissonNumerical.eight_lower_feasible",
+    "kind": "theorem",
+    "module": "EightPrintedPrecision"
+  },
+  {
+    "name": "UnifiedPSD.PoissonNumerical.eight_upper_infeasible",
+    "kind": "theorem",
+    "module": "EightPrintedPrecision"
+  },
+  {
+    "name": "UnifiedPSD.PoissonNumerical.eight_contact_printed_bounds",
+    "kind": "theorem",
+    "module": "EightPrintedPrecision"
+  },
+  {
+    "name": "UnifiedPSD.PoissonNumerical.eight_printed_precision",
+    "kind": "theorem",
+    "module": "EightPrintedPrecision"
+  },
+  {
+    "name": "UnifiedPSD.PoissonNumerical.general_ray_three",
+    "kind": "theorem",
+    "module": "NumericalOptima"
+  },
+  {
+    "name": "UnifiedPSD.PoissonNumerical.general_ray_four",
+    "kind": "theorem",
+    "module": "NumericalOptima"
+  },
+  {
+    "name": "UnifiedPSD.PoissonNumerical.classification_eq_theta",
+    "kind": "theorem",
+    "module": "NumericalOptima"
+  },
+  {
+    "name": "UnifiedPSD.PoissonNumerical.actual_k6_printed_precision",
+    "kind": "theorem",
+    "module": "NumericalOptima"
+  },
+  {
+    "name": "UnifiedPSD.PoissonNumerical.actual_k8_printed_precision",
+    "kind": "theorem",
+    "module": "NumericalOptima"
+  },
+  {
+    "name": "UnifiedPSD.PoissonNumerical.printed_interval_widths",
+    "kind": "theorem",
+    "module": "NumericalOptima"
+  },
+  {
+    "name": "UnifiedPSD.PoissonNumerical.k8_printed_rounding",
+    "kind": "theorem",
+    "module": "NumericalOptima"
+  }
+]

@@ -1,0 +1,142 @@
+[
+  {
+    "name": "UnifiedPSD.GeneralContactUniqueness.signVariations_cons_nonpos",
+    "kind": "lemma",
+    "module": "GeneralContactUniqueness"
+  },
+  {
+    "name": "UnifiedPSD.GeneralContactUniqueness.signVariations_nonpos",
+    "kind": "lemma",
+    "module": "GeneralContactUniqueness"
+  },
+  {
+    "name": "UnifiedPSD.GeneralContactUniqueness.signVariations_cons_le_one",
+    "kind": "lemma",
+    "module": "GeneralContactUniqueness"
+  },
+  {
+    "name": "UnifiedPSD.GeneralContactUniqueness.signVariations_le_one",
+    "kind": "lemma",
+    "module": "GeneralContactUniqueness"
+  },
+  {
+    "name": "UnifiedPSD.GeneralContactUniqueness.polynomial_signVariations_le_one",
+    "kind": "lemma",
+    "module": "GeneralContactUniqueness"
+  },
+  {
+    "name": "UnifiedPSD.GeneralContactUniqueness.profilePolynomial",
+    "kind": "def",
+    "module": "GeneralContactUniqueness"
+  },
+  {
+    "name": "UnifiedPSD.GeneralContactUniqueness.contactPolynomial",
+    "kind": "def",
+    "module": "GeneralContactUniqueness"
+  },
+  {
+    "name": "UnifiedPSD.GeneralContactUniqueness.profilePolynomial_coeff",
+    "kind": "theorem",
+    "module": "GeneralContactUniqueness"
+  },
+  {
+    "name": "UnifiedPSD.GeneralContactUniqueness.profilePolynomial_eval",
+    "kind": "theorem",
+    "module": "GeneralContactUniqueness"
+  },
+  {
+    "name": "UnifiedPSD.GeneralContactUniqueness.contactPolynomial_coeff_lt",
+    "kind": "theorem",
+    "module": "GeneralContactUniqueness"
+  },
+  {
+    "name": "UnifiedPSD.GeneralContactUniqueness.contactPolynomial_coeff_top",
+    "kind": "theorem",
+    "module": "GeneralContactUniqueness"
+  },
+  {
+    "name": "UnifiedPSD.GeneralContactUniqueness.contactPolynomial_degree_le",
+    "kind": "theorem",
+    "module": "GeneralContactUniqueness"
+  },
+  {
+    "name": "UnifiedPSD.GeneralContactUniqueness.layerBase_positive",
+    "kind": "theorem",
+    "module": "GeneralContactUniqueness"
+  },
+  {
+    "name": "UnifiedPSD.GeneralContactUniqueness.layerMoment_positive",
+    "kind": "theorem",
+    "module": "GeneralContactUniqueness"
+  },
+  {
+    "name": "UnifiedPSD.GeneralContactUniqueness.contactPolynomial_top_negative",
+    "kind": "theorem",
+    "module": "GeneralContactUniqueness"
+  },
+  {
+    "name": "UnifiedPSD.GeneralContactUniqueness.contactPolynomial_natDegree",
+    "kind": "theorem",
+    "module": "GeneralContactUniqueness"
+  },
+  {
+    "name": "UnifiedPSD.GeneralContactUniqueness.contactPolynomial_coeff_zero",
+    "kind": "theorem",
+    "module": "GeneralContactUniqueness"
+  },
+  {
+    "name": "UnifiedPSD.GeneralContactUniqueness.contactPolynomial_coeff_neg_iff",
+    "kind": "theorem",
+    "module": "GeneralContactUniqueness"
+  },
+  {
+    "name": "UnifiedPSD.GeneralContactUniqueness.contactPolynomial_signVariations_le_two",
+    "kind": "theorem",
+    "module": "GeneralContactUniqueness"
+  },
+  {
+    "name": "UnifiedPSD.GeneralContactUniqueness.no_three_positive_roots",
+    "kind": "theorem",
+    "module": "GeneralContactUniqueness"
+  },
+  {
+    "name": "UnifiedPSD.GeneralContactUniqueness.normalizedProfile",
+    "kind": "def",
+    "module": "GeneralContactUniqueness"
+  },
+  {
+    "name": "UnifiedPSD.GeneralContactUniqueness.normalizedProfile_hasDerivAt",
+    "kind": "theorem",
+    "module": "GeneralContactUniqueness"
+  },
+  {
+    "name": "UnifiedPSD.GeneralContactUniqueness.normalizedProfile_contact",
+    "kind": "theorem",
+    "module": "GeneralContactUniqueness"
+  },
+  {
+    "name": "UnifiedPSD.GeneralContactUniqueness.no_two_positive_contacts",
+    "kind": "theorem",
+    "module": "GeneralContactUniqueness"
+  },
+  {
+    "name": "UnifiedPSD.GeneralContactUniqueness.layerProfile_contact_unique",
+    "kind": "theorem",
+    "module": "GeneralContactUniqueness"
+  },
+  {
+    "name": "UnifiedPSD.GeneralContactUniqueness.general_mass_positive_contact_unique",
+    "kind": "theorem",
+    "module": "PoissonGeneralUniqueness"
+  },
+  {
+    "name": "UnifiedPSD.GeneralContactUniqueness.theta_positive_contact_unique",
+    "kind": "theorem",
+    "module": "PoissonGeneralUniqueness"
+  },
+  {
+    "name": "UnifiedPSD.GeneralContactUniqueness.existsUniqueTheta",
+    "kind": "theorem",
+    "module": "PoissonGeneralUniqueness"
+  }
+]
