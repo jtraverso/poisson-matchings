@@ -1,0 +1,87 @@
+[
+  {
+    "name": "PoissonRoute.odd_exact_rounding_exponential",
+    "module": "OddHeterogeneous",
+    "kind": "theorem"
+  },
+  {
+    "name": "PoissonRoute.UnrestrictedAdmitsMass",
+    "module": "UnrestrictedMass",
+    "kind": "definition"
+  },
+  {
+    "name": "PoissonRoute.unrestricted_mass_le_rank",
+    "module": "UnrestrictedMass",
+    "kind": "theorem"
+  },
+  {
+    "name": "PoissonRoute.deterministic_matching_poisson",
+    "module": "UnrestrictedMass",
+    "kind": "theorem"
+  },
+  {
+    "name": "PoissonRoute.unrestricted_mass_attains_rank",
+    "module": "UnrestrictedMass",
+    "kind": "theorem"
+  },
+  {
+    "name": "PoissonRoute.unrestricted_mass_isGreatest",
+    "module": "UnrestrictedMass",
+    "kind": "theorem"
+  },
+  {
+    "name": "PoissonRoute.rescaled_upper_identity",
+    "module": "RescaledUpperLimit",
+    "kind": "theorem"
+  },
+  {
+    "name": "PoissonRoute.rescaled_common_mean_upper_tendsto",
+    "module": "RescaledUpperLimit",
+    "kind": "theorem"
+  },
+  {
+    "name": "PoissonRoute.observed_inclusionMass",
+    "module": "K5Example",
+    "kind": "theorem"
+  },
+  {
+    "name": "PoissonRoute.k5_two_edge_inclusions",
+    "module": "K5Example",
+    "kind": "theorem"
+  },
+  {
+    "name": "PoissonRoute.k5_two_edge_transform",
+    "module": "K5Example",
+    "kind": "theorem"
+  },
+  {
+    "name": "PoissonRoute.k5First",
+    "module": "K5Example",
+    "kind": "definition"
+  },
+  {
+    "name": "PoissonRoute.k5Second",
+    "module": "K5Example",
+    "kind": "definition"
+  },
+  {
+    "name": "PoissonRoute.k5ObservedEdges",
+    "module": "K5Example",
+    "kind": "definition"
+  },
+  {
+    "name": "PoissonRoute.k5_hit_polynomial_positive",
+    "module": "K5Example",
+    "kind": "theorem"
+  },
+  {
+    "name": "PoissonRoute.k5_hit_complex_roots",
+    "module": "K5Example",
+    "kind": "theorem"
+  },
+  {
+    "name": "PoissonRoute.k5_positive_covariance_nonreal_hit_example",
+    "module": "K5Example",
+    "kind": "theorem"
+  }
+]

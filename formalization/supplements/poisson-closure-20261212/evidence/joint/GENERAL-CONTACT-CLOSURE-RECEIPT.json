@@ -1,0 +1,35 @@
+{
+  "schema": "poisson-general-contact-joint-closure-v1",
+  "status": "PASS",
+  "source_anchor": "6b69e4838e5e7d8d45680404d9a174fc4eefe6a1",
+  "repository": "jtraverso/lovasz-theta",
+  "frozen_source_modified": false,
+  "scope": "The general contact clauses of Poisson Theorem 3.2 for every rank at least three: unique positive contact, stationarity, and transcendence of both mass and activity.",
+  "public_joint_module": "PoissonGeneralContactClosure",
+  "joint_endpoint": "UnifiedPSD.PoissonGeneralContactClosure.unique_tangent_transcendental_contact",
+  "public_declarations_across_both_supplements_and_joint_endpoint": 41,
+  "public_proofs_across_both_supplements_and_joint_endpoint": 37,
+  "public_definitions_across_both_supplements": 4,
+  "axioms": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "activity_receipt_sha256": "f760c32235dc5ee2f58f4c5205342079cf2fe141e3701c43615bf8451f59119f",
+  "uniqueness_receipt_path": "../uniqueness/GENERAL-UNIQUENESS-AUDIT.json",
+  "uniqueness_receipt_sha256": "14870305c03274d27e54075e4b9a3bcc9a6c164940041f7a035d0c6bea4a171f",
+  "lean_version": "Lean (version 4.35.0-rc3, x86_64-unknown-linux-gnu, commit 470d5ce1400764999581fd26d5d72b00d990b0f4, Release)",
+  "lean_binary_sha256": "bf8d54e4714cc4b03d3f6bb34c83b7202b87e49c8bfcbff6895c085bb90ceb38",
+  "files": {
+    "PoissonGeneralContactClosure.lean": "51f95ba9be3020d6ab0694c58b9bbfc5fa9fca5204dfd8ad8795007ba3adbc27",
+    "PoissonGeneralContactClosureClient.lean": "1ecb5d8e0db057f6cad7ec4076032b5c89509cf2d019fee5ee6d57545ea588f6",
+    "PoissonGeneralContactClosure-receipt.json": "0886ffb57427f061e60099075df1628ef8f2719479b407bd0aca4619287b6664",
+    "PoissonGeneralContactClosureClient-receipt.json": "ea5009b3fc62200025f761c9bdf9a2fb73c38b1d1502c8069e9082c5279b8dc2",
+    "JOINT-ENDPOINT.json": "358b894d5e6d19f582a568a81b2f7d105c4358ad2bf1e492c20238a57b406e85",
+    "compile_joint.py": "fe8946557892a6cec8f5f055ea084cba2d30f99e07340448d43683d5ec0aae31",
+    "verify_joint.py": "587c8d2491693e422f9de0a445161541415e2bce37b8c6b25d1afb647e60bab3",
+    "ACTIVITY-CLOSURE-RECEIPT.json": "f760c32235dc5ee2f58f4c5205342079cf2fe141e3701c43615bf8451f59119f",
+    "logs/PoissonGeneralContactClosure-attempt-001.log": "c831a7ae54cba7677d44f042b3344e4d1380362809f10f8648c3933acb6a25f4",
+    "logs/PoissonGeneralContactClosureClient-attempt-001.log": "b7c3db2a2910c0526a38234955e242dad76a2da03334f3747f8fa60ea1c0fbf7"
+  }
+}

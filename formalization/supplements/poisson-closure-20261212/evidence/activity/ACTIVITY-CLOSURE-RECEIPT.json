@@ -1,0 +1,47 @@
+{
+  "schema": "poisson-general-activity-closure-v1",
+  "status": "PASS",
+  "source_anchor": "6b69e4838e5e7d8d45680404d9a174fc4eefe6a1",
+  "repository": "jtraverso/lovasz-theta",
+  "frozen_source_modified": false,
+  "scope": "Activity transcendence at every positive stationary Poisson contact and actual-optimum specialization for every rank at least three.",
+  "uniqueness_claimed_here": false,
+  "new_public_declarations": 12,
+  "new_public_theorems": 11,
+  "new_public_definitions": 1,
+  "permitted_axioms": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "observed_axioms": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "frozen_dependency_modules_checked": 68,
+  "strict_compile_modules": [
+    "QuadraticAlgebraicity",
+    "PoissonGeneralActivity",
+    "PoissonGeneralActivityPublicClient"
+  ],
+  "public_import": "PoissonGeneralActivity",
+  "lean_version": "Lean (version 4.35.0-rc3, x86_64-unknown-linux-gnu, commit 470d5ce1400764999581fd26d5d72b00d990b0f4, Release)",
+  "lean_binary_sha256": "bf8d54e4714cc4b03d3f6bb34c83b7202b87e49c8bfcbff6895c085bb90ceb38",
+  "anchors": {
+    "QuadraticAlgebraicity-receipt.json": "ab45fa4aced9f1aa0c66203736294fbbfd094988047bcc7dbf05093583145102",
+    "QuadraticAlgebraicity.lean": "5e44343e8bb3ef92fab607c7fdc472e2f65496f7bb5dd34696c8360256c57a8b",
+    "logs/QuadraticAlgebraicity-attempt-003.log": "3a8761352be16624040c7dcb5a6fae3ca5f69c8204d32807fd38da451944b570",
+    "PoissonGeneralActivity-receipt.json": "ba9653bb3c76cb0b455a2adf904fe6d74da5807663254c2bba8dea6ff3431405",
+    "PoissonGeneralActivity.lean": "7a9a9878d787e1590a1f02f6e4949e8694e4cb5c649c22d2081cc36039fb2107",
+    "logs/PoissonGeneralActivity-attempt-005.log": "2a25388546452e850ce2e3786c7087e4a72d115aac3bdbea4c0ddb2a3a97e7f2",
+    "PoissonGeneralActivityPublicClient-receipt.json": "74f4af684b26645bf876bc39385a300a7c9df673bb4961258a648e70f4b3d6e4",
+    "PoissonGeneralActivityPublicClient.lean": "d45b6140e2702dc98ab18e4b7301f393e7568204fe0b17bfa1c6591221b2cfeb",
+    "logs/PoissonGeneralActivityPublicClient-attempt-002.log": "6bd99ed39abc76cdc85e66ce729f3214978b7d513935f83c8fff0c1aa8aad1c8",
+    "BASE-DEPENDENCIES.json": "0ab377b68f624d0ce1c4d5ae947e8174dd420f14b422f7017ad5162c37247541",
+    "PUBLIC-ENDPOINT-NAMES.json": "beaee3b4036d84c9e1ed251d2d39a66f05227a1f52fc22996d1367aae3d62a18",
+    "PUBLIC-ENDPOINTS.json": "9a65e39cacfd7d41b8aa780f3c46d9f992f713d4a4cd9f5ede50adaa2af9759f",
+    "compile_activity.py": "f90b014ad598f8acfb806019e95bfd7ff6e80b8908907f260ae8cc8c8755558a",
+    "verify_activity.py": "b5b4e237d12cfc8a44c7eac7aa2cb7d068861b4594ca9e2c3c6cb1fc93ff660e"
+  }
+}

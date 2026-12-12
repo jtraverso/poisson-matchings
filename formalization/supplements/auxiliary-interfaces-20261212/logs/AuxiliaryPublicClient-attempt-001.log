@@ -1,0 +1,15 @@
+/workspace/scratch/47a7184177c0/paper-iv-freeze-20261212/poisson-general-closure/auxiliary/AuxiliaryPublicClient.lean:1:0: error: unknown module prefix 'PoissonAuxiliary'
+
+No directory 'PoissonAuxiliary' or file 'PoissonAuxiliary.olean' in the search path entries:
+/workspace/scratch/47a7184177c0/paper-iv-freeze-20261212/poisson-general-closure/auxiliary/.build
+/workspace/scratch/47a7184177c0/paper-iv-freeze-20261212/poisson-general-closure/numerical/.build
+/workspace/scratch/47a7184177c0/paper-iv-freeze-20261212/formal-closure-20261210/lean/.lake/build/lib/lean
+/workspace/scratch/47a7184177c0/paper-iv-freeze-20261212/formal-closure-20261210/lean/.lake/packages/LeanSearchClient/.lake/build/lib/lean
+/workspace/scratch/47a7184177c0/paper-iv-freeze-20261212/formal-closure-20261210/lean/.lake/packages/Qq/.lake/build/lib/lean
+/workspace/scratch/47a7184177c0/paper-iv-freeze-20261212/formal-closure-20261210/lean/.lake/packages/aesop/.lake/build/lib/lean
+/workspace/scratch/47a7184177c0/paper-iv-freeze-20261212/formal-closure-20261210/lean/.lake/packages/batteries/.lake/build/lib/lean
+/workspace/scratch/47a7184177c0/paper-iv-freeze-20261212/formal-closure-20261210/lean/.lake/packages/importGraph/.lake/build/lib/lean
+/workspace/scratch/47a7184177c0/paper-iv-freeze-20261212/formal-closure-20261210/lean/.lake/packages/mathlib/.lake/build/lib/lean
+/workspace/scratch/47a7184177c0/paper-iv-freeze-20261212/formal-closure-20261210/lean/.lake/packages/plausible/.lake/build/lib/lean
+/workspace/scratch/47a7184177c0/paper-iv-freeze-20261212/formal-closure-20261210/lean/.lake/packages/proofwidgets/.lake/build/lib/lean
+/workspace/scratch/079e273c40df/recovery/runtime/lean-4.35.0-rc3-linux/lib/lean

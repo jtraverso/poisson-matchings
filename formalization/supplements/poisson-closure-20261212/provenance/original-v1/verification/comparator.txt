@@ -1,0 +1,33 @@
+Local Palomar Comparator, December 7, 2026.
+Lean 4.35.0-rc3 (470d5ce1400764999581fd26d5d72b00d990b0f4).
+Mathlib c55e6e786f49471c72fbddbec5415808896aec1e.
+
+The contract contains 89 theorem statements. Its first 78 were previously accepted by Lean, NanoDa and verified con-ron at commit 78524c06e5384b0c51b40dc8a668e23e62db5070. The current replay checks the 11 added statements and their dependency closures from fresh independent exports of Challenge and Solution.
+
+PoissonRoute.six_common_mean_mass_iff
+PoissonRoute.six_positive_tangency_transcendental
+PoissonRoute.six_common_mean_optimum_contact
+PoissonRoute.layer_moment_difference
+PoissonRoute.layer_cubic_excess
+PoissonRoute.layer_quadratic_boundary_fails
+PoissonRoute.layer_mass_lt_quadratic_bound
+PoissonRoute.four_layer_optimal_mass
+PoissonRoute.general_common_mean_ray
+PoissonRoute.general_common_mean_mass_iff
+PoissonRoute.generalLayerRay_eq_layerProfile
+
+nanoda: nanoda kernel accepts the solution
+conron: con-ron kernel accepts the solution
+default: Lean default kernel accepts the solution
+
+Challenge differential export SHA-256 67ef0b9956910e00404e06bdfaf038c9641b78999a7d9d7051f7a91aa2daec6a
+Solution differential export SHA-256 57a4259d15293bbb62f55706c89f3f43a1935bf3f25c2fd8eea9700094da8269
+Challenge.lean SHA-256 d94618d2f8862ed0d601595fabad8bed5974d4a9dc079291db74bc62503da1e0
+comparator.json SHA-256 51ffbbe31ef671b0e7755fdcbdc416ba3d6b0f70dd5f1799094e3a9831703f66
+Official Comparator nanoda invocation: exit 0.
+Official Comparator conron invocation: exit 0.
+The independent statement comparison and axiom gate accepted all eleven new goals before the external proof replays started.
+The export from the registered Solution module is byte-identical to the export from a module importing the proofs required by the eleven statements.
+con-ron: accepted 52990 declarations (--verified)
+The con-ron replay uses verified mode and three workers. All local comparisons use the offline network namespace adapter.
+Reproduction of the entire registered contract: bash scripts/verify-comparator.sh

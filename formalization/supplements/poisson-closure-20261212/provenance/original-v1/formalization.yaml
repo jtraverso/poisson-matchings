@@ -1,0 +1,846 @@
+version: v0.4
+project:
+  name: Sharp Poisson bounds for intersections with uniform matchings and set partitions
+  description: Finite upper exponential comparisons for marked blocks in equipartitions and in uniform
+    multipartite matchings. The intended applications treat independent thinning in odd complete
+    graphs and an obstruction to concentration for all maximum-mass laws on the complete graph on
+    eight vertices. The upper-layer common-mean criterion is also proved at every even order, and
+    both the six- and eight-vertex optimum theorems certify a unique positive contact. The excess
+    over r-1 has order r^(-1/4) for the actual common-mean optimum. The package also gives
+    lower-tail bounds for every weighted uniform perfect matching by an explicit switch.
+  authors:
+  - Juan Pablo Traverso Gianini
+  responsible_maintainers:
+  - Juan Pablo Traverso Gianini
+  license: Apache-2.0
+classification:
+  arxiv:
+  - math.CO
+  - math.PR
+  msc2020:
+  - 05C70
+  - 05A18
+  - 60C05
+sources:
+- title: Sharp Poisson upper-transform thresholds for marked equipartitions
+  type: original-proof
+  relationship: other
+  location: LEDGER.md
+  note: Candidate results documented in this development. Priority remains under review.
+- title: An extension of Maclaurin's inequality
+  authors:
+  - Vladimir Nikiforov
+  id: arxiv:math/0608199
+  type: paper
+  relationship: background
+- title: Rook Theory for Perfect Matchings
+  authors:
+  - James Haglund
+  - Jeffrey B. Remmel
+  id: doi:10.1006/aama.2001.0744
+  type: paper
+  relationship: background
+- title: 'Bounded size bias coupling: a Gamma function bound, and universal Dickman-function behavior'
+  authors:
+  - Richard Arratia
+  - Peter Baxendale
+  id: doi:10.1007/s00440-014-0572-x
+  type: paper
+  relationship: background
+  note: The bounded size-bias principle gives the Laplace comparison. PairSwitch.lean proves the
+    matching switch and its analytic consequence directly.
+- title: New inequalities for permanents and hafnians and some generalizations
+  authors:
+  - Bero Roos
+  id: doi:10.1080/03081087.2024.2436061
+  type: paper
+  location: Corollary 2.1, inequality (42)
+  relationship: background
+  note: The hafnian inequality gives a scale-two exponential comparison for a weighted uniform perfect
+    matching.
+- title: Cutoff for nonbacktracking random walks on sparse random graphs
+  authors:
+  - Anna Ben-Hamou
+  - Justin Salez
+  id: arxiv:1504.02429
+  type: paper
+  location: Lemma 6.1
+  relationship: background
+  note: A concentration inequality for a weighted random pairing gives a lower tail at the scale
+    of the mean.
+- title: 'Mathlib: the Lindemann–Weierstrass theorem'
+  authors:
+  - Yuyang Zhao
+  - The Mathlib Community
+  id: https://github.com/leanprover-community/mathlib4/tree/5c8ad56960976888c5b34594e3854b60b45f7f8c/Mathlib/NumberTheory/Transcendental/Lindemann
+  type: formalization
+  location: Mathlib/NumberTheory/Transcendental/Lindemann
+  relationship: adapts
+  license: Apache-2.0
+  note: LindemannBasic.lean and LindemannAlgebraic.lean adapt the upstream proofs to the pinned Mathlib
+    revision; LindemannCompat.lean supplies the missing algebraic lemmas.
+related_formalizations:
+- id: https://github.com/jtraverso/baranyai-theorem/tree/0ff6d6f4005b0b68114e0b99e6d342742918b629
+  relationship: other
+  note: Prior formal development on parallel classes in uniform hypergraphs.
+status:
+  scope: The implementation treats the finite probability laws, both directions of the two rank thresholds,
+    structural equality at fixed total activity, independent thinning on odd cliques, and failure
+    of positive Poisson comparison at optimal mass on K8. CHECKPOINT.md maps each claim to its proof
+    and records the successful local verification. Quantitative capped mass bounds, an explicit feasible
+    law, general factorial moment obstructions and exact small-arity ranks are documented in OPTIMIZATION.md.
+    The final review proves a scalar mass criterion on K8, general minimax and thinning results,
+    and pathwise budget composition; see FINAL_REVIEW.md. The closure sharpens both mass intervals,
+    characterizes the capped Laplace extremizer and establishes the exact variance projection. See
+    LEAN_CLOSURE.md. The sealed version proves unique positive contact at the common-mean threshold,
+    a refined general mass bound, and a dimension-free lower Chernoff tail for weighted perfect matchings.
+    A separate two-activity test bounds the expected number of selected edges outside the reference
+    perfect matching. The attained optimum over all finite laws with common perfect-test means and
+    their own marginal transform is stated together with the unique positive contact; the optimizing
+    law has uniform marginals. The certified bisection recovers the threshold as a limit. The positive
+    contact activity and the maximizing mass are transcendental.
+  sorry_count: 0
+  sorry_in_definitions: 0
+  axioms:
+  - propext
+  - Classical.choice
+  - Quot.sound
+  main_results:
+  - declaration: PoissonRoute.equipartition_pushforward_uniform
+    file: Poisson/UniformPartition.lean
+    sorry_count: 0
+    comparator_config: comparator.json
+    axioms:
+    - propext
+    - Classical.choice
+    - Quot.sound
+  - declaration: PoissonRoute.equipartition_floor_iff
+    file: Poisson/Rank.lean
+    sorry_count: 0
+    comparator_config: comparator.json
+    axioms:
+    - propext
+    - Classical.choice
+    - Quot.sound
+  - declaration: PoissonRoute.transversal_poisson_rank_iff
+    file: Poisson/Rank.lean
+    sorry_count: 0
+    comparator_config: comparator.json
+    axioms:
+    - propext
+    - Classical.choice
+    - Quot.sound
+  - declaration: PoissonRoute.three_classes_half_iff
+    file: Poisson/Rank.lean
+    sorry_count: 0
+    comparator_config: comparator.json
+    axioms:
+    - propext
+    - Classical.choice
+    - Quot.sound
+  - declaration: PoissonRoute.perfect_pairing_poisson_iff_no_marked_perfect
+    file: Poisson/Rank.lean
+    sorry_count: 0
+    comparator_config: comparator.json
+    axioms:
+    - propext
+    - Classical.choice
+    - Quot.sound
+  - declaration: PoissonRoute.odd_exact_rounding
+    file: Poisson/Odd.lean
+    sorry_count: 0
+    comparator_config: comparator.json
+    axioms:
+    - propext
+    - Classical.choice
+    - Quot.sound
+  - declaration: PoissonRoute.uniformEight_attains
+    file: Poisson/UniformEight.lean
+    sorry_count: 0
+    comparator_config: comparator.json
+    axioms:
+    - propext
+    - Classical.choice
+    - Quot.sound
+  - declaration: PoissonRoute.k8_partial_iff_matching
+    file: Poisson/K8Coverage.lean
+    sorry_count: 0
+    comparator_config: comparator.json
+    axioms:
+    - propext
+    - Classical.choice
+    - Quot.sound
+  - declaration: PoissonRoute.k8_optimal_obstruction
+    file: Poisson/OptimalEight.lean
+    sorry_count: 0
+    comparator_config: comparator.json
+    axioms:
+    - propext
+    - Classical.choice
+    - Quot.sound
+  - declaration: PoissonRoute.cyclicRoundPerm_fiber_card
+    file: Poisson/Transport.lean
+    sorry_count: 0
+    comparator_config: comparator.json
+    axioms:
+    - propext
+    - Classical.choice
+    - Quot.sound
+  - declaration: PoissonRoute.pairwiseIncident_iff_starOrTriangle
+    file: Poisson/Equality.lean
+    sorry_count: 0
+    comparator_config: comparator.json
+    axioms:
+    - propext
+    - Classical.choice
+    - Quot.sound
+  - declaration: PoissonRoute.k8_average_factorial_excess
+    file: Poisson/EightMoments.lean
+    sorry_count: 0
+    comparator_config: comparator.json
+    axioms:
+    - propext
+    - Classical.choice
+    - Quot.sound
+  - declaration: PoissonRoute.transform_equality_iff_balanced
+    file: Poisson/Equality.lean
+    sorry_count: 0
+    comparator_config: comparator.json
+    axioms:
+    - propext
+    - Classical.choice
+    - Quot.sound
+  - declaration: PoissonRoute.joint_exponential_test
+    file: Poisson/ExponentialTests.lean
+    sorry_count: 0
+    comparator_config: comparator.json
+    axioms:
+    - propext
+    - Classical.choice
+    - Quot.sound
+  - declaration: PoissonRoute.weighted_positive_test
+    file: Poisson/ExponentialTests.lean
+    sorry_count: 0
+    comparator_config: comparator.json
+    axioms:
+    - propext
+    - Classical.choice
+    - Quot.sound
+  - declaration: PoissonRoute.equipartition_poisson_iff_all
+    file: Poisson/Equipartition.lean
+    sorry_count: 0
+    comparator_config: comparator.json
+    axioms:
+    - propext
+    - Classical.choice
+    - Quot.sound
+  - declaration: PoissonRoute.triple_blocks_half_iff
+    file: Poisson/RankOptimization.lean
+    sorry_count: 0
+    comparator_config: comparator.json
+    axioms:
+    - propext
+    - Classical.choice
+    - Quot.sound
+  - declaration: PoissonRoute.four_classes_thirds_iff
+    file: Poisson/RankOptimization.lean
+    sorry_count: 0
+    comparator_config: comparator.json
+    axioms:
+    - propext
+    - Classical.choice
+    - Quot.sound
+  - declaration: PoissonRoute.transversal_rank_sandwich
+    file: Poisson/RankOptimization.lean
+    sorry_count: 0
+    comparator_config: comparator.json
+    axioms:
+    - propext
+    - Classical.choice
+    - Quot.sound
+  - declaration: PoissonRoute.transversal_divisible_iff
+    file: Poisson/RankOptimization.lean
+    sorry_count: 0
+    comparator_config: comparator.json
+    axioms:
+    - propext
+    - Classical.choice
+    - Quot.sound
+  - declaration: PoissonRoute.sharp_partition_test_moment
+    file: Poisson/SharpObstruction.lean
+    sorry_count: 0
+    comparator_config: comparator.json
+    axioms:
+    - propext
+    - Classical.choice
+    - Quot.sound
+  - declaration: PoissonRoute.sharp_optimal_even_matching_excess
+    file: Poisson/SharpObstruction.lean
+    sorry_count: 0
+    comparator_config: comparator.json
+    axioms:
+    - propext
+    - Classical.choice
+    - Quot.sound
+  - declaration: PoissonRoute.k8_hit_transform_minimax
+    file: Poisson/FixedEight.lean
+    sorry_count: 0
+    comparator_config: comparator.json
+    axioms:
+    - propext
+    - Classical.choice
+    - Quot.sound
+  - declaration: PoissonRoute.k8_doubling_minimax
+    file: Poisson/FixedEight.lean
+    sorry_count: 0
+    comparator_config: comparator.json
+    axioms:
+    - propext
+    - Classical.choice
+    - Quot.sound
+  - declaration: PoissonRoute.benchmark_iff_maximum_ray
+    file: Poisson/HypothesisOptimization.lean
+    sorry_count: 0
+    comparator_config: comparator.json
+    axioms:
+    - propext
+    - Classical.choice
+    - Quot.sound
+  - declaration: PoissonRoute.finite_law_poisson_iff_secants
+    file: Poisson/HypothesisOptimization.lean
+    sorry_count: 0
+    comparator_config: comparator.json
+    axioms:
+    - propext
+    - Classical.choice
+    - Quot.sound
+  - declaration: PoissonRoute.eight_capped_poisson_mass_secant
+    file: Poisson/MassSecant.lean
+    sorry_count: 0
+    comparator_config: comparator.json
+    axioms:
+    - propext
+    - Classical.choice
+    - Quot.sound
+  - declaration: PoissonRoute.eight_capped_poisson_mass_variance
+    file: Poisson/VarianceMass.lean
+    sorry_count: 0
+    comparator_config: comparator.json
+    axioms:
+    - propext
+    - Classical.choice
+    - Quot.sound
+  - declaration: PoissonRoute.eight_retained_explicit_law
+    file: Poisson/MassConstruction.lean
+    sorry_count: 0
+    comparator_config: comparator.json
+    axioms:
+    - propext
+    - Classical.choice
+    - Quot.sound
+  - declaration: PoissonRoute.partition_hit_score_minimax
+    file: Poisson/FinalMinimax.lean
+    sorry_count: 0
+    comparator_config: comparator.json
+    axioms:
+    - propext
+    - Classical.choice
+    - Quot.sound
+  - declaration: PoissonRoute.partition_hit_polynomial_minimax
+    file: Poisson/FinalMinimax.lean
+    sorry_count: 0
+    comparator_config: comparator.json
+    axioms:
+    - propext
+    - Classical.choice
+    - Quot.sound
+  - declaration: PoissonRoute.eight_constant_test_mass_bound
+    file: Poisson/FinalConstruction.lean
+    sorry_count: 0
+    comparator_config: comparator.json
+    axioms:
+    - propext
+    - Classical.choice
+    - Quot.sound
+  - declaration: PoissonRoute.eight_uniform_mass_criterion
+    file: Poisson/FinalConstruction.lean
+    sorry_count: 0
+    comparator_config: comparator.json
+    axioms:
+    - propext
+    - Classical.choice
+    - Quot.sound
+  - declaration: PoissonRoute.eight_improved_layer_law
+    file: Poisson/FinalConstruction.lean
+    sorry_count: 0
+    comparator_config: comparator.json
+    axioms:
+    - propext
+    - Classical.choice
+    - Quot.sound
+  - declaration: PoissonRoute.eight_capped_poisson_mass_edge_chord
+    file: Poisson/FinalUpper.lean
+    sorry_count: 0
+    comparator_config: comparator.json
+    axioms:
+    - propext
+    - Classical.choice
+    - Quot.sound
+  - declaration: PoissonRoute.perfect_weight_constant_iff_vertex_potentials
+    file: Poisson/PerfectMeans.lean
+    sorry_count: 0
+    comparator_config: comparator.json
+    axioms:
+    - propext
+    - Classical.choice
+    - Quot.sound
+  - declaration: PoissonRoute.perfect_weight_stability
+    file: Poisson/PerfectMeans.lean
+    sorry_count: 0
+    comparator_config: comparator.json
+    axioms:
+    - propext
+    - Classical.choice
+    - Quot.sound
+  - declaration: PoissonRoute.perfect_weight_second_moment
+    file: Poisson/PerfectMeans.lean
+    sorry_count: 0
+    comparator_config: comparator.json
+    axioms:
+    - propext
+    - Classical.choice
+    - Quot.sound
+  - declaration: PoissonRoute.perfect_thinning_iff
+    file: Poisson/ThinningSupport.lean
+    sorry_count: 0
+    comparator_config: comparator.json
+    axioms:
+    - propext
+    - Classical.choice
+    - Quot.sound
+  - declaration: PoissonRoute.independent_thinning_sharp_mass
+    file: Poisson/ThinningSupport.lean
+    sorry_count: 0
+    comparator_config: comparator.json
+    axioms:
+    - propext
+    - Classical.choice
+    - Quot.sound
+  - declaration: PoissonRoute.perfect_thinning_mixture_failure
+    file: Poisson/ThinningSupport.lean
+    sorry_count: 0
+    comparator_config: comparator.json
+    axioms:
+    - propext
+    - Classical.choice
+    - Quot.sound
+  - declaration: PoissonRoute.adaptive_product_budget
+    file: Poisson/Adaptive.lean
+    sorry_count: 0
+    comparator_config: comparator.json
+    axioms:
+    - propext
+    - Classical.choice
+    - Quot.sound
+  - declaration: PoissonRoute.adaptive_factorial_budget
+    file: Poisson/FactorialComposition.lean
+    sorry_count: 0
+    comparator_config: comparator.json
+    axioms:
+    - propext
+    - Classical.choice
+    - Quot.sound
+  - declaration: PoissonRoute.positive_tests_iff_compatible
+    file: Poisson/SparseTests.lean
+    sorry_count: 0
+    comparator_config: comparator.json
+    axioms:
+    - propext
+    - Classical.choice
+    - Quot.sound
+  - declaration: PoissonRoute.eight_negative_activity_upper
+    file: Poisson/FinalNegative.lean
+    sorry_count: 0
+    comparator_config: comparator.json
+    axioms:
+    - propext
+    - Classical.choice
+    - Quot.sound
+  - declaration: PoissonRoute.eight_negative_activity_attained
+    file: Poisson/FinalNegative.lean
+    sorry_count: 0
+    comparator_config: comparator.json
+    axioms:
+    - propext
+    - Classical.choice
+    - Quot.sound
+  - declaration: PoissonRoute.eight_capped_poisson_mass_sharp_profile
+    file: Poisson/FinalNegative.lean
+    sorry_count: 0
+    comparator_config: comparator.json
+    axioms:
+    - propext
+    - Classical.choice
+    - Quot.sound
+  - declaration: PoissonRoute.eight_capped_poisson_mass_activity_twenty_one_tenths
+    file: Poisson/ActivityOptimization.lean
+    sorry_count: 0
+    comparator_config: comparator.json
+    axioms:
+    - propext
+    - Classical.choice
+    - Quot.sound
+  - declaration: PoissonRoute.adaptive_product_budget_initial
+    file: Poisson/Adaptive.lean
+    sorry_count: 0
+    comparator_config: comparator.json
+    axioms:
+    - propext
+    - Classical.choice
+    - Quot.sound
+  - declaration: PoissonRoute.eight_exact_deficit_profile
+    file: Poisson/ClosureUpper.lean
+    sorry_count: 0
+    comparator_config: comparator.json
+    axioms:
+    - propext
+    - Classical.choice
+    - Quot.sound
+  - declaration: PoissonRoute.box_two_secant_budget
+    file: Poisson/ClosureUpper.lean
+    sorry_count: 0
+    comparator_config: comparator.json
+    axioms:
+    - propext
+    - Classical.choice
+    - Quot.sound
+  - declaration: PoissonRoute.eight_capped_mass_two_secants
+    file: Poisson/ClosureUpper.lean
+    sorry_count: 0
+    comparator_config: comparator.json
+    axioms:
+    - propext
+    - Classical.choice
+    - Quot.sound
+  - declaration: PoissonRoute.perfect_weight_variance_projection
+    file: Poisson/ClosureStability.lean
+    sorry_count: 0
+    comparator_config: comparator.json
+    axioms:
+    - propext
+    - Classical.choice
+    - Quot.sound
+  - declaration: PoissonRoute.eight_perfect_weight_stability_obstruction
+    file: Poisson/ClosureStability.lean
+    sorry_count: 0
+    comparator_config: comparator.json
+    axioms:
+    - propext
+    - Classical.choice
+    - Quot.sound
+  - declaration: PoissonRoute.convex_box_concentration
+    file: Poisson/AsymmetricMass.lean
+    sorry_count: 0
+    comparator_config: comparator.json
+    axioms:
+    - propext
+    - Classical.choice
+    - Quot.sound
+  - declaration: PoissonRoute.eight_capped_laplace_perfect_extremizer
+    file: Poisson/AsymmetricMass.lean
+    sorry_count: 0
+    comparator_config: comparator.json
+    axioms:
+    - propext
+    - Classical.choice
+    - Quot.sound
+  - declaration: PoissonRoute.quartic_exp_iff_stationary
+    file: Poisson/Stationary.lean
+    sorry_count: 0
+    comparator_config: comparator.json
+    axioms:
+    - propext
+    - Classical.choice
+    - Quot.sound
+  - declaration: PoissonRoute.eight_precision_feasible
+    file: Poisson/Precision.lean
+    sorry_count: 0
+    comparator_config: comparator.json
+    axioms:
+    - propext
+    - Classical.choice
+    - Quot.sound
+  - declaration: PoissonRoute.eight_precision_obstruction
+    file: Poisson/Precision.lean
+    sorry_count: 0
+    comparator_config: comparator.json
+    axioms:
+    - propext
+    - Classical.choice
+    - Quot.sound
+  - declaration: PoissonRoute.eight_uniform_feasible_mass_threshold
+    file: Poisson/MassThreshold.lean
+    sorry_count: 0
+    comparator_config: comparator.json
+    axioms:
+    - propext
+    - Classical.choice
+    - Quot.sound
+  - declaration: PoissonRoute.eight_uniform_law_threshold
+    file: Poisson/Closure.lean
+    sorry_count: 0
+    comparator_config: comparator.json
+    axioms:
+    - propext
+    - Classical.choice
+    - Quot.sound
+  - declaration: PoissonRoute.eight_capped_mass_residual
+    file: Poisson/ResidualMass.lean
+    sorry_count: 0
+    comparator_config: comparator.json
+    axioms:
+    - propext
+    - Classical.choice
+    - Quot.sound
+  - declaration: PoissonRoute.eight_threshold_unique_contact
+    file: Poisson/Contact.lean
+    sorry_count: 0
+    comparator_config: comparator.json
+    axioms:
+    - propext
+    - Classical.choice
+    - Quot.sound
+  - declaration: PoissonRoute.perfect_weight_lower_laplace
+    file: Poisson/PairSwitch.lean
+    sorry_count: 0
+    comparator_config: comparator.json
+    axioms:
+    - propext
+    - Classical.choice
+    - Quot.sound
+  - declaration: PoissonRoute.perfect_weight_lower_chernoff
+    file: Poisson/PairSwitch.lean
+    sorry_count: 0
+    comparator_config: comparator.json
+    axioms:
+    - propext
+    - Classical.choice
+    - Quot.sound
+  - declaration: PoissonRoute.perfect_weight_lower_gaussian
+    file: Poisson/LowerEndpoint.lean
+    sorry_count: 0
+    comparator_config: comparator.json
+    axioms:
+    - propext
+    - Classical.choice
+    - Quot.sound
+  - declaration: PoissonRoute.perfect_weight_zero_score_bound
+    file: Poisson/LowerEndpoint.lean
+    sorry_count: 0
+    comparator_config: comparator.json
+    axioms:
+    - propext
+    - Classical.choice
+    - Quot.sound
+  - declaration: PoissonRoute.eight_capped_mass_residual_tuned
+    file: Poisson/ResidualTuning.lean
+    sorry_count: 0
+    comparator_config: comparator.json
+    axioms:
+    - propext
+    - Classical.choice
+    - Quot.sound
+  - declaration: PoissonRoute.eight_capped_off_perfect_mass
+    file: Poisson/ReleaseMass.lean
+    sorry_count: 0
+    comparator_config: comparator.json
+    axioms:
+    - propext
+    - Classical.choice
+    - Quot.sound
+  - declaration: PoissonRoute.eight_common_test_mean
+    file: Poisson/NoteTheorems.lean
+    sorry_count: 0
+    comparator_config: comparator.json
+    axioms:
+    - propext
+    - Classical.choice
+    - Quot.sound
+  - declaration: PoissonRoute.eight_common_mean_ray
+    file: Poisson/NoteTheorems.lean
+    sorry_count: 0
+    comparator_config: comparator.json
+    axioms:
+    - propext
+    - Classical.choice
+    - Quot.sound
+  - declaration: PoissonRoute.eight_common_mean_optimum_contact
+    file: Poisson/NoteTheorems.lean
+    sorry_count: 0
+    comparator_config: comparator.json
+    axioms:
+    - propext
+    - Classical.choice
+    - Quot.sound
+  - declaration: PoissonRoute.eight_outer_root_unique
+    file: Poisson/NoteBisection.lean
+    sorry_count: 0
+    comparator_config: comparator.json
+    axioms:
+    - propext
+    - Classical.choice
+    - Quot.sound
+  - declaration: PoissonRoute.eight_outer_test_iff
+    file: Poisson/NoteBisection.lean
+    sorry_count: 0
+    comparator_config: comparator.json
+    axioms:
+    - propext
+    - Classical.choice
+    - Quot.sound
+  - declaration: PoissonRoute.eight_common_mean_bisection
+    file: Poisson/NoteBisection.lean
+    sorry_count: 0
+    comparator_config: comparator.json
+    axioms:
+    - propext
+    - Classical.choice
+    - Quot.sound
+  - declaration: PoissonRoute.eight_positive_tangency_transcendental
+    file: Poisson/ContactTranscendence.lean
+    sorry_count: 0
+    comparator_config: comparator.json
+    axioms:
+    - propext
+    - Classical.choice
+    - Quot.sound
+  - declaration: PoissonRoute.eight_threshold_contact_transcendental
+    file: Poisson/ContactTranscendence.lean
+    sorry_count: 0
+    comparator_config: comparator.json
+    axioms:
+    - propext
+    - Classical.choice
+    - Quot.sound
+  - declaration: PoissonRoute.eight_rational_stationary_separation
+    file: Poisson/NoteBranch.lean
+    sorry_count: 0
+    comparator_config: comparator.json
+    axioms:
+    - propext
+    - Classical.choice
+    - Quot.sound
+  - declaration: PoissonRoute.six_common_mean_mass_iff
+    file: Poisson/SixCriterion.lean
+    sorry_count: 0
+    comparator_config: comparator.json
+    axioms:
+    - propext
+    - Classical.choice
+    - Quot.sound
+  - declaration: PoissonRoute.six_positive_tangency_transcendental
+    file: Poisson/SixContact.lean
+    sorry_count: 0
+    comparator_config: comparator.json
+    axioms:
+    - propext
+    - Classical.choice
+    - Quot.sound
+  - declaration: PoissonRoute.six_common_mean_optimum_contact
+    file: Poisson/SixOptimum.lean
+    sorry_count: 0
+    comparator_config: comparator.json
+    axioms:
+    - propext
+    - Classical.choice
+    - Quot.sound
+  - declaration: PoissonRoute.layer_moment_difference
+    file: Poisson/GeneralContactAlgebra.lean
+    sorry_count: 0
+    comparator_config: comparator.json
+    axioms:
+    - propext
+    - Classical.choice
+    - Quot.sound
+  - declaration: PoissonRoute.layer_cubic_excess
+    file: Poisson/GeneralContactAlgebra.lean
+    sorry_count: 0
+    comparator_config: comparator.json
+    axioms:
+    - propext
+    - Classical.choice
+    - Quot.sound
+  - declaration: PoissonRoute.layer_quadratic_boundary_fails
+    file: Poisson/GeneralContactAlgebra.lean
+    sorry_count: 0
+    comparator_config: comparator.json
+    axioms:
+    - propext
+    - Classical.choice
+    - Quot.sound
+  - declaration: PoissonRoute.layer_mass_lt_quadratic_bound
+    file: Poisson/GeneralContactAlgebra.lean
+    sorry_count: 0
+    comparator_config: comparator.json
+    axioms:
+    - propext
+    - Classical.choice
+    - Quot.sound
+  - declaration: PoissonRoute.four_layer_optimal_mass
+    file: Poisson/FourMass.lean
+    sorry_count: 0
+    comparator_config: comparator.json
+    axioms:
+    - propext
+    - Classical.choice
+    - Quot.sound
+  - declaration: PoissonRoute.general_common_mean_ray
+    file: Poisson/GeneralMassCriterion.lean
+    sorry_count: 0
+    comparator_config: comparator.json
+    axioms:
+    - propext
+    - Classical.choice
+    - Quot.sound
+  - declaration: PoissonRoute.general_common_mean_mass_iff
+    file: Poisson/GeneralMassEquivalence.lean
+    sorry_count: 0
+    comparator_config: comparator.json
+    axioms:
+    - propext
+    - Classical.choice
+    - Quot.sound
+  - declaration: PoissonRoute.generalLayerRay_eq_layerProfile
+    file: Poisson/GeneralMassProfile.lean
+    sorry_count: 0
+    comparator_config: comparator.json
+    axioms:
+    - propext
+    - Classical.choice
+    - Quot.sound
+automation:
+  methods:
+  - method: agent
+    models:
+    - OpenAI ChatGPT
+    framework: ChatGPT
+    tool_setup: Local Lean 4.35.0-rc3 with pinned Mathlib, Certo-Math 0.40.0 certificate generation
+      and exact rational replay, plus independent finite enumerations. See CHECKPOINT.md for the
+      kernel checks.
+    cost:
+      wall_time: not tracked
+      spend_usd: not tracked
+      hardware: hosted authoring environment
+    prompting_notes: The author requested an independent mathematical ledger before formalization.
+  spend_usd: not tracked
+  notes: Automated assistance documented in the ledger and verification checkpoint.
+fidelity:
+  divergences: Equipartitions are modeled by the pushforward of a uniform permutation, with equality
+    to the uniform unordered partition law proved. Perfect matchings on eight labels are encoded
+    by finite sets of increasing pairs, with a proved characterization of the partial matching carrier.
+review:
+  status: machine-verified, awaiting human review
+  reviewers: []
+  notes: See verification/build.txt, verification/appendix-axioms.txt, verification/axioms.txt
+    and verification/comparator.txt for the local build, the manuscript and baseline axiom audits,
+    and the exact scopes of the independent registry replays. Human review is pending.

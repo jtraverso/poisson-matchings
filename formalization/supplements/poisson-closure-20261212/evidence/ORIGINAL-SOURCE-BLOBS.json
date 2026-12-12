@@ -1,0 +1,1206 @@
+{
+  "repository": "jtraverso/poisson-matchings",
+  "commit": "b36f9d30eed01e28f190079b8a2dd646171d9695",
+  "blobs": [
+    {
+      "path": "formalization/AppendixAudit.lean",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "9efc94d670261e7c177aeb07200442d42559d4ca",
+      "size": 1847,
+      "url": "https://api.github.com/repos/jtraverso/poisson-matchings/git/blobs/9efc94d670261e7c177aeb07200442d42559d4ca"
+    },
+    {
+      "path": "formalization/Audit.lean",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "8f9b4c78aa9f08566f66fd36c50bd2584254cc55",
+      "size": 7727,
+      "url": "https://api.github.com/repos/jtraverso/poisson-matchings/git/blobs/8f9b4c78aa9f08566f66fd36c50bd2584254cc55"
+    },
+    {
+      "path": "formalization/CHECKPOINT.md",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "8b1cef75f36acf396d80ca3cddaa0d6e65def434",
+      "size": 11127,
+      "url": "https://api.github.com/repos/jtraverso/poisson-matchings/git/blobs/8b1cef75f36acf396d80ca3cddaa0d6e65def434"
+    },
+    {
+      "path": "formalization/Challenge.lean",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "44dc6a029b8a97128a41b280476478aaf61ceeb9",
+      "size": 48657,
+      "url": "https://api.github.com/repos/jtraverso/poisson-matchings/git/blobs/44dc6a029b8a97128a41b280476478aaf61ceeb9"
+    },
+    {
+      "path": "formalization/FINAL_REVIEW.md",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "abb9995504dccfa6921fdec4d745d35376d5914c",
+      "size": 10397,
+      "url": "https://api.github.com/repos/jtraverso/poisson-matchings/git/blobs/abb9995504dccfa6921fdec4d745d35376d5914c"
+    },
+    {
+      "path": "formalization/LEAN_CLOSURE.md",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "98561f81c007e03f573482c40f9f3a013969b12d",
+      "size": 12218,
+      "url": "https://api.github.com/repos/jtraverso/poisson-matchings/git/blobs/98561f81c007e03f573482c40f9f3a013969b12d"
+    },
+    {
+      "path": "formalization/LEDGER.md",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "8a85f842c45fe93a68e386de968571fd587d4a57",
+      "size": 7593,
+      "url": "https://api.github.com/repos/jtraverso/poisson-matchings/git/blobs/8a85f842c45fe93a68e386de968571fd587d4a57"
+    },
+    {
+      "path": "formalization/LICENSE",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "261eeb9e9f8b2b4b0d119366dda99c6fd7d35c64",
+      "size": 11357,
+      "url": "https://api.github.com/repos/jtraverso/poisson-matchings/git/blobs/261eeb9e9f8b2b4b0d119366dda99c6fd7d35c64"
+    },
+    {
+      "path": "formalization/MATHLIB_DEFINITIONS.md",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "2d9afe5c1506f9f541e1dbca8488f8d6196a2171",
+      "size": 1699,
+      "url": "https://api.github.com/repos/jtraverso/poisson-matchings/git/blobs/2d9afe5c1506f9f541e1dbca8488f8d6196a2171"
+    },
+    {
+      "path": "formalization/OPTIMIZATION.md",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "0508f09433958f2889a72f885fd2c8ff578bc9f3",
+      "size": 8712,
+      "url": "https://api.github.com/repos/jtraverso/poisson-matchings/git/blobs/0508f09433958f2889a72f885fd2c8ff578bc9f3"
+    },
+    {
+      "path": "formalization/Poisson.lean",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "1c07c0fb95e86445e76a327b4c2c51594c5348c0",
+      "size": 3024,
+      "url": "https://api.github.com/repos/jtraverso/poisson-matchings/git/blobs/1c07c0fb95e86445e76a327b4c2c51594c5348c0"
+    },
+    {
+      "path": "formalization/Poisson/ActivityOptimization.lean",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "a6888bb47cdf7c91379f847676b7a10ff1da8340",
+      "size": 5651,
+      "url": "https://api.github.com/repos/jtraverso/poisson-matchings/git/blobs/a6888bb47cdf7c91379f847676b7a10ff1da8340"
+    },
+    {
+      "path": "formalization/Poisson/Adaptive.lean",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "aa8ea650ec7e7661dfb06cfe0833d9d7aac0993e",
+      "size": 3481,
+      "url": "https://api.github.com/repos/jtraverso/poisson-matchings/git/blobs/aa8ea650ec7e7661dfb06cfe0833d9d7aac0993e"
+    },
+    {
+      "path": "formalization/Poisson/Analytic.lean",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "68a4114a6b1dbb32c00a653fa225c38d29037a75",
+      "size": 1978,
+      "url": "https://api.github.com/repos/jtraverso/poisson-matchings/git/blobs/68a4114a6b1dbb32c00a653fa225c38d29037a75"
+    },
+    {
+      "path": "formalization/Poisson/AsymmetricMass.lean",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "1fe7084c41109edfc19e0c7206b39e98033f694e",
+      "size": 20255,
+      "url": "https://api.github.com/repos/jtraverso/poisson-matchings/git/blobs/1fe7084c41109edfc19e0c7206b39e98033f694e"
+    },
+    {
+      "path": "formalization/Poisson/AsymptoticOrder.lean",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "671567d9e6751d178b57caf7fc9300633f7832ad",
+      "size": 2756,
+      "url": "https://api.github.com/repos/jtraverso/poisson-matchings/git/blobs/671567d9e6751d178b57caf7fc9300633f7832ad"
+    },
+    {
+      "path": "formalization/Poisson/AsymptoticProfile.lean",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "c4bb8165a0b59bde12326cfd7d02f2cf1e6bda43",
+      "size": 10258,
+      "url": "https://api.github.com/repos/jtraverso/poisson-matchings/git/blobs/c4bb8165a0b59bde12326cfd7d02f2cf1e6bda43"
+    },
+    {
+      "path": "formalization/Poisson/AsymptoticSmallRank.lean",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "8df4988af68edf0b5eefcf86294aaea2c9c1f6c0",
+      "size": 2024,
+      "url": "https://api.github.com/repos/jtraverso/poisson-matchings/git/blobs/8df4988af68edf0b5eefcf86294aaea2c9c1f6c0"
+    },
+    {
+      "path": "formalization/Poisson/AsymptoticUpper.lean",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "4bd8c415aa28820031e38a4b85ed9342c7c9d2d4",
+      "size": 8864,
+      "url": "https://api.github.com/repos/jtraverso/poisson-matchings/git/blobs/4bd8c415aa28820031e38a4b85ed9342c7c9d2d4"
+    },
+    {
+      "path": "formalization/Poisson/BlockLaw.lean",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "fb498c75c9478992311e881f7b0dbdd0e20133ff",
+      "size": 8139,
+      "url": "https://api.github.com/repos/jtraverso/poisson-matchings/git/blobs/fb498c75c9478992311e881f7b0dbdd0e20133ff"
+    },
+    {
+      "path": "formalization/Poisson/CertoArithmetic.lean",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "5bf20a60f4f45b5b2d9b31bae067daf803509867",
+      "size": 3396,
+      "url": "https://api.github.com/repos/jtraverso/poisson-matchings/git/blobs/5bf20a60f4f45b5b2d9b31bae067daf803509867"
+    },
+    {
+      "path": "formalization/Poisson/Closure.lean",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "51c981435aaf020336e8df0ad91b914a2df90ada",
+      "size": 1722,
+      "url": "https://api.github.com/repos/jtraverso/poisson-matchings/git/blobs/51c981435aaf020336e8df0ad91b914a2df90ada"
+    },
+    {
+      "path": "formalization/Poisson/ClosureStability.lean",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "8d4ae29170a6db4f6295cfa79411d17043b8d3c5",
+      "size": 8385,
+      "url": "https://api.github.com/repos/jtraverso/poisson-matchings/git/blobs/8d4ae29170a6db4f6295cfa79411d17043b8d3c5"
+    },
+    {
+      "path": "formalization/Poisson/ClosureUpper.lean",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "af56828257a13c81629fb2a42d8a68506ec87f5a",
+      "size": 15084,
+      "url": "https://api.github.com/repos/jtraverso/poisson-matchings/git/blobs/af56828257a13c81629fb2a42d8a68506ec87f5a"
+    },
+    {
+      "path": "formalization/Poisson/Contact.lean",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "a2fc28c3b0ed7693de27ffb406ad0883379d7362",
+      "size": 9988,
+      "url": "https://api.github.com/repos/jtraverso/poisson-matchings/git/blobs/a2fc28c3b0ed7693de27ffb406ad0883379d7362"
+    },
+    {
+      "path": "formalization/Poisson/ContactTranscendence.lean",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "7749c6ae3b7282e83b6e602cfb23d9688dd7b364",
+      "size": 5124,
+      "url": "https://api.github.com/repos/jtraverso/poisson-matchings/git/blobs/7749c6ae3b7282e83b6e602cfb23d9688dd7b364"
+    },
+    {
+      "path": "formalization/Poisson/DeficitMoment.lean",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "447e5e8d55d0774be866c733a969a1c26b90e0bd",
+      "size": 4288,
+      "url": "https://api.github.com/repos/jtraverso/poisson-matchings/git/blobs/447e5e8d55d0774be866c733a969a1c26b90e0bd"
+    },
+    {
+      "path": "formalization/Poisson/Eight.lean",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "3fb47874de2e5255883b09062fa43668b91b24ec",
+      "size": 4106,
+      "url": "https://api.github.com/repos/jtraverso/poisson-matchings/git/blobs/3fb47874de2e5255883b09062fa43668b91b24ec"
+    },
+    {
+      "path": "formalization/Poisson/EightMoments.lean",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "e84775713ca3b48ddc15126d5ae0f82c5790bccd",
+      "size": 2035,
+      "url": "https://api.github.com/repos/jtraverso/poisson-matchings/git/blobs/e84775713ca3b48ddc15126d5ae0f82c5790bccd"
+    },
+    {
+      "path": "formalization/Poisson/Envelope.lean",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "0f8ad15f0af7727d6104d0b46bdc592515da4f77",
+      "size": 16497,
+      "url": "https://api.github.com/repos/jtraverso/poisson-matchings/git/blobs/0f8ad15f0af7727d6104d0b46bdc592515da4f77"
+    },
+    {
+      "path": "formalization/Poisson/Equality.lean",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "96503429e5691e3ba2f54781297ae9fd3e8d67a9",
+      "size": 32767,
+      "url": "https://api.github.com/repos/jtraverso/poisson-matchings/git/blobs/96503429e5691e3ba2f54781297ae9fd3e8d67a9"
+    },
+    {
+      "path": "formalization/Poisson/Equipartition.lean",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "a3b940626653e32b2244d6852276766fcfb4e83d",
+      "size": 11761,
+      "url": "https://api.github.com/repos/jtraverso/poisson-matchings/git/blobs/a3b940626653e32b2244d6852276766fcfb4e83d"
+    },
+    {
+      "path": "formalization/Poisson/ExponentialTests.lean",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "452e4bb2fad6fbce2ce7463532e4ea8c587ec3f6",
+      "size": 2038,
+      "url": "https://api.github.com/repos/jtraverso/poisson-matchings/git/blobs/452e4bb2fad6fbce2ce7463532e4ea8c587ec3f6"
+    },
+    {
+      "path": "formalization/Poisson/FactorialComposition.lean",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "b90c35d964ec1ddcd1da74408b0cd4da1fbad8b5",
+      "size": 6631,
+      "url": "https://api.github.com/repos/jtraverso/poisson-matchings/git/blobs/b90c35d964ec1ddcd1da74408b0cd4da1fbad8b5"
+    },
+    {
+      "path": "formalization/Poisson/FinalConstruction.lean",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "e4ed864545dbd627d1aabc58ed5cdad2372396b5",
+      "size": 19343,
+      "url": "https://api.github.com/repos/jtraverso/poisson-matchings/git/blobs/e4ed864545dbd627d1aabc58ed5cdad2372396b5"
+    },
+    {
+      "path": "formalization/Poisson/FinalMinimax.lean",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "2da0a4d853db4a60356f2edb7c0f320b60ab2191",
+      "size": 8188,
+      "url": "https://api.github.com/repos/jtraverso/poisson-matchings/git/blobs/2da0a4d853db4a60356f2edb7c0f320b60ab2191"
+    },
+    {
+      "path": "formalization/Poisson/FinalNegative.lean",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "f3756f0a3055957a337553417d829f8567c019cf",
+      "size": 15099,
+      "url": "https://api.github.com/repos/jtraverso/poisson-matchings/git/blobs/f3756f0a3055957a337553417d829f8567c019cf"
+    },
+    {
+      "path": "formalization/Poisson/FinalUpper.lean",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "19c0ef96d712d2f90e7ed5316720fd73c1157309",
+      "size": 12163,
+      "url": "https://api.github.com/repos/jtraverso/poisson-matchings/git/blobs/19c0ef96d712d2f90e7ed5316720fd73c1157309"
+    },
+    {
+      "path": "formalization/Poisson/FixedEight.lean",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "9e7358990e5d36885ddc45f02690938d4bf0e6f8",
+      "size": 7808,
+      "url": "https://api.github.com/repos/jtraverso/poisson-matchings/git/blobs/9e7358990e5d36885ddc45f02690938d4bf0e6f8"
+    },
+    {
+      "path": "formalization/Poisson/FourMass.lean",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "715235864c5e7e0ec7d89aa1c39d714ba840061a",
+      "size": 1691,
+      "url": "https://api.github.com/repos/jtraverso/poisson-matchings/git/blobs/715235864c5e7e0ec7d89aa1c39d714ba840061a"
+    },
+    {
+      "path": "formalization/Poisson/GeneralContactAlgebra.lean",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "3ed1713060df757c9e5e0b93dc69055f17a6d35d",
+      "size": 10779,
+      "url": "https://api.github.com/repos/jtraverso/poisson-matchings/git/blobs/3ed1713060df757c9e5e0b93dc69055f17a6d35d"
+    },
+    {
+      "path": "formalization/Poisson/GeneralMassCriterion.lean",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "2526055d364410feddc13da0f0d62f68cfff99ac",
+      "size": 9670,
+      "url": "https://api.github.com/repos/jtraverso/poisson-matchings/git/blobs/2526055d364410feddc13da0f0d62f68cfff99ac"
+    },
+    {
+      "path": "formalization/Poisson/GeneralMassEquivalence.lean",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "a0720ec4f8a01947fa8059f2d0a101c510db1dba",
+      "size": 2461,
+      "url": "https://api.github.com/repos/jtraverso/poisson-matchings/git/blobs/a0720ec4f8a01947fa8059f2d0a101c510db1dba"
+    },
+    {
+      "path": "formalization/Poisson/GeneralMassLaw.lean",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "73489ff310373c9765bcb87cb94a421da87b00c9",
+      "size": 9063,
+      "url": "https://api.github.com/repos/jtraverso/poisson-matchings/git/blobs/73489ff310373c9765bcb87cb94a421da87b00c9"
+    },
+    {
+      "path": "formalization/Poisson/GeneralMassOptimum.lean",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "a9517e880fd899d98fd44e7533599a7dd74eec75",
+      "size": 947,
+      "url": "https://api.github.com/repos/jtraverso/poisson-matchings/git/blobs/a9517e880fd899d98fd44e7533599a7dd74eec75"
+    },
+    {
+      "path": "formalization/Poisson/GeneralMassProfile.lean",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "23cf1a516bbdacf9bc24e7a07d2ae38b7694e778",
+      "size": 2168,
+      "url": "https://api.github.com/repos/jtraverso/poisson-matchings/git/blobs/23cf1a516bbdacf9bc24e7a07d2ae38b7694e778"
+    },
+    {
+      "path": "formalization/Poisson/GeneralMassRay.lean",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "537b1eecfa1c0c94d385813c2c7896d46408a474",
+      "size": 460,
+      "url": "https://api.github.com/repos/jtraverso/poisson-matchings/git/blobs/537b1eecfa1c0c94d385813c2c7896d46408a474"
+    },
+    {
+      "path": "formalization/Poisson/GeneralMassThreshold.lean",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "d69c8224cb1b5dd1a7bacbc90ac2fec67d5d3af6",
+      "size": 9999,
+      "url": "https://api.github.com/repos/jtraverso/poisson-matchings/git/blobs/d69c8224cb1b5dd1a7bacbc90ac2fec67d5d3af6"
+    },
+    {
+      "path": "formalization/Poisson/HypothesisOptimization.lean",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "b8f86b9efdbccc382ff017f62e17a3ccde556018",
+      "size": 9596,
+      "url": "https://api.github.com/repos/jtraverso/poisson-matchings/git/blobs/b8f86b9efdbccc382ff017f62e17a3ccde556018"
+    },
+    {
+      "path": "formalization/Poisson/K8Coverage.lean",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "86f8e4cda03ff61fb2edc391bb74ff2b8162c167",
+      "size": 11134,
+      "url": "https://api.github.com/repos/jtraverso/poisson-matchings/git/blobs/86f8e4cda03ff61fb2edc391bb74ff2b8162c167"
+    },
+    {
+      "path": "formalization/Poisson/LawCriterion.lean",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "2f5846cea470e43f996827043b1ac943b6dbb78a",
+      "size": 7507,
+      "url": "https://api.github.com/repos/jtraverso/poisson-matchings/git/blobs/2f5846cea470e43f996827043b1ac943b6dbb78a"
+    },
+    {
+      "path": "formalization/Poisson/LindemannAlgebraic.lean",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "c09beb9c0a81f0ecef4c1acb1460b20d8e7064d6",
+      "size": 12975,
+      "url": "https://api.github.com/repos/jtraverso/poisson-matchings/git/blobs/c09beb9c0a81f0ecef4c1acb1460b20d8e7064d6"
+    },
+    {
+      "path": "formalization/Poisson/LindemannBasic.lean",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "1f3341c7d855ae2a5bfa782bcbb8d6dbdbade4be",
+      "size": 13372,
+      "url": "https://api.github.com/repos/jtraverso/poisson-matchings/git/blobs/1f3341c7d855ae2a5bfa782bcbb8d6dbdbade4be"
+    },
+    {
+      "path": "formalization/Poisson/LindemannCompat.lean",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "0fcbef5732eda35c25fed0198021a8e3ffd17e93",
+      "size": 6497,
+      "url": "https://api.github.com/repos/jtraverso/poisson-matchings/git/blobs/0fcbef5732eda35c25fed0198021a8e3ffd17e93"
+    },
+    {
+      "path": "formalization/Poisson/LowerEndpoint.lean",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "b402c479fb2bb120ed3a7bd02a4bf1bf21ec375b",
+      "size": 2433,
+      "url": "https://api.github.com/repos/jtraverso/poisson-matchings/git/blobs/b402c479fb2bb120ed3a7bd02a4bf1bf21ec375b"
+    },
+    {
+      "path": "formalization/Poisson/MassConstruction.lean",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "95ba8673d1d2ab1ebda45ce082caea2a82ac8611",
+      "size": 12520,
+      "url": "https://api.github.com/repos/jtraverso/poisson-matchings/git/blobs/95ba8673d1d2ab1ebda45ce082caea2a82ac8611"
+    },
+    {
+      "path": "formalization/Poisson/MassOptimization.lean",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "e74cd6974e89fb1878614ae78067d36b5a641b5d",
+      "size": 8569,
+      "url": "https://api.github.com/repos/jtraverso/poisson-matchings/git/blobs/e74cd6974e89fb1878614ae78067d36b5a641b5d"
+    },
+    {
+      "path": "formalization/Poisson/MassSecant.lean",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "ec994f641ebfc43b51859358fb3e87c51c151417",
+      "size": 3729,
+      "url": "https://api.github.com/repos/jtraverso/poisson-matchings/git/blobs/ec994f641ebfc43b51859358fb3e87c51c151417"
+    },
+    {
+      "path": "formalization/Poisson/MassThreshold.lean",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "012f7f339797a1537e9ded3412087c80955f4b14",
+      "size": 3671,
+      "url": "https://api.github.com/repos/jtraverso/poisson-matchings/git/blobs/012f7f339797a1537e9ded3412087c80955f4b14"
+    },
+    {
+      "path": "formalization/Poisson/NoteBisection.lean",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "1ee532530067cad6968ef61c0ed5e34173c4d69e",
+      "size": 6622,
+      "url": "https://api.github.com/repos/jtraverso/poisson-matchings/git/blobs/1ee532530067cad6968ef61c0ed5e34173c4d69e"
+    },
+    {
+      "path": "formalization/Poisson/NoteBranch.lean",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "bb081adbe7975b2212dfc43bd388a6bf41244af9",
+      "size": 733,
+      "url": "https://api.github.com/repos/jtraverso/poisson-matchings/git/blobs/bb081adbe7975b2212dfc43bd388a6bf41244af9"
+    },
+    {
+      "path": "formalization/Poisson/NoteTheorems.lean",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "ad0837367d4060675ed730765b1c6231d9a54f76",
+      "size": 5755,
+      "url": "https://api.github.com/repos/jtraverso/poisson-matchings/git/blobs/ad0837367d4060675ed730765b1c6231d9a54f76"
+    },
+    {
+      "path": "formalization/Poisson/Odd.lean",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "28452fc9152f04f2f135e00f8eb6ac3341cd3bc2",
+      "size": 9439,
+      "url": "https://api.github.com/repos/jtraverso/poisson-matchings/git/blobs/28452fc9152f04f2f135e00f8eb6ac3341cd3bc2"
+    },
+    {
+      "path": "formalization/Poisson/OptimalEight.lean",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "13aa41183fdd0bcdd03f9adae7be68f5e10d79fd",
+      "size": 4690,
+      "url": "https://api.github.com/repos/jtraverso/poisson-matchings/git/blobs/13aa41183fdd0bcdd03f9adae7be68f5e10d79fd"
+    },
+    {
+      "path": "formalization/Poisson/PairSwitch.lean",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "0393ab739a3a8c2687e49f91dccdee87cc7803ae",
+      "size": 11729,
+      "url": "https://api.github.com/repos/jtraverso/poisson-matchings/git/blobs/0393ab739a3a8c2687e49f91dccdee87cc7803ae"
+    },
+    {
+      "path": "formalization/Poisson/Pairings.lean",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "d15f4c719aa2370523c1448db3d5f4b09ec8b3f1",
+      "size": 1636,
+      "url": "https://api.github.com/repos/jtraverso/poisson-matchings/git/blobs/d15f4c719aa2370523c1448db3d5f4b09ec8b3f1"
+    },
+    {
+      "path": "formalization/Poisson/PerfectMeans.lean",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "dcab2f2d2deadd13c60ff285e234acc48def2e50",
+      "size": 13326,
+      "url": "https://api.github.com/repos/jtraverso/poisson-matchings/git/blobs/dcab2f2d2deadd13c60ff285e234acc48def2e50"
+    },
+    {
+      "path": "formalization/Poisson/PoissonSmoothing.lean",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "98cb70e3fb0b918e6dd25cf849caf51346fda96c",
+      "size": 5590,
+      "url": "https://api.github.com/repos/jtraverso/poisson-matchings/git/blobs/98cb70e3fb0b918e6dd25cf849caf51346fda96c"
+    },
+    {
+      "path": "formalization/Poisson/PoissonWindow.lean",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "29858d75f9bd66540267074c423bf45c852ae3ac",
+      "size": 9277,
+      "url": "https://api.github.com/repos/jtraverso/poisson-matchings/git/blobs/29858d75f9bd66540267074c423bf45c852ae3ac"
+    },
+    {
+      "path": "formalization/Poisson/Polynomial.lean",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "93e169f1d4d43ac7b86149dd1bdb7f8cd6192704",
+      "size": 2261,
+      "url": "https://api.github.com/repos/jtraverso/poisson-matchings/git/blobs/93e169f1d4d43ac7b86149dd1bdb7f8cd6192704"
+    },
+    {
+      "path": "formalization/Poisson/Precision.lean",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "15142229231818c83bb24621d7b8b40c3bb58768",
+      "size": 5803,
+      "url": "https://api.github.com/repos/jtraverso/poisson-matchings/git/blobs/15142229231818c83bb24621d7b8b40c3bb58768"
+    },
+    {
+      "path": "formalization/Poisson/ProfileCrossing.lean",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "f5973005fd3f3ae4074a8e138ca449e4a9b2d6bb",
+      "size": 3638,
+      "url": "https://api.github.com/repos/jtraverso/poisson-matchings/git/blobs/f5973005fd3f3ae4074a8e138ca449e4a9b2d6bb"
+    },
+    {
+      "path": "formalization/Poisson/QuarterLower.lean",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "418d7df9dc0001b3262eee79f67876fb44520c2e",
+      "size": 10378,
+      "url": "https://api.github.com/repos/jtraverso/poisson-matchings/git/blobs/418d7df9dc0001b3262eee79f67876fb44520c2e"
+    },
+    {
+      "path": "formalization/Poisson/Rank.lean",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "789089b836de900af46d7a05cc0499e5e37efcbb",
+      "size": 8538,
+      "url": "https://api.github.com/repos/jtraverso/poisson-matchings/git/blobs/789089b836de900af46d7a05cc0499e5e37efcbb"
+    },
+    {
+      "path": "formalization/Poisson/RankOptimization.lean",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "ff70b8fc8f68ee788492ba043f0afa7b8433c052",
+      "size": 6429,
+      "url": "https://api.github.com/repos/jtraverso/poisson-matchings/git/blobs/ff70b8fc8f68ee788492ba043f0afa7b8433c052"
+    },
+    {
+      "path": "formalization/Poisson/ReleaseMass.lean",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "fe8d916ccd665f3ca8fe7000edccda06b5b967a0",
+      "size": 8640,
+      "url": "https://api.github.com/repos/jtraverso/poisson-matchings/git/blobs/fe8d916ccd665f3ca8fe7000edccda06b5b967a0"
+    },
+    {
+      "path": "formalization/Poisson/ResidualMass.lean",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "5d77193dce959feed4fba7e3e814f3581c788838",
+      "size": 6273,
+      "url": "https://api.github.com/repos/jtraverso/poisson-matchings/git/blobs/5d77193dce959feed4fba7e3e814f3581c788838"
+    },
+    {
+      "path": "formalization/Poisson/ResidualProfile.lean",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "284f6839c078912eeaf50fa2c7fecd5bb7087b93",
+      "size": 3240,
+      "url": "https://api.github.com/repos/jtraverso/poisson-matchings/git/blobs/284f6839c078912eeaf50fa2c7fecd5bb7087b93"
+    },
+    {
+      "path": "formalization/Poisson/ResidualShape.lean",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "11b8dbfeea671d0493b6f2ffcba5075ccf177cfc",
+      "size": 2170,
+      "url": "https://api.github.com/repos/jtraverso/poisson-matchings/git/blobs/11b8dbfeea671d0493b6f2ffcba5075ccf177cfc"
+    },
+    {
+      "path": "formalization/Poisson/ResidualTuning.lean",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "0d3ef8da73221d69664199983f8525b6ca2efbc6",
+      "size": 4826,
+      "url": "https://api.github.com/repos/jtraverso/poisson-matchings/git/blobs/0d3ef8da73221d69664199983f8525b6ca2efbc6"
+    },
+    {
+      "path": "formalization/Poisson/SharpObstruction.lean",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "62c7ca2b15cf58cc34d77a0f9a831f9b46e92293",
+      "size": 9826,
+      "url": "https://api.github.com/repos/jtraverso/poisson-matchings/git/blobs/62c7ca2b15cf58cc34d77a0f9a831f9b46e92293"
+    },
+    {
+      "path": "formalization/Poisson/SixContact.lean",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "b9f08310f2368a6b6f6265b3f96a86105f7a0eb1",
+      "size": 15596,
+      "url": "https://api.github.com/repos/jtraverso/poisson-matchings/git/blobs/b9f08310f2368a6b6f6265b3f96a86105f7a0eb1"
+    },
+    {
+      "path": "formalization/Poisson/SixCriterion.lean",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "63c028dab7a17dfbacd3e20bdc3843ac3df56725",
+      "size": 16288,
+      "url": "https://api.github.com/repos/jtraverso/poisson-matchings/git/blobs/63c028dab7a17dfbacd3e20bdc3843ac3df56725"
+    },
+    {
+      "path": "formalization/Poisson/SixOptimum.lean",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "7626802ad2d6e1472305933f521c4cebfc41077a",
+      "size": 1458,
+      "url": "https://api.github.com/repos/jtraverso/poisson-matchings/git/blobs/7626802ad2d6e1472305933f521c4cebfc41077a"
+    },
+    {
+      "path": "formalization/Poisson/SixRay.lean",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "675142ac144305b3fcbeeb624e3bf04366c11f24",
+      "size": 286,
+      "url": "https://api.github.com/repos/jtraverso/poisson-matchings/git/blobs/675142ac144305b3fcbeeb624e3bf04366c11f24"
+    },
+    {
+      "path": "formalization/Poisson/SparseTests.lean",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "82cb00457a82b5734a30df845a8e32f2e576213e",
+      "size": 6961,
+      "url": "https://api.github.com/repos/jtraverso/poisson-matchings/git/blobs/82cb00457a82b5734a30df845a8e32f2e576213e"
+    },
+    {
+      "path": "formalization/Poisson/Stationary.lean",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "d7bf7e24403a8ab0343ca55b13f23cab4babe025",
+      "size": 2760,
+      "url": "https://api.github.com/repos/jtraverso/poisson-matchings/git/blobs/d7bf7e24403a8ab0343ca55b13f23cab4babe025"
+    },
+    {
+      "path": "formalization/Poisson/ThinningSupport.lean",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "f7916ad9c669fae256ebd1f849c65b8ad672e735",
+      "size": 9736,
+      "url": "https://api.github.com/repos/jtraverso/poisson-matchings/git/blobs/f7916ad9c669fae256ebd1f849c65b8ad672e735"
+    },
+    {
+      "path": "formalization/Poisson/Threshold.lean",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "ec076c7fc44e3e7b565bc470835d5efa58e12d3b",
+      "size": 7043,
+      "url": "https://api.github.com/repos/jtraverso/poisson-matchings/git/blobs/ec076c7fc44e3e7b565bc470835d5efa58e12d3b"
+    },
+    {
+      "path": "formalization/Poisson/Transport.lean",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "accb8107f7b1fafe8b89677ae781d242b8617d87",
+      "size": 13237,
+      "url": "https://api.github.com/repos/jtraverso/poisson-matchings/git/blobs/accb8107f7b1fafe8b89677ae781d242b8617d87"
+    },
+    {
+      "path": "formalization/Poisson/Transversal.lean",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "f45bb6003c29809f3538988b629802f21aaa8315",
+      "size": 7223,
+      "url": "https://api.github.com/repos/jtraverso/poisson-matchings/git/blobs/f45bb6003c29809f3538988b629802f21aaa8315"
+    },
+    {
+      "path": "formalization/Poisson/UniformEight.lean",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "be752cc6960a0134458ff9afd3724660e56e8fa4",
+      "size": 2044,
+      "url": "https://api.github.com/repos/jtraverso/poisson-matchings/git/blobs/be752cc6960a0134458ff9afd3724660e56e8fa4"
+    },
+    {
+      "path": "formalization/Poisson/UniformPartition.lean",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "7823f8270f4a98c7b726b158c7474dfe96b86a28",
+      "size": 7465,
+      "url": "https://api.github.com/repos/jtraverso/poisson-matchings/git/blobs/7823f8270f4a98c7b726b158c7474dfe96b86a28"
+    },
+    {
+      "path": "formalization/Poisson/VarianceBridge.lean",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "42bcdfa7f2e8f3152cbf49fc01d0252151bb6d0a",
+      "size": 2112,
+      "url": "https://api.github.com/repos/jtraverso/poisson-matchings/git/blobs/42bcdfa7f2e8f3152cbf49fc01d0252151bb6d0a"
+    },
+    {
+      "path": "formalization/Poisson/VarianceMass.lean",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "fe1ee672933ae30bce1459730eda2410f9e3d98a",
+      "size": 4943,
+      "url": "https://api.github.com/repos/jtraverso/poisson-matchings/git/blobs/fe1ee672933ae30bce1459730eda2410f9e3d98a"
+    },
+    {
+      "path": "formalization/README.md",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "9cc5d00f783ead49bbf24ca187930d3ef5a3f8b7",
+      "size": 6486,
+      "url": "https://api.github.com/repos/jtraverso/poisson-matchings/git/blobs/9cc5d00f783ead49bbf24ca187930d3ef5a3f8b7"
+    },
+    {
+      "path": "formalization/REPRODUCE.md",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "555d517110f5e914a64c9bdf94351e33d8ad93db",
+      "size": 3310,
+      "url": "https://api.github.com/repos/jtraverso/poisson-matchings/git/blobs/555d517110f5e914a64c9bdf94351e33d8ad93db"
+    },
+    {
+      "path": "formalization/STABILITY_SUP.md",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "3ee770ef49dc235c07e1e05bfebd00a673c6f903",
+      "size": 8053,
+      "url": "https://api.github.com/repos/jtraverso/poisson-matchings/git/blobs/3ee770ef49dc235c07e1e05bfebd00a673c6f903"
+    },
+    {
+      "path": "formalization/Solution.lean",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "2d762e731d4500ef0cf0db6527f068772787708f",
+      "size": 29,
+      "url": "https://api.github.com/repos/jtraverso/poisson-matchings/git/blobs/2d762e731d4500ef0cf0db6527f068772787708f"
+    },
+    {
+      "path": "formalization/Specification/Bisection.lean",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "d48a5759d2c7584f26547a1b1fe5d1915987fae4",
+      "size": 767,
+      "url": "https://api.github.com/repos/jtraverso/poisson-matchings/git/blobs/d48a5759d2c7584f26547a1b1fe5d1915987fae4"
+    },
+    {
+      "path": "formalization/Specification/LayerProfile.lean",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "c20400656a3bbaf47c49517acb40b4fc8879053e",
+      "size": 574,
+      "url": "https://api.github.com/repos/jtraverso/poisson-matchings/git/blobs/c20400656a3bbaf47c49517acb40b4fc8879053e"
+    },
+    {
+      "path": "formalization/Specification/Ray.lean",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "89a319cd0f643d8aba702419cbbca80a081af472",
+      "size": 254,
+      "url": "https://api.github.com/repos/jtraverso/poisson-matchings/git/blobs/89a319cd0f643d8aba702419cbbca80a081af472"
+    },
+    {
+      "path": "formalization/Specification/SixStationary.lean",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "c635cee6c3b73bd8ccebe5ce075730c47311d458",
+      "size": 300,
+      "url": "https://api.github.com/repos/jtraverso/poisson-matchings/git/blobs/c635cee6c3b73bd8ccebe5ce075730c47311d458"
+    },
+    {
+      "path": "formalization/certificates/certo/certs/eight_deficit_margin.json",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "2f3ff42d1b9a857280bab864af949774ff6294e3",
+      "size": 1522,
+      "url": "https://api.github.com/repos/jtraverso/poisson-matchings/git/blobs/2f3ff42d1b9a857280bab864af949774ff6294e3"
+    },
+    {
+      "path": "formalization/certificates/certo/certs/eight_edge_chord.json",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "d3f0746aced9ba84c88660a539d8d1b6e81536c4",
+      "size": 1880,
+      "url": "https://api.github.com/repos/jtraverso/poisson-matchings/git/blobs/d3f0746aced9ba84c88660a539d8d1b6e81536c4"
+    },
+    {
+      "path": "formalization/certificates/certo/certs/eight_linear.json",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "b6d1ab09913fcae0ee74a784ae2800a44b149738",
+      "size": 1267,
+      "url": "https://api.github.com/repos/jtraverso/poisson-matchings/git/blobs/b6d1ab09913fcae0ee74a784ae2800a44b149738"
+    },
+    {
+      "path": "formalization/certificates/certo/certs/eight_residual_tuned.json",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "9b2cc9d1f8cde2a9951faf00cd75e980fb856fc0",
+      "size": 1502,
+      "url": "https://api.github.com/repos/jtraverso/poisson-matchings/git/blobs/9b2cc9d1f8cde2a9951faf00cd75e980fb856fc0"
+    },
+    {
+      "path": "formalization/certificates/certo/certs/eight_two_secant_high.json",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "f720e9d9bf8d18ba36017ecd5d95feb2a9b662b5",
+      "size": 1517,
+      "url": "https://api.github.com/repos/jtraverso/poisson-matchings/git/blobs/f720e9d9bf8d18ba36017ecd5d95feb2a9b662b5"
+    },
+    {
+      "path": "formalization/certificates/certo/certs/eight_two_secant_low.json",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "48abddfc4f851dd4a5c8206b7312cef1f82e6169",
+      "size": 1519,
+      "url": "https://api.github.com/repos/jtraverso/poisson-matchings/git/blobs/48abddfc4f851dd4a5c8206b7312cef1f82e6169"
+    },
+    {
+      "path": "formalization/certificates/certo/certs/profile_secant.json",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "42a8d160cae7442c650d3ca644ff840280c732d0",
+      "size": 12191,
+      "url": "https://api.github.com/repos/jtraverso/poisson-matchings/git/blobs/42a8d160cae7442c650d3ca644ff840280c732d0"
+    },
+    {
+      "path": "formalization/certificates/certo/certs/three_classes.json",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "b3afe326df523d87fc96496ac6e75a3881361a4b",
+      "size": 4978,
+      "url": "https://api.github.com/repos/jtraverso/poisson-matchings/git/blobs/b3afe326df523d87fc96496ac6e75a3881361a4b"
+    },
+    {
+      "path": "formalization/certificates/certo/replay.py",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "0dd5b253beaf408af7e198f147f2a811bc26d941",
+      "size": 3265,
+      "url": "https://api.github.com/repos/jtraverso/poisson-matchings/git/blobs/0dd5b253beaf408af7e198f147f2a811bc26d941"
+    },
+    {
+      "path": "formalization/certificates/certo/specs/eight_deficit_margin.py",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "f2849bb876029761bbc58b1a2c1277f23ce073b0",
+      "size": 604,
+      "url": "https://api.github.com/repos/jtraverso/poisson-matchings/git/blobs/f2849bb876029761bbc58b1a2c1277f23ce073b0"
+    },
+    {
+      "path": "formalization/certificates/certo/specs/eight_edge_chord.py",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "c0aaab76b7cfe89858bed1954ad7b89ee9bb17fe",
+      "size": 755,
+      "url": "https://api.github.com/repos/jtraverso/poisson-matchings/git/blobs/c0aaab76b7cfe89858bed1954ad7b89ee9bb17fe"
+    },
+    {
+      "path": "formalization/certificates/certo/specs/eight_obstruction.py",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "f3d2be60e8cdda2fc79f70515cb16cf88f82dd03",
+      "size": 212,
+      "url": "https://api.github.com/repos/jtraverso/poisson-matchings/git/blobs/f3d2be60e8cdda2fc79f70515cb16cf88f82dd03"
+    },
+    {
+      "path": "formalization/certificates/certo/specs/eight_residual_tuned.py",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "8391bef3cb2573e93420583c8314c1d7b8994e4e",
+      "size": 658,
+      "url": "https://api.github.com/repos/jtraverso/poisson-matchings/git/blobs/8391bef3cb2573e93420583c8314c1d7b8994e4e"
+    },
+    {
+      "path": "formalization/certificates/certo/specs/eight_two_secant_high.py",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "93889eb7144fcdf94a686681e479f8143b36089c",
+      "size": 828,
+      "url": "https://api.github.com/repos/jtraverso/poisson-matchings/git/blobs/93889eb7144fcdf94a686681e479f8143b36089c"
+    },
+    {
+      "path": "formalization/certificates/certo/specs/eight_two_secant_low.py",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "8ce0c3dc0fb9247d50b995da3141817f18deb6de",
+      "size": 829,
+      "url": "https://api.github.com/repos/jtraverso/poisson-matchings/git/blobs/8ce0c3dc0fb9247d50b995da3141817f18deb6de"
+    },
+    {
+      "path": "formalization/certificates/certo/specs/profile_secant.py",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "e98258f71c31774441eaebce39f711fff8c651d3",
+      "size": 366,
+      "url": "https://api.github.com/repos/jtraverso/poisson-matchings/git/blobs/e98258f71c31774441eaebce39f711fff8c651d3"
+    },
+    {
+      "path": "formalization/certificates/certo/specs/three_classes.py",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "7408ff30188b3342f80d935e3e5cbb36437b77b4",
+      "size": 271,
+      "url": "https://api.github.com/repos/jtraverso/poisson-matchings/git/blobs/7408ff30188b3342f80d935e3e5cbb36437b77b4"
+    },
+    {
+      "path": "formalization/comparator.json",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "7c9bb07275c9d3b9f83e302a40fa78f5607ec6bc",
+      "size": 4611,
+      "url": "https://api.github.com/repos/jtraverso/poisson-matchings/git/blobs/7c9bb07275c9d3b9f83e302a40fa78f5607ec6bc"
+    },
+    {
+      "path": "formalization/formalization.yaml",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "a018669622ba865a0339631d111d173d8573a2b5",
+      "size": 25941,
+      "url": "https://api.github.com/repos/jtraverso/poisson-matchings/git/blobs/a018669622ba865a0339631d111d173d8573a2b5"
+    },
+    {
+      "path": "formalization/lake-manifest.json",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "cc3a50cb8f4a224dbd7ef889f3416b45216656ae",
+      "size": 3554,
+      "url": "https://api.github.com/repos/jtraverso/poisson-matchings/git/blobs/cc3a50cb8f4a224dbd7ef889f3416b45216656ae"
+    },
+    {
+      "path": "formalization/lakefile.toml",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "655601755f2917b4441c8bbfdeb55ea2a36920fd",
+      "size": 503,
+      "url": "https://api.github.com/repos/jtraverso/poisson-matchings/git/blobs/655601755f2917b4441c8bbfdeb55ea2a36920fd"
+    },
+    {
+      "path": "formalization/lean-toolchain",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "f0e00b3338bac0d6f050d9a64e277314a9f7830f",
+      "size": 29,
+      "url": "https://api.github.com/repos/jtraverso/poisson-matchings/git/blobs/f0e00b3338bac0d6f050d9a64e277314a9f7830f"
+    },
+    {
+      "path": "formalization/scripts/check-lean-sources.py",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "5265fd6eca81be3c2ead4388ebe637440cbe1399",
+      "size": 4057,
+      "url": "https://api.github.com/repos/jtraverso/poisson-matchings/git/blobs/5265fd6eca81be3c2ead4388ebe637440cbe1399"
+    },
+    {
+      "path": "formalization/scripts/check_closure.py",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "9d090c496650e00bfcf23c2bb84d2ab16e9b4cf0",
+      "size": 3107,
+      "url": "https://api.github.com/repos/jtraverso/poisson-matchings/git/blobs/9d090c496650e00bfcf23c2bb84d2ab16e9b4cf0"
+    },
+    {
+      "path": "formalization/scripts/check_exchange_table.py",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "1c336e3cfd47af3188cfb2557d8371d9a99c992f",
+      "size": 2588,
+      "url": "https://api.github.com/repos/jtraverso/poisson-matchings/git/blobs/1c336e3cfd47af3188cfb2557d8371d9a99c992f"
+    },
+    {
+      "path": "formalization/scripts/check_final_round.py",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "10f871d0ae51fc14acee58499f78bc6300e0ae40",
+      "size": 6741,
+      "url": "https://api.github.com/repos/jtraverso/poisson-matchings/git/blobs/10f871d0ae51fc14acee58499f78bc6300e0ae40"
+    },
+    {
+      "path": "formalization/scripts/check_note_bisection.py",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "71c9390b84f5667bea6de1cadae02b7a92000e90",
+      "size": 1358,
+      "url": "https://api.github.com/repos/jtraverso/poisson-matchings/git/blobs/71c9390b84f5667bea6de1cadae02b7a92000e90"
+    },
+    {
+      "path": "formalization/scripts/check_sealed.py",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "ac228765cf0d84336d9f54ef936d35a830a2cb0b",
+      "size": 8467,
+      "url": "https://api.github.com/repos/jtraverso/poisson-matchings/git/blobs/ac228765cf0d84336d9f54ef936d35a830a2cb0b"
+    },
+    {
+      "path": "formalization/scripts/offline-comparator-bwrap",
+      "mode": "100755",
+      "type": "blob",
+      "sha": "7b96f67d7725d2e1f24f0c8c14519f82fe888d94",
+      "size": 1067,
+      "url": "https://api.github.com/repos/jtraverso/poisson-matchings/git/blobs/7b96f67d7725d2e1f24f0c8c14519f82fe888d94"
+    },
+    {
+      "path": "formalization/scripts/verificar_optimizacion.py",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "0c4837856e7a74dedbf7e83a4b1d7df1a738ce9c",
+      "size": 7195,
+      "url": "https://api.github.com/repos/jtraverso/poisson-matchings/git/blobs/0c4837856e7a74dedbf7e83a4b1d7df1a738ce9c"
+    },
+    {
+      "path": "formalization/scripts/verificar_umbrales.py",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "d468359a8125fcc9e97a9c151eea316c3e1a3213",
+      "size": 5458,
+      "url": "https://api.github.com/repos/jtraverso/poisson-matchings/git/blobs/d468359a8125fcc9e97a9c151eea316c3e1a3213"
+    },
+    {
+      "path": "formalization/scripts/verify-comparator.sh",
+      "mode": "100755",
+      "type": "blob",
+      "sha": "6b18aba2c6975536350744ae95662a104ee902ef",
+      "size": 2375,
+      "url": "https://api.github.com/repos/jtraverso/poisson-matchings/git/blobs/6b18aba2c6975536350744ae95662a104ee902ef"
+    },
+    {
+      "path": "formalization/supplements/capped/verify.py",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "95795d9872eac243e5d73fe53466a0d8c80cda2b",
+      "size": 2663,
+      "url": "https://api.github.com/repos/jtraverso/poisson-matchings/git/blobs/95795d9872eac243e5d73fe53466a0d8c80cda2b"
+    },
+    {
+      "path": "formalization/supplements/common-mean/README.md",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "66496fb52a3dc9d41e8de7f9847e5dbbb982654d",
+      "size": 7817,
+      "url": "https://api.github.com/repos/jtraverso/poisson-matchings/git/blobs/66496fb52a3dc9d41e8de7f9847e5dbbb982654d"
+    },
+    {
+      "path": "formalization/supplements/common-mean/bisect.py",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "ab5d32780a5da633ba52becbe8f5bdf5136b0812",
+      "size": 2762,
+      "url": "https://api.github.com/repos/jtraverso/poisson-matchings/git/blobs/ab5d32780a5da633ba52becbe8f5bdf5136b0812"
+    },
+    {
+      "path": "formalization/supplements/common-mean/verify.py",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "99fc0580f1bc6f6d80d8210260188a12b97eb8b4",
+      "size": 6613,
+      "url": "https://api.github.com/repos/jtraverso/poisson-matchings/git/blobs/99fc0580f1bc6f6d80d8210260188a12b97eb8b4"
+    },
+    {
+      "path": "formalization/supplements/k6/README.md",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "15a2b41364f8e1bdad31d4fddcbc4699da7024f5",
+      "size": 2465,
+      "url": "https://api.github.com/repos/jtraverso/poisson-matchings/git/blobs/15a2b41364f8e1bdad31d4fddcbc4699da7024f5"
+    },
+    {
+      "path": "formalization/supplements/k6/verify.py",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "5ecba74e09d544c1d2aa24fe41fd229326c33df1",
+      "size": 4990,
+      "url": "https://api.github.com/repos/jtraverso/poisson-matchings/git/blobs/5ecba74e09d544c1d2aa24fe41fd229326c33df1"
+    },
+    {
+      "path": "formalization/verification/appendix-axioms.txt",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "3407f3db7a4bbef6997c6fd13c39326f0b0ff5b7",
+      "size": 3296,
+      "url": "https://api.github.com/repos/jtraverso/poisson-matchings/git/blobs/3407f3db7a4bbef6997c6fd13c39326f0b0ff5b7"
+    },
+    {
+      "path": "formalization/verification/axioms.txt",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "30e645176bc139a7a7361b1e27012c0363fcc5f5",
+      "size": 14257,
+      "url": "https://api.github.com/repos/jtraverso/poisson-matchings/git/blobs/30e645176bc139a7a7361b1e27012c0363fcc5f5"
+    },
+    {
+      "path": "formalization/verification/build.txt",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "b5bda10c41eae3c0bd87ca9d813ab47cb7d2ff37",
+      "size": 797,
+      "url": "https://api.github.com/repos/jtraverso/poisson-matchings/git/blobs/b5bda10c41eae3c0bd87ca9d813ab47cb7d2ff37"
+    },
+    {
+      "path": "formalization/verification/cap-rational.txt",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "e3422fc55d52831a8fa3b5ecf891db044a7e12c4",
+      "size": 117,
+      "url": "https://api.github.com/repos/jtraverso/poisson-matchings/git/blobs/e3422fc55d52831a8fa3b5ecf891db044a7e12c4"
+    },
+    {
+      "path": "formalization/verification/certo.txt",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "4a2adad82fba653aca0e90c4c2fb1f0eb44720bf",
+      "size": 1800,
+      "url": "https://api.github.com/repos/jtraverso/poisson-matchings/git/blobs/4a2adad82fba653aca0e90c4c2fb1f0eb44720bf"
+    },
+    {
+      "path": "formalization/verification/comparator.txt",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "f5518d3569e5a1a1dd3139630e6d2a5f81ac00d6",
+      "size": 2059,
+      "url": "https://api.github.com/repos/jtraverso/poisson-matchings/git/blobs/f5518d3569e5a1a1dd3139630e6d2a5f81ac00d6"
+    },
+    {
+      "path": "formalization/verification/finite-checks.txt",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "465a7cc2b640a7ea01cc3b9f8ab101ed30dd8959",
+      "size": 3231,
+      "url": "https://api.github.com/repos/jtraverso/poisson-matchings/git/blobs/465a7cc2b640a7ea01cc3b9f8ab101ed30dd8959"
+    },
+    {
+      "path": "formalization/verification/k6-rational.txt",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "5547da801c410173f1de9d55ecc96755a1e8f37f",
+      "size": 478,
+      "url": "https://api.github.com/repos/jtraverso/poisson-matchings/git/blobs/5547da801c410173f1de9d55ecc96755a1e8f37f"
+    },
+    {
+      "path": "formalization/verification/sources.sha256",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "2e47b6534497b65403bd9cee5502b984362ca0b5",
+      "size": 12253,
+      "url": "https://api.github.com/repos/jtraverso/poisson-matchings/git/blobs/2e47b6534497b65403bd9cee5502b984362ca0b5"
+    }
+  ]
+}

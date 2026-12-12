@@ -1,0 +1,20 @@
+{
+  "status": "PASS",
+  "exit_code": 0,
+  "warnings": 0,
+  "module": "ContactExponential",
+  "source": "ContactExponential.lean",
+  "source_sha256": "5028aaac9e885d53480c2a1c0bff33b5b7a957f74429873f71058c008c06b495",
+  "command": [
+    "/workspace/scratch/47a7184177c0/paper-iv-freeze-20261212/formal-closure-20261210/runtime/lean-4.35.0-rc3-linux/bin/lean",
+    "-j1",
+    "-DwarningAsError=true",
+    "-o",
+    "/workspace/scratch/47a7184177c0/paper-iv-freeze-20261212/poisson-general-closure/numerical-auxiliary/.build/ContactExponential.olean",
+    "/workspace/scratch/47a7184177c0/paper-iv-freeze-20261212/poisson-general-closure/numerical-auxiliary/ContactExponential.lean"
+  ],
+  "log_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+  "elapsed_seconds": 3.698,
+  "time_utc": "2026-12-12T13:48:42.357246+00:00",
+  "olean_sha256": "b4ca5e2e14351f357e3b201c5824b74b39af37e7f2ff701791a48b74ed1d1d53"
+}

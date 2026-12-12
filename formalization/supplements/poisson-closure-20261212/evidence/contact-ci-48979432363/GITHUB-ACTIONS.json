@@ -1,0 +1,12 @@
+{
+  "repository": "jtraverso/poisson-matchings",
+  "commit": "0fb9369ad6b86a3008717cde9e530c3d651294d5",
+  "branch": "formal/general-contact-20261212",
+  "run_id": 48979432363,
+  "job_id": 150648441257,
+  "conclusion": "success",
+  "artifact_id": 16619302156,
+  "artifact_sha256": "9e5c272ccca32c0c5107bb06084d558ffd65fc8a9fb57bb286a909c05e89ceb5",
+  "url": "https://github.com/jtraverso/poisson-matchings/actions/runs/48979432363",
+  "receipt_sha256": "470ffb9c874986e2b088073733ac2bf1a0156f163487f28d6a63ebebd1578c6b"
+}

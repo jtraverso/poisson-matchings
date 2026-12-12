@@ -1,0 +1,20 @@
+{
+  "status": "PASS",
+  "exit_code": 0,
+  "warnings": 0,
+  "module": "OddHeterogeneous",
+  "source_sha256": "8113d80a5b5b59b9dbc8d0f09733c8774a455837a715607d0a73ee6b173a908d",
+  "command": [
+    "/workspace/scratch/47a7184177c0/paper-iv-freeze-20261212/formal-closure-20261210/runtime/lean-4.35.0-rc3-linux/bin/lean",
+    "-j1",
+    "-DwarningAsError=true",
+    "-o",
+    "/workspace/scratch/47a7184177c0/paper-iv-freeze-20261212/poisson-general-closure/auxiliary/.build/OddHeterogeneous.olean",
+    "/workspace/scratch/47a7184177c0/paper-iv-freeze-20261212/poisson-general-closure/auxiliary/OddHeterogeneous.lean"
+  ],
+  "log": "logs/OddHeterogeneous-attempt-002.log",
+  "log_sha256": "051237810f91ebb3235710149aa77917c65d79bc9085019ff41a1d55e4a4b9b7",
+  "elapsed_seconds": 104.184,
+  "time_utc": "2026-12-12T13:31:38.738215+00:00",
+  "olean_sha256": "48462dc9bebd14f56ae7687a259c6a73188c7659353ae2aa5db34a5c675abe8f"
+}

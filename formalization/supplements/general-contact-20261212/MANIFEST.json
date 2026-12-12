@@ -1,5 +1,5 @@
 {
-  "schema": "poisson-general-contact-package-manifest-v1",
+  "schema": "poisson-supplement-package-files-v1",
   "files": {
     "COVERAGE.md": "27bdc5114cf50da9a63b7c897b05a4d3b3eb64215bb0208a985a6aff49efacdc",
     "README.md": "43795149b989074bc25b6a797fc7b9364c85e50bda7cfd23aa214ac995bbb362",
@@ -30,6 +30,10 @@
     "activity/logs/QuadraticAlgebraicity-attempt-003.log": "3a8761352be16624040c7dcb5a6fae3ca5f69c8204d32807fd38da451944b570",
     "activity/verify_activity.py": "b5b4e237d12cfc8a44c7eac7aa2cb7d068861b4594ca9e2c3c6cb1fc93ff660e",
     "activity/verify_joint.py": "587c8d2491693e422f9de0a445161541415e2bce37b8c6b25d1afb647e60bab3",
+    "evidence/contact-ci-48979432363/GITHUB-ACTIONS.json": "05cd124f1500b8ff4e6bfd066ec8f83ea2aed5a78003c8b699f25a4b3826e3f9",
+    "evidence/contact-ci-48979432363/MODULE-RECEIPTS.json": "9b491fa622d8851bc7f27b9bd812b6fd26822f4075bae640fbd768832fb6abea",
+    "evidence/contact-ci-48979432363/PUBLIC-ENDPOINTS.json": "6c8c6206524a7b0c21219d04eccce17f6e77a9b061fe9f6e1be86a4399b76611",
+    "evidence/contact-ci-48979432363/REBUILD-RECEIPT.json": "470ffb9c874986e2b088073733ac2bf1a0156f163487f28d6a63ebebd1578c6b",
     "pins/lake-manifest.json": "a5387c0963a5a522ac515fd1963b72123f8afbe8f8e218605f5db6f52bf82f69",
     "pins/lean-toolchain": "bc84812c94489d1e3e191baa1dc10d5eb684382d7fe9d2a5ab085e72c1c67e47",
     "rebuild.py": "bcf59f4316f197af13433d283563118510ddc2fb5f76811a176a4cfced6b510e",

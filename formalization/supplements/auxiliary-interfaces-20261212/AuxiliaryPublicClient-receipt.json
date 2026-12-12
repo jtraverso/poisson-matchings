@@ -1,0 +1,20 @@
+{
+  "status": "PASS",
+  "exit_code": 0,
+  "warnings": 0,
+  "module": "AuxiliaryPublicClient",
+  "source_sha256": "7e560599358ca05dfb40617423a0b365ee6a39fc3a4a552c8742ebba757cdd02",
+  "command": [
+    "/workspace/scratch/47a7184177c0/paper-iv-freeze-20261212/formal-closure-20261210/runtime/lean-4.35.0-rc3-linux/bin/lean",
+    "-j1",
+    "-DwarningAsError=true",
+    "-o",
+    "/workspace/scratch/47a7184177c0/paper-iv-freeze-20261212/poisson-general-closure/auxiliary/.build/AuxiliaryPublicClient.olean",
+    "/workspace/scratch/47a7184177c0/paper-iv-freeze-20261212/poisson-general-closure/auxiliary/AuxiliaryPublicClient.lean"
+  ],
+  "log": "logs/AuxiliaryPublicClient-attempt-002.log",
+  "log_sha256": "a8981e8615945883561076c24d6a2beab1ceaf226ca7e6d27a822a581b8f0136",
+  "elapsed_seconds": 250.978,
+  "time_utc": "2026-12-12T13:38:20.641210+00:00",
+  "olean_sha256": "c3f8e9948a107bcecca950798bdb1c571fa9e248bb7a9398fcd4c60d10f28154"
+}

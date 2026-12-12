@@ -1,0 +1,30 @@
+/workspace/scratch/47a7184177c0/paper-iv-freeze-20261212/poisson-general-closure/auxiliary/K5Example.lean:32:50: error: `if_pos` has been deprecated: Use `ite_eq_left` instead
+
+Hint: Replace the deprecated name:
+  i̵f̵_̵p̵o̵s̵i̲t̲e̲_̲e̲q̲_̲l̲e̲f̲t̲
+/workspace/scratch/47a7184177c0/paper-iv-freeze-20261212/poisson-general-closure/auxiliary/K5Example.lean:35:42: error: Tactic `assumption` failed
+
+H : Finset (Block 3 2)
+e f : Block 3 2
+he : e ∈ H
+hf : f ∈ H
+hne : e ≠ f
+hd : blockDisjoint e f
+single : ∀ g ∈ H, inclusionMass rowWeight (oddObserved H) {g} = 1 / 5
+⊢ {e, f} ⊆ H
+/workspace/scratch/47a7184177c0/paper-iv-freeze-20261212/poisson-general-closure/auxiliary/K5Example.lean:44:48: error: `if_pos` has been deprecated: Use `ite_eq_left` instead
+
+Hint: Replace the deprecated name:
+  i̵f̵_̵p̵o̵s̵i̲t̲e̲_̲e̲q̲_̲l̲e̲f̲t̲
+/workspace/scratch/47a7184177c0/paper-iv-freeze-20261212/poisson-general-closure/auxiliary/K5Example.lean:101:49: error: Tactic `decide` failed to reduce
+  @decide (blockDisjoint k5First k5Second) (Classical.propDecidable (blockDisjoint k5First k5Second))
+to `true` or `false`.
+
+After unfolding the instance `Classical.propDecidable`, reduction got stuck at
+  Classical.choice ⋯
+
+Hint: Reduction got stuck on `Classical.choice`, which indicates that a `Decidable` instance is defined using classical reasoning, proving an instance exists rather than giving a concrete construction. The `decide` tactic works by evaluating a decision procedure via reduction, and it cannot make progress with such instances. This can occur due to the `open scoped Classical` command, which enables the instance `Classical.propDecidable`.
+'PoissonRoute.k5_positive_covariance_nonreal_hit_example' depends on axioms: [propext,
+ sorryAx,
+ Classical.choice,
+ Quot.sound]

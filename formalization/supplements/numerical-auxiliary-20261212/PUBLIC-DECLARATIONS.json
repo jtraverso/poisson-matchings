@@ -1,0 +1,587 @@
+[
+  {
+    "module": "IntervalCertificates",
+    "kind": "theorem",
+    "name": "UnifiedPSD.PoissonNumericalAuxiliary.affine_interval"
+  },
+  {
+    "module": "IntervalCertificates",
+    "kind": "theorem",
+    "name": "UnifiedPSD.PoissonNumericalAuxiliary.interval_mul"
+  },
+  {
+    "module": "IntervalCertificates",
+    "kind": "theorem",
+    "name": "UnifiedPSD.PoissonNumericalAuxiliary.interval_abs_le"
+  },
+  {
+    "module": "IntervalCertificates",
+    "kind": "theorem",
+    "name": "UnifiedPSD.PoissonNumericalAuxiliary.exp_double"
+  },
+  {
+    "module": "ContactModels",
+    "kind": "def",
+    "name": "UnifiedPSD.PoissonNumericalAuxiliary.C2"
+  },
+  {
+    "module": "ContactModels",
+    "kind": "def",
+    "name": "UnifiedPSD.PoissonNumericalAuxiliary.C1"
+  },
+  {
+    "module": "ContactModels",
+    "kind": "def",
+    "name": "UnifiedPSD.PoissonNumericalAuxiliary.C0"
+  },
+  {
+    "module": "ContactModels",
+    "kind": "def",
+    "name": "UnifiedPSD.PoissonNumericalAuxiliary.C2t"
+  },
+  {
+    "module": "ContactModels",
+    "kind": "def",
+    "name": "UnifiedPSD.PoissonNumericalAuxiliary.C1t"
+  },
+  {
+    "module": "ContactModels",
+    "kind": "def",
+    "name": "UnifiedPSD.PoissonNumericalAuxiliary.C0t"
+  },
+  {
+    "module": "ContactModels",
+    "kind": "def",
+    "name": "UnifiedPSD.PoissonNumericalAuxiliary.P"
+  },
+  {
+    "module": "ContactModels",
+    "kind": "def",
+    "name": "UnifiedPSD.PoissonNumericalAuxiliary.Pm"
+  },
+  {
+    "module": "ContactModels",
+    "kind": "def",
+    "name": "UnifiedPSD.PoissonNumericalAuxiliary.Pt"
+  },
+  {
+    "module": "ContactModels",
+    "kind": "def",
+    "name": "UnifiedPSD.PoissonNumericalAuxiliary.H"
+  },
+  {
+    "module": "ContactModels",
+    "kind": "def",
+    "name": "UnifiedPSD.PoissonNumericalAuxiliary.Hm"
+  },
+  {
+    "module": "ContactModels",
+    "kind": "def",
+    "name": "UnifiedPSD.PoissonNumericalAuxiliary.Ht"
+  },
+  {
+    "module": "ContactModels",
+    "kind": "def",
+    "name": "UnifiedPSD.PoissonNumericalAuxiliary.A00"
+  },
+  {
+    "module": "ContactModels",
+    "kind": "def",
+    "name": "UnifiedPSD.PoissonNumericalAuxiliary.A01"
+  },
+  {
+    "module": "ContactModels",
+    "kind": "def",
+    "name": "UnifiedPSD.PoissonNumericalAuxiliary.A10"
+  },
+  {
+    "module": "ContactModels",
+    "kind": "def",
+    "name": "UnifiedPSD.PoissonNumericalAuxiliary.A11"
+  },
+  {
+    "module": "ContactModels",
+    "kind": "def",
+    "name": "UnifiedPSD.PoissonNumericalAuxiliary.newtonBox"
+  },
+  {
+    "module": "ContactModels",
+    "kind": "def",
+    "name": "UnifiedPSD.PoissonNumericalAuxiliary.contactBox"
+  },
+  {
+    "module": "ContactModels",
+    "kind": "theorem",
+    "name": "UnifiedPSD.PoissonNumericalAuxiliary.Hm_identity"
+  },
+  {
+    "module": "ContactModels",
+    "kind": "theorem",
+    "name": "UnifiedPSD.PoissonNumericalAuxiliary.stationary_identity"
+  },
+  {
+    "module": "ContactModels",
+    "kind": "theorem",
+    "name": "UnifiedPSD.PoissonNumericalAuxiliary.stationary_derivative_identity"
+  },
+  {
+    "module": "ContactIntervals",
+    "kind": "theorem",
+    "name": "UnifiedPSD.PoissonNumericalAuxiliary.newton_Pm_lt"
+  },
+  {
+    "module": "ContactIntervals",
+    "kind": "theorem",
+    "name": "UnifiedPSD.PoissonNumericalAuxiliary.newton_Pt_gt"
+  },
+  {
+    "module": "ContactIntervals",
+    "kind": "theorem",
+    "name": "UnifiedPSD.PoissonNumericalAuxiliary.A00_bound_rational"
+  },
+  {
+    "module": "ContactIntervals",
+    "kind": "theorem",
+    "name": "UnifiedPSD.PoissonNumericalAuxiliary.A01_bound_rational"
+  },
+  {
+    "module": "ContactIntervals",
+    "kind": "theorem",
+    "name": "UnifiedPSD.PoissonNumericalAuxiliary.A10_bound_rational"
+  },
+  {
+    "module": "ContactIntervals",
+    "kind": "theorem",
+    "name": "UnifiedPSD.PoissonNumericalAuxiliary.A11_bound_rational"
+  },
+  {
+    "module": "ContactDerivatives",
+    "kind": "def",
+    "name": "UnifiedPSD.PoissonNumericalAuxiliary.row"
+  },
+  {
+    "module": "ContactDerivatives",
+    "kind": "theorem",
+    "name": "UnifiedPSD.PoissonNumericalAuxiliary.row_apply"
+  },
+  {
+    "module": "ContactDerivatives",
+    "kind": "theorem",
+    "name": "UnifiedPSD.PoissonNumericalAuxiliary.hasFDerivAt_P"
+  },
+  {
+    "module": "ContactDerivatives",
+    "kind": "theorem",
+    "name": "UnifiedPSD.PoissonNumericalAuxiliary.hasFDerivAt_H"
+  },
+  {
+    "module": "ContactDerivatives",
+    "kind": "theorem",
+    "name": "UnifiedPSD.PoissonNumericalAuxiliary.hasFDerivAt_contact_exp"
+  },
+  {
+    "module": "ContactDerivatives",
+    "kind": "theorem",
+    "name": "UnifiedPSD.PoissonNumericalAuxiliary.hasDerivAt_P_mass"
+  },
+  {
+    "module": "ContactDerivatives",
+    "kind": "theorem",
+    "name": "UnifiedPSD.PoissonNumericalAuxiliary.hasDerivAt_P_activity"
+  },
+  {
+    "module": "ContactExponential",
+    "kind": "theorem",
+    "name": "UnifiedPSD.PoissonNumericalAuxiliary.contact_exp_lower_rational"
+  },
+  {
+    "module": "ContactExponential",
+    "kind": "theorem",
+    "name": "UnifiedPSD.PoissonNumericalAuxiliary.contact_exp_upper_rational"
+  },
+  {
+    "module": "ContactExponential",
+    "kind": "theorem",
+    "name": "UnifiedPSD.PoissonNumericalAuxiliary.contact_exp_bounds"
+  },
+  {
+    "module": "ContactExponential",
+    "kind": "theorem",
+    "name": "UnifiedPSD.PoissonNumericalAuxiliary.contact_jacobian_entries"
+  },
+  {
+    "module": "NewtonBranch",
+    "kind": "def",
+    "name": "UnifiedPSD.PoissonNumericalAuxiliary.discriminant"
+  },
+  {
+    "module": "NewtonBranch",
+    "kind": "def",
+    "name": "UnifiedPSD.PoissonNumericalAuxiliary.massBranch"
+  },
+  {
+    "module": "NewtonBranch",
+    "kind": "def",
+    "name": "UnifiedPSD.PoissonNumericalAuxiliary.contactBranch"
+  },
+  {
+    "module": "NewtonBranch",
+    "kind": "theorem",
+    "name": "UnifiedPSD.PoissonNumericalAuxiliary.newton_rectangle_partials"
+  },
+  {
+    "module": "NewtonBranch",
+    "kind": "theorem",
+    "name": "UnifiedPSD.PoissonNumericalAuxiliary.newton_C2_positive"
+  },
+  {
+    "module": "NewtonBranch",
+    "kind": "theorem",
+    "name": "UnifiedPSD.PoissonNumericalAuxiliary.newton_corner_signs"
+  },
+  {
+    "module": "NewtonBranch",
+    "kind": "theorem",
+    "name": "UnifiedPSD.PoissonNumericalAuxiliary.newton_activity_strictMono"
+  },
+  {
+    "module": "NewtonBranch",
+    "kind": "theorem",
+    "name": "UnifiedPSD.PoissonNumericalAuxiliary.newton_root_exists"
+  },
+  {
+    "module": "NewtonBranch",
+    "kind": "theorem",
+    "name": "UnifiedPSD.PoissonNumericalAuxiliary.newton_smaller_root_formula"
+  },
+  {
+    "module": "NewtonBranch",
+    "kind": "theorem",
+    "name": "UnifiedPSD.PoissonNumericalAuxiliary.newton_branch_spec"
+  },
+  {
+    "module": "NewtonBranch",
+    "kind": "theorem",
+    "name": "UnifiedPSD.PoissonNumericalAuxiliary.massBranch_differentiableAt"
+  },
+  {
+    "module": "NewtonBranch",
+    "kind": "theorem",
+    "name": "UnifiedPSD.PoissonNumericalAuxiliary.rationalized_quadratic_root"
+  },
+  {
+    "module": "NewtonBranch",
+    "kind": "theorem",
+    "name": "UnifiedPSD.PoissonNumericalAuxiliary.massBranch_polynomial"
+  },
+  {
+    "module": "NewtonBranch",
+    "kind": "theorem",
+    "name": "UnifiedPSD.PoissonNumericalAuxiliary.massBranch_hasDerivAt"
+  },
+  {
+    "module": "NewtonBranch",
+    "kind": "theorem",
+    "name": "UnifiedPSD.PoissonNumericalAuxiliary.contactBranch_hasDerivAt"
+  },
+  {
+    "module": "ResidualJacobian",
+    "kind": "def",
+    "name": "UnifiedPSD.PoissonNumericalAuxiliary.matrix2"
+  },
+  {
+    "module": "ResidualJacobian",
+    "kind": "def",
+    "name": "UnifiedPSD.PoissonNumericalAuxiliary.newtonJ"
+  },
+  {
+    "module": "ResidualJacobian",
+    "kind": "def",
+    "name": "UnifiedPSD.PoissonNumericalAuxiliary.contactF"
+  },
+  {
+    "module": "ResidualJacobian",
+    "kind": "def",
+    "name": "UnifiedPSD.PoissonNumericalAuxiliary.residualMap"
+  },
+  {
+    "module": "ResidualJacobian",
+    "kind": "def",
+    "name": "UnifiedPSD.PoissonNumericalAuxiliary.contactDF"
+  },
+  {
+    "module": "ResidualJacobian",
+    "kind": "def",
+    "name": "UnifiedPSD.PoissonNumericalAuxiliary.remainderDF"
+  },
+  {
+    "module": "ResidualJacobian",
+    "kind": "theorem",
+    "name": "UnifiedPSD.PoissonNumericalAuxiliary.hasFDerivAt_contactF"
+  },
+  {
+    "module": "ResidualJacobian",
+    "kind": "theorem",
+    "name": "UnifiedPSD.PoissonNumericalAuxiliary.remainderDF_identity"
+  },
+  {
+    "module": "ResidualJacobian",
+    "kind": "theorem",
+    "name": "UnifiedPSD.PoissonNumericalAuxiliary.hasFDerivAt_residualMap"
+  },
+  {
+    "module": "ResidualJacobian",
+    "kind": "theorem",
+    "name": "UnifiedPSD.PoissonNumericalAuxiliary.row_norm_bound"
+  },
+  {
+    "module": "ResidualJacobian",
+    "kind": "theorem",
+    "name": "UnifiedPSD.PoissonNumericalAuxiliary.matrix2_norm_bound"
+  },
+  {
+    "module": "ResidualJacobian",
+    "kind": "theorem",
+    "name": "UnifiedPSD.PoissonNumericalAuxiliary.remainderDF_norm_bound"
+  },
+  {
+    "module": "ResidualJacobian",
+    "kind": "theorem",
+    "name": "UnifiedPSD.PoissonNumericalAuxiliary.printed_jacobian_bound"
+  },
+  {
+    "module": "ResidualJacobian",
+    "kind": "theorem",
+    "name": "UnifiedPSD.PoissonNumericalAuxiliary.printed_jacobian_sup_bound"
+  },
+  {
+    "module": "ResidualJacobian",
+    "kind": "theorem",
+    "name": "UnifiedPSD.PoissonNumericalAuxiliary.contact_residual_error_bound"
+  },
+  {
+    "module": "CapEnvelopeModels",
+    "kind": "def",
+    "name": "UnifiedPSD.PoissonNumericalAuxiliary.capEnvelope"
+  },
+  {
+    "module": "CapEnvelopeModels",
+    "kind": "def",
+    "name": "UnifiedPSD.PoissonNumericalAuxiliary.capAffine"
+  },
+  {
+    "module": "CapEnvelopeModels",
+    "kind": "def",
+    "name": "UnifiedPSD.PoissonNumericalAuxiliary.capGap"
+  },
+  {
+    "module": "CapEnvelopeModels",
+    "kind": "def",
+    "name": "UnifiedPSD.PoissonNumericalAuxiliary.capEnvelopeOriginal"
+  },
+  {
+    "module": "CapEnvelopeModels",
+    "kind": "def",
+    "name": "UnifiedPSD.PoissonNumericalAuxiliary.capRootLower"
+  },
+  {
+    "module": "CapEnvelopeModels",
+    "kind": "def",
+    "name": "UnifiedPSD.PoissonNumericalAuxiliary.capRootUpper"
+  },
+  {
+    "module": "CapEnvelopeModels",
+    "kind": "def",
+    "name": "UnifiedPSD.PoissonNumericalAuxiliary.capRootRounded"
+  },
+  {
+    "module": "CapEnvelopeModels",
+    "kind": "theorem",
+    "name": "UnifiedPSD.PoissonNumericalAuxiliary.exp_square_enclosure"
+  },
+  {
+    "module": "CapEnvelopeModels",
+    "kind": "theorem",
+    "name": "UnifiedPSD.PoissonNumericalAuxiliary.capEnvelope_identity"
+  },
+  {
+    "module": "CapEnvelopeCertificates",
+    "kind": "theorem",
+    "name": "UnifiedPSD.PoissonNumericalAuxiliary.cap_exp_0"
+  },
+  {
+    "module": "CapEnvelopeCertificates",
+    "kind": "theorem",
+    "name": "UnifiedPSD.PoissonNumericalAuxiliary.cap_exp_1"
+  },
+  {
+    "module": "CapEnvelopeCertificates",
+    "kind": "theorem",
+    "name": "UnifiedPSD.PoissonNumericalAuxiliary.cap_exp_2"
+  },
+  {
+    "module": "CapEnvelopeCertificates",
+    "kind": "theorem",
+    "name": "UnifiedPSD.PoissonNumericalAuxiliary.cap_exp_3"
+  },
+  {
+    "module": "CapEnvelopeCertificates",
+    "kind": "theorem",
+    "name": "UnifiedPSD.PoissonNumericalAuxiliary.cap_exp_4"
+  },
+  {
+    "module": "CapEnvelopeCertificates",
+    "kind": "theorem",
+    "name": "UnifiedPSD.PoissonNumericalAuxiliary.cap_exp_5"
+  },
+  {
+    "module": "CapEnvelopeCertificates",
+    "kind": "theorem",
+    "name": "UnifiedPSD.PoissonNumericalAuxiliary.cap_exp_6"
+  },
+  {
+    "module": "CapEnvelopeCertificates",
+    "kind": "theorem",
+    "name": "UnifiedPSD.PoissonNumericalAuxiliary.cap_exp_7"
+  },
+  {
+    "module": "CapEnvelopeCertificates",
+    "kind": "theorem",
+    "name": "UnifiedPSD.PoissonNumericalAuxiliary.cap_exp_8"
+  },
+  {
+    "module": "CapEnvelopeCertificates",
+    "kind": "theorem",
+    "name": "UnifiedPSD.PoissonNumericalAuxiliary.cap_exp_9"
+  },
+  {
+    "module": "CapEnvelopeCertificates",
+    "kind": "theorem",
+    "name": "UnifiedPSD.PoissonNumericalAuxiliary.cap_exp_10"
+  },
+  {
+    "module": "CapEnvelopeCertificates",
+    "kind": "theorem",
+    "name": "UnifiedPSD.PoissonNumericalAuxiliary.cap_exp_11"
+  },
+  {
+    "module": "CapEnvelopeCertificates",
+    "kind": "theorem",
+    "name": "UnifiedPSD.PoissonNumericalAuxiliary.cap_lower_certificate"
+  },
+  {
+    "module": "CapEnvelopeCertificates",
+    "kind": "theorem",
+    "name": "UnifiedPSD.PoissonNumericalAuxiliary.cap_upper_certificate"
+  },
+  {
+    "module": "CapEnvelopeCertificates",
+    "kind": "theorem",
+    "name": "UnifiedPSD.PoissonNumericalAuxiliary.cap_margin_certificate"
+  },
+  {
+    "module": "CapEnvelopeCertificates",
+    "kind": "theorem",
+    "name": "UnifiedPSD.PoissonNumericalAuxiliary.cap_exponential_coarse_bound"
+  },
+  {
+    "module": "CapEnvelopeRoot",
+    "kind": "def",
+    "name": "UnifiedPSD.PoissonNumericalAuxiliary.capEnvelopeSlope"
+  },
+  {
+    "module": "CapEnvelopeRoot",
+    "kind": "theorem",
+    "name": "UnifiedPSD.PoissonNumericalAuxiliary.hasDerivAt_capEnvelope"
+  },
+  {
+    "module": "CapEnvelopeRoot",
+    "kind": "theorem",
+    "name": "UnifiedPSD.PoissonNumericalAuxiliary.hasDerivAt_capGap"
+  },
+  {
+    "module": "CapEnvelopeRoot",
+    "kind": "theorem",
+    "name": "UnifiedPSD.PoissonNumericalAuxiliary.capEnvelopeSlope_bound"
+  },
+  {
+    "module": "CapEnvelopeRoot",
+    "kind": "theorem",
+    "name": "UnifiedPSD.PoissonNumericalAuxiliary.capGap_strictMono"
+  },
+  {
+    "module": "CapEnvelopeRoot",
+    "kind": "theorem",
+    "name": "UnifiedPSD.PoissonNumericalAuxiliary.cap_envelope_unique_root"
+  },
+  {
+    "module": "CapEnvelopeRoot",
+    "kind": "theorem",
+    "name": "UnifiedPSD.PoissonNumericalAuxiliary.cap_root_printed_precision"
+  },
+  {
+    "module": "CapEnvelopeRoot",
+    "kind": "theorem",
+    "name": "UnifiedPSD.PoissonNumericalAuxiliary.cap_rational_printed_margin"
+  },
+  {
+    "module": "QuarticMargins",
+    "kind": "def",
+    "name": "UnifiedPSD.PoissonNumericalAuxiliary.quarticMassLower"
+  },
+  {
+    "module": "QuarticMargins",
+    "kind": "def",
+    "name": "UnifiedPSD.PoissonNumericalAuxiliary.quarticMassUpper"
+  },
+  {
+    "module": "QuarticMargins",
+    "kind": "def",
+    "name": "UnifiedPSD.PoissonNumericalAuxiliary.quarticTimeLower"
+  },
+  {
+    "module": "QuarticMargins",
+    "kind": "def",
+    "name": "UnifiedPSD.PoissonNumericalAuxiliary.quarticTimeUpper"
+  },
+  {
+    "module": "QuarticMargins",
+    "kind": "def",
+    "name": "UnifiedPSD.PoissonNumericalAuxiliary.quarticDyadic32"
+  },
+  {
+    "module": "QuarticMargins",
+    "kind": "def",
+    "name": "UnifiedPSD.PoissonNumericalAuxiliary.geometricTaylor20"
+  },
+  {
+    "module": "QuarticMargins",
+    "kind": "theorem",
+    "name": "UnifiedPSD.PoissonNumericalAuxiliary.quartic_dyadic32_lower_bracket"
+  },
+  {
+    "module": "QuarticMargins",
+    "kind": "theorem",
+    "name": "UnifiedPSD.PoissonNumericalAuxiliary.quartic_dyadic32_upper_bracket"
+  },
+  {
+    "module": "QuarticMargins",
+    "kind": "theorem",
+    "name": "UnifiedPSD.PoissonNumericalAuxiliary.quartic_dyadic32_width"
+  },
+  {
+    "module": "QuarticMargins",
+    "kind": "theorem",
+    "name": "UnifiedPSD.PoissonNumericalAuxiliary.quartic_printed_lower_margin"
+  },
+  {
+    "module": "QuarticMargins",
+    "kind": "theorem",
+    "name": "UnifiedPSD.PoissonNumericalAuxiliary.quartic_printed_upper_margin"
+  },
+  {
+    "module": "ContactResidualWitness",
+    "kind": "theorem",
+    "name": "UnifiedPSD.PoissonNumericalAuxiliary.exists_optimal_contact_residual_certificate"
+  }
+]
