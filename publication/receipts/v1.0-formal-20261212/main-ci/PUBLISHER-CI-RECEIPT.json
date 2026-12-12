@@ -1,0 +1,27 @@
+{
+  "schema": "poisson-publisher-ci-receipt-v1",
+  "status": "PASS",
+  "run_id": 48990423770,
+  "job_id": 150687023760,
+  "head_sha": "42025ff7c704440556e82a973fd85de2af0e09cb",
+  "conclusion": "success",
+  "publisher_report": {
+    "status": "PUBLISHED_VERIFIED",
+    "tag": "v1.0-formal-20261212",
+    "commit": "42025ff7c704440556e82a973fd85de2af0e09cb",
+    "url": "https://github.com/jtraverso/poisson-matchings/releases/tag/v1.0-formal-20261212",
+    "assets": {
+      "SHA256SUMS": "96c97ee1c206f6cef2ae019505a6746f8b8c422f7630913bead7f1c58692b13e",
+      "poisson-companion-20261212-en.pdf": "ce071663a23844f8b3e06edfa79b3dcd3dc5a57e25a16d94dc59b4a5c8e11b42",
+      "poisson-companion-20261212-es.pdf": "1e622fade6589c385b96160e33766503db02fbf5e1316ebceacf266217541b95",
+      "poisson-matchings-en.pdf": "55119419e1910581f13ff85ab362b75eba175d67c28eb98f2f882b95478d51d3",
+      "poisson-matchings-es.pdf": "bbe72d17215498dd3bbd625e602e7a6df7a1aa2136b9ffba3bb596e1a3547c45",
+      "poisson-matchings-formal-complete-20261212.zip": "7b39d57e581728634e77751d4eed1cbe664e1d2131962e8251c2360a3939b2a8",
+      "poisson-matchings-preprint-1.0-formal-20261212.zip": "d34a74f778c9cc7b7891c1952fa3d1fff8130fd574d635495ecb2e2a370382b2",
+      "poisson-matchings-preprint-1.0-formal-20261212.zip.sha256": "77379afe9ff714cf288651b6529cac2ba5e6c07ba0fbad4fe962854202192a4d"
+    }
+  },
+  "complete_job_log": "publish-job-150687023760.log",
+  "complete_job_log_sha256": "7653ddcbd752d1579b89ebfa02c5e4282ba5395eb2f176e9ab9cef8a0095a7dc",
+  "scope": "Observed successful publisher job and its PUBLISHED_VERIFIED report; no publication action was performed by the monitoring agent."
+}

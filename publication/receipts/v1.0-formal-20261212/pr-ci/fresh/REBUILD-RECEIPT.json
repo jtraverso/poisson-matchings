@@ -1,0 +1,177 @@
+{
+  "schema": "poisson-self-contained-rebuild-v1",
+  "status": "PASS",
+  "source_manifest_sha256": "1a291047fd499f3e0431da10e99b881d97fe0ed5ee8af4687576ac5f4729d57c",
+  "rebuild_script_sha256": "48f2ae6d32fef948d51d092b29a8f7ebb97c41464235dd16b1bfb2362ea6ed77",
+  "original_repository": "jtraverso/poisson-matchings",
+  "original_commit": "b36f9d30eed01e28f190079b8a2dd646171d9695",
+  "paper_iv_repository": "jtraverso/lovasz-theta",
+  "paper_iv_source_commit": "6b69e4838e5e7d8d45680404d9a174fc4eefe6a1",
+  "lean_version": "Lean (version 4.35.0-rc3, x86_64-unknown-linux-gnu, commit 470d5ce1400764999581fd26d5d72b00d990b0f4, Release)",
+  "lean_binary_sha256": "bf8d54e4714cc4b03d3f6bb34c83b7202b87e49c8bfcbff6895c085bb90ceb38",
+  "mathlib_commit": "c55e6e786f49471c72fbddbec5415808896aec1e",
+  "environment_identity_sha256": "c249ebb12c8b8f55ba4e4c63ca43b73ca2cbf4e1011102fa141c43821f60bf66",
+  "dependency_revisions": {
+    "mathlib": "c55e6e786f49471c72fbddbec5415808896aec1e",
+    "plausible": "fb13df72ecefd8ddbf9291021d7f33a8673eb57b",
+    "LeanSearchClient": "29ff470276c725ae01505d55b17148c18fc7dfd3",
+    "importGraph": "7e81a29bda33a6b257bd37557a6aa6aebe175d96",
+    "proofwidgets": "c643bbb3c24f8a25f9c14e3a6b1ceb13d01f3de1",
+    "aesop": "a90fbf7b02ff06a0deebf74088dff9e5fe02c9ea",
+    "Qq": "37b0ba0b26109cf9f9c541f0f9557e50cfa1a3b9",
+    "batteries": "3b7c8101932390d60e92a3f3d917901d5b5a773b",
+    "Cli": "843844fa601dd56767b1eb22b7ada5b64d5e567a"
+  },
+  "source_modules": 174,
+  "source_modules_freshly_compiled": 174,
+  "source_a_modules_reused": 0,
+  "source_modules_reused_from_this_output": 0,
+  "all_sources_compiled_in_this_output": true,
+  "generated_verification_modules": [
+    "PoissonSupplementKernelExport",
+    "PoissonSupplementPublicClient",
+    "PoissonSupplementNamedClient"
+  ],
+  "mathematics_modules_in_census": 155,
+  "kernel_declarations": 3049,
+  "kernel_theorems": 2567,
+  "kernel_proofs": 2571,
+  "public_proofs": 1535,
+  "public_theorems": 1535,
+  "named_endpoints": 310,
+  "components": {
+    "activity": {
+      "status": "PASS",
+      "receipt_sha256": "f760c32235dc5ee2f58f4c5205342079cf2fe141e3701c43615bf8451f59119f",
+      "public_declarations": 12,
+      "public_theorems": 11,
+      "public_definitions": 1,
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ]
+    },
+    "uniqueness": {
+      "status": "PASS",
+      "receipt_sha256": "14870305c03274d27e54075e4b9a3bcc9a6c164940041f7a035d0c6bea4a171f",
+      "public_declarations": 28,
+      "public_theorems": 25,
+      "public_definitions": 3,
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ]
+    },
+    "joint": {
+      "status": "PASS",
+      "receipt_sha256": "ee46d372a91fd2febe747447aa8c6aa76480abe537cd99da19d61ab63a104a90",
+      "public_declarations": 1,
+      "public_theorems": 1,
+      "public_definitions": 0,
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ]
+    },
+    "printed_precision": {
+      "status": "PASS",
+      "receipt_sha256": "10d53580e97583c299a5d04ee90e54c33d5be095d643dde4cce21672efa3f878",
+      "public_declarations": 51,
+      "public_theorems": 23,
+      "public_definitions": 28,
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ]
+    },
+    "auxiliary": {
+      "status": "PASS",
+      "receipt_sha256": "520fda62833331df895f18092b9a82fce3bc89d48c1b8aa98230bc2335e0be5e",
+      "public_declarations": 17,
+      "public_theorems": 13,
+      "public_definitions": 4,
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ]
+    },
+    "numerical_auxiliary": {
+      "status": "PASS",
+      "receipt_sha256": "074de7bc9fab4bdb58e8a00a680a6a92b677d525a5c1b82e0dedef1074191312",
+      "public_declarations": 117,
+      "public_theorems": 75,
+      "public_definitions": 42,
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ]
+    },
+    "cap_profile_bridge": {
+      "status": "PASS",
+      "receipt_sha256": "ece1945f683cbedd2b2db09c59cab9d2c1d8ed745fb76466bd4abac8badd5580",
+      "public_declarations": 2,
+      "public_theorems": 2,
+      "public_definitions": 0,
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ]
+    },
+    "sign_precision": {
+      "status": "PASS",
+      "receipt_sha256": "d4fa9229602a3f40974a9f327e64b38e56ca8584453fca783567f6b58c55e336",
+      "public_declarations": 18,
+      "public_theorems": 15,
+      "public_definitions": 3,
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ]
+    },
+    "manuscript_interfaces": {
+      "status": "PASS",
+      "receipt_sha256": "14bde2d157d8ab67f2f969075a65acfae1f96b5cd04be81bb3ffcce5dfaa6302",
+      "public_declarations": 13,
+      "public_theorems": 12,
+      "public_definitions": 1,
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ]
+    },
+    "k6_wide_signs": {
+      "status": "PASS",
+      "receipt_sha256": "81413d719e2b48cfe5ff16e9cee3cccb569b8e1344fb7a2ee9dbde4d4c63bbe1",
+      "public_declarations": 11,
+      "public_theorems": 10,
+      "public_definitions": 1,
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ]
+    }
+  },
+  "axioms": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "public_module": "PoissonFormalSupplement",
+  "pending_claims": [],
+  "kernel_catalog_sha256": "b31e01dd89f6c3505d7fb42b4365c899331e795e5c880125266922f02d7ed355",
+  "public_proof_input_sha256": "3042857f72e3c23e4a5005ae97a7cb4fce849746a0154cff0c0bde1210f1a17c",
+  "named_endpoint_catalog_sha256": "21bb4fc69b17ea24b18e82b98a0cc7eef07930e0b7b4d17a7d0cdcb7aaa7f839",
+  "module_receipts_sha256": "9af3f44a76d910286e51f59830dbe2cb22b4c50b45ac4576e6057db4fae1e840",
+  "build_mode": "fresh_source_compilation",
+  "manuscript_export_receipt_sha256": "116930205a85ce3b318946098e9a9c301085750a38bc27d62c995e741187bb09"
+}

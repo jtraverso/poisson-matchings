@@ -1,0 +1,12 @@
+{
+  "status": "PASS",
+  "head_sha": "42025ff7c704440556e82a973fd85de2af0e09cb",
+  "formal_run": 48990423770,
+  "strict_rebuild": "success",
+  "publisher": "success",
+  "publisher_reported_status": "PUBLISHED_VERIFIED",
+  "assets": 8,
+  "legacy_run": 48990423752,
+  "legacy_conclusion": "success",
+  "fresh_artifact_zip": "fresh-main-artifacts-48990423770.zip"
+}

@@ -1,0 +1,175 @@
+﻿2026-12-12T15:27:49.6058385Z Current runner version: '2.338.2'
+2026-12-12T15:27:49.6089948Z ##[group]Runner Image Provisioner
+2026-12-12T15:27:49.6091426Z Hosted Compute Agent
+2026-12-12T15:27:49.6092399Z Version: 20261111.635
+2026-12-12T15:27:49.6093468Z Commit: b8a594ea514ff44cadb5342986c68b1eac6e22ed
+2026-12-12T15:27:49.6094782Z Build Date: 2026-11-11T01:49:01Z
+2026-12-12T15:27:49.6095891Z Worker ID: {f2b6eda1-8bb0-4852-a47d-691e2638b5bb}
+2026-12-12T15:27:49.6097767Z Region: westus
+2026-12-12T15:27:49.6099177Z Cloud: Azure
+2026-12-12T15:27:49.6100128Z ##[endgroup]
+2026-12-12T15:27:49.6102227Z ##[group]Operating System
+2026-12-12T15:27:49.6103210Z Ubuntu
+2026-12-12T15:27:49.6104114Z 24.04.5
+2026-12-12T15:27:49.6104936Z LTS
+2026-12-12T15:27:49.6105473Z ##[endgroup]
+2026-12-12T15:27:49.6106166Z ##[group]Runner Image
+2026-12-12T15:27:49.6107199Z Image: ubuntu-24.04
+2026-12-12T15:27:49.6107864Z Version: 20261129.29.1
+2026-12-12T15:27:49.6109477Z Included Software: https://github.com/actions/runner-images/blob/ubuntu24/20261129.29/images/ubuntu/Ubuntu2404-Readme.md
+2026-12-12T15:27:49.6111427Z Image Release: https://github.com/actions/runner-images/releases/tag/ubuntu24%2F20261129.29
+2026-12-12T15:27:49.6112922Z ##[endgroup]
+2026-12-12T15:27:49.6114123Z ##[group]GITHUB_TOKEN Permissions
+2026-12-12T15:27:49.6116063Z Contents: write
+2026-12-12T15:27:49.6116907Z Metadata: read
+2026-12-12T15:27:49.6117540Z ##[endgroup]
+2026-12-12T15:27:49.6120402Z Secret source: Actions
+2026-12-12T15:27:49.6121499Z Cache mode: write
+2026-12-12T15:27:49.6122184Z Prepare workflow directory
+2026-12-12T15:27:49.6659082Z Prepare all required actions
+2026-12-12T15:27:49.6714327Z Getting action download info
+2026-12-12T15:27:50.1084868Z Download action repository 'actions/checkout@11d5960a326750d5838078e36cf38b85af677262' (SHA:11d5960a326750d5838078e36cf38b85af677262)
+2026-12-12T15:27:50.3690278Z Complete job name: publish
+2026-12-12T15:27:50.4568915Z ##[group]Run actions/checkout@11d5960a326750d5838078e36cf38b85af677262
+2026-12-12T15:27:50.4570050Z with:
+2026-12-12T15:27:50.4570543Z   persist-credentials: false
+2026-12-12T15:27:50.4571115Z   repository: jtraverso/poisson-matchings
+2026-12-12T15:27:50.4575313Z   token: ***
+2026-12-12T15:27:50.4575776Z   ssh-strict: true
+2026-12-12T15:27:50.4576237Z   ssh-user: git
+2026-12-12T15:27:50.4576676Z   clean: true
+2026-12-12T15:27:50.4577149Z   sparse-checkout-cone-mode: true
+2026-12-12T15:27:50.4577714Z   fetch-depth: 1
+2026-12-12T15:27:50.4578331Z   fetch-tags: false
+2026-12-12T15:27:50.4578826Z   show-progress: true
+2026-12-12T15:27:50.4579304Z   lfs: false
+2026-12-12T15:27:50.4579761Z   submodules: false
+2026-12-12T15:27:50.4580243Z   set-safe-directory: true
+2026-12-12T15:27:50.4580879Z   allow-unsafe-pr-checkout: false
+2026-12-12T15:27:50.4581773Z env:
+2026-12-12T15:27:50.4582372Z   SOURCE: formalization/supplements/poisson-closure-20261212
+2026-12-12T15:27:50.4583211Z   RELEASE: publication/preprint-1.0-formal-20261212
+2026-12-12T15:27:50.4583902Z   PYTHONDONTWRITEBYTECODE: 1
+2026-12-12T15:27:50.4584432Z ##[endgroup]
+2026-12-12T15:27:50.7343123Z Syncing repository: jtraverso/poisson-matchings
+2026-12-12T15:27:50.7344947Z ##[group]Getting Git version info
+2026-12-12T15:27:50.7345801Z Working directory is '/home/runner/work/poisson-matchings/poisson-matchings'
+2026-12-12T15:27:50.7346993Z [command]/usr/bin/git version
+2026-12-12T15:27:50.7445975Z git version 2.56.1
+2026-12-12T15:27:50.7469243Z ##[endgroup]
+2026-12-12T15:27:50.7485791Z Temporarily overriding HOME='/home/runner/work/_temp/0230b76e-13c7-41aa-a01b-7094042836dc' before making global git config changes
+2026-12-12T15:27:50.7488458Z Adding repository directory to the temporary git global config as a safe directory
+2026-12-12T15:27:50.7492068Z [command]/usr/bin/git config --global --add safe.directory /home/runner/work/poisson-matchings/poisson-matchings
+2026-12-12T15:27:50.7545897Z Deleting the contents of '/home/runner/work/poisson-matchings/poisson-matchings'
+2026-12-12T15:27:50.7550632Z ##[group]Initializing the repository
+2026-12-12T15:27:50.7556048Z [command]/usr/bin/git init /home/runner/work/poisson-matchings/poisson-matchings
+2026-12-12T15:27:50.7694760Z hint: Using 'master' as the name for the initial branch. This default branch name
+2026-12-12T15:27:50.7696607Z hint: will change to "main" in Git 3.0. To configure the initial branch name
+2026-12-12T15:27:50.7698382Z hint: to use in all of your new repositories, which will suppress this warning,
+2026-12-12T15:27:50.7699683Z hint: call:
+2026-12-12T15:27:50.7700413Z hint:
+2026-12-12T15:27:50.7701314Z hint: 	git config --global init.defaultBranch <name>
+2026-12-12T15:27:50.7702352Z hint:
+2026-12-12T15:27:50.7703350Z hint: Names commonly chosen instead of 'master' are 'main', 'trunk' and
+2026-12-12T15:27:50.7705086Z hint: 'development'. The just-created branch can be renamed via this command:
+2026-12-12T15:27:50.7706357Z hint:
+2026-12-12T15:27:50.7707046Z hint: 	git branch -m <name>
+2026-12-12T15:27:50.7707812Z hint:
+2026-12-12T15:27:50.7709057Z hint: Disable this message with "git config set advice.defaultBranchName false"
+2026-12-12T15:27:50.7712154Z Initialized empty Git repository in /home/runner/work/poisson-matchings/poisson-matchings/.git/
+2026-12-12T15:27:50.7723017Z [command]/usr/bin/git remote add origin https://github.com/jtraverso/poisson-matchings
+2026-12-12T15:27:50.7803843Z ##[endgroup]
+2026-12-12T15:27:50.7805235Z ##[group]Disabling automatic garbage collection
+2026-12-12T15:27:50.7807723Z [command]/usr/bin/git config --local gc.auto 0
+2026-12-12T15:27:50.7844216Z ##[endgroup]
+2026-12-12T15:27:50.7845403Z ##[group]Setting up auth
+2026-12-12T15:27:50.7851515Z [command]/usr/bin/git config --local --name-only --get-regexp core\.sshCommand
+2026-12-12T15:27:50.7890595Z [command]/usr/bin/git submodule foreach --recursive sh -c "git config --local --name-only --get-regexp 'core\.sshCommand' && git config --local --unset-all 'core.sshCommand' || :"
+2026-12-12T15:27:50.8320097Z [command]/usr/bin/git config --local --name-only --get-regexp http\.https\:\/\/github\.com\/\.extraheader
+2026-12-12T15:27:50.8373345Z [command]/usr/bin/git submodule foreach --recursive sh -c "git config --local --name-only --get-regexp 'http\.https\:\/\/github\.com\/\.extraheader' && git config --local --unset-all 'http.https://github.com/.extraheader' || :"
+2026-12-12T15:27:50.8630444Z [command]/usr/bin/git config --local --name-only --get-regexp ^includeIf\.gitdir:
+2026-12-12T15:27:50.8683277Z [command]/usr/bin/git submodule foreach --recursive git config --local --show-origin --name-only --get-regexp remote.origin.url
+2026-12-12T15:27:50.8934184Z [command]/usr/bin/git config --local http.https://github.com/.extraheader AUTHORIZATION: basic ***
+2026-12-12T15:27:50.8985505Z ##[endgroup]
+2026-12-12T15:27:50.9001509Z ##[group]Fetching the repository
+2026-12-12T15:27:50.9003658Z [command]/usr/bin/git -c protocol.version=2 fetch --no-tags --prune --no-recurse-submodules --depth=1 origin +42025ff7c704440556e82a973fd85de2af0e09cb:refs/remotes/origin/main
+2026-12-12T15:27:52.3173304Z From https://github.com/jtraverso/poisson-matchings
+2026-12-12T15:27:52.3175322Z  * [new ref]         42025ff7c704440556e82a973fd85de2af0e09cb -> origin/main
+2026-12-12T15:27:52.3201174Z ##[endgroup]
+2026-12-12T15:27:52.3203168Z ##[group]Determining the checkout info
+2026-12-12T15:27:52.3205335Z ##[endgroup]
+2026-12-12T15:27:52.3206600Z [command]/usr/bin/git sparse-checkout disable
+2026-12-12T15:27:52.3281297Z [command]/usr/bin/git config --local --unset-all extensions.worktreeConfig
+2026-12-12T15:27:52.3336219Z ##[group]Checking out the ref
+2026-12-12T15:27:52.3340275Z [command]/usr/bin/git checkout --progress --force -B main refs/remotes/origin/main
+2026-12-12T15:27:52.4451320Z Switched to a new branch 'main'
+2026-12-12T15:27:52.4456999Z branch 'main' set up to track 'origin/main'.
+2026-12-12T15:27:52.4473677Z ##[endgroup]
+2026-12-12T15:27:52.4527357Z [command]/usr/bin/git log -1 --format=%H
+2026-12-12T15:27:52.4562356Z 42025ff7c704440556e82a973fd85de2af0e09cb
+2026-12-12T15:27:52.4572567Z ##[group]Removing auth
+2026-12-12T15:27:52.4575879Z [command]/usr/bin/git config --local --name-only --get-regexp core\.sshCommand
+2026-12-12T15:27:52.4616385Z [command]/usr/bin/git submodule foreach --recursive sh -c "git config --local --name-only --get-regexp 'core\.sshCommand' && git config --local --unset-all 'core.sshCommand' || :"
+2026-12-12T15:27:52.4858524Z [command]/usr/bin/git config --local --name-only --get-regexp http\.https\:\/\/github\.com\/\.extraheader
+2026-12-12T15:27:52.4896728Z http.https://github.com/.extraheader
+2026-12-12T15:27:52.4910062Z [command]/usr/bin/git config --local --unset-all http.https://github.com/.extraheader
+2026-12-12T15:27:52.4955665Z [command]/usr/bin/git submodule foreach --recursive sh -c "git config --local --name-only --get-regexp 'http\.https\:\/\/github\.com\/\.extraheader' && git config --local --unset-all 'http.https://github.com/.extraheader' || :"
+2026-12-12T15:27:52.5197689Z [command]/usr/bin/git config --local --name-only --get-regexp ^includeIf\.gitdir:
+2026-12-12T15:27:52.5237929Z [command]/usr/bin/git submodule foreach --recursive git config --local --show-origin --name-only --get-regexp remote.origin.url
+2026-12-12T15:27:52.5479911Z ##[endgroup]
+2026-12-12T15:27:52.5750278Z ##[group]Run python3 .github/scripts/prepare-poisson-formal-assets.py --dest "$RUNNER_TEMP/assets"
+2026-12-12T15:27:52.5753319Z [36;1mpython3 .github/scripts/prepare-poisson-formal-assets.py --dest "$RUNNER_TEMP/assets"[0m
+2026-12-12T15:27:52.5803252Z shell: /usr/bin/bash -e {0}
+2026-12-12T15:27:52.5804440Z env:
+2026-12-12T15:27:52.5805791Z   SOURCE: formalization/supplements/poisson-closure-20261212
+2026-12-12T15:27:52.5807669Z   RELEASE: publication/preprint-1.0-formal-20261212
+2026-12-12T15:27:52.5809519Z   PYTHONDONTWRITEBYTECODE: 1
+2026-12-12T15:27:52.5810778Z ##[endgroup]
+2026-12-12T15:27:52.7779373Z {
+2026-12-12T15:27:52.7781107Z   "status": "PASS_RELEASE_ASSETS",
+2026-12-12T15:27:52.7782962Z   "tag": "v1.0-formal-20261212",
+2026-12-12T15:27:52.7784655Z   "assets": 8,
+2026-12-12T15:27:52.7786147Z   "formal_source_members": 438,
+2026-12-12T15:27:52.7787884Z   "distribution_members": 82,
+2026-12-12T15:27:52.7790480Z   "source_anchor_commit": "7ffd3552e3817d5531866b7764c6a5310d344faf"
+2026-12-12T15:27:52.7792505Z }
+2026-12-12T15:27:52.7939453Z ##[group]Run python3 .github/scripts/publish-poisson-formal-release.py \
+2026-12-12T15:27:52.7941572Z [36;1mpython3 .github/scripts/publish-poisson-formal-release.py \[0m
+2026-12-12T15:27:52.7943580Z [36;1m  --assets "$RUNNER_TEMP/assets" --notes "$RELEASE/RELEASE_NOTES.md"[0m
+2026-12-12T15:27:52.7988870Z shell: /usr/bin/bash -e {0}
+2026-12-12T15:27:52.7989959Z env:
+2026-12-12T15:27:52.7991158Z   SOURCE: formalization/supplements/poisson-closure-20261212
+2026-12-12T15:27:52.7992821Z   RELEASE: publication/preprint-1.0-formal-20261212
+2026-12-12T15:27:52.7994245Z   PYTHONDONTWRITEBYTECODE: 1
+2026-12-12T15:27:52.8004057Z   GH_TOKEN: ***
+2026-12-12T15:27:52.8004996Z ##[endgroup]
+2026-12-12T15:28:05.4307626Z {
+2026-12-12T15:28:05.4309123Z   "status": "PUBLISHED_VERIFIED",
+2026-12-12T15:28:05.4309978Z   "tag": "v1.0-formal-20261212",
+2026-12-12T15:28:05.4311194Z   "commit": "42025ff7c704440556e82a973fd85de2af0e09cb",
+2026-12-12T15:28:05.4312598Z   "url": "https://github.com/jtraverso/poisson-matchings/releases/tag/v1.0-formal-20261212",
+2026-12-12T15:28:05.4313808Z   "assets": {
+2026-12-12T15:28:05.4314697Z     "SHA256SUMS": "96c97ee1c206f6cef2ae019505a6746f8b8c422f7630913bead7f1c58692b13e",
+2026-12-12T15:28:05.4316393Z     "poisson-companion-20261212-en.pdf": "ce071663a23844f8b3e06edfa79b3dcd3dc5a57e25a16d94dc59b4a5c8e11b42",
+2026-12-12T15:28:05.4317737Z     "poisson-companion-20261212-es.pdf": "1e622fade6589c385b96160e33766503db02fbf5e1316ebceacf266217541b95",
+2026-12-12T15:28:05.4319159Z     "poisson-matchings-en.pdf": "55119419e1910581f13ff85ab362b75eba175d67c28eb98f2f882b95478d51d3",
+2026-12-12T15:28:05.4320736Z     "poisson-matchings-es.pdf": "bbe72d17215498dd3bbd625e602e7a6df7a1aa2136b9ffba3bb596e1a3547c45",
+2026-12-12T15:28:05.4322592Z     "poisson-matchings-formal-complete-20261212.zip": "7b39d57e581728634e77751d4eed1cbe664e1d2131962e8251c2360a3939b2a8",
+2026-12-12T15:28:05.4325338Z     "poisson-matchings-preprint-1.0-formal-20261212.zip": "d34a74f778c9cc7b7891c1952fa3d1fff8130fd574d635495ecb2e2a370382b2",
+2026-12-12T15:28:05.4327124Z     "poisson-matchings-preprint-1.0-formal-20261212.zip.sha256": "77379afe9ff714cf288651b6529cac2ba5e6c07ba0fbad4fe962854202192a4d"
+2026-12-12T15:28:05.4328112Z   }
+2026-12-12T15:28:05.4328752Z }
+2026-12-12T15:28:05.4595932Z Post job cleanup.
+2026-12-12T15:28:05.5468827Z [command]/usr/bin/git version
+2026-12-12T15:28:05.5523840Z git version 2.56.1
+2026-12-12T15:28:05.5568480Z Temporarily overriding HOME='/home/runner/work/_temp/a6748998-1bde-4310-b4fd-ff914f73225a' before making global git config changes
+2026-12-12T15:28:05.5570665Z Adding repository directory to the temporary git global config as a safe directory
+2026-12-12T15:28:05.5575805Z [command]/usr/bin/git config --global --add safe.directory /home/runner/work/poisson-matchings/poisson-matchings
+2026-12-12T15:28:05.5621060Z [command]/usr/bin/git config --local --name-only --get-regexp core\.sshCommand
+2026-12-12T15:28:05.5659870Z [command]/usr/bin/git submodule foreach --recursive sh -c "git config --local --name-only --get-regexp 'core\.sshCommand' && git config --local --unset-all 'core.sshCommand' || :"
+2026-12-12T15:28:05.5942980Z [command]/usr/bin/git config --local --name-only --get-regexp http\.https\:\/\/github\.com\/\.extraheader
+2026-12-12T15:28:05.6003556Z [command]/usr/bin/git submodule foreach --recursive sh -c "git config --local --name-only --get-regexp 'http\.https\:\/\/github\.com\/\.extraheader' && git config --local --unset-all 'http.https://github.com/.extraheader' || :"
+2026-12-12T15:28:05.6276678Z [command]/usr/bin/git config --local --name-only --get-regexp ^includeIf\.gitdir:
+2026-12-12T15:28:05.6321773Z [command]/usr/bin/git submodule foreach --recursive git config --local --show-origin --name-only --get-regexp remote.origin.url
+2026-12-12T15:28:05.6784305Z Cleaning up orphan processes
+2026-12-12T15:28:05.7204066Z ##[warning]Node.js 20 is deprecated. The following actions target Node.js 20 but are being forced to run on Node.js 24: actions/checkout@11d5960a326750d5838078e36cf38b85af677262. For more information see: https://github.blog/changelog/2025-09-19-deprecation-of-node-20-on-github-actions-runners/

@@ -1,0 +1,92 @@
+{
+  "schema": "poisson-zenodo-publication-verification-v1",
+  "status": "PUBLISHED_PUBLIC_API_AND_DOWNLOADS_VERIFIED",
+  "checked_at_utc": "2026-12-12T15:31:17.246507+00:00",
+  "record_id": 24954502,
+  "doi": "10.5281/zenodo.24954502",
+  "concept_doi": "10.5281/zenodo.24954501",
+  "record_url": "https://zenodo.org/records/24954502",
+  "doi_url": "https://doi.org/10.5281/zenodo.24954502",
+  "created_at": "2026-12-12T15:29:33.226158+00:00",
+  "first_publication_date": "2026-12-07",
+  "manuscript_version": "1.0",
+  "formal_revision_date": "2026-12-12",
+  "access": "open",
+  "datacite_state": "findable",
+  "doi_resolves_http": 200,
+  "authentication": "None; all eight files downloaded over public HTTP and hashed independently",
+  "files": [
+    {
+      "name": "SHA256SUMS",
+      "bytes": 736,
+      "sha256": "96c97ee1c206f6cef2ae019505a6746f8b8c422f7630913bead7f1c58692b13e",
+      "md5": "a706bd54ef24af3725012e5004d95dc3",
+      "public_download_url": "https://zenodo.org/api/records/24954502/files/SHA256SUMS/content",
+      "resolved_url": "https://zenodo.org/api/records/24954502/files/SHA256SUMS/content",
+      "public_download_verified": true
+    },
+    {
+      "name": "poisson-companion-20261212-en.pdf",
+      "bytes": 48606,
+      "sha256": "ce071663a23844f8b3e06edfa79b3dcd3dc5a57e25a16d94dc59b4a5c8e11b42",
+      "md5": "0b2dc32e623c7721ed281d2f5257b1c2",
+      "public_download_url": "https://zenodo.org/api/records/24954502/files/poisson-companion-20261212-en.pdf/content",
+      "resolved_url": "https://zenodo.org/api/records/24954502/files/poisson-companion-20261212-en.pdf/content",
+      "public_download_verified": true
+    },
+    {
+      "name": "poisson-companion-20261212-es.pdf",
+      "bytes": 49521,
+      "sha256": "1e622fade6589c385b96160e33766503db02fbf5e1316ebceacf266217541b95",
+      "md5": "b9e3ea227dfb431a5c30b874800ebec1",
+      "public_download_url": "https://zenodo.org/api/records/24954502/files/poisson-companion-20261212-es.pdf/content",
+      "resolved_url": "https://zenodo.org/api/records/24954502/files/poisson-companion-20261212-es.pdf/content",
+      "public_download_verified": true
+    },
+    {
+      "name": "poisson-matchings-en.pdf",
+      "bytes": 156546,
+      "sha256": "55119419e1910581f13ff85ab362b75eba175d67c28eb98f2f882b95478d51d3",
+      "md5": "1fa328a33f14877157fe5fd924094939",
+      "public_download_url": "https://zenodo.org/api/records/24954502/files/poisson-matchings-en.pdf/content",
+      "resolved_url": "https://zenodo.org/api/records/24954502/files/poisson-matchings-en.pdf/content",
+      "public_download_verified": true
+    },
+    {
+      "name": "poisson-matchings-es.pdf",
+      "bytes": 159665,
+      "sha256": "bbe72d17215498dd3bbd625e602e7a6df7a1aa2136b9ffba3bb596e1a3547c45",
+      "md5": "46ddf5d849f6e781c80ad1ed4c7477d5",
+      "public_download_url": "https://zenodo.org/api/records/24954502/files/poisson-matchings-es.pdf/content",
+      "resolved_url": "https://zenodo.org/api/records/24954502/files/poisson-matchings-es.pdf/content",
+      "public_download_verified": true
+    },
+    {
+      "name": "poisson-matchings-formal-complete-20261212.zip",
+      "bytes": 3676246,
+      "sha256": "7b39d57e581728634e77751d4eed1cbe664e1d2131962e8251c2360a3939b2a8",
+      "md5": "dec97965895f6a887bc078aa9e6591c2",
+      "public_download_url": "https://zenodo.org/api/records/24954502/files/poisson-matchings-formal-complete-20261212.zip/content",
+      "resolved_url": "https://zenodo.org/api/records/24954502/files/poisson-matchings-formal-complete-20261212.zip/content",
+      "public_download_verified": true
+    },
+    {
+      "name": "poisson-matchings-preprint-1.0-formal-20261212.zip",
+      "bytes": 6670058,
+      "sha256": "d34a74f778c9cc7b7891c1952fa3d1fff8130fd574d635495ecb2e2a370382b2",
+      "md5": "059fbf206a7f300c72c3b0055346de9a",
+      "public_download_url": "https://zenodo.org/api/records/24954502/files/poisson-matchings-preprint-1.0-formal-20261212.zip/content",
+      "resolved_url": "https://zenodo.org/api/records/24954502/files/poisson-matchings-preprint-1.0-formal-20261212.zip/content",
+      "public_download_verified": true
+    },
+    {
+      "name": "poisson-matchings-preprint-1.0-formal-20261212.zip.sha256",
+      "bytes": 117,
+      "sha256": "77379afe9ff714cf288651b6529cac2ba5e6c07ba0fbad4fe962854202192a4d",
+      "md5": "be0e6b665023495311d6934eaf03ea4e",
+      "public_download_url": "https://zenodo.org/api/records/24954502/files/poisson-matchings-preprint-1.0-formal-20261212.zip.sha256/content",
+      "resolved_url": "https://zenodo.org/api/records/24954502/files/poisson-matchings-preprint-1.0-formal-20261212.zip.sha256/content",
+      "public_download_verified": true
+    }
+  ]
+}

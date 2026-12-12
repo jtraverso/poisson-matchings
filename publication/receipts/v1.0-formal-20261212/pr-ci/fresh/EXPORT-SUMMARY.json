@@ -1,0 +1,139 @@
+{
+  "census": {
+    "declarations": 3049,
+    "proofs": 2571,
+    "public_proofs": 1535,
+    "record": "trailer",
+    "status": "PASS",
+    "theorems": 2567
+  },
+  "public_import_client": {
+    "public_proofs": 1535,
+    "public_theorems": 1535,
+    "record": "public-client",
+    "status": "PASS"
+  },
+  "components": {
+    "activity": {
+      "status": "PASS",
+      "receipt_sha256": "f760c32235dc5ee2f58f4c5205342079cf2fe141e3701c43615bf8451f59119f",
+      "public_declarations": 12,
+      "public_theorems": 11,
+      "public_definitions": 1,
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ]
+    },
+    "uniqueness": {
+      "status": "PASS",
+      "receipt_sha256": "14870305c03274d27e54075e4b9a3bcc9a6c164940041f7a035d0c6bea4a171f",
+      "public_declarations": 28,
+      "public_theorems": 25,
+      "public_definitions": 3,
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ]
+    },
+    "joint": {
+      "status": "PASS",
+      "receipt_sha256": "ee46d372a91fd2febe747447aa8c6aa76480abe537cd99da19d61ab63a104a90",
+      "public_declarations": 1,
+      "public_theorems": 1,
+      "public_definitions": 0,
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ]
+    },
+    "printed_precision": {
+      "status": "PASS",
+      "receipt_sha256": "10d53580e97583c299a5d04ee90e54c33d5be095d643dde4cce21672efa3f878",
+      "public_declarations": 51,
+      "public_theorems": 23,
+      "public_definitions": 28,
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ]
+    },
+    "auxiliary": {
+      "status": "PASS",
+      "receipt_sha256": "520fda62833331df895f18092b9a82fce3bc89d48c1b8aa98230bc2335e0be5e",
+      "public_declarations": 17,
+      "public_theorems": 13,
+      "public_definitions": 4,
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ]
+    },
+    "numerical_auxiliary": {
+      "status": "PASS",
+      "receipt_sha256": "074de7bc9fab4bdb58e8a00a680a6a92b677d525a5c1b82e0dedef1074191312",
+      "public_declarations": 117,
+      "public_theorems": 75,
+      "public_definitions": 42,
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ]
+    },
+    "cap_profile_bridge": {
+      "status": "PASS",
+      "receipt_sha256": "ece1945f683cbedd2b2db09c59cab9d2c1d8ed745fb76466bd4abac8badd5580",
+      "public_declarations": 2,
+      "public_theorems": 2,
+      "public_definitions": 0,
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ]
+    },
+    "sign_precision": {
+      "status": "PASS",
+      "receipt_sha256": "d4fa9229602a3f40974a9f327e64b38e56ca8584453fca783567f6b58c55e336",
+      "public_declarations": 18,
+      "public_theorems": 15,
+      "public_definitions": 3,
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ]
+    },
+    "manuscript_interfaces": {
+      "status": "PASS",
+      "receipt_sha256": "14bde2d157d8ab67f2f969075a65acfae1f96b5cd04be81bb3ffcce5dfaa6302",
+      "public_declarations": 13,
+      "public_theorems": 12,
+      "public_definitions": 1,
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ]
+    },
+    "k6_wide_signs": {
+      "status": "PASS",
+      "receipt_sha256": "81413d719e2b48cfe5ff16e9cee3cccb569b8e1344fb7a2ee9dbde4d4c63bbe1",
+      "public_declarations": 11,
+      "public_theorems": 10,
+      "public_definitions": 1,
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ]
+    }
+  },
+  "original_named_endpoints": 32
+}

@@ -1,0 +1,12 @@
+{
+  "status": "PASS",
+  "candidate_tree": "479c39d3b77ad6a3769b72494df17ca477ca84b6",
+  "files": 94,
+  "source_tree": "5e86909ff40fb15196d232a1a52baa94bbf902aa",
+  "preserved_blobs": 811,
+  "source_commit": "7ffd3552e3817d5531866b7764c6a5310d344faf",
+  "candidate_commit": "b4e2f6ccd8b033594c48a80902ffdc596a0f5fcf",
+  "pr": "https://github.com/jtraverso/poisson-matchings/pull/1",
+  "branch": "release/poisson-v1.0-formal-20261212",
+  "main_before": "7bcca109e9c3cccb4b73a0fe28e27056a1071607"
+}

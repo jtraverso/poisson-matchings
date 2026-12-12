@@ -1,0 +1,69 @@
+[
+  {
+    "id": 150679096016,
+    "name": "strict-rebuild",
+    "status": "completed",
+    "conclusion": "success",
+    "run_id": 48989049206,
+    "logs_url": null,
+    "steps": [
+      {
+        "name": "Set up job",
+        "status": "completed",
+        "conclusion": "success",
+        "number": 1
+      },
+      {
+        "name": "Check out the candidate",
+        "status": "completed",
+        "conclusion": "success",
+        "number": 2
+      },
+      {
+        "name": "Verify preserved and complete source packages",
+        "status": "completed",
+        "conclusion": "success",
+        "number": 3
+      },
+      {
+        "name": "Set up the pinned Lean compiler",
+        "status": "completed",
+        "conclusion": "success",
+        "number": 4
+      },
+      {
+        "name": "Recompile every source and check exhaustive public exports",
+        "status": "completed",
+        "conclusion": "success",
+        "number": 5
+      },
+      {
+        "name": "Preserve fresh verification receipts",
+        "status": "completed",
+        "conclusion": "success",
+        "number": 6
+      },
+      {
+        "name": "Post Check out the candidate",
+        "status": "completed",
+        "conclusion": "success",
+        "number": 12
+      },
+      {
+        "name": "Complete job",
+        "status": "completed",
+        "conclusion": "success",
+        "number": 13
+      }
+    ]
+  },
+  {
+    "id": 150683154800,
+    "name": "publish",
+    "status": "completed",
+    "conclusion": "skipped",
+    "run_id": 48989049206,
+    "logs_url": null,
+    "steps": null
+  }
+]

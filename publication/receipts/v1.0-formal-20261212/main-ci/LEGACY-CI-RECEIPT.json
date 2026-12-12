@@ -1,0 +1,17 @@
+{
+  "schema": "poisson-historical-ci-receipt-v1",
+  "status": "PASS",
+  "run_id": 48990423752,
+  "job_id": 150683433469,
+  "head_sha": "42025ff7c704440556e82a973fd85de2af0e09cb",
+  "scope": "Existing Lean proof freeze workflow; distinct from the complete formal-supplement rebuild.",
+  "conclusion": "success",
+  "job_log": "legacy-lean-freeze-job-150683433469.log",
+  "job_log_sha256": "1bdeba0ffa813b6ff070af9e0fd29f9aa92486c16ae0beb726c2c5615b71af95",
+  "artifact_id": 16623287382,
+  "artifact_sha256": "4fa4e9c2365b71b974dc4b66e6668caf93c9b257454448529acce0b69a434c75",
+  "artifact_url": "https://github.com/jtraverso/poisson-matchings/actions/runs/48990423752/artifacts/16623287382",
+  "remote_mutations_performed": false,
+  "historical_registry_template_warnings": 89,
+  "historical_registry_template_scope": "The original statement-only Challenge.lean registry is built by the unchanged historical workflow. These expected placeholders are preserved as historical provenance and excluded from the certified 174-source supplement; the new strict-rebuild gate treats all warnings as errors."
+}

@@ -1,0 +1,10 @@
+{
+  "ref": "refs/tags/v1.0-formal-20261212",
+  "node_id": "REF_kwDOWKwBpL5yZWZzL3RhZ3MvdjEuMC1mb3JtYWwtMjAyNjEyMTI",
+  "url": "https://api.github.com/repos/jtraverso/poisson-matchings/git/refs/tags/v1.0-formal-20261212",
+  "object": {
+    "sha": "42025ff7c704440556e82a973fd85de2af0e09cb",
+    "type": "commit",
+    "url": "https://api.github.com/repos/jtraverso/poisson-matchings/git/commits/42025ff7c704440556e82a973fd85de2af0e09cb"
+  }
+}

@@ -1,0 +1,99 @@
+{
+  "schema": "poisson-final-publication-package-review-v1",
+  "status": "PASS",
+  "reviewed_at_utc": "2026-12-12T15:03:31.055208+00:00",
+  "scope": "Read-only correspondence and extraction review of the assembled publication package. No Lean recompilation, no mathematical edits, no publication or repository mutation.",
+  "repository": "jtraverso/poisson-matchings",
+  "source_anchor": "7ffd3552e3817d5531866b7764c6a5310d344faf",
+  "source_tree": "5e86909ff40fb15196d232a1a52baa94bbf902aa",
+  "release_tag": "v1.0-formal-20261212",
+  "release_directory": "/workspace/scratch/47a7184177c0/paper-iv-freeze-20261212/poisson-official/publication/preprint-1.0-formal-20261212",
+  "checks": [
+    {
+      "status": "PASS",
+      "check": "Complete current source package equals immutable Git subtree",
+      "commit": "7ffd3552e3817d5531866b7764c6a5310d344faf",
+      "tree": "5e86909ff40fb15196d232a1a52baa94bbf902aa",
+      "files": 438
+    },
+    {
+      "status": "PASS",
+      "check": "Release metadata and audit copies agree with the completed formal gate",
+      "metrics": {
+        "source_modules": 174,
+        "mathematics_modules_in_census": 155,
+        "kernel_declarations": 3049,
+        "kernel_proofs": 2571,
+        "kernel_theorems": 2567,
+        "public_proofs": 1535,
+        "named_endpoints": 310,
+        "pending_claims": [],
+        "axioms": [
+          "Classical.choice",
+          "Quot.sound",
+          "propext"
+        ],
+        "public_module": "PoissonFormalSupplement"
+      }
+    },
+    {
+      "status": "PASS",
+      "check": "Complete evidence decompresses exactly and census, clients and semantic coverage agree",
+      "source_modules": 174,
+      "kernel_declarations": 3049,
+      "public_proofs": 1535,
+      "named_interfaces": 310,
+      "manuscript_interfaces": 83,
+      "certified_claim_rows": 37,
+      "numbered_statements": 9,
+      "evidence_files": 196
+    },
+    {
+      "status": "PASS",
+      "check": "Both ZIPs extract safely and their supplied integrity verifiers pass",
+      "formal_source_members": 438,
+      "distribution_members": 82,
+      "source_archive_sha256": "7b39d57e581728634e77751d4eed1cbe664e1d2131962e8251c2360a3939b2a8",
+      "full_archive_sha256": "d34a74f778c9cc7b7891c1952fa3d1fff8130fd574d635495ecb2e2a370382b2",
+      "formal_verifier": "{\"status\": \"PASS_PACKAGE_INTEGRITY\", \"files\": 437, \"source_modules\": 174, \"census_modules\": 155, \"selected_endpoints\": 310, \"pending_claims\": []}",
+      "distribution_verifier": "PASS: 81 files match the frozen distribution manifest"
+    },
+    {
+      "status": "PASS",
+      "check": "Editorial manifest, companion PDF copies and immutable PDF hyperlinks agree",
+      "companions": {
+        "en": {
+          "pages": 5,
+          "sha256": "ce071663a23844f8b3e06edfa79b3dcd3dc5a57e25a16d94dc59b4a5c8e11b42",
+          "source_url": "https://github.com/jtraverso/poisson-matchings/tree/7ffd3552e3817d5531866b7764c6a5310d344faf/formalization/supplements/poisson-closure-20261212"
+        },
+        "es": {
+          "pages": 5,
+          "sha256": "1e622fade6589c385b96160e33766503db02fbf5e1316ebceacf266217541b95",
+          "source_url": "https://github.com/jtraverso/poisson-matchings/tree/7ffd3552e3817d5531866b7764c6a5310d344faf/formalization/supplements/poisson-closure-20261212"
+        }
+      }
+    },
+    {
+      "status": "PASS",
+      "check": "Frozen workflow and publication scripts match their review and retain fresh-build/publication gates",
+      "files": {
+        ".github/scripts/build-poisson-formal-assets.py": "176088411e344a71850ff0b3c13f3fc77515947b60e22c28f4d154b9928ba735",
+        ".github/scripts/prepare-poisson-formal-assets.py": "acc87e74392610ccc7bf45fca74799bd9bed126aaf618be4e930d8aafeb59049",
+        ".github/scripts/publish-poisson-formal-release.py": "a752b2fa9ac963670ce22286e8e373bcb16631b24ab0a542c2bff4e63d0bb9c9",
+        ".github/workflows/general-contact-supplement.yml": "a33ee180c4d0bc7acecb21cf59515e7a32513b85ab84b0b58ec9709b632ce165"
+      }
+    }
+  ],
+  "files": {
+    "RELEASE-METADATA.json": "d7bc73c93ea38734de49fa6baa3080380c67cb0d82c74829c547bdd1fa82992d",
+    "RELEASE-ASSETS.json": "f6f8a9bef6b34b3c36eac69a462c0342796e681f55f7c39ed44a1f70ab8e2b9a",
+    "AUDIT.md": "eab8cae59882008ef1078046614c9142112f10212b840b27c613ccc3bffac6c8",
+    "source_README.md": "24c4599c516677d9a0c0c16bf1cbdb41651bd9f9acf9252106a297382e92fb19",
+    "source_MANUSCRIPT-COVERAGE.json": "4230f016559fa5580f28bd1f86a883fffcd53b115aa44bd9e65f83251c54c7f8",
+    "source_REBUILD-RECEIPT.json": "3bbff653449bd516ef6982c655e52202dd7c3d96bfa0f8b7309292724fd70c64",
+    "review_script": "ec8f853ff7edb91617b110a4e8591f8ec4133d600841dbd21884563c69d5f661"
+  },
+  "material_errors": [],
+  "execution_boundary": "Local integrated verification and package integrity pass. Clean GitHub CI and publication/DOI activation remain subsequent operations and are not asserted by this review."
+}

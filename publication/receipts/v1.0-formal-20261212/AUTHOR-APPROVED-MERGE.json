@@ -1,0 +1,13 @@
+{
+  "status": "PASS",
+  "merge_commit": "42025ff7c704440556e82a973fd85de2af0e09cb",
+  "merge_tree": "479c39d3b77ad6a3769b72494df17ca477ca84b6",
+  "approved_candidate": "b4e2f6ccd8b033594c48a80902ffdc596a0f5fcf",
+  "approved_tree": "479c39d3b77ad6a3769b72494df17ca477ca84b6",
+  "source_commit": "7ffd3552e3817d5531866b7764c6a5310d344faf",
+  "source_tree": "5e86909ff40fb15196d232a1a52baa94bbf902aa",
+  "authorization": "Author approved publication in the current conversation; merge performed only after fresh PR CI succeeded.",
+  "pr": "https://github.com/jtraverso/poisson-matchings/pull/1",
+  "pr_ci_run": 48989049206,
+  "pr_ci_job": 150679096016
+}

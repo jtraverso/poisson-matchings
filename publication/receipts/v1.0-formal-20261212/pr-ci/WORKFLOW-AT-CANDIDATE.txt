@@ -1,0 +1,125 @@
+name: Poisson formal supplement
+
+on:
+  push:
+    branches: [main]
+    paths:
+      - 'formalization/supplements/general-contact-20261212/**'
+      - 'formalization/supplements/printed-precision-20261212/**'
+      - 'formalization/supplements/poisson-closure-20261212/**'
+      - 'publication/preprint-1.0-formal-20261212/**'
+      - '.github/workflows/general-contact-supplement.yml'
+      - '.github/scripts/*-poisson-formal-*.py'
+  pull_request:
+    paths:
+      - 'formalization/supplements/general-contact-20261212/**'
+      - 'formalization/supplements/printed-precision-20261212/**'
+      - 'formalization/supplements/poisson-closure-20261212/**'
+      - 'publication/preprint-1.0-formal-20261212/**'
+      - '.github/workflows/general-contact-supplement.yml'
+      - '.github/scripts/*-poisson-formal-*.py'
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+concurrency:
+  group: poisson-formal-${{ github.ref }}
+  cancel-in-progress: ${{ github.ref != 'refs/heads/main' }}
+
+env:
+  SOURCE: formalization/supplements/poisson-closure-20261212
+  RELEASE: publication/preprint-1.0-formal-20261212
+  PYTHONDONTWRITEBYTECODE: '1'
+
+jobs:
+  strict-rebuild:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 180
+    steps:
+      - name: Check out the candidate
+        uses: actions/checkout@11d5960a326750d5838078e36cf38b85af677262
+        with:
+          persist-credentials: false
+      - name: Verify preserved and complete source packages
+        run: |
+          python3 formalization/supplements/general-contact-20261212/verify_package.py
+          python3 "$SOURCE/verify_package.py"
+          python3 .github/scripts/prepare-poisson-formal-assets.py --dest "$RUNNER_TEMP/assets"
+      - name: Set up the pinned Lean compiler
+        uses: leanprover/lean-action@ba3fdfe5c4476c925da13bf11a005ddb47e47aee
+        with:
+          lake-package-directory: formalization/supplements/poisson-closure-20261212/lean
+          auto-config: 'false'
+          build: 'false'
+          test: 'false'
+          lint: 'false'
+          use-mathlib-cache: 'false'
+          use-github-cache: 'false'
+      - name: Recompile every source and check exhaustive public exports
+        shell: bash
+        run: |
+          set -euo pipefail
+          python3 "$SOURCE/rebuild.py" --output-dir "$RUNNER_TEMP/poisson-closure" --jobs 2
+          python3 - "$RELEASE" "$RUNNER_TEMP/poisson-closure" <<'PY'
+          import json
+          from pathlib import Path
+          import sys
+          release, output = map(Path, sys.argv[1:])
+          result = json.loads((output / 'REBUILD-RECEIPT.json').read_text())
+          frozen = json.loads((release / '02_validation/REBUILD-RECEIPT.json').read_text())
+          if result['status'] != 'PASS' or result['pending_claims']:
+              raise SystemExit('Complete verification is required before publication')
+          if not (result['build_mode'] == 'fresh_source_compilation'
+                  and result['source_modules_freshly_compiled'] == result['source_modules']
+                  and result['source_a_modules_reused'] == 0
+                  and result['source_modules_reused_from_this_output'] == 0
+                  and result['all_sources_compiled_in_this_output'] is True):
+              raise SystemExit('CI must compile every project source afresh')
+          keys = ['source_modules', 'mathematics_modules_in_census', 'kernel_declarations',
+                  'kernel_theorems', 'kernel_proofs', 'public_proofs', 'public_theorems',
+                  'named_endpoints', 'components', 'pending_claims', 'axioms', 'public_module',
+                  'source_manifest_sha256', 'rebuild_script_sha256',
+                  'lean_binary_sha256', 'mathlib_commit',
+                  'dependency_revisions']
+          if any(result[key] != frozen[key] for key in keys):
+              raise SystemExit('Fresh rebuild differs from the frozen verification scope')
+          if result['axioms'] != ['Classical.choice', 'Quot.sound', 'propext']:
+              raise SystemExit('Unexpected transitive axiom union')
+          print(json.dumps({key: result[key] for key in keys}, indent=2))
+          PY
+          python3 "$SOURCE/verify_package.py"
+          git diff --exit-code -- "$SOURCE" "$RELEASE"
+      - name: Preserve fresh verification receipts
+        if: always()
+        uses: actions/upload-artifact@ea165f8d65b6e75b540449e92b4886f43607fa02
+        with:
+          name: poisson-formal-supplement-${{ github.sha }}
+          path: |
+            ${{ runner.temp }}/poisson-closure/*.json
+            ${{ runner.temp }}/poisson-closure/*.jsonl
+            ${{ runner.temp }}/poisson-closure/logs/*.log
+          if-no-files-found: error
+          retention-days: 90
+
+  publish:
+    needs: strict-rebuild
+    if: github.event_name == 'push' && github.ref == 'refs/heads/main' && needs.strict-rebuild.result == 'success'
+    runs-on: ubuntu-24.04
+    permissions:
+      contents: write
+    timeout-minutes: 30
+    steps:
+      - name: Check out the verified commit
+        uses: actions/checkout@11d5960a326750d5838078e36cf38b85af677262
+        with:
+          persist-credentials: false
+      - name: Stage the verified documents and archives
+        run: python3 .github/scripts/prepare-poisson-formal-assets.py --dest "$RUNNER_TEMP/assets"
+      - name: Publish the dated complete formal revision
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          python3 .github/scripts/publish-poisson-formal-release.py \
+            --assets "$RUNNER_TEMP/assets" --notes "$RELEASE/RELEASE_NOTES.md"
+

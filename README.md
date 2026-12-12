@@ -9,6 +9,8 @@
 
 **DOI:** [10.5281/zenodo.24954502](https://doi.org/10.5281/zenodo.24954502).
 
+[Verified publication, fresh CI, and permanent receipts](publication/receipts/v1.0-formal-20261212/README.md).
+
 This paper characterizes when a uniform perfect matching admits a scale-one Poisson comparison on a prescribed set of marked edges. It then determines the optimal expected size of a partial matching under the full Poisson comparison and a common perfect-test mean. The mathematical manuscript and the separate formal companion are available in English and Spanish.
 
 Este artículo caracteriza cuándo un emparejamiento perfecto uniforme admite una comparación de Poisson de escala uno sobre un conjunto de aristas marcadas. Luego determina la masa esperada óptima de un emparejamiento parcial sujeto a la comparación completa y a una media común para las pruebas perfectas. El manuscrito matemático y su complemento formal se ofrecen en inglés y español.
@@ -82,7 +84,7 @@ lake env lean Audit.lean
 sha256sum -c verification/sources.sha256
 ```
 
-See the [release audit](publication/AUDIT.md), [provenance](publication/PROVENANCE.md), [release gate](publication/RELEASE_GATE.md) and [reproduction instructions](preprints/POISSON/03_reproducibility/README.md). The immutable v1.0 tag identifies the audited edition; subsequent changes to the repository landing page do not replace the released assets.
+For the historical v1.0 edition, see the [release audit](publication/AUDIT.md), [provenance](publication/PROVENANCE.md), [release gate](publication/RELEASE_GATE.md), and [reproduction instructions](preprints/POISSON/03_reproducibility/README.md). The complete formal companion is frozen by `v1.0-formal-20261212`; the original `v1.0` tag preserves the December 7 edition.
 
 ## Citation and licenses / Cita y licencias
 

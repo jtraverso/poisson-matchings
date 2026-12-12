@@ -1,0 +1,646 @@
+﻿2026-12-12T15:16:49.5251616Z Current runner version: '2.338.2'
+2026-12-12T15:16:49.5286149Z ##[group]Runner Image Provisioner
+2026-12-12T15:16:49.5287365Z Hosted Compute Agent
+2026-12-12T15:16:49.5288176Z Version: 20261111.635
+2026-12-12T15:16:49.5289211Z Commit: b8a594ea514ff44cadb5342986c68b1eac6e22ed
+2026-12-12T15:16:49.5290271Z Build Date: 2026-11-11T01:49:01Z
+2026-12-12T15:16:49.5291325Z Worker ID: {461a6448-0f89-4c31-a1f3-7f0c0481af96}
+2026-12-12T15:16:49.5292358Z Region: eastus
+2026-12-12T15:16:49.5293353Z Cloud: Azure
+2026-12-12T15:16:49.5294191Z ##[endgroup]
+2026-12-12T15:16:49.5296246Z ##[group]Operating System
+2026-12-12T15:16:49.5297181Z Ubuntu
+2026-12-12T15:16:49.5297945Z 24.04.5
+2026-12-12T15:16:49.5298659Z LTS
+2026-12-12T15:16:49.5299516Z ##[endgroup]
+2026-12-12T15:16:49.5300338Z ##[group]Runner Image
+2026-12-12T15:16:49.5301215Z Image: ubuntu-24.04
+2026-12-12T15:16:49.5302043Z Version: 20261129.29.1
+2026-12-12T15:16:49.5304388Z Included Software: https://github.com/actions/runner-images/blob/ubuntu24/20261129.29/images/ubuntu/Ubuntu2404-Readme.md
+2026-12-12T15:16:49.5306905Z Image Release: https://github.com/actions/runner-images/releases/tag/ubuntu24%2F20261129.29
+2026-12-12T15:16:49.5308437Z ##[endgroup]
+2026-12-12T15:16:49.5310096Z ##[group]GITHUB_TOKEN Permissions
+2026-12-12T15:16:49.5313609Z Contents: read
+2026-12-12T15:16:49.5314467Z Metadata: read
+2026-12-12T15:16:49.5315314Z ##[endgroup]
+2026-12-12T15:16:49.5318461Z Secret source: Actions
+2026-12-12T15:16:49.5319788Z Cache mode: write
+2026-12-12T15:16:49.5321257Z Prepare workflow directory
+2026-12-12T15:16:49.5850003Z Prepare all required actions
+2026-12-12T15:16:49.5919811Z Getting action download info
+2026-12-12T15:16:49.9013418Z Download action repository 'actions/checkout@11d5960a326750d5838078e36cf38b85af677262' (SHA:11d5960a326750d5838078e36cf38b85af677262)
+2026-12-12T15:16:50.0191127Z Download action repository 'leanprover/lean-action@ba3fdfe5c4476c925da13bf11a005ddb47e47aee' (SHA:ba3fdfe5c4476c925da13bf11a005ddb47e47aee)
+2026-12-12T15:16:50.1177215Z Download action repository 'actions/upload-artifact@ea165f8d65b6e75b540449e92b4886f43607fa02' (SHA:ea165f8d65b6e75b540449e92b4886f43607fa02)
+2026-12-12T15:16:50.3729519Z Getting action download info
+2026-12-12T15:16:50.5128551Z Download action repository 'actions/cache@caa296126883cff596d87d8935842f9db880ef25' (SHA:caa296126883cff596d87d8935842f9db880ef25)
+2026-12-12T15:16:50.8643935Z Complete job name: strict-rebuild
+2026-12-12T15:16:50.9621264Z ##[group]Run actions/checkout@11d5960a326750d5838078e36cf38b85af677262
+2026-12-12T15:16:50.9623374Z with:
+2026-12-12T15:16:50.9624372Z   persist-credentials: false
+2026-12-12T15:16:50.9625589Z   repository: jtraverso/poisson-matchings
+2026-12-12T15:16:50.9633601Z   token: ***
+2026-12-12T15:16:50.9634627Z   ssh-strict: true
+2026-12-12T15:16:50.9635701Z   ssh-user: git
+2026-12-12T15:16:50.9636657Z   clean: true
+2026-12-12T15:16:50.9637664Z   sparse-checkout-cone-mode: true
+2026-12-12T15:16:50.9638826Z   fetch-depth: 1
+2026-12-12T15:16:50.9639769Z   fetch-tags: false
+2026-12-12T15:16:50.9640841Z   show-progress: true
+2026-12-12T15:16:50.9641822Z   lfs: false
+2026-12-12T15:16:50.9643047Z   submodules: false
+2026-12-12T15:16:50.9644146Z   set-safe-directory: true
+2026-12-12T15:16:50.9645267Z   allow-unsafe-pr-checkout: false
+2026-12-12T15:16:50.9646654Z env:
+2026-12-12T15:16:50.9647821Z   SOURCE: formalization/supplements/poisson-closure-20261212
+2026-12-12T15:16:50.9649706Z   RELEASE: publication/preprint-1.0-formal-20261212
+2026-12-12T15:16:50.9651041Z   PYTHONDONTWRITEBYTECODE: 1
+2026-12-12T15:16:50.9652085Z ##[endgroup]
+2026-12-12T15:16:51.2353038Z Syncing repository: jtraverso/poisson-matchings
+2026-12-12T15:16:51.2355076Z ##[group]Getting Git version info
+2026-12-12T15:16:51.2355838Z Working directory is '/home/runner/work/poisson-matchings/poisson-matchings'
+2026-12-12T15:16:51.2356906Z [command]/usr/bin/git version
+2026-12-12T15:16:51.2455964Z git version 2.56.1
+2026-12-12T15:16:51.2475290Z ##[endgroup]
+2026-12-12T15:16:51.2491747Z Temporarily overriding HOME='/home/runner/work/_temp/98e38c45-a357-4520-9200-718225e4a762' before making global git config changes
+2026-12-12T15:16:51.2494139Z Adding repository directory to the temporary git global config as a safe directory
+2026-12-12T15:16:51.2497052Z [command]/usr/bin/git config --global --add safe.directory /home/runner/work/poisson-matchings/poisson-matchings
+2026-12-12T15:16:51.2548617Z Deleting the contents of '/home/runner/work/poisson-matchings/poisson-matchings'
+2026-12-12T15:16:51.2553317Z ##[group]Initializing the repository
+2026-12-12T15:16:51.2559519Z [command]/usr/bin/git init /home/runner/work/poisson-matchings/poisson-matchings
+2026-12-12T15:16:51.2671465Z hint: Using 'master' as the name for the initial branch. This default branch name
+2026-12-12T15:16:51.2673514Z hint: will change to "main" in Git 3.0. To configure the initial branch name
+2026-12-12T15:16:51.2675165Z hint: to use in all of your new repositories, which will suppress this warning,
+2026-12-12T15:16:51.2676355Z hint: call:
+2026-12-12T15:16:51.2679469Z hint:
+2026-12-12T15:16:51.2680533Z hint: 	git config --global init.defaultBranch <name>
+2026-12-12T15:16:51.2681699Z hint:
+2026-12-12T15:16:51.2682965Z hint: Names commonly chosen instead of 'master' are 'main', 'trunk' and
+2026-12-12T15:16:51.2684552Z hint: 'development'. The just-created branch can be renamed via this command:
+2026-12-12T15:16:51.2686118Z hint:
+2026-12-12T15:16:51.2687140Z hint: 	git branch -m <name>
+2026-12-12T15:16:51.2688143Z hint:
+2026-12-12T15:16:51.2689313Z hint: Disable this message with "git config set advice.defaultBranchName false"
+2026-12-12T15:16:51.2691172Z Initialized empty Git repository in /home/runner/work/poisson-matchings/poisson-matchings/.git/
+2026-12-12T15:16:51.2695603Z [command]/usr/bin/git remote add origin https://github.com/jtraverso/poisson-matchings
+2026-12-12T15:16:51.3083911Z ##[endgroup]
+2026-12-12T15:16:51.3085131Z ##[group]Disabling automatic garbage collection
+2026-12-12T15:16:51.3090828Z [command]/usr/bin/git config --local gc.auto 0
+2026-12-12T15:16:51.3206321Z ##[endgroup]
+2026-12-12T15:16:51.3207461Z ##[group]Setting up auth
+2026-12-12T15:16:51.3211831Z [command]/usr/bin/git config --local --name-only --get-regexp core\.sshCommand
+2026-12-12T15:16:51.3317512Z [command]/usr/bin/git submodule foreach --recursive sh -c "git config --local --name-only --get-regexp 'core\.sshCommand' && git config --local --unset-all 'core.sshCommand' || :"
+2026-12-12T15:16:51.4194112Z [command]/usr/bin/git config --local --name-only --get-regexp http\.https\:\/\/github\.com\/\.extraheader
+2026-12-12T15:16:51.4228160Z [command]/usr/bin/git submodule foreach --recursive sh -c "git config --local --name-only --get-regexp 'http\.https\:\/\/github\.com\/\.extraheader' && git config --local --unset-all 'http.https://github.com/.extraheader' || :"
+2026-12-12T15:16:51.4422111Z [command]/usr/bin/git config --local --name-only --get-regexp ^includeIf\.gitdir:
+2026-12-12T15:16:51.4457038Z [command]/usr/bin/git submodule foreach --recursive git config --local --show-origin --name-only --get-regexp remote.origin.url
+2026-12-12T15:16:51.4644692Z [command]/usr/bin/git config --local http.https://github.com/.extraheader AUTHORIZATION: basic ***
+2026-12-12T15:16:51.4690835Z ##[endgroup]
+2026-12-12T15:16:51.4691969Z ##[group]Fetching the repository
+2026-12-12T15:16:51.4703034Z [command]/usr/bin/git -c protocol.version=2 fetch --no-tags --prune --no-recurse-submodules --depth=1 origin +42025ff7c704440556e82a973fd85de2af0e09cb:refs/remotes/origin/main
+2026-12-12T15:16:52.8234243Z From https://github.com/jtraverso/poisson-matchings
+2026-12-12T15:16:52.8235926Z  * [new ref]         42025ff7c704440556e82a973fd85de2af0e09cb -> origin/main
+2026-12-12T15:16:52.8238830Z ##[endgroup]
+2026-12-12T15:16:52.8239498Z ##[group]Determining the checkout info
+2026-12-12T15:16:52.8241315Z ##[endgroup]
+2026-12-12T15:16:52.8247286Z [command]/usr/bin/git sparse-checkout disable
+2026-12-12T15:16:52.8313233Z [command]/usr/bin/git config --local --unset-all extensions.worktreeConfig
+2026-12-12T15:16:52.8348930Z ##[group]Checking out the ref
+2026-12-12T15:16:52.8353270Z [command]/usr/bin/git checkout --progress --force -B main refs/remotes/origin/main
+2026-12-12T15:16:52.9588348Z Switched to a new branch 'main'
+2026-12-12T15:16:52.9590669Z branch 'main' set up to track 'origin/main'.
+2026-12-12T15:16:52.9601956Z ##[endgroup]
+2026-12-12T15:16:52.9646170Z [command]/usr/bin/git log -1 --format=%H
+2026-12-12T15:16:52.9671998Z 42025ff7c704440556e82a973fd85de2af0e09cb
+2026-12-12T15:16:52.9679394Z ##[group]Removing auth
+2026-12-12T15:16:52.9683216Z [command]/usr/bin/git config --local --name-only --get-regexp core\.sshCommand
+2026-12-12T15:16:52.9715066Z [command]/usr/bin/git submodule foreach --recursive sh -c "git config --local --name-only --get-regexp 'core\.sshCommand' && git config --local --unset-all 'core.sshCommand' || :"
+2026-12-12T15:16:52.9907100Z [command]/usr/bin/git config --local --name-only --get-regexp http\.https\:\/\/github\.com\/\.extraheader
+2026-12-12T15:16:52.9933825Z http.https://github.com/.extraheader
+2026-12-12T15:16:52.9947383Z [command]/usr/bin/git config --local --unset-all http.https://github.com/.extraheader
+2026-12-12T15:16:52.9975294Z [command]/usr/bin/git submodule foreach --recursive sh -c "git config --local --name-only --get-regexp 'http\.https\:\/\/github\.com\/\.extraheader' && git config --local --unset-all 'http.https://github.com/.extraheader' || :"
+2026-12-12T15:16:53.0161410Z [command]/usr/bin/git config --local --name-only --get-regexp ^includeIf\.gitdir:
+2026-12-12T15:16:53.0190057Z [command]/usr/bin/git submodule foreach --recursive git config --local --show-origin --name-only --get-regexp remote.origin.url
+2026-12-12T15:16:53.0373586Z ##[endgroup]
+2026-12-12T15:16:53.0586992Z ##[group]Run python3 formalization/supplements/general-contact-20261212/verify_package.py
+2026-12-12T15:16:53.0588050Z [36;1mpython3 formalization/supplements/general-contact-20261212/verify_package.py[0m
+2026-12-12T15:16:53.0588713Z [36;1mpython3 "$SOURCE/verify_package.py"[0m
+2026-12-12T15:16:53.0589366Z [36;1mpython3 .github/scripts/prepare-poisson-formal-assets.py --dest "$RUNNER_TEMP/assets"[0m
+2026-12-12T15:16:53.0621675Z shell: /usr/bin/bash -e {0}
+2026-12-12T15:16:53.0622205Z env:
+2026-12-12T15:16:53.0622910Z   SOURCE: formalization/supplements/poisson-closure-20261212
+2026-12-12T15:16:53.0623494Z   RELEASE: publication/preprint-1.0-formal-20261212
+2026-12-12T15:16:53.0623995Z   PYTHONDONTWRITEBYTECODE: 1
+2026-12-12T15:16:53.0624376Z ##[endgroup]
+2026-12-12T15:16:53.1033946Z {"status": "PASS_PACKAGE_INTEGRITY", "base_commit": "6b69e4838e5e7d8d45680404d9a174fc4eefe6a1", "public_declarations": 41, "recorded_kernel_status": "PASS"}
+2026-12-12T15:16:53.1930205Z {"status": "PASS_PACKAGE_INTEGRITY", "files": 437, "source_modules": 174, "census_modules": 155, "selected_endpoints": 310, "pending_claims": []}
+2026-12-12T15:16:53.3754089Z {
+2026-12-12T15:16:53.3754543Z   "status": "PASS_RELEASE_ASSETS",
+2026-12-12T15:16:53.3754954Z   "tag": "v1.0-formal-20261212",
+2026-12-12T15:16:53.3755353Z   "assets": 8,
+2026-12-12T15:16:53.3755744Z   "formal_source_members": 438,
+2026-12-12T15:16:53.3756109Z   "distribution_members": 82,
+2026-12-12T15:16:53.3756581Z   "source_anchor_commit": "7ffd3552e3817d5531866b7764c6a5310d344faf"
+2026-12-12T15:16:53.3757012Z }
+2026-12-12T15:16:53.4168033Z ##[group]Run leanprover/lean-action@ba3fdfe5c4476c925da13bf11a005ddb47e47aee
+2026-12-12T15:16:53.4168603Z with:
+2026-12-12T15:16:53.4169083Z   lake-package-directory: formalization/supplements/poisson-closure-20261212/lean
+2026-12-12T15:16:53.4169645Z   auto-config: false
+2026-12-12T15:16:53.4169974Z   build: false
+2026-12-12T15:16:53.4170289Z   test: false
+2026-12-12T15:16:53.4170621Z   lint: false
+2026-12-12T15:16:53.4170920Z   use-mathlib-cache: false
+2026-12-12T15:16:53.4171271Z   use-github-cache: false
+2026-12-12T15:16:53.4171672Z   mk_all-check: false
+2026-12-12T15:16:53.4172007Z   check-reservoir-eligibility: false
+2026-12-12T15:16:53.4172397Z   leanchecker: false
+2026-12-12T15:16:53.4172959Z   lean4checker: false
+2026-12-12T15:16:53.4173425Z   nanoda: false
+2026-12-12T15:16:53.4173788Z   nanoda-allow-sorry: true
+2026-12-12T15:16:53.4174133Z   axiom-audit: false
+2026-12-12T15:16:53.4174527Z   axiom-audit-allow: propext,Classical.choice,Quot.sound
+2026-12-12T15:16:53.4175130Z   reinstall-transient-toolchain: false
+2026-12-12T15:16:53.4175498Z env:
+2026-12-12T15:16:53.4175902Z   SOURCE: formalization/supplements/poisson-closure-20261212
+2026-12-12T15:16:53.4176386Z   RELEASE: publication/preprint-1.0-formal-20261212
+2026-12-12T15:16:53.4176861Z   PYTHONDONTWRITEBYTECODE: 1
+2026-12-12T15:16:53.4177212Z ##[endgroup]
+2026-12-12T15:16:53.4250237Z ##[start-action display=install elan;id=__leanprover_lean-action.__run]
+2026-12-12T15:16:53.4288035Z ##[group]Run : Install Elan
+2026-12-12T15:16:53.4288406Z [36;1m: Install Elan[0m
+2026-12-12T15:16:53.4288831Z [36;1m${GITHUB_ACTION_PATH}/scripts/install_elan.sh[0m
+2026-12-12T15:16:53.4319407Z shell: /usr/bin/bash --noprofile --norc -e -o pipefail {0}
+2026-12-12T15:16:53.4319850Z env:
+2026-12-12T15:16:53.4320250Z   SOURCE: formalization/supplements/poisson-closure-20261212
+2026-12-12T15:16:53.4320818Z   RELEASE: publication/preprint-1.0-formal-20261212
+2026-12-12T15:16:53.4321230Z   PYTHONDONTWRITEBYTECODE: 1
+2026-12-12T15:16:53.4321590Z ##[endgroup]
+2026-12-12T15:16:53.4548973Z ##[group]Elan Installation Output
+2026-12-12T15:16:53.5157137Z info: downloading installer
+2026-12-12T15:16:54.4749294Z info: downloading https://releases.lean-lang.org/lean4/v4.35.0-rc3/lean-4.35.0-rc3-linux.tar.zst
+2026-12-12T15:17:00.7350323Z info: installing /home/runner/.elan/toolchains/leanprover--lean4---v4.35.0-rc3
+2026-12-12T15:17:08.4221091Z Lean (version 4.35.0-rc3, x86_64-unknown-linux-gnu, commit 470d5ce1400764999581fd26d5d72b00d990b0f4, Release)
+2026-12-12T15:17:08.4783885Z Lake version 5.0.0-src+470d5ce (Lean version 4.35.0-rc3)
+2026-12-12T15:17:08.4806773Z ##[endgroup]
+2026-12-12T15:17:08.4807067Z 
+2026-12-12T15:17:08.4826998Z ##[end-action id=__leanprover_lean-action.__run;outcome=success;conclusion=success;duration_ms=15057]
+2026-12-12T15:17:08.4830621Z ##[start-action display=Run actions/cache/restore@caa296126883cff596d87d8935842f9db880ef25;id=__leanprover_lean-action.cache-restore]
+2026-12-12T15:17:08.4853617Z ##[end-action id=__leanprover_lean-action.cache-restore;outcome=skipped;conclusion=skipped;duration_ms=0]
+2026-12-12T15:17:08.4857995Z ##[start-action display=configure `lean-action`;id=__leanprover_lean-action.config]
+2026-12-12T15:17:08.5093786Z ##[group]Run : Configure Lean Action
+2026-12-12T15:17:08.5094215Z [36;1m: Configure Lean Action[0m
+2026-12-12T15:17:08.5094944Z [36;1m${GITHUB_ACTION_PATH}/scripts/config.sh[0m
+2026-12-12T15:17:08.5125822Z shell: /usr/bin/bash --noprofile --norc -e -o pipefail {0}
+2026-12-12T15:17:08.5126311Z env:
+2026-12-12T15:17:08.5126696Z   SOURCE: formalization/supplements/poisson-closure-20261212
+2026-12-12T15:17:08.5127209Z   RELEASE: publication/preprint-1.0-formal-20261212
+2026-12-12T15:17:08.5127637Z   PYTHONDONTWRITEBYTECODE: 1
+2026-12-12T15:17:08.5127967Z   AUTO_CONFIG: false
+2026-12-12T15:17:08.5128318Z   BUILD: false
+2026-12-12T15:17:08.5128634Z   TEST: false
+2026-12-12T15:17:08.5128910Z   LINT: false
+2026-12-12T15:17:08.5129197Z ##[endgroup]
+2026-12-12T15:17:08.5200122Z ##[group]Configure lean-action
+2026-12-12T15:17:08.5251615Z ##[end-action id=__leanprover_lean-action.config;outcome=success;conclusion=success;duration_ms=39]
+2026-12-12T15:17:08.5255445Z ##[start-action display=reinstall transient toolchain;id=__leanprover_lean-action.__run_2]
+2026-12-12T15:17:08.5260397Z ##[end-action id=__leanprover_lean-action.__run_2;outcome=skipped;conclusion=skipped;duration_ms=0]
+2026-12-12T15:17:08.5263462Z ##[start-action display=ensure all files are imported;id=__leanprover_lean-action.mk_all]
+2026-12-12T15:17:08.5267720Z ##[end-action id=__leanprover_lean-action.mk_all;outcome=skipped;conclusion=skipped;duration_ms=0]
+2026-12-12T15:17:08.5269750Z ##[start-action display=detect mathlib;id=__leanprover_lean-action.detect-mathlib]
+2026-12-12T15:17:08.5273992Z ##[end-action id=__leanprover_lean-action.detect-mathlib;outcome=skipped;conclusion=skipped;duration_ms=0]
+2026-12-12T15:17:08.5277100Z ##[start-action display=get mathlib cache;id=__leanprover_lean-action.__run_3]
+2026-12-12T15:17:08.5302325Z ##[end-action id=__leanprover_lean-action.__run_3;outcome=skipped;conclusion=skipped;duration_ms=0]
+2026-12-12T15:17:08.5329283Z ##[start-action display=build jtraverso/poisson-matchings;id=__leanprover_lean-action.build]
+2026-12-12T15:17:08.5336176Z ##[end-action id=__leanprover_lean-action.build;outcome=skipped;conclusion=skipped;duration_ms=0]
+2026-12-12T15:17:08.5340363Z ##[start-action display=test jtraverso/poisson-matchings;id=__leanprover_lean-action.test]
+2026-12-12T15:17:08.5346205Z ##[end-action id=__leanprover_lean-action.test;outcome=skipped;conclusion=skipped;duration_ms=0]
+2026-12-12T15:17:08.5349314Z ##[start-action display=lint jtraverso/poisson-matchings;id=__leanprover_lean-action.lint]
+2026-12-12T15:17:08.5355247Z ##[end-action id=__leanprover_lean-action.lint;outcome=skipped;conclusion=skipped;duration_ms=0]
+2026-12-12T15:17:08.5357956Z ##[start-action display=Run actions/cache/save@caa296126883cff596d87d8935842f9db880ef25;id=__leanprover_lean-action.__actions_cache]
+2026-12-12T15:17:08.5369659Z ##[end-action id=__leanprover_lean-action.__actions_cache;outcome=skipped;conclusion=skipped;duration_ms=0]
+2026-12-12T15:17:08.5372093Z ##[start-action display=check reservoir eligibility;id=__leanprover_lean-action.__run_4]
+2026-12-12T15:17:08.5377548Z ##[end-action id=__leanprover_lean-action.__run_4;outcome=skipped;conclusion=skipped;duration_ms=0]
+2026-12-12T15:17:08.5380804Z ##[start-action display=check environment with leanchecker;id=__leanprover_lean-action.__run_5]
+2026-12-12T15:17:08.5387131Z ##[end-action id=__leanprover_lean-action.__run_5;outcome=skipped;conclusion=skipped;duration_ms=0]
+2026-12-12T15:17:08.5389717Z ##[start-action display=check environment with nanoda;id=__leanprover_lean-action.nanoda]
+2026-12-12T15:17:08.5394510Z ##[end-action id=__leanprover_lean-action.nanoda;outcome=skipped;conclusion=skipped;duration_ms=0]
+2026-12-12T15:17:08.5397373Z ##[start-action display=audit axioms with axiom-audit;id=__leanprover_lean-action.axiom-audit]
+2026-12-12T15:17:08.5401453Z ##[end-action id=__leanprover_lean-action.axiom-audit;outcome=skipped;conclusion=skipped;duration_ms=0]
+2026-12-12T15:17:08.5743360Z ##[group]Run set -euo pipefail
+2026-12-12T15:17:08.5743833Z [36;1mset -euo pipefail[0m
+2026-12-12T15:17:08.5744371Z [36;1mpython3 "$SOURCE/rebuild.py" --output-dir "$RUNNER_TEMP/poisson-closure" --jobs 2[0m
+2026-12-12T15:17:08.5744958Z [36;1mpython3 - "$RELEASE" "$RUNNER_TEMP/poisson-closure" <<'PY'[0m
+2026-12-12T15:17:08.5745365Z [36;1mimport json[0m
+2026-12-12T15:17:08.5745717Z [36;1mfrom pathlib import Path[0m
+2026-12-12T15:17:08.5746053Z [36;1mimport sys[0m
+2026-12-12T15:17:08.5746423Z [36;1mrelease, output = map(Path, sys.argv[1:])[0m
+2026-12-12T15:17:08.5746948Z [36;1mresult = json.loads((output / 'REBUILD-RECEIPT.json').read_text())[0m
+2026-12-12T15:17:08.5747523Z [36;1mfrozen = json.loads((release / '02_validation/REBUILD-RECEIPT.json').read_text())[0m
+2026-12-12T15:17:08.5748110Z [36;1mif result['status'] != 'PASS' or result['pending_claims']:[0m
+2026-12-12T15:17:08.5748736Z [36;1m    raise SystemExit('Complete verification is required before publication')[0m
+2026-12-12T15:17:08.5749343Z [36;1mif not (result['build_mode'] == 'fresh_source_compilation'[0m
+2026-12-12T15:17:08.5749870Z [36;1m        and result['source_modules_freshly_compiled'] == result['source_modules'][0m
+2026-12-12T15:17:08.5750385Z [36;1m        and result['source_a_modules_reused'] == 0[0m
+2026-12-12T15:17:08.5750847Z [36;1m        and result['source_modules_reused_from_this_output'] == 0[0m
+2026-12-12T15:17:08.5751388Z [36;1m        and result['all_sources_compiled_in_this_output'] is True):[0m
+2026-12-12T15:17:08.5751936Z [36;1m    raise SystemExit('CI must compile every project source afresh')[0m
+2026-12-12T15:17:08.5752875Z [36;1mkeys = ['source_modules', 'mathematics_modules_in_census', 'kernel_declarations',[0m
+2026-12-12T15:17:08.5753619Z [36;1m        'kernel_theorems', 'kernel_proofs', 'public_proofs', 'public_theorems',[0m
+2026-12-12T15:17:08.5754225Z [36;1m        'named_endpoints', 'components', 'pending_claims', 'axioms', 'public_module',[0m
+2026-12-12T15:17:08.5754799Z [36;1m        'source_manifest_sha256', 'rebuild_script_sha256',[0m
+2026-12-12T15:17:08.5755287Z [36;1m        'lean_binary_sha256', 'mathlib_commit',[0m
+2026-12-12T15:17:08.5755674Z [36;1m        'dependency_revisions'][0m
+2026-12-12T15:17:08.5756081Z [36;1mif any(result[key] != frozen[key] for key in keys):[0m
+2026-12-12T15:17:08.5756616Z [36;1m    raise SystemExit('Fresh rebuild differs from the frozen verification scope')[0m
+2026-12-12T15:17:08.5757252Z [36;1mif result['axioms'] != ['Classical.choice', 'Quot.sound', 'propext']:[0m
+2026-12-12T15:17:08.5757887Z [36;1m    raise SystemExit('Unexpected transitive axiom union')[0m
+2026-12-12T15:17:08.5758381Z [36;1mprint(json.dumps({key: result[key] for key in keys}, indent=2))[0m
+2026-12-12T15:17:08.5758810Z [36;1mPY[0m
+2026-12-12T15:17:08.5759131Z [36;1mpython3 "$SOURCE/verify_package.py"[0m
+2026-12-12T15:17:08.5759563Z [36;1mgit diff --exit-code -- "$SOURCE" "$RELEASE"[0m
+2026-12-12T15:17:08.5786708Z shell: /usr/bin/bash --noprofile --norc -e -o pipefail {0}
+2026-12-12T15:17:08.5787188Z env:
+2026-12-12T15:17:08.5787581Z   SOURCE: formalization/supplements/poisson-closure-20261212
+2026-12-12T15:17:08.5788081Z   RELEASE: publication/preprint-1.0-formal-20261212
+2026-12-12T15:17:08.5788535Z   PYTHONDONTWRITEBYTECODE: 1
+2026-12-12T15:17:08.5788859Z ##[endgroup]
+2026-12-12T15:17:08.7209338Z {"status": "PASS_PACKAGE_INTEGRITY", "files": 437, "source_modules": 174, "census_modules": 155, "selected_endpoints": 310, "pending_claims": []}
+2026-12-12T15:17:08.8505711Z {"stage": "lake-update"}
+2026-12-12T15:17:30.9090232Z {"stage": "mathlib-cache"}
+2026-12-12T15:18:26.9781141Z {"module": "NumericalConstants", "status": "PASS", "warnings": 0, "elapsed_seconds": 0.803}
+2026-12-12T15:18:27.9374523Z {"module": "PaperIVEndpointAuditTools", "status": "PASS", "warnings": 0, "elapsed_seconds": 0.955}
+2026-12-12T15:18:29.6020198Z {"module": "PaperIVExportTools", "status": "PASS", "warnings": 0, "elapsed_seconds": 1.661}
+2026-12-12T15:18:29.9882883Z {"module": "DyadicSignSeparation", "status": "PASS", "warnings": 0, "elapsed_seconds": 3.813}
+2026-12-12T15:18:32.4477178Z {"module": "Poisson.Adaptive", "status": "PASS", "warnings": 0, "elapsed_seconds": 2.844}
+2026-12-12T15:18:33.5060769Z {"module": "Poisson.Analytic", "status": "PASS", "warnings": 0, "elapsed_seconds": 3.516}
+2026-12-12T15:18:36.9848787Z {"module": "Poisson.BlockLaw", "status": "PASS", "warnings": 0, "elapsed_seconds": 4.535}
+2026-12-12T15:18:37.4327683Z {"module": "NumericalArithmetic", "status": "PASS", "warnings": 0, "elapsed_seconds": 3.918}
+2026-12-12T15:18:40.2317819Z {"module": "IntervalCertificates", "status": "PASS", "warnings": 0, "elapsed_seconds": 2.797}
+2026-12-12T15:18:41.6461434Z {"module": "Poisson.CertoArithmetic", "status": "PASS", "warnings": 0, "elapsed_seconds": 4.659}
+2026-12-12T15:18:43.6598807Z {"module": "CapEnvelopeModels", "status": "PASS", "warnings": 0, "elapsed_seconds": 3.426}
+2026-12-12T15:18:44.6564501Z {"module": "ContactModels", "status": "PASS", "warnings": 0, "elapsed_seconds": 3.008}
+2026-12-12T15:18:49.0850487Z {"module": "CapEnvelopeCertificates", "status": "PASS", "warnings": 0, "elapsed_seconds": 5.419}
+2026-12-12T15:18:49.4284052Z {"module": "ContactDerivatives", "status": "PASS", "warnings": 0, "elapsed_seconds": 4.769}
+2026-12-12T15:18:53.0756905Z {"module": "CapEnvelopeRoot", "status": "PASS", "warnings": 0, "elapsed_seconds": 3.988}
+2026-12-12T15:18:55.7298105Z {"module": "CapProfileBridge", "status": "PASS", "warnings": 0, "elapsed_seconds": 2.652}
+2026-12-12T15:18:59.6775971Z {"module": "Poisson.Envelope", "status": "PASS", "warnings": 0, "elapsed_seconds": 3.946}
+2026-12-12T15:19:02.4452946Z {"module": "CoefficientAttainment", "status": "PASS", "warnings": 0, "elapsed_seconds": 2.766}
+2026-12-12T15:19:08.9571788Z {"module": "Poisson.Equality", "status": "PASS", "warnings": 0, "elapsed_seconds": 6.509}
+2026-12-12T15:19:12.3369694Z {"module": "Poisson.FactorialComposition", "status": "PASS", "warnings": 0, "elapsed_seconds": 3.378}
+2026-12-12T15:19:15.8317122Z {"module": "Poisson.FourMass", "status": "PASS", "warnings": 0, "elapsed_seconds": 3.493}
+2026-12-12T15:19:19.0682200Z {"module": "ContactIntervals", "status": "PASS", "warnings": 0, "elapsed_seconds": 29.628}
+2026-12-12T15:19:23.1432353Z {"module": "ContactExponential", "status": "PASS", "warnings": 0, "elapsed_seconds": 4.072}
+2026-12-12T15:19:23.8831054Z {"module": "Poisson.GeneralContactAlgebra", "status": "PASS", "warnings": 0, "elapsed_seconds": 8.048}
+2026-12-12T15:19:28.0124235Z {"module": "NewtonBranch", "status": "PASS", "warnings": 0, "elapsed_seconds": 4.865}
+2026-12-12T15:19:29.7824997Z {"module": "Poisson.LindemannCompat", "status": "PASS", "warnings": 0, "elapsed_seconds": 1.77}
+2026-12-12T15:19:33.0612719Z {"module": "Poisson.AsymptoticProfile", "status": "PASS", "warnings": 0, "elapsed_seconds": 9.175}
+2026-12-12T15:19:36.0995196Z {"module": "Poisson.Pairings", "status": "PASS", "warnings": 0, "elapsed_seconds": 3.036}
+2026-12-12T15:19:37.9086982Z {"module": "Poisson.LindemannAlgebraic", "status": "PASS", "warnings": 0, "elapsed_seconds": 8.123}
+2026-12-12T15:19:41.6506945Z {"module": "Poisson.LindemannBasic", "status": "PASS", "warnings": 0, "elapsed_seconds": 3.74}
+2026-12-12T15:19:43.8845372Z {"module": "ExpPolynomialTangency", "status": "PASS", "warnings": 0, "elapsed_seconds": 2.233}
+2026-12-12T15:19:47.7530122Z {"module": "Poisson.PoissonSmoothing", "status": "PASS", "warnings": 0, "elapsed_seconds": 3.866}
+2026-12-12T15:19:52.3433737Z {"module": "Poisson.PoissonWindow", "status": "PASS", "warnings": 0, "elapsed_seconds": 4.587}
+2026-12-12T15:19:55.5877094Z {"module": "Poisson.ProfileCrossing", "status": "PASS", "warnings": 0, "elapsed_seconds": 3.243}
+2026-12-12T15:19:58.9921423Z {"module": "Poisson.AsymptoticSmallRank", "status": "PASS", "warnings": 0, "elapsed_seconds": 3.402}
+2026-12-12T15:20:02.2219599Z {"module": "Poisson.SparseTests", "status": "PASS", "warnings": 0, "elapsed_seconds": 3.227}
+2026-12-12T15:20:06.5230647Z {"module": "Poisson.Threshold", "status": "PASS", "warnings": 0, "elapsed_seconds": 4.299}
+2026-12-12T15:20:09.4418843Z {"module": "Poisson.Polynomial", "status": "PASS", "warnings": 0, "elapsed_seconds": 2.917}
+2026-12-12T15:20:12.4097513Z {"module": "Poisson.Eight", "status": "PASS", "warnings": 0, "elapsed_seconds": 36.308}
+2026-12-12T15:20:13.1986547Z {"module": "Poisson.LawCriterion", "status": "PASS", "warnings": 0, "elapsed_seconds": 3.755}
+2026-12-12T15:20:15.3001480Z {"module": "Poisson.EightMoments", "status": "PASS", "warnings": 0, "elapsed_seconds": 2.889}
+2026-12-12T15:20:18.0349010Z {"module": "Poisson.ExponentialTests", "status": "PASS", "warnings": 0, "elapsed_seconds": 2.733}
+2026-12-12T15:20:18.3333690Z {"module": "Poisson.Equipartition", "status": "PASS", "warnings": 0, "elapsed_seconds": 5.132}
+2026-12-12T15:20:21.9936547Z {"module": "Poisson.DeficitMoment", "status": "PASS", "warnings": 0, "elapsed_seconds": 3.658}
+2026-12-12T15:20:22.0154395Z {"module": "Poisson.HypothesisOptimization", "status": "PASS", "warnings": 0, "elapsed_seconds": 3.978}
+2026-12-12T15:20:26.2705478Z {"module": "Poisson.Transport", "status": "PASS", "warnings": 0, "elapsed_seconds": 4.254}
+2026-12-12T15:20:31.6972291Z {"module": "Poisson.Transversal", "status": "PASS", "warnings": 0, "elapsed_seconds": 5.425}
+2026-12-12T15:20:35.9723830Z {"module": "Poisson.Rank", "status": "PASS", "warnings": 0, "elapsed_seconds": 4.273}
+2026-12-12T15:20:40.7811533Z {"module": "Poisson.Odd", "status": "PASS", "warnings": 0, "elapsed_seconds": 4.807}
+2026-12-12T15:20:44.7443916Z {"module": "K5Example", "status": "PASS", "warnings": 0, "elapsed_seconds": 3.961}
+2026-12-12T15:20:47.6575985Z {"module": "OddHeterogeneous", "status": "PASS", "warnings": 0, "elapsed_seconds": 2.911}
+2026-12-12T15:20:52.6685271Z {"module": "Poisson.RankOptimization", "status": "PASS", "warnings": 0, "elapsed_seconds": 5.008}
+2026-12-12T15:20:56.1651253Z {"module": "Poisson.UniformPartition", "status": "PASS", "warnings": 0, "elapsed_seconds": 3.495}
+2026-12-12T15:21:03.2083656Z {"module": "Poisson.MassConstruction", "status": "PASS", "warnings": 0, "elapsed_seconds": 7.037}
+2026-12-12T15:21:08.9317354Z {"module": "Poisson.PairSwitch", "status": "PASS", "warnings": 0, "elapsed_seconds": 5.721}
+2026-12-12T15:21:12.8757337Z {"module": "Poisson.SharpObstruction", "status": "PASS", "warnings": 0, "elapsed_seconds": 3.942}
+2026-12-12T15:21:16.3311429Z {"module": "Poisson.FinalMinimax", "status": "PASS", "warnings": 0, "elapsed_seconds": 3.452}
+2026-12-12T15:21:18.9457255Z {"module": "Poisson.GeneralMassRay", "status": "PASS", "warnings": 0, "elapsed_seconds": 2.612}
+2026-12-12T15:21:23.3861015Z {"module": "Poisson.OptimalEight", "status": "PASS", "warnings": 0, "elapsed_seconds": 61.391}
+2026-12-12T15:21:24.4406546Z {"module": "Poisson.GeneralMassLaw", "status": "PASS", "warnings": 0, "elapsed_seconds": 5.492}
+2026-12-12T15:21:26.3146483Z {"module": "Poisson.GeneralMassProfile", "status": "PASS", "warnings": 0, "elapsed_seconds": 2.927}
+2026-12-12T15:21:27.4448387Z {"module": "LayerRetention", "status": "PASS", "warnings": 0, "elapsed_seconds": 3.002}
+2026-12-12T15:21:33.0095762Z {"module": "Poisson.MassOptimization", "status": "PASS", "warnings": 0, "elapsed_seconds": 5.562}
+2026-12-12T15:21:42.8677104Z {"module": "Poisson.FinalConstruction", "status": "PASS", "warnings": 0, "elapsed_seconds": 9.854}
+2026-12-12T15:21:46.3488871Z {"module": "Poisson.MassSecant", "status": "PASS", "warnings": 0, "elapsed_seconds": 3.479}
+2026-12-12T15:21:47.1546664Z {"module": "Poisson.K8Coverage", "status": "PASS", "warnings": 0, "elapsed_seconds": 20.838}
+2026-12-12T15:21:49.7509368Z {"module": "Poisson.MassThreshold", "status": "PASS", "warnings": 0, "elapsed_seconds": 3.399}
+2026-12-12T15:21:54.0002239Z {"module": "Poisson.PerfectMeans", "status": "PASS", "warnings": 0, "elapsed_seconds": 6.842}
+2026-12-12T15:21:55.4369732Z {"module": "Poisson.GeneralMassThreshold", "status": "PASS", "warnings": 0, "elapsed_seconds": 5.683}
+2026-12-12T15:21:59.5395717Z {"module": "Poisson.GeneralMassCriterion", "status": "PASS", "warnings": 0, "elapsed_seconds": 4.1}
+2026-12-12T15:22:00.4975120Z {"module": "Poisson.ClosureStability", "status": "PASS", "warnings": 0, "elapsed_seconds": 6.494}
+2026-12-12T15:22:02.4507172Z {"module": "Poisson.GeneralMassEquivalence", "status": "PASS", "warnings": 0, "elapsed_seconds": 2.909}
+2026-12-12T15:22:05.0445303Z {"module": "Poisson.GeneralMassOptimum", "status": "PASS", "warnings": 0, "elapsed_seconds": 2.591}
+2026-12-12T15:22:13.1815223Z {"module": "Poisson.AsymptoticUpper", "status": "PASS", "warnings": 0, "elapsed_seconds": 8.134}
+2026-12-12T15:22:18.5442249Z {"module": "Poisson.QuarterLower", "status": "PASS", "warnings": 0, "elapsed_seconds": 5.36}
+2026-12-12T15:22:21.4975715Z {"module": "Poisson.AsymptoticOrder", "status": "PASS", "warnings": 0, "elapsed_seconds": 2.951}
+2026-12-12T15:22:24.5985394Z {"module": "Poisson.Stationary", "status": "PASS", "warnings": 0, "elapsed_seconds": 3.098}
+2026-12-12T15:22:29.9713068Z {"module": "Poisson.Precision", "status": "PASS", "warnings": 0, "elapsed_seconds": 5.369}
+2026-12-12T15:22:32.8850006Z {"module": "Poisson.Closure", "status": "PASS", "warnings": 0, "elapsed_seconds": 2.911}
+2026-12-12T15:22:41.4879125Z {"module": "Poisson.Contact", "status": "PASS", "warnings": 0, "elapsed_seconds": 8.6}
+2026-12-12T15:22:47.4684150Z {"module": "Poisson.ContactTranscendence", "status": "PASS", "warnings": 0, "elapsed_seconds": 5.978}
+2026-12-12T15:22:50.6517655Z {"module": "Poisson.NoteTheorems", "status": "PASS", "warnings": 0, "elapsed_seconds": 3.181}
+2026-12-12T15:22:56.1406893Z {"module": "Poisson.NoteBisection", "status": "PASS", "warnings": 0, "elapsed_seconds": 5.485}
+2026-12-12T15:22:58.8954594Z {"module": "Poisson.NoteBranch", "status": "PASS", "warnings": 0, "elapsed_seconds": 2.752}
+2026-12-12T15:23:01.5199476Z {"module": "Poisson.SixRay", "status": "PASS", "warnings": 0, "elapsed_seconds": 2.623}
+2026-12-12T15:23:10.9069554Z {"module": "Poisson.SixContact", "status": "PASS", "warnings": 0, "elapsed_seconds": 9.383}
+2026-12-12T15:23:18.2533632Z {"module": "Poisson.SixCriterion", "status": "PASS", "warnings": 0, "elapsed_seconds": 7.343}
+2026-12-12T15:23:21.1009341Z {"module": "Poisson.SixOptimum", "status": "PASS", "warnings": 0, "elapsed_seconds": 2.846}
+2026-12-12T15:23:25.3294310Z {"module": "Poisson.ThinningSupport", "status": "PASS", "warnings": 0, "elapsed_seconds": 4.226}
+2026-12-12T15:23:47.0359898Z {"module": "Poisson.UniformEight", "status": "PASS", "warnings": 0, "elapsed_seconds": 21.705}
+2026-12-12T15:23:52.7877503Z {"module": "Poisson.ReleaseMass", "status": "PASS", "warnings": 0, "elapsed_seconds": 112.288}
+2026-12-12T15:23:55.6908304Z {"module": "Poisson.VarianceBridge", "status": "PASS", "warnings": 0, "elapsed_seconds": 2.901}
+2026-12-12T15:24:01.1669940Z {"module": "Poisson.VarianceMass", "status": "PASS", "warnings": 0, "elapsed_seconds": 5.473}
+2026-12-12T15:24:08.7411402Z {"module": "Poisson.FinalUpper", "status": "PASS", "warnings": 0, "elapsed_seconds": 7.57}
+2026-12-12T15:24:16.5539785Z {"module": "Poisson.FinalNegative", "status": "PASS", "warnings": 0, "elapsed_seconds": 7.807}
+2026-12-12T15:24:23.1759171Z {"module": "Poisson.ActivityOptimization", "status": "PASS", "warnings": 0, "elapsed_seconds": 6.618}
+2026-12-12T15:24:29.6573532Z {"module": "Poisson.AsymmetricMass", "status": "PASS", "warnings": 0, "elapsed_seconds": 6.478}
+2026-12-12T15:24:32.7659977Z {"module": "Poisson.FixedEight", "status": "PASS", "warnings": 0, "elapsed_seconds": 45.728}
+2026-12-12T15:24:36.1525391Z {"module": "Poisson.LowerEndpoint", "status": "PASS", "warnings": 0, "elapsed_seconds": 3.384}
+2026-12-12T15:24:37.4924135Z {"module": "Poisson.ClosureUpper", "status": "PASS", "warnings": 0, "elapsed_seconds": 7.831}
+2026-12-12T15:24:40.0918559Z {"module": "Poisson.ResidualProfile", "status": "PASS", "warnings": 0, "elapsed_seconds": 3.937}
+2026-12-12T15:24:40.2721939Z {"module": "Poisson.ResidualShape", "status": "PASS", "warnings": 0, "elapsed_seconds": 2.778}
+2026-12-12T15:24:43.2192679Z {"module": "PoissonMidpointSign", "status": "PASS", "warnings": 0, "elapsed_seconds": 3.125}
+2026-12-12T15:24:44.5661595Z {"module": "Poisson.ResidualMass", "status": "PASS", "warnings": 0, "elapsed_seconds": 4.29}
+2026-12-12T15:24:45.3782346Z {"module": "PositiveContactCompact", "status": "PASS", "warnings": 0, "elapsed_seconds": 2.158}
+2026-12-12T15:24:48.0149651Z {"module": "FinitePowerPolynomial", "status": "PASS", "warnings": 0, "elapsed_seconds": 2.635}
+2026-12-12T15:24:48.7535742Z {"module": "Poisson.ResidualTuning", "status": "PASS", "warnings": 0, "elapsed_seconds": 4.184}
+2026-12-12T15:24:49.7207869Z {"module": "QuadraticAlgebraicity", "status": "PASS", "warnings": 0, "elapsed_seconds": 1.704}
+2026-12-12T15:24:51.3780754Z {"module": "Poisson", "status": "PASS", "warnings": 0, "elapsed_seconds": 2.618}
+2026-12-12T15:24:53.3505427Z {"module": "QuarticMargins", "status": "PASS", "warnings": 0, "elapsed_seconds": 3.627}
+2026-12-12T15:24:54.3457900Z {"module": "RescaledUpperLimit", "status": "PASS", "warnings": 0, "elapsed_seconds": 2.966}
+2026-12-12T15:24:57.0492731Z {"module": "SignPrecisionPublicClient", "status": "PASS", "warnings": 0, "elapsed_seconds": 2.701}
+2026-12-12T15:24:58.6167435Z {"module": "ResidualJacobian", "status": "PASS", "warnings": 0, "elapsed_seconds": 5.264}
+2026-12-12T15:25:03.0218989Z {"module": "SixWideStationarySigns", "status": "PASS", "warnings": 0, "elapsed_seconds": 4.402}
+2026-12-12T15:25:05.1526149Z {"module": "SixPrintedPrecision", "status": "PASS", "warnings": 0, "elapsed_seconds": 8.1}
+2026-12-12T15:25:05.8417938Z {"module": "SixWideSignsPublicClient", "status": "PASS", "warnings": 0, "elapsed_seconds": 2.818}
+2026-12-12T15:25:08.4859067Z {"module": "Solution", "status": "PASS", "warnings": 0, "elapsed_seconds": 2.642}
+2026-12-12T15:25:10.9844440Z {"module": "AppendixAudit", "status": "PASS", "warnings": 0, "elapsed_seconds": 2.496}
+2026-12-12T15:25:12.5175765Z {"module": "EightPrintedPrecision", "status": "PASS", "warnings": 0, "elapsed_seconds": 7.361}
+2026-12-12T15:25:13.6727946Z {"module": "Audit", "status": "PASS", "warnings": 0, "elapsed_seconds": 2.687}
+2026-12-12T15:25:14.7195612Z {"module": "Specification.LayerProfile", "status": "PASS", "warnings": 0, "elapsed_seconds": 1.045}
+2026-12-12T15:25:15.5969914Z {"module": "ContactResidualWitness", "status": "PASS", "warnings": 0, "elapsed_seconds": 3.077}
+2026-12-12T15:25:15.7493762Z {"module": "Specification.Ray", "status": "PASS", "warnings": 0, "elapsed_seconds": 1.028}
+2026-12-12T15:25:16.8030789Z {"module": "Specification.Bisection", "status": "PASS", "warnings": 0, "elapsed_seconds": 1.052}
+2026-12-12T15:25:17.8010866Z {"module": "Specification.SixStationary", "status": "PASS", "warnings": 0, "elapsed_seconds": 0.997}
+2026-12-12T15:25:18.7845019Z {"module": "NumericalAuxiliaryPublicClient", "status": "PASS", "warnings": 0, "elapsed_seconds": 3.186}
+2026-12-12T15:25:20.2377123Z {"module": "TwoMomentReduction", "status": "PASS", "warnings": 0, "elapsed_seconds": 2.435}
+2026-12-12T15:25:20.8670700Z {"module": "UnifiedPSD.BlockComposition", "status": "PASS", "warnings": 0, "elapsed_seconds": 2.081}
+2026-12-12T15:25:22.1861091Z {"module": "UnifiedPSD.DeterministicSelection", "status": "PASS", "warnings": 0, "elapsed_seconds": 1.316}
+2026-12-12T15:25:23.4467853Z {"module": "DiagonalCouplingSupport", "status": "PASS", "warnings": 0, "elapsed_seconds": 3.206}
+2026-12-12T15:25:24.2310366Z {"module": "UnifiedPSD.GramSplit", "status": "PASS", "warnings": 0, "elapsed_seconds": 2.045}
+2026-12-12T15:25:26.8756353Z {"module": "DiagonalCouplingMaximum", "status": "PASS", "warnings": 0, "elapsed_seconds": 3.426}
+2026-12-12T15:25:29.6682686Z {"module": "UnrestrictedMass", "status": "PASS", "warnings": 0, "elapsed_seconds": 2.791}
+2026-12-12T15:25:32.2421574Z {"module": "PoissonAuxiliary", "status": "PASS", "warnings": 0, "elapsed_seconds": 2.572}
+2026-12-12T15:25:36.9022997Z {"module": "UnifiedPSD.PoissonRankTwo", "status": "PASS", "warnings": 0, "elapsed_seconds": 12.666}
+2026-12-12T15:25:36.9497491Z {"module": "AuxiliaryPublicClient", "status": "PASS", "warnings": 0, "elapsed_seconds": 4.706}
+2026-12-12T15:25:39.3490477Z {"module": "UnifiedPSD.BookPoisson", "status": "PASS", "warnings": 0, "elapsed_seconds": 2.395}
+2026-12-12T15:25:41.1941932Z {"module": "GeneralPairCapacity", "status": "PASS", "warnings": 0, "elapsed_seconds": 4.286}
+2026-12-12T15:25:42.4967523Z {"module": "UnifiedPSD.MatchingGenerating", "status": "PASS", "warnings": 0, "elapsed_seconds": 3.142}
+2026-12-12T15:25:42.6065411Z {"module": "PairCapacityTransport", "status": "PASS", "warnings": 0, "elapsed_seconds": 1.41}
+2026-12-12T15:25:44.1385990Z {"module": "AllocationPrinciple", "status": "PASS", "warnings": 0, "elapsed_seconds": 1.64}
+2026-12-12T15:25:44.2723109Z {"module": "GraphPairCapacity", "status": "PASS", "warnings": 0, "elapsed_seconds": 1.664}
+2026-12-12T15:25:45.9291551Z {"module": "EdgeLawTransport", "status": "PASS", "warnings": 0, "elapsed_seconds": 1.655}
+2026-12-12T15:25:46.2908147Z {"module": "GraphAllocation", "status": "PASS", "warnings": 0, "elapsed_seconds": 2.15}
+2026-12-12T15:25:47.7172618Z {"module": "GraphPoissonThinning", "status": "PASS", "warnings": 0, "elapsed_seconds": 1.786}
+2026-12-12T15:25:48.0096207Z {"module": "GraphNormalization", "status": "PASS", "warnings": 0, "elapsed_seconds": 1.717}
+2026-12-12T15:25:49.1847983Z {"module": "GraphPoissonTopology", "status": "PASS", "warnings": 0, "elapsed_seconds": 1.466}
+2026-12-12T15:25:50.0593532Z {"module": "GraphGramCut", "status": "PASS", "warnings": 0, "elapsed_seconds": 2.048}
+2026-12-12T15:25:50.9034260Z {"module": "GraphRetention", "status": "PASS", "warnings": 0, "elapsed_seconds": 1.717}
+2026-12-12T15:25:52.4131067Z {"module": "ReciprocalProposals", "status": "PASS", "warnings": 0, "elapsed_seconds": 1.508}
+2026-12-12T15:25:53.2141781Z {"module": "BookGraphCoordinates", "status": "PASS", "warnings": 0, "elapsed_seconds": 3.152}
+2026-12-12T15:25:54.8055828Z {"module": "GraphReciprocal", "status": "PASS", "warnings": 0, "elapsed_seconds": 2.39}
+2026-12-12T15:25:56.7704068Z {"module": "GraphPoweredRetention", "status": "PASS", "warnings": 0, "elapsed_seconds": 1.962}
+2026-12-12T15:25:57.0109263Z {"module": "GraphTriangle", "status": "PASS", "warnings": 0, "elapsed_seconds": 2.203}
+2026-12-12T15:25:58.5673646Z {"module": "GraphEmbeddingTransport", "status": "PASS", "warnings": 0, "elapsed_seconds": 1.795}
+2026-12-12T15:25:59.0813893Z {"module": "BookEdges", "status": "PASS", "warnings": 0, "elapsed_seconds": 2.068}
+2026-12-12T15:26:01.6679406Z {"module": "GraphBookRetention", "status": "PASS", "warnings": 0, "elapsed_seconds": 2.585}
+2026-12-12T15:26:03.5927535Z {"module": "GraphCliqueRetention", "status": "PASS", "warnings": 0, "elapsed_seconds": 1.923}
+2026-12-12T15:26:07.2575083Z {"module": "PoissonGraphBridge", "status": "PASS", "warnings": 0, "elapsed_seconds": 3.663}
+2026-12-12T15:26:11.2985647Z {"module": "GraphEvenClique", "status": "PASS", "warnings": 0, "elapsed_seconds": 4.039}
+2026-12-12T15:26:16.2489548Z {"module": "NumericalOptima", "status": "PASS", "warnings": 0, "elapsed_seconds": 4.947}
+2026-12-12T15:26:16.3480627Z {"module": "GeneralMassTranscendence", "status": "PASS", "warnings": 0, "elapsed_seconds": 5.047}
+2026-12-12T15:26:21.0787156Z {"module": "GeneralMassContact", "status": "PASS", "warnings": 0, "elapsed_seconds": 4.728}
+2026-12-12T15:26:22.7477634Z {"module": "ManuscriptNumericalTable", "status": "PASS", "warnings": 0, "elapsed_seconds": 6.495}
+2026-12-12T15:26:26.1112163Z {"module": "NumericalPublicClient", "status": "PASS", "warnings": 0, "elapsed_seconds": 3.362}
+2026-12-12T15:26:27.0960845Z {"module": "GeneralContactUniqueness", "status": "PASS", "warnings": 0, "elapsed_seconds": 6.013}
+2026-12-12T15:26:30.4070680Z {"module": "PoissonGeneralUniqueness", "status": "PASS", "warnings": 0, "elapsed_seconds": 3.309}
+2026-12-12T15:26:30.5453168Z {"module": "PoissonGeneralActivity", "status": "PASS", "warnings": 0, "elapsed_seconds": 4.432}
+2026-12-12T15:26:33.8763880Z {"module": "RemainingInterfacesClient", "status": "PASS", "warnings": 0, "elapsed_seconds": 3.467}
+2026-12-12T15:26:34.1971206Z {"module": "PoissonGeneralActivityPublicClient", "status": "PASS", "warnings": 0, "elapsed_seconds": 3.65}
+2026-12-12T15:26:37.0403518Z {"module": "PoissonGeneralContactClosure", "status": "PASS", "warnings": 0, "elapsed_seconds": 3.162}
+2026-12-12T15:26:37.4263088Z {"module": "UniquenessPublicClient", "status": "PASS", "warnings": 0, "elapsed_seconds": 3.227}
+2026-12-12T15:26:40.2379245Z {"module": "PoissonFormalSupplement", "status": "PASS", "warnings": 0, "elapsed_seconds": 3.173}
+2026-12-12T15:26:40.7572824Z {"module": "PoissonGeneralContactClosureClient", "status": "PASS", "warnings": 0, "elapsed_seconds": 3.33}
+2026-12-12T15:27:10.2065771Z {"module": "PoissonSupplementKernelExport", "status": "PASS", "warnings": 0, "elapsed_seconds": 29.44}
+2026-12-12T15:27:27.7772528Z {"module": "PoissonSupplementPublicClient", "status": "PASS", "warnings": 0, "elapsed_seconds": 17.213}
+2026-12-12T15:27:34.9935885Z {"module": "PoissonSupplementNamedClient", "status": "PASS", "warnings": 0, "elapsed_seconds": 7.207}
+2026-12-12T15:27:35.0504764Z {"status": "PASS", "build_mode": "fresh_source_compilation", "source_modules": 174, "kernel_declarations": 3049, "public_proofs": 1535, "named_endpoints": 310, "components": {"activity": {"status": "PASS", "receipt_sha256": "f760c32235dc5ee2f58f4c5205342079cf2fe141e3701c43615bf8451f59119f", "public_declarations": 12, "public_theorems": 11, "public_definitions": 1, "axioms": ["Classical.choice", "Quot.sound", "propext"]}, "uniqueness": {"status": "PASS", "receipt_sha256": "14870305c03274d27e54075e4b9a3bcc9a6c164940041f7a035d0c6bea4a171f", "public_declarations": 28, "public_theorems": 25, "public_definitions": 3, "axioms": ["Classical.choice", "Quot.sound", "propext"]}, "joint": {"status": "PASS", "receipt_sha256": "ee46d372a91fd2febe747447aa8c6aa76480abe537cd99da19d61ab63a104a90", "public_declarations": 1, "public_theorems": 1, "public_definitions": 0, "axioms": ["Classical.choice", "Quot.sound", "propext"]}, "printed_precision": {"status": "PASS", "receipt_sha256": "10d53580e97583c299a5d04ee90e54c33d5be095d643dde4cce21672efa3f878", "public_declarations": 51, "public_theorems": 23, "public_definitions": 28, "axioms": ["Classical.choice", "Quot.sound", "propext"]}, "auxiliary": {"status": "PASS", "receipt_sha256": "520fda62833331df895f18092b9a82fce3bc89d48c1b8aa98230bc2335e0be5e", "public_declarations": 17, "public_theorems": 13, "public_definitions": 4, "axioms": ["Classical.choice", "Quot.sound", "propext"]}, "numerical_auxiliary": {"status": "PASS", "receipt_sha256": "074de7bc9fab4bdb58e8a00a680a6a92b677d525a5c1b82e0dedef1074191312", "public_declarations": 117, "public_theorems": 75, "public_definitions": 42, "axioms": ["Classical.choice", "Quot.sound", "propext"]}, "cap_profile_bridge": {"status": "PASS", "receipt_sha256": "ece1945f683cbedd2b2db09c59cab9d2c1d8ed745fb76466bd4abac8badd5580", "public_declarations": 2, "public_theorems": 2, "public_definitions": 0, "axioms": ["Classical.choice", "Quot.sound", "propext"]}, "sign_precision": {"status": "PASS", "receipt_sha256": "d4fa9229602a3f40974a9f327e64b38e56ca8584453fca783567f6b58c55e336", "public_declarations": 18, "public_theorems": 15, "public_definitions": 3, "axioms": ["Classical.choice", "Quot.sound", "propext"]}, "manuscript_interfaces": {"status": "PASS", "receipt_sha256": "14bde2d157d8ab67f2f969075a65acfae1f96b5cd04be81bb3ffcce5dfaa6302", "public_declarations": 13, "public_theorems": 12, "public_definitions": 1, "axioms": ["Classical.choice", "Quot.sound", "propext"]}, "k6_wide_signs": {"status": "PASS", "receipt_sha256": "81413d719e2b48cfe5ff16e9cee3cccb569b8e1344fb7a2ee9dbde4d4c63bbe1", "public_declarations": 11, "public_theorems": 10, "public_definitions": 1, "axioms": ["Classical.choice", "Quot.sound", "propext"]}}, "pending_claims": []}
+2026-12-12T15:27:35.1047301Z {
+2026-12-12T15:27:35.1048229Z   "source_modules": 174,
+2026-12-12T15:27:35.1048774Z   "mathematics_modules_in_census": 155,
+2026-12-12T15:27:35.1049498Z   "kernel_declarations": 3049,
+2026-12-12T15:27:35.1050008Z   "kernel_theorems": 2567,
+2026-12-12T15:27:35.1050528Z   "kernel_proofs": 2571,
+2026-12-12T15:27:35.1051642Z   "public_proofs": 1535,
+2026-12-12T15:27:35.1052166Z   "public_theorems": 1535,
+2026-12-12T15:27:35.1052894Z   "named_endpoints": 310,
+2026-12-12T15:27:35.1053331Z   "components": {
+2026-12-12T15:27:35.1053843Z     "activity": {
+2026-12-12T15:27:35.1054275Z       "status": "PASS",
+2026-12-12T15:27:35.1055172Z       "receipt_sha256": "f760c32235dc5ee2f58f4c5205342079cf2fe141e3701c43615bf8451f59119f",
+2026-12-12T15:27:35.1056094Z       "public_declarations": 12,
+2026-12-12T15:27:35.1056616Z       "public_theorems": 11,
+2026-12-12T15:27:35.1057264Z       "public_definitions": 1,
+2026-12-12T15:27:35.1057796Z       "axioms": [
+2026-12-12T15:27:35.1058235Z         "Classical.choice",
+2026-12-12T15:27:35.1058735Z         "Quot.sound",
+2026-12-12T15:27:35.1059163Z         "propext"
+2026-12-12T15:27:35.1059627Z       ]
+2026-12-12T15:27:35.1059990Z     },
+2026-12-12T15:27:35.1060343Z     "uniqueness": {
+2026-12-12T15:27:35.1060822Z       "status": "PASS",
+2026-12-12T15:27:35.1061557Z       "receipt_sha256": "14870305c03274d27e54075e4b9a3bcc9a6c164940041f7a035d0c6bea4a171f",
+2026-12-12T15:27:35.1062617Z       "public_declarations": 28,
+2026-12-12T15:27:35.1063131Z       "public_theorems": 25,
+2026-12-12T15:27:35.1063685Z       "public_definitions": 3,
+2026-12-12T15:27:35.1064259Z       "axioms": [
+2026-12-12T15:27:35.1064725Z         "Classical.choice",
+2026-12-12T15:27:35.1065245Z         "Quot.sound",
+2026-12-12T15:27:35.1065708Z         "propext"
+2026-12-12T15:27:35.1066101Z       ]
+2026-12-12T15:27:35.1066490Z     },
+2026-12-12T15:27:35.1066915Z     "joint": {
+2026-12-12T15:27:35.1067344Z       "status": "PASS",
+2026-12-12T15:27:35.1068179Z       "receipt_sha256": "ee46d372a91fd2febe747447aa8c6aa76480abe537cd99da19d61ab63a104a90",
+2026-12-12T15:27:35.1069342Z       "public_declarations": 1,
+2026-12-12T15:27:35.1069881Z       "public_theorems": 1,
+2026-12-12T15:27:35.1070353Z       "public_definitions": 0,
+2026-12-12T15:27:35.1070840Z       "axioms": [
+2026-12-12T15:27:35.1071328Z         "Classical.choice",
+2026-12-12T15:27:35.1071790Z         "Quot.sound",
+2026-12-12T15:27:35.1072218Z         "propext"
+2026-12-12T15:27:35.1072803Z       ]
+2026-12-12T15:27:35.1073216Z     },
+2026-12-12T15:27:35.1073738Z     "printed_precision": {
+2026-12-12T15:27:35.1074272Z       "status": "PASS",
+2026-12-12T15:27:35.1074981Z       "receipt_sha256": "10d53580e97583c299a5d04ee90e54c33d5be095d643dde4cce21672efa3f878",
+2026-12-12T15:27:35.1075789Z       "public_declarations": 51,
+2026-12-12T15:27:35.1076326Z       "public_theorems": 23,
+2026-12-12T15:27:35.1076883Z       "public_definitions": 28,
+2026-12-12T15:27:35.1077393Z       "axioms": [
+2026-12-12T15:27:35.1077818Z         "Classical.choice",
+2026-12-12T15:27:35.1078323Z         "Quot.sound",
+2026-12-12T15:27:35.1078873Z         "propext"
+2026-12-12T15:27:35.1079305Z       ]
+2026-12-12T15:27:35.1079671Z     },
+2026-12-12T15:27:35.1080030Z     "auxiliary": {
+2026-12-12T15:27:35.1080511Z       "status": "PASS",
+2026-12-12T15:27:35.1081295Z       "receipt_sha256": "520fda62833331df895f18092b9a82fce3bc89d48c1b8aa98230bc2335e0be5e",
+2026-12-12T15:27:35.1082162Z       "public_declarations": 17,
+2026-12-12T15:27:35.1082924Z       "public_theorems": 13,
+2026-12-12T15:27:35.1083426Z       "public_definitions": 4,
+2026-12-12T15:27:35.1083938Z       "axioms": [
+2026-12-12T15:27:35.1084450Z         "Classical.choice",
+2026-12-12T15:27:35.1084923Z         "Quot.sound",
+2026-12-12T15:27:35.1085363Z         "propext"
+2026-12-12T15:27:35.1085758Z       ]
+2026-12-12T15:27:35.1086149Z     },
+2026-12-12T15:27:35.1086577Z     "numerical_auxiliary": {
+2026-12-12T15:27:35.1087032Z       "status": "PASS",
+2026-12-12T15:27:35.1087793Z       "receipt_sha256": "074de7bc9fab4bdb58e8a00a680a6a92b677d525a5c1b82e0dedef1074191312",
+2026-12-12T15:27:35.1088613Z       "public_declarations": 117,
+2026-12-12T15:27:35.1089139Z       "public_theorems": 75,
+2026-12-12T15:27:35.1089741Z       "public_definitions": 42,
+2026-12-12T15:27:35.1090187Z       "axioms": [
+2026-12-12T15:27:35.1090619Z         "Classical.choice",
+2026-12-12T15:27:35.1091245Z         "Quot.sound",
+2026-12-12T15:27:35.1091646Z         "propext"
+2026-12-12T15:27:35.1092063Z       ]
+2026-12-12T15:27:35.1092564Z     },
+2026-12-12T15:27:35.1092975Z     "cap_profile_bridge": {
+2026-12-12T15:27:35.1093402Z       "status": "PASS",
+2026-12-12T15:27:35.1094077Z       "receipt_sha256": "ece1945f683cbedd2b2db09c59cab9d2c1d8ed745fb76466bd4abac8badd5580",
+2026-12-12T15:27:35.1094987Z       "public_declarations": 2,
+2026-12-12T15:27:35.1095446Z       "public_theorems": 2,
+2026-12-12T15:27:35.1095882Z       "public_definitions": 0,
+2026-12-12T15:27:35.1096289Z       "axioms": [
+2026-12-12T15:27:35.1096563Z         "Classical.choice",
+2026-12-12T15:27:35.1096934Z         "Quot.sound",
+2026-12-12T15:27:35.1097242Z         "propext"
+2026-12-12T15:27:35.1097530Z       ]
+2026-12-12T15:27:35.1097804Z     },
+2026-12-12T15:27:35.1098077Z     "sign_precision": {
+2026-12-12T15:27:35.1098466Z       "status": "PASS",
+2026-12-12T15:27:35.1098919Z       "receipt_sha256": "d4fa9229602a3f40974a9f327e64b38e56ca8584453fca783567f6b58c55e336",
+2026-12-12T15:27:35.1099424Z       "public_declarations": 18,
+2026-12-12T15:27:35.1099773Z       "public_theorems": 15,
+2026-12-12T15:27:35.1100125Z       "public_definitions": 3,
+2026-12-12T15:27:35.1100465Z       "axioms": [
+2026-12-12T15:27:35.1100755Z         "Classical.choice",
+2026-12-12T15:27:35.1101046Z         "Quot.sound",
+2026-12-12T15:27:35.1101366Z         "propext"
+2026-12-12T15:27:35.1101638Z       ]
+2026-12-12T15:27:35.1101981Z     },
+2026-12-12T15:27:35.1102257Z     "manuscript_interfaces": {
+2026-12-12T15:27:35.1102752Z       "status": "PASS",
+2026-12-12T15:27:35.1103269Z       "receipt_sha256": "14bde2d157d8ab67f2f969075a65acfae1f96b5cd04be81bb3ffcce5dfaa6302",
+2026-12-12T15:27:35.1103947Z       "public_declarations": 13,
+2026-12-12T15:27:35.1104290Z       "public_theorems": 12,
+2026-12-12T15:27:35.1104626Z       "public_definitions": 1,
+2026-12-12T15:27:35.1104944Z       "axioms": [
+2026-12-12T15:27:35.1105254Z         "Classical.choice",
+2026-12-12T15:27:35.1105596Z         "Quot.sound",
+2026-12-12T15:27:35.1105933Z         "propext"
+2026-12-12T15:27:35.1106227Z       ]
+2026-12-12T15:27:35.1106495Z     },
+2026-12-12T15:27:35.1106783Z     "k6_wide_signs": {
+2026-12-12T15:27:35.1107114Z       "status": "PASS",
+2026-12-12T15:27:35.1107562Z       "receipt_sha256": "81413d719e2b48cfe5ff16e9cee3cccb569b8e1344fb7a2ee9dbde4d4c63bbe1",
+2026-12-12T15:27:35.1108105Z       "public_declarations": 11,
+2026-12-12T15:27:35.1108434Z       "public_theorems": 10,
+2026-12-12T15:27:35.1108768Z       "public_definitions": 1,
+2026-12-12T15:27:35.1109160Z       "axioms": [
+2026-12-12T15:27:35.1109436Z         "Classical.choice",
+2026-12-12T15:27:35.1109783Z         "Quot.sound",
+2026-12-12T15:27:35.1110254Z         "propext"
+2026-12-12T15:27:35.1110550Z       ]
+2026-12-12T15:27:35.1111154Z     }
+2026-12-12T15:27:35.1111464Z   },
+2026-12-12T15:27:35.1111881Z   "pending_claims": [],
+2026-12-12T15:27:35.1112285Z   "axioms": [
+2026-12-12T15:27:35.1112823Z     "Classical.choice",
+2026-12-12T15:27:35.1113263Z     "Quot.sound",
+2026-12-12T15:27:35.1113601Z     "propext"
+2026-12-12T15:27:35.1113948Z   ],
+2026-12-12T15:27:35.1114315Z   "public_module": "PoissonFormalSupplement",
+2026-12-12T15:27:35.1115237Z   "source_manifest_sha256": "1a291047fd499f3e0431da10e99b881d97fe0ed5ee8af4687576ac5f4729d57c",
+2026-12-12T15:27:35.1116287Z   "rebuild_script_sha256": "48f2ae6d32fef948d51d092b29a8f7ebb97c41464235dd16b1bfb2362ea6ed77",
+2026-12-12T15:27:35.1117206Z   "lean_binary_sha256": "bf8d54e4714cc4b03d3f6bb34c83b7202b87e49c8bfcbff6895c085bb90ceb38",
+2026-12-12T15:27:35.1118056Z   "mathlib_commit": "c55e6e786f49471c72fbddbec5415808896aec1e",
+2026-12-12T15:27:35.1118589Z   "dependency_revisions": {
+2026-12-12T15:27:35.1118955Z     "mathlib": "c55e6e786f49471c72fbddbec5415808896aec1e",
+2026-12-12T15:27:35.1119462Z     "plausible": "fb13df72ecefd8ddbf9291021d7f33a8673eb57b",
+2026-12-12T15:27:35.1119938Z     "LeanSearchClient": "29ff470276c725ae01505d55b17148c18fc7dfd3",
+2026-12-12T15:27:35.1120745Z     "importGraph": "7e81a29bda33a6b257bd37557a6aa6aebe175d96",
+2026-12-12T15:27:35.1121445Z     "proofwidgets": "c643bbb3c24f8a25f9c14e3a6b1ceb13d01f3de1",
+2026-12-12T15:27:35.1122049Z     "aesop": "a90fbf7b02ff06a0deebf74088dff9e5fe02c9ea",
+2026-12-12T15:27:35.1122872Z     "Qq": "37b0ba0b26109cf9f9c541f0f9557e50cfa1a3b9",
+2026-12-12T15:27:35.1123464Z     "batteries": "3b7c8101932390d60e92a3f3d917901d5b5a773b",
+2026-12-12T15:27:35.1124090Z     "Cli": "843844fa601dd56767b1eb22b7ada5b64d5e567a"
+2026-12-12T15:27:35.1124610Z   }
+2026-12-12T15:27:35.1124948Z }
+2026-12-12T15:27:35.2311826Z {"status": "PASS_PACKAGE_INTEGRITY", "files": 437, "source_modules": 174, "census_modules": 155, "selected_endpoints": 310, "pending_claims": []}
+2026-12-12T15:27:35.4060035Z ##[group]Run actions/upload-artifact@ea165f8d65b6e75b540449e92b4886f43607fa02
+2026-12-12T15:27:35.4060554Z with:
+2026-12-12T15:27:35.4060997Z   name: poisson-formal-supplement-42025ff7c704440556e82a973fd85de2af0e09cb
+2026-12-12T15:27:35.4061909Z   path: /home/runner/work/_temp/poisson-closure/*.json
+/home/runner/work/_temp/poisson-closure/*.jsonl
+/home/runner/work/_temp/poisson-closure/logs/*.log
+
+2026-12-12T15:27:35.4062916Z   if-no-files-found: error
+2026-12-12T15:27:35.4063265Z   retention-days: 90
+2026-12-12T15:27:35.4063602Z   compression-level: 6
+2026-12-12T15:27:35.4063924Z   overwrite: false
+2026-12-12T15:27:35.4064260Z   include-hidden-files: false
+2026-12-12T15:27:35.4064618Z env:
+2026-12-12T15:27:35.4064968Z   SOURCE: formalization/supplements/poisson-closure-20261212
+2026-12-12T15:27:35.4065482Z   RELEASE: publication/preprint-1.0-formal-20261212
+2026-12-12T15:27:35.4066224Z   PYTHONDONTWRITEBYTECODE: 1
+2026-12-12T15:27:35.4066572Z ##[endgroup]
+2026-12-12T15:27:35.6070130Z (node:4503) [DEP0040] DeprecationWarning: The `punycode` module is deprecated. Please use a userland alternative instead.
+2026-12-12T15:27:35.6071681Z (Use `node --trace-deprecation ...` to show where the warning was created)
+2026-12-12T15:27:35.6976647Z With the provided path, there will be 365 files uploaded
+2026-12-12T15:27:35.6977531Z Artifact name is valid!
+2026-12-12T15:27:35.6978014Z Root directory input is valid!
+2026-12-12T15:27:35.9113505Z Beginning upload of artifact content to blob storage
+2026-12-12T15:27:36.5492793Z (node:4503) [DEP0169] DeprecationWarning: `url.parse()` behavior is not standardized and prone to errors that have security implications. Use the WHATWG URL API instead. CVEs are not issued for `url.parse()` vulnerabilities.
+2026-12-12T15:27:36.6664487Z Uploaded bytes 2541091
+2026-12-12T15:27:36.6851297Z Finished uploading artifact content to blob storage!
+2026-12-12T15:27:36.6851929Z SHA256 digest of uploaded artifact zip is 51f53c96b56a6ba36f39b99544280d27441515f05bbc1addcad3b55e410e125c
+2026-12-12T15:27:36.6853713Z Finalizing artifact upload
+2026-12-12T15:27:36.9913475Z Artifact poisson-formal-supplement-42025ff7c704440556e82a973fd85de2af0e09cb.zip successfully finalized. Artifact ID 16624007966
+2026-12-12T15:27:36.9914870Z Artifact poisson-formal-supplement-42025ff7c704440556e82a973fd85de2af0e09cb has been successfully uploaded! Final size is 2541091 bytes. Artifact ID is 16624007966
+2026-12-12T15:27:36.9919771Z Artifact download URL: https://github.com/jtraverso/poisson-matchings/actions/runs/48990423770/artifacts/16624007966
+2026-12-12T15:27:37.0126479Z Post job cleanup.
+2026-12-12T15:27:37.1043856Z [command]/usr/bin/git version
+2026-12-12T15:27:37.1080116Z git version 2.56.1
+2026-12-12T15:27:37.1149592Z Temporarily overriding HOME='/home/runner/work/_temp/858d127b-18e5-40f1-a0fd-50a82e5d89de' before making global git config changes
+2026-12-12T15:27:37.1150725Z Adding repository directory to the temporary git global config as a safe directory
+2026-12-12T15:27:37.1155674Z [command]/usr/bin/git config --global --add safe.directory /home/runner/work/poisson-matchings/poisson-matchings
+2026-12-12T15:27:37.1196742Z [command]/usr/bin/git config --local --name-only --get-regexp core\.sshCommand
+2026-12-12T15:27:37.1230171Z [command]/usr/bin/git submodule foreach --recursive sh -c "git config --local --name-only --get-regexp 'core\.sshCommand' && git config --local --unset-all 'core.sshCommand' || :"
+2026-12-12T15:27:37.1463651Z [command]/usr/bin/git config --local --name-only --get-regexp http\.https\:\/\/github\.com\/\.extraheader
+2026-12-12T15:27:37.1513357Z [command]/usr/bin/git submodule foreach --recursive sh -c "git config --local --name-only --get-regexp 'http\.https\:\/\/github\.com\/\.extraheader' && git config --local --unset-all 'http.https://github.com/.extraheader' || :"
+2026-12-12T15:27:37.1743223Z [command]/usr/bin/git config --local --name-only --get-regexp ^includeIf\.gitdir:
+2026-12-12T15:27:37.1776533Z [command]/usr/bin/git submodule foreach --recursive git config --local --show-origin --name-only --get-regexp remote.origin.url
+2026-12-12T15:27:37.2176604Z Cleaning up orphan processes
+2026-12-12T15:27:37.2560748Z ##[warning]Node.js 20 is deprecated. The following actions target Node.js 20 but are being forced to run on Node.js 24: actions/checkout@11d5960a326750d5838078e36cf38b85af677262, actions/upload-artifact@ea165f8d65b6e75b540449e92b4886f43607fa02. For more information see: https://github.blog/changelog/2025-09-19-deprecation-of-node-20-on-github-actions-runners/

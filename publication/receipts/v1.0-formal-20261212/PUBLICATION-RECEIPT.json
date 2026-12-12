@@ -1,0 +1,112 @@
+{
+  "schema": "poisson-official-publication-receipt-v1",
+  "status": "PUBLISHED_VERIFIED",
+  "recorded_at_utc": "2026-12-12T15:32:29.108635+00:00",
+  "repository": "jtraverso/poisson-matchings",
+  "manuscript_version": "1.0",
+  "first_manuscript_publication_date": "2026-12-07",
+  "formal_revision_date": "2026-12-12",
+  "tag": "v1.0-formal-20261212",
+  "tag_commit": "42025ff7c704440556e82a973fd85de2af0e09cb",
+  "source_commit": "7ffd3552e3817d5531866b7764c6a5310d344faf",
+  "source_tree": "5e86909ff40fb15196d232a1a52baa94bbf902aa",
+  "approved_candidate": "b4e2f6ccd8b033594c48a80902ffdc596a0f5fcf",
+  "github": {
+    "release_id": 479585644,
+    "release_url": "https://github.com/jtraverso/poisson-matchings/releases/tag/v1.0-formal-20261212",
+    "published_at": "2026-12-12T15:28:03Z",
+    "main_ci_run": 48990423770,
+    "main_strict_job": 150683433509,
+    "publisher_job": 150687023760
+  },
+  "zenodo": {
+    "record_id": 24954502,
+    "record_url": "https://zenodo.org/records/24954502",
+    "doi": "10.5281/zenodo.24954502",
+    "concept_doi": "10.5281/zenodo.24954501",
+    "created_at": "2026-12-12T15:29:33.226158+00:00",
+    "access": "open",
+    "datacite_state": "findable",
+    "doi_resolves_http": 200
+  },
+  "verification": {
+    "source_modules": 174,
+    "source_modules_freshly_compiled": 174,
+    "external_project_objects_reused": 0,
+    "same_output_modules_reused": 0,
+    "kernel_declarations": 3049,
+    "kernel_proofs": 2571,
+    "kernel_theorems": 2567,
+    "public_proofs": 1535,
+    "named_endpoints": 310,
+    "numbered_manuscript_statements": 9,
+    "certified_claim_rows": 37,
+    "distinct_manuscript_interfaces": 83,
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "pending_claims": [],
+    "kernel_catalog_sha256": "b31e01dd89f6c3505d7fb42b4365c899331e795e5c880125266922f02d7ed355"
+  },
+  "original_manuscripts_and_v1_0_release": "Preserved byte for byte; original tag remains b36f9d30eed01e28f190079b8a2dd646171d9695",
+  "fresh_ci_evidence": {
+    "path": "main-ci/fresh-main-artifacts-48990423770.zip",
+    "bytes": 2541091,
+    "sha256": "51f53c96b56a6ba36f39b99544280d27441515f05bbc1addcad3b55e410e125c"
+  },
+  "assets": [
+    {
+      "name": "poisson-companion-20261212-en.pdf",
+      "bytes": 48606,
+      "sha256": "ce071663a23844f8b3e06edfa79b3dcd3dc5a57e25a16d94dc59b4a5c8e11b42",
+      "download_url": "https://github.com/jtraverso/poisson-matchings/releases/download/v1.0-formal-20261212/poisson-companion-20261212-en.pdf"
+    },
+    {
+      "name": "poisson-companion-20261212-es.pdf",
+      "bytes": 49521,
+      "sha256": "1e622fade6589c385b96160e33766503db02fbf5e1316ebceacf266217541b95",
+      "download_url": "https://github.com/jtraverso/poisson-matchings/releases/download/v1.0-formal-20261212/poisson-companion-20261212-es.pdf"
+    },
+    {
+      "name": "poisson-matchings-en.pdf",
+      "bytes": 156546,
+      "sha256": "55119419e1910581f13ff85ab362b75eba175d67c28eb98f2f882b95478d51d3",
+      "download_url": "https://github.com/jtraverso/poisson-matchings/releases/download/v1.0-formal-20261212/poisson-matchings-en.pdf"
+    },
+    {
+      "name": "poisson-matchings-es.pdf",
+      "bytes": 159665,
+      "sha256": "bbe72d17215498dd3bbd625e602e7a6df7a1aa2136b9ffba3bb596e1a3547c45",
+      "download_url": "https://github.com/jtraverso/poisson-matchings/releases/download/v1.0-formal-20261212/poisson-matchings-es.pdf"
+    },
+    {
+      "name": "poisson-matchings-formal-complete-20261212.zip",
+      "bytes": 3676246,
+      "sha256": "7b39d57e581728634e77751d4eed1cbe664e1d2131962e8251c2360a3939b2a8",
+      "download_url": "https://github.com/jtraverso/poisson-matchings/releases/download/v1.0-formal-20261212/poisson-matchings-formal-complete-20261212.zip"
+    },
+    {
+      "name": "poisson-matchings-preprint-1.0-formal-20261212.zip",
+      "bytes": 6670058,
+      "sha256": "d34a74f778c9cc7b7891c1952fa3d1fff8130fd574d635495ecb2e2a370382b2",
+      "download_url": "https://github.com/jtraverso/poisson-matchings/releases/download/v1.0-formal-20261212/poisson-matchings-preprint-1.0-formal-20261212.zip"
+    },
+    {
+      "name": "poisson-matchings-preprint-1.0-formal-20261212.zip.sha256",
+      "bytes": 117,
+      "sha256": "77379afe9ff714cf288651b6529cac2ba5e6c07ba0fbad4fe962854202192a4d",
+      "download_url": "https://github.com/jtraverso/poisson-matchings/releases/download/v1.0-formal-20261212/poisson-matchings-preprint-1.0-formal-20261212.zip.sha256"
+    },
+    {
+      "name": "SHA256SUMS",
+      "bytes": 736,
+      "sha256": "96c97ee1c206f6cef2ae019505a6746f8b8c422f7630913bead7f1c58692b13e",
+      "download_url": "https://github.com/jtraverso/poisson-matchings/releases/download/v1.0-formal-20261212/SHA256SUMS"
+    }
+  ],
+  "public_zenodo_downloads_sha256": "All eight files downloaded without authentication and matched against the approved assets",
+  "record_boundary": "Operational publication evidence; frozen source, manuscripts, companions, archives, tag, and release assets remain unchanged.",
+  "frozen_publication_tree": "97c0134022619937a7476de7927c5ea492bcf8f7"
+}

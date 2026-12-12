@@ -1,0 +1,734 @@
+﻿2026-12-12T15:16:50.2935709Z Current runner version: '2.338.2'
+2026-12-12T15:16:50.2960313Z ##[group]Runner Image Provisioner
+2026-12-12T15:16:50.2961170Z Hosted Compute Agent
+2026-12-12T15:16:50.2962100Z Version: 20261111.635
+2026-12-12T15:16:50.2962899Z Commit: b8a594ea514ff44cadb5342986c68b1eac6e22ed
+2026-12-12T15:16:50.2963900Z Build Date: 2026-11-11T01:49:01Z
+2026-12-12T15:16:50.2964674Z Worker ID: {7e1291c3-ca8d-403f-8f0f-4db7e6b29aaa}
+2026-12-12T15:16:50.2965414Z Region: westus
+2026-12-12T15:16:50.2965954Z Cloud: Azure
+2026-12-12T15:16:50.2966559Z ##[endgroup]
+2026-12-12T15:16:50.2968076Z ##[group]Operating System
+2026-12-12T15:16:50.2968778Z Ubuntu
+2026-12-12T15:16:50.2969325Z 26.04.1
+2026-12-12T15:16:50.2969850Z LTS
+2026-12-12T15:16:50.2970459Z ##[endgroup]
+2026-12-12T15:16:50.2971051Z ##[group]Runner Image
+2026-12-12T15:16:50.2971751Z Image: ubuntu-26.04
+2026-12-12T15:16:50.2972348Z Version: 20261129.15.1
+2026-12-12T15:16:50.2973893Z Included Software: https://github.com/actions/runner-images/blob/ubuntu26/20261129.15/images/ubuntu/Ubuntu2604-Readme.md
+2026-12-12T15:16:50.2975653Z Image Release: https://github.com/actions/runner-images/releases/tag/ubuntu26%2F20261129.15
+2026-12-12T15:16:50.2976689Z ##[endgroup]
+2026-12-12T15:16:50.2977791Z ##[group]GITHUB_TOKEN Permissions
+2026-12-12T15:16:50.2979747Z Contents: read
+2026-12-12T15:16:50.2980415Z Metadata: read
+2026-12-12T15:16:50.2980973Z ##[endgroup]
+2026-12-12T15:16:50.2983415Z Secret source: Actions
+2026-12-12T15:16:50.2984573Z Cache mode: write
+2026-12-12T15:16:50.2985364Z Prepare workflow directory
+2026-12-12T15:16:50.3321717Z Prepare all required actions
+2026-12-12T15:16:50.3372441Z Getting action download info
+2026-12-12T15:16:50.8058752Z Download action repository 'actions/checkout@v4' (SHA:11d5960a326750d5838078e36cf38b85af677262)
+2026-12-12T15:16:50.8965525Z Download action repository 'leanprover/lean-action@v1' (SHA:ba3fdfe5c4476c925da13bf11a005ddb47e47aee)
+2026-12-12T15:16:51.1230398Z Download action repository 'actions/upload-artifact@v4' (SHA:ea165f8d65b6e75b540449e92b4886f43607fa02)
+2026-12-12T15:16:51.3261696Z Getting action download info
+2026-12-12T15:16:51.5405333Z Download action repository 'actions/cache@caa296126883cff596d87d8935842f9db880ef25' (SHA:caa296126883cff596d87d8935842f9db880ef25)
+2026-12-12T15:16:51.7246899Z Complete job name: lean-freeze
+2026-12-12T15:16:51.8310811Z ##[group]Run actions/checkout@v4
+2026-12-12T15:16:51.8312263Z with:
+2026-12-12T15:16:51.8313218Z   repository: jtraverso/poisson-matchings
+2026-12-12T15:16:51.8325401Z   token: ***
+2026-12-12T15:16:51.8326336Z   ssh-strict: true
+2026-12-12T15:16:51.8327258Z   ssh-user: git
+2026-12-12T15:16:51.8328209Z   persist-credentials: true
+2026-12-12T15:16:51.8329374Z   clean: true
+2026-12-12T15:16:51.8330331Z   sparse-checkout-cone-mode: true
+2026-12-12T15:16:51.8331443Z   fetch-depth: 1
+2026-12-12T15:16:51.8332358Z   fetch-tags: false
+2026-12-12T15:16:51.8333288Z   show-progress: true
+2026-12-12T15:16:51.8334454Z   lfs: false
+2026-12-12T15:16:51.8335349Z   submodules: false
+2026-12-12T15:16:51.8336331Z   set-safe-directory: true
+2026-12-12T15:16:51.8337399Z   allow-unsafe-pr-checkout: false
+2026-12-12T15:16:51.8338855Z ##[endgroup]
+2026-12-12T15:16:52.1105362Z Syncing repository: jtraverso/poisson-matchings
+2026-12-12T15:16:52.1109790Z ##[group]Getting Git version info
+2026-12-12T15:16:52.1112144Z Working directory is '/home/runner/work/poisson-matchings/poisson-matchings'
+2026-12-12T15:16:52.1116033Z [command]/usr/bin/git version
+2026-12-12T15:16:52.1117673Z git version 2.56.1
+2026-12-12T15:16:52.1122092Z ##[endgroup]
+2026-12-12T15:16:52.1133241Z Temporarily overriding HOME='/home/runner/work/_temp/c853b9b0-961d-4858-86e6-2f11ff61db66' before making global git config changes
+2026-12-12T15:16:52.1139212Z Adding repository directory to the temporary git global config as a safe directory
+2026-12-12T15:16:52.1144210Z [command]/usr/bin/git config --global --add safe.directory /home/runner/work/poisson-matchings/poisson-matchings
+2026-12-12T15:16:52.1208465Z Deleting the contents of '/home/runner/work/poisson-matchings/poisson-matchings'
+2026-12-12T15:16:52.1217047Z ##[group]Initializing the repository
+2026-12-12T15:16:52.1220737Z [command]/usr/bin/git init /home/runner/work/poisson-matchings/poisson-matchings
+2026-12-12T15:16:52.1326555Z hint: Using 'master' as the name for the initial branch. This default branch name
+2026-12-12T15:16:52.1330234Z hint: will change to "main" in Git 3.0. To configure the initial branch name
+2026-12-12T15:16:52.1332732Z hint: to use in all of your new repositories, which will suppress this warning,
+2026-12-12T15:16:52.1334995Z hint: call:
+2026-12-12T15:16:52.1336102Z hint:
+2026-12-12T15:16:52.1337435Z hint: 	git config --global init.defaultBranch <name>
+2026-12-12T15:16:52.1339086Z hint:
+2026-12-12T15:16:52.1340628Z hint: Names commonly chosen instead of 'master' are 'main', 'trunk' and
+2026-12-12T15:16:52.1342786Z hint: 'development'. The just-created branch can be renamed via this command:
+2026-12-12T15:16:52.1344603Z hint:
+2026-12-12T15:16:52.1345489Z hint: 	git branch -m <name>
+2026-12-12T15:16:52.1346514Z hint:
+2026-12-12T15:16:52.1347848Z hint: Disable this message with "git config set advice.defaultBranchName false"
+2026-12-12T15:16:52.1365998Z Initialized empty Git repository in /home/runner/work/poisson-matchings/poisson-matchings/.git/
+2026-12-12T15:16:52.1371188Z [command]/usr/bin/git remote add origin https://github.com/jtraverso/poisson-matchings
+2026-12-12T15:16:52.1426165Z ##[endgroup]
+2026-12-12T15:16:52.1428862Z ##[group]Disabling automatic garbage collection
+2026-12-12T15:16:52.1431188Z [command]/usr/bin/git config --local gc.auto 0
+2026-12-12T15:16:52.1471101Z ##[endgroup]
+2026-12-12T15:16:52.1473964Z ##[group]Setting up auth
+2026-12-12T15:16:52.1478066Z [command]/usr/bin/git config --local --name-only --get-regexp core\.sshCommand
+2026-12-12T15:16:52.1524220Z [command]/usr/bin/git submodule foreach --recursive sh -c "git config --local --name-only --get-regexp 'core\.sshCommand' && git config --local --unset-all 'core.sshCommand' || :"
+2026-12-12T15:16:52.2012163Z [command]/usr/bin/git config --local --name-only --get-regexp http\.https\:\/\/github\.com\/\.extraheader
+2026-12-12T15:16:52.2055611Z [command]/usr/bin/git submodule foreach --recursive sh -c "git config --local --name-only --get-regexp 'http\.https\:\/\/github\.com\/\.extraheader' && git config --local --unset-all 'http.https://github.com/.extraheader' || :"
+2026-12-12T15:16:52.2388595Z [command]/usr/bin/git config --local --name-only --get-regexp ^includeIf\.gitdir:
+2026-12-12T15:16:52.2429764Z [command]/usr/bin/git submodule foreach --recursive git config --local --show-origin --name-only --get-regexp remote.origin.url
+2026-12-12T15:16:52.2723821Z [command]/usr/bin/git config --local http.https://github.com/.extraheader AUTHORIZATION: basic ***
+2026-12-12T15:16:52.2768817Z ##[endgroup]
+2026-12-12T15:16:52.2770795Z ##[group]Fetching the repository
+2026-12-12T15:16:52.2781126Z [command]/usr/bin/git -c protocol.version=2 fetch --no-tags --prune --no-recurse-submodules --depth=1 origin +42025ff7c704440556e82a973fd85de2af0e09cb:refs/remotes/origin/main
+2026-12-12T15:16:53.8769086Z From https://github.com/jtraverso/poisson-matchings
+2026-12-12T15:16:53.8772620Z  * [new ref]         42025ff7c704440556e82a973fd85de2af0e09cb -> origin/main
+2026-12-12T15:16:53.8786971Z ##[endgroup]
+2026-12-12T15:16:53.8788009Z ##[group]Determining the checkout info
+2026-12-12T15:16:53.8789008Z ##[endgroup]
+2026-12-12T15:16:53.8789696Z [command]/usr/bin/git sparse-checkout disable
+2026-12-12T15:16:53.8847152Z [command]/usr/bin/git config --local --unset-all extensions.worktreeConfig
+2026-12-12T15:16:53.8881790Z ##[group]Checking out the ref
+2026-12-12T15:16:53.8895282Z [command]/usr/bin/git checkout --progress --force -B main refs/remotes/origin/main
+2026-12-12T15:16:53.9996717Z Switched to a new branch 'main'
+2026-12-12T15:16:54.0001393Z branch 'main' set up to track 'origin/main'.
+2026-12-12T15:16:54.0020683Z ##[endgroup]
+2026-12-12T15:16:54.0073899Z [command]/usr/bin/git log -1 --format=%H
+2026-12-12T15:16:54.0101605Z 42025ff7c704440556e82a973fd85de2af0e09cb
+2026-12-12T15:16:54.0704479Z ##[group]Run leanprover/lean-action@v1
+2026-12-12T15:16:54.0704929Z with:
+2026-12-12T15:16:54.0705247Z   lake-package-directory: formalization
+2026-12-12T15:16:54.0705637Z   auto-config: false
+2026-12-12T15:16:54.0705944Z   build: true
+2026-12-12T15:16:54.0706235Z   test: false
+2026-12-12T15:16:54.0706515Z   lint: default
+2026-12-12T15:16:54.0706808Z   mk_all-check: false
+2026-12-12T15:16:54.0707130Z   use-mathlib-cache: auto
+2026-12-12T15:16:54.0707493Z   check-reservoir-eligibility: false
+2026-12-12T15:16:54.0707875Z   leanchecker: false
+2026-12-12T15:16:54.0708186Z   lean4checker: false
+2026-12-12T15:16:54.0708488Z   nanoda: false
+2026-12-12T15:16:54.0708781Z   nanoda-allow-sorry: true
+2026-12-12T15:16:54.0709110Z   axiom-audit: false
+2026-12-12T15:16:54.0709526Z   axiom-audit-allow: propext,Classical.choice,Quot.sound
+2026-12-12T15:16:54.0710023Z   use-github-cache: true
+2026-12-12T15:16:54.0710375Z   reinstall-transient-toolchain: false
+2026-12-12T15:16:54.0710821Z ##[endgroup]
+2026-12-12T15:16:54.0779960Z ##[start-action display=install elan;id=__leanprover_lean-action.__run]
+2026-12-12T15:16:54.0824833Z ##[group]Run : Install Elan
+2026-12-12T15:16:54.0825274Z [36;1m: Install Elan[0m
+2026-12-12T15:16:54.0825695Z [36;1m${GITHUB_ACTION_PATH}/scripts/install_elan.sh[0m
+2026-12-12T15:16:54.0862656Z shell: /usr/bin/bash --noprofile --norc -e -o pipefail {0}
+2026-12-12T15:16:54.0863235Z ##[endgroup]
+2026-12-12T15:16:54.0992144Z ##[group]Elan Installation Output
+2026-12-12T15:16:54.1417820Z info: downloading installer
+2026-12-12T15:16:55.1805293Z info: downloading https://releases.lean-lang.org/lean4/v4.35.0-rc3/lean-4.35.0-rc3-linux.tar.zst
+2026-12-12T15:16:59.3601634Z info: installing /home/runner/.elan/toolchains/leanprover--lean4---v4.35.0-rc3
+2026-12-12T15:17:06.6307915Z Lean (version 4.35.0-rc3, x86_64-unknown-linux-gnu, commit 470d5ce1400764999581fd26d5d72b00d990b0f4, Release)
+2026-12-12T15:17:06.6803208Z Lake version 5.0.0-src+470d5ce (Lean version 4.35.0-rc3)
+2026-12-12T15:17:06.6809627Z ##[endgroup]
+2026-12-12T15:17:06.6809968Z 
+2026-12-12T15:17:06.6842124Z ##[end-action id=__leanprover_lean-action.__run;outcome=success;conclusion=success;duration_ms=12606]
+2026-12-12T15:17:06.6846389Z ##[start-action display=Run actions/cache/restore@caa296126883cff596d87d8935842f9db880ef25;id=__leanprover_lean-action.cache-restore]
+2026-12-12T15:17:07.1927875Z ##[group]Run actions/cache/restore@caa296126883cff596d87d8935842f9db880ef25
+2026-12-12T15:17:07.1928350Z with:
+2026-12-12T15:17:07.1928599Z   path: formalization/.lake
+2026-12-12T15:17:07.1929818Z   key: lake-Linux-X64-a096d01d68dfad378552342c2e4e4b1c06d2e10a4e0eb7e48872f1711af7ee26-3a1bbd578b98031b56e9ec59da76c7f0c5d6ef1577f6b9d4654944931d6f9b8b-42025ff7c704440556e82a973fd85de2af0e09cb
+2026-12-12T15:17:07.1931586Z   restore-keys: lake-Linux-X64-a096d01d68dfad378552342c2e4e4b1c06d2e10a4e0eb7e48872f1711af7ee26-3a1bbd578b98031b56e9ec59da76c7f0c5d6ef1577f6b9d4654944931d6f9b8b
+2026-12-12T15:17:07.1932554Z   enableCrossOsArchive: false
+2026-12-12T15:17:07.1932901Z   fail-on-cache-miss: false
+2026-12-12T15:17:07.1933188Z   lookup-only: false
+2026-12-12T15:17:07.1933701Z ##[endgroup]
+2026-12-12T15:17:07.5979257Z Cache hit for restore-key: lake-Linux-X64-a096d01d68dfad378552342c2e4e4b1c06d2e10a4e0eb7e48872f1711af7ee26-3a1bbd578b98031b56e9ec59da76c7f0c5d6ef1577f6b9d4654944931d6f9b8b-7bcca109e9c3cccb4b73a0fe28e27056a1071607
+2026-12-12T15:17:08.8819036Z Received 12582912 of 2091318344 (0.6%), 12.0 MBs/sec
+2026-12-12T15:17:09.8826315Z Received 134217728 of 2091318344 (6.4%), 64.0 MBs/sec
+2026-12-12T15:17:10.8936475Z Received 268435456 of 2091318344 (12.8%), 85.0 MBs/sec
+2026-12-12T15:17:11.8944720Z Received 411041792 of 2091318344 (19.7%), 97.7 MBs/sec
+2026-12-12T15:17:12.8964624Z Received 574619648 of 2091318344 (27.5%), 109.3 MBs/sec
+2026-12-12T15:17:13.8994678Z Received 738197504 of 2091318344 (35.3%), 117.1 MBs/sec
+2026-12-12T15:17:14.8977565Z Received 855638016 of 2091318344 (40.9%), 116.3 MBs/sec
+2026-12-12T15:17:15.9015148Z Received 981467136 of 2091318344 (46.9%), 116.8 MBs/sec
+2026-12-12T15:17:16.8997129Z Received 1149239296 of 2091318344 (55.0%), 121.5 MBs/sec
+2026-12-12T15:17:17.9008992Z Received 1291845632 of 2091318344 (61.8%), 123.0 MBs/sec
+2026-12-12T15:17:18.9034596Z Received 1438646272 of 2091318344 (68.8%), 124.5 MBs/sec
+2026-12-12T15:17:19.9017605Z Received 1476395008 of 2091318344 (70.6%), 117.1 MBs/sec
+2026-12-12T15:17:20.9029942Z Received 1610612736 of 2091318344 (77.0%), 118.0 MBs/sec
+2026-12-12T15:17:21.9056571Z Received 1769996288 of 2091318344 (84.6%), 120.4 MBs/sec
+2026-12-12T15:17:22.9044676Z Received 1912602624 of 2091318344 (91.5%), 121.4 MBs/sec
+2026-12-12T15:17:23.9042716Z Received 2055208960 of 2091318344 (98.3%), 122.3 MBs/sec
+2026-12-12T15:17:24.1683724Z Received 2091318344 of 2091318344 (100.0%), 122.5 MBs/sec
+2026-12-12T15:17:24.1687176Z Cache Size: ~1994 MB (2091318344 B)
+2026-12-12T15:17:24.1804316Z [command]/usr/bin/tar -xf /home/runner/work/_temp/e2c8b587-af9f-4969-b061-763cda04dbbe/cache.tzst -P -C /home/runner/work/poisson-matchings/poisson-matchings --use-compress-program unzstd
+2026-12-12T15:17:42.2072270Z Cache restored successfully
+2026-12-12T15:17:42.4571418Z Cache restored from key: lake-Linux-X64-a096d01d68dfad378552342c2e4e4b1c06d2e10a4e0eb7e48872f1711af7ee26-3a1bbd578b98031b56e9ec59da76c7f0c5d6ef1577f6b9d4654944931d6f9b8b-7bcca109e9c3cccb4b73a0fe28e27056a1071607
+2026-12-12T15:17:42.4751202Z ##[end-action id=__leanprover_lean-action.cache-restore;outcome=success;conclusion=success;duration_ms=35790]
+2026-12-12T15:17:42.4762789Z ##[start-action display=configure `lean-action`;id=__leanprover_lean-action.config]
+2026-12-12T15:17:42.5025332Z ##[group]Run : Configure Lean Action
+2026-12-12T15:17:42.5026018Z [36;1m: Configure Lean Action[0m
+2026-12-12T15:17:42.5026450Z [36;1m${GITHUB_ACTION_PATH}/scripts/config.sh[0m
+2026-12-12T15:17:42.5065535Z shell: /usr/bin/bash --noprofile --norc -e -o pipefail {0}
+2026-12-12T15:17:42.5066319Z env:
+2026-12-12T15:17:42.5066787Z   AUTO_CONFIG: false
+2026-12-12T15:17:42.5067352Z   BUILD: true
+2026-12-12T15:17:42.5067822Z   TEST: false
+2026-12-12T15:17:42.5068281Z   LINT: default
+2026-12-12T15:17:42.5068741Z ##[endgroup]
+2026-12-12T15:17:42.5171857Z ##[group]Configure lean-action
+2026-12-12T15:17:42.5230089Z build: true -> will run lake build
+2026-12-12T15:17:42.5242551Z ##[end-action id=__leanprover_lean-action.config;outcome=success;conclusion=success;duration_ms=47]
+2026-12-12T15:17:42.5245517Z ##[start-action display=reinstall transient toolchain;id=__leanprover_lean-action.__run_2]
+2026-12-12T15:17:42.5252337Z ##[end-action id=__leanprover_lean-action.__run_2;outcome=skipped;conclusion=skipped;duration_ms=0]
+2026-12-12T15:17:42.5255783Z ##[start-action display=ensure all files are imported;id=__leanprover_lean-action.mk_all]
+2026-12-12T15:17:42.5260239Z ##[end-action id=__leanprover_lean-action.mk_all;outcome=skipped;conclusion=skipped;duration_ms=0]
+2026-12-12T15:17:42.5262578Z ##[start-action display=detect mathlib;id=__leanprover_lean-action.detect-mathlib]
+2026-12-12T15:17:42.5488191Z ##[group]Run : Detect Mathlib
+2026-12-12T15:17:42.5488980Z [36;1m: Detect Mathlib[0m
+2026-12-12T15:17:42.5489525Z [36;1m${GITHUB_ACTION_PATH}/scripts/detect_mathlib.sh[0m
+2026-12-12T15:17:42.5528191Z shell: /usr/bin/bash --noprofile --norc -e -o pipefail {0}
+2026-12-12T15:17:42.5528683Z ##[endgroup]
+2026-12-12T15:17:42.5626022Z ##[group]Detect Mathlib Output
+2026-12-12T15:17:42.5626845Z Trying to detect if project is downstream of Mathlib.
+2026-12-12T15:17:42.5641705Z Detected Mathlib dependency in lake-manifest.json. Using Mathlib cache.
+2026-12-12T15:17:42.5643036Z ##[endgroup]
+2026-12-12T15:17:42.5643318Z 
+2026-12-12T15:17:42.5652387Z ##[end-action id=__leanprover_lean-action.detect-mathlib;outcome=success;conclusion=success;duration_ms=38]
+2026-12-12T15:17:42.5655141Z ##[start-action display=get mathlib cache;id=__leanprover_lean-action.__run_3]
+2026-12-12T15:17:42.5966473Z ##[group]Run : Get Mathlib Cache
+2026-12-12T15:17:42.5967232Z [36;1m: Get Mathlib Cache[0m
+2026-12-12T15:17:42.5968272Z [36;1mecho "::group::Mathlib Cache"[0m
+2026-12-12T15:17:42.5969193Z [36;1m# Use cache.mathlib.org unless the workflow sets `MATHLIB_CACHE_GET_URL`.[0m
+2026-12-12T15:17:42.5970417Z [36;1m# The cache client reads an empty value as a URL, so unset it to get the client's default.[0m
+2026-12-12T15:17:42.5971524Z [36;1mif [ -z "${MATHLIB_CACHE_GET_URL+x}" ]; then[0m
+2026-12-12T15:17:42.5972465Z [36;1m  export MATHLIB_CACHE_GET_URL="https://cache.mathlib.org/mathlib4"[0m
+2026-12-12T15:17:42.5973391Z [36;1melif [ -z "$MATHLIB_CACHE_GET_URL" ]; then[0m
+2026-12-12T15:17:42.5974221Z [36;1m  unset MATHLIB_CACHE_GET_URL[0m
+2026-12-12T15:17:42.5974769Z [36;1mfi[0m
+2026-12-12T15:17:42.5975200Z [36;1mlake exe cache get[0m
+2026-12-12T15:17:42.5975730Z [36;1mecho "::endgroup::"[0m
+2026-12-12T15:17:42.5976228Z [36;1mecho[0m
+2026-12-12T15:17:42.6017937Z shell: /usr/bin/bash --noprofile --norc -e -o pipefail {0}
+2026-12-12T15:17:42.6018529Z ##[endgroup]
+2026-12-12T15:17:42.6088378Z ##[group]Mathlib Cache
+2026-12-12T15:17:47.6334091Z Current branch: HEAD
+2026-12-12T15:17:47.6334731Z Using cache from origin: (some leanprover-community/mathlib4)
+2026-12-12T15:17:47.6335896Z Attempting to download 8943 file(s) from leanprover-community/mathlib4 cache at https://cache.mathlib.org/mathlib4
+2026-12-12T15:17:47.7356743Z 
+2026-12-12T15:17:47.8366191Z Downloaded: 70 file(s) [attempted 70/8943 = 0%, 3033 KB/s], Decompressed: 69
+2026-12-12T15:17:47.9488336Z Downloaded: 271 file(s) [attempted 271/8943 = 3%, 145 KB/s], Decompressed: 255
+2026-12-12T15:17:48.0509800Z Downloaded: 476 file(s) [attempted 476/8943 = 5%, 494 KB/s], Decompressed: 470
+2026-12-12T15:17:48.1517500Z Downloaded: 638 file(s) [attempted 638/8943 = 7%, 1744 KB/s], Decompressed: 632
+2026-12-12T15:17:48.2515938Z Downloaded: 842 file(s) [attempted 842/8943 = 9%, 1874 KB/s], Decompressed: 839
+2026-12-12T15:17:48.3524635Z Downloaded: 1032 file(s) [attempted 1032/8943 = 11%, 10885 KB/s], Decompressed: 1024
+2026-12-12T15:17:48.4516844Z Downloaded: 1248 file(s) [attempted 1248/8943 = 13%, 740 KB/s], Decompressed: 1241
+2026-12-12T15:17:48.5515632Z Downloaded: 1441 file(s) [attempted 1441/8943 = 16%, 3953 KB/s], Decompressed: 1435
+2026-12-12T15:17:48.6523234Z Downloaded: 1620 file(s) [attempted 1620/8943 = 18%, 799 KB/s], Decompressed: 1613
+2026-12-12T15:17:48.7521052Z Downloaded: 1820 file(s) [attempted 1820/8943 = 20%, 2228 KB/s], Decompressed: 1812
+2026-12-12T15:17:48.8518581Z Downloaded: 1984 file(s) [attempted 1984/8943 = 22%, 2258 KB/s], Decompressed: 1978
+2026-12-12T15:17:48.9526620Z Downloaded: 2163 file(s) [attempted 2163/8943 = 24%, 842 KB/s], Decompressed: 2161
+2026-12-12T15:17:49.0526484Z Downloaded: 2382 file(s) [attempted 2382/8943 = 26%, 467 KB/s], Decompressed: 2374
+2026-12-12T15:17:49.1539876Z Downloaded: 2586 file(s) [attempted 2586/8943 = 28%, 2498 KB/s], Decompressed: 2573
+2026-12-12T15:17:49.2536723Z Downloaded: 2777 file(s) [attempted 2777/8943 = 31%, 2477 KB/s], Decompressed: 2768
+2026-12-12T15:17:49.3547682Z Downloaded: 2997 file(s) [attempted 2997/8943 = 33%, 515 KB/s], Decompressed: 2994
+2026-12-12T15:17:49.4555106Z Downloaded: 3188 file(s) [attempted 3188/8943 = 35%, 182 KB/s], Decompressed: 3180
+2026-12-12T15:17:49.5551456Z Downloaded: 3391 file(s) [attempted 3391/8943 = 37%, 1425 KB/s], Decompressed: 3381
+2026-12-12T15:17:49.6546827Z Downloaded: 3529 file(s) [attempted 3529/8943 = 39%, 1535 KB/s], Decompressed: 3520
+2026-12-12T15:17:49.7548004Z Downloaded: 3706 file(s) [attempted 3706/8943 = 41%, 453 KB/s], Decompressed: 3699
+2026-12-12T15:17:49.8547723Z Downloaded: 3849 file(s) [attempted 3849/8943 = 43%, 184 KB/s], Decompressed: 3844
+2026-12-12T15:17:49.9554922Z Downloaded: 3999 file(s) [attempted 3999/8943 = 44%, 791 KB/s], Decompressed: 3989
+2026-12-12T15:17:50.0551272Z Downloaded: 4146 file(s) [attempted 4146/8943 = 46%, 1588 KB/s], Decompressed: 4137
+2026-12-12T15:17:50.1546922Z Downloaded: 4292 file(s) [attempted 4292/8943 = 47%, 2931 KB/s], Decompressed: 4285
+2026-12-12T15:17:50.2553770Z Downloaded: 4441 file(s) [attempted 4441/8943 = 49%, 7012 KB/s], Decompressed: 4433
+2026-12-12T15:17:50.3548309Z Downloaded: 4598 file(s) [attempted 4598/8943 = 51%, 1027 KB/s], Decompressed: 4588
+2026-12-12T15:17:50.4551746Z Downloaded: 4734 file(s) [attempted 4734/8943 = 52%, 601 KB/s], Decompressed: 4724
+2026-12-12T15:17:50.5600881Z Downloaded: 4860 file(s) [attempted 4860/8943 = 54%, 1636 KB/s], Decompressed: 4853
+2026-12-12T15:17:50.6634375Z Downloaded: 4981 file(s) [attempted 4981/8943 = 55%, 3343 KB/s], Decompressed: 4978
+2026-12-12T15:17:50.7625546Z Downloaded: 5082 file(s) [attempted 5082/8943 = 56%, 519 KB/s], Decompressed: 5078
+2026-12-12T15:17:50.8639113Z Downloaded: 5209 file(s) [attempted 5209/8943 = 58%, 715 KB/s], Decompressed: 5205
+2026-12-12T15:17:50.9645352Z Downloaded: 5377 file(s) [attempted 5377/8943 = 60%, 236 KB/s], Decompressed: 5371
+2026-12-12T15:17:51.0684900Z Downloaded: 5503 file(s) [attempted 5503/8943 = 61%, 127 KB/s], Decompressed: 5498
+2026-12-12T15:17:51.1685812Z Downloaded: 5664 file(s) [attempted 5664/8943 = 63%, 1640 KB/s], Decompressed: 5660
+2026-12-12T15:17:51.2676743Z Downloaded: 5806 file(s) [attempted 5806/8943 = 64%, 3990 KB/s], Decompressed: 5804
+2026-12-12T15:17:51.3680476Z Downloaded: 5964 file(s) [attempted 5964/8943 = 66%, 2609 KB/s], Decompressed: 5955
+2026-12-12T15:17:51.4686783Z Downloaded: 6091 file(s) [attempted 6091/8943 = 68%, 1515 KB/s], Decompressed: 6081
+2026-12-12T15:17:51.5695455Z Downloaded: 6233 file(s) [attempted 6233/8943 = 69%, 596 KB/s], Decompressed: 6228
+2026-12-12T15:17:51.6837247Z Downloaded: 6376 file(s) [attempted 6376/8943 = 71%, 1756 KB/s], Decompressed: 6366
+2026-12-12T15:17:51.7844776Z Downloaded: 6500 file(s) [attempted 6500/8943 = 72%, 658 KB/s], Decompressed: 6497
+2026-12-12T15:17:51.8841020Z Downloaded: 6621 file(s) [attempted 6621/8943 = 74%, 365 KB/s], Decompressed: 6616
+2026-12-12T15:17:51.9837585Z Downloaded: 6775 file(s) [attempted 6775/8943 = 75%, 2557 KB/s], Decompressed: 6771
+2026-12-12T15:17:52.0848036Z Downloaded: 6916 file(s) [attempted 6916/8943 = 77%, 2424 KB/s], Decompressed: 6911
+2026-12-12T15:17:52.1842682Z Downloaded: 7074 file(s) [attempted 7074/8943 = 79%, 713 KB/s], Decompressed: 7068
+2026-12-12T15:17:52.2841139Z Downloaded: 7220 file(s) [attempted 7220/8943 = 80%, 596 KB/s], Decompressed: 7216
+2026-12-12T15:17:52.3869469Z Downloaded: 7372 file(s) [attempted 7372/8943 = 82%, 799 KB/s], Decompressed: 7364
+2026-12-12T15:17:52.4874910Z Downloaded: 7505 file(s) [attempted 7505/8943 = 83%, 136 KB/s], Decompressed: 7500
+2026-12-12T15:17:52.5880151Z Downloaded: 7647 file(s) [attempted 7647/8943 = 85%, 7691 KB/s], Decompressed: 7644
+2026-12-12T15:17:52.6876335Z Downloaded: 7814 file(s) [attempted 7814/8943 = 87%, 712 KB/s], Decompressed: 7810
+2026-12-12T15:17:52.7996791Z Downloaded: 7939 file(s) [attempted 7939/8943 = 88%, 587 KB/s], Decompressed: 7930
+2026-12-12T15:17:52.9023996Z Downloaded: 8032 file(s) [attempted 8032/8943 = 89%, 304 KB/s], Decompressed: 8025
+2026-12-12T15:17:53.0027964Z Downloaded: 8170 file(s) [attempted 8170/8943 = 91%, 3356 KB/s], Decompressed: 8166
+2026-12-12T15:17:53.1016262Z Downloaded: 8328 file(s) [attempted 8328/8943 = 93%, 305 KB/s], Decompressed: 8322
+2026-12-12T15:17:53.2028198Z Downloaded: 8489 file(s) [attempted 8489/8943 = 94%, 2185 KB/s], Decompressed: 8482
+2026-12-12T15:17:53.3027569Z Downloaded: 8634 file(s) [attempted 8634/8943 = 96%, 537 KB/s], Decompressed: 8624
+2026-12-12T15:17:53.4030355Z Downloaded: 8767 file(s) [attempted 8767/8943 = 98%, 2084 KB/s], Decompressed: 8761
+2026-12-12T15:17:53.4124384Z Downloaded: 8937 file(s) [attempted 8937/8943 = 99%, 3550 KB/s], Decompressed: 8926
+2026-12-12T15:17:53.4125084Z Downloaded: 8943 file(s) [attempted 8943/8943 = 100%, 3550 KB/s], Decompressed: 8939
+2026-12-12T15:17:54.1370476Z Decompressed 8943 file(s)
+2026-12-12T15:17:54.1370960Z Already decompressed 8943 file(s)
+2026-12-12T15:17:54.1807889Z ##[endgroup]
+2026-12-12T15:17:54.1808259Z 
+2026-12-12T15:17:54.1818268Z ##[end-action id=__leanprover_lean-action.__run_3;outcome=success;conclusion=success;duration_ms=11616]
+2026-12-12T15:17:54.1833012Z ##[start-action display=build jtraverso/poisson-matchings;id=__leanprover_lean-action.build]
+2026-12-12T15:17:54.1858859Z ##[group]Run : Lake Build
+2026-12-12T15:17:54.1859158Z [36;1m: Lake Build[0m
+2026-12-12T15:17:54.1859438Z [36;1m${GITHUB_ACTION_PATH}/scripts/lake_build.sh[0m
+2026-12-12T15:17:54.1892263Z shell: /usr/bin/bash --noprofile --norc -e -o pipefail {0}
+2026-12-12T15:17:54.1892647Z env:
+2026-12-12T15:17:54.1892853Z   BUILD_ARGS: 
+2026-12-12T15:17:54.1893078Z ##[endgroup]
+2026-12-12T15:17:54.1987940Z ##[group]Lake Build Output
+2026-12-12T15:17:57.9690238Z ⚠ [8966/9052] Replayed Challenge
+2026-12-12T15:17:57.9690931Z warning: Challenge.lean:148:8: declaration uses `sorry`
+2026-12-12T15:17:57.9691643Z warning: Challenge.lean:152:8: declaration uses `sorry`
+2026-12-12T15:17:57.9692281Z warning: Challenge.lean:158:8: declaration uses `sorry`
+2026-12-12T15:17:57.9692934Z warning: Challenge.lean:163:8: declaration uses `sorry`
+2026-12-12T15:17:57.9693827Z warning: Challenge.lean:167:8: declaration uses `sorry`
+2026-12-12T15:17:57.9694518Z warning: Challenge.lean:172:8: declaration uses `sorry`
+2026-12-12T15:17:57.9695143Z warning: Challenge.lean:191:8: declaration uses `sorry`
+2026-12-12T15:17:57.9695775Z warning: Challenge.lean:197:8: declaration uses `sorry`
+2026-12-12T15:17:57.9696427Z warning: Challenge.lean:200:8: declaration uses `sorry`
+2026-12-12T15:17:57.9697096Z warning: Challenge.lean:209:8: declaration uses `sorry`
+2026-12-12T15:17:57.9697746Z warning: Challenge.lean:216:8: declaration uses `sorry`
+2026-12-12T15:17:57.9698361Z warning: Challenge.lean:235:8: declaration uses `sorry`
+2026-12-12T15:17:57.9699011Z warning: Challenge.lean:246:8: declaration uses `sorry`
+2026-12-12T15:17:57.9699636Z warning: Challenge.lean:252:8: declaration uses `sorry`
+2026-12-12T15:17:57.9700299Z warning: Challenge.lean:258:8: declaration uses `sorry`
+2026-12-12T15:17:57.9700967Z warning: Challenge.lean:267:8: declaration uses `sorry`
+2026-12-12T15:17:57.9701603Z warning: Challenge.lean:273:8: declaration uses `sorry`
+2026-12-12T15:17:57.9702248Z warning: Challenge.lean:277:8: declaration uses `sorry`
+2026-12-12T15:17:57.9702909Z warning: Challenge.lean:281:8: declaration uses `sorry`
+2026-12-12T15:17:57.9703716Z warning: Challenge.lean:287:8: declaration uses `sorry`
+2026-12-12T15:17:57.9704337Z warning: Challenge.lean:292:8: declaration uses `sorry`
+2026-12-12T15:17:57.9704980Z warning: Challenge.lean:302:8: declaration uses `sorry`
+2026-12-12T15:17:57.9705599Z warning: Challenge.lean:314:8: declaration uses `sorry`
+2026-12-12T15:17:57.9706268Z warning: Challenge.lean:325:8: declaration uses `sorry`
+2026-12-12T15:17:57.9706896Z warning: Challenge.lean:335:8: declaration uses `sorry`
+2026-12-12T15:17:57.9707520Z warning: Challenge.lean:347:8: declaration uses `sorry`
+2026-12-12T15:17:57.9708154Z warning: Challenge.lean:360:8: declaration uses `sorry`
+2026-12-12T15:17:57.9708814Z warning: Challenge.lean:369:8: declaration uses `sorry`
+2026-12-12T15:17:57.9709480Z warning: Challenge.lean:378:8: declaration uses `sorry`
+2026-12-12T15:17:57.9710097Z warning: Challenge.lean:393:8: declaration uses `sorry`
+2026-12-12T15:17:57.9710729Z warning: Challenge.lean:404:8: declaration uses `sorry`
+2026-12-12T15:17:57.9711363Z warning: Challenge.lean:416:8: declaration uses `sorry`
+2026-12-12T15:17:57.9712031Z warning: Challenge.lean:424:8: declaration uses `sorry`
+2026-12-12T15:17:57.9712673Z warning: Challenge.lean:433:8: declaration uses `sorry`
+2026-12-12T15:17:57.9713282Z warning: Challenge.lean:445:8: declaration uses `sorry`
+2026-12-12T15:17:57.9714100Z warning: Challenge.lean:454:8: declaration uses `sorry`
+2026-12-12T15:17:57.9714748Z warning: Challenge.lean:459:8: declaration uses `sorry`
+2026-12-12T15:17:57.9715415Z warning: Challenge.lean:465:8: declaration uses `sorry`
+2026-12-12T15:17:57.9716033Z warning: Challenge.lean:470:8: declaration uses `sorry`
+2026-12-12T15:17:57.9716661Z warning: Challenge.lean:478:8: declaration uses `sorry`
+2026-12-12T15:17:57.9717651Z warning: Challenge.lean:491:8: declaration uses `sorry`
+2026-12-12T15:17:57.9718524Z warning: Challenge.lean:500:8: declaration uses `sorry`
+2026-12-12T15:17:57.9719156Z warning: Challenge.lean:510:8: declaration uses `sorry`
+2026-12-12T15:17:57.9719870Z warning: Challenge.lean:526:8: declaration uses `sorry`
+2026-12-12T15:17:57.9720511Z warning: Challenge.lean:534:8: declaration uses `sorry`
+2026-12-12T15:17:57.9721311Z warning: Challenge.lean:539:8: declaration uses `sorry`
+2026-12-12T15:17:57.9722038Z warning: Challenge.lean:544:8: declaration uses `sorry`
+2026-12-12T15:17:57.9722660Z warning: Challenge.lean:553:8: declaration uses `sorry`
+2026-12-12T15:17:57.9723302Z warning: Challenge.lean:562:8: declaration uses `sorry`
+2026-12-12T15:17:57.9724099Z warning: Challenge.lean:572:8: declaration uses `sorry`
+2026-12-12T15:17:57.9724771Z warning: Challenge.lean:587:8: declaration uses `sorry`
+2026-12-12T15:17:57.9725397Z warning: Challenge.lean:595:8: declaration uses `sorry`
+2026-12-12T15:17:57.9726031Z warning: Challenge.lean:603:8: declaration uses `sorry`
+2026-12-12T15:17:57.9726677Z warning: Challenge.lean:613:8: declaration uses `sorry`
+2026-12-12T15:17:57.9727340Z warning: Challenge.lean:620:8: declaration uses `sorry`
+2026-12-12T15:17:57.9727998Z warning: Challenge.lean:625:8: declaration uses `sorry`
+2026-12-12T15:17:57.9728614Z warning: Challenge.lean:633:8: declaration uses `sorry`
+2026-12-12T15:17:57.9729267Z warning: Challenge.lean:639:8: declaration uses `sorry`
+2026-12-12T15:17:57.9729918Z warning: Challenge.lean:643:8: declaration uses `sorry`
+2026-12-12T15:17:57.9730601Z warning: Challenge.lean:647:8: declaration uses `sorry`
+2026-12-12T15:17:57.9731224Z warning: Challenge.lean:653:8: declaration uses `sorry`
+2026-12-12T15:17:57.9731851Z warning: Challenge.lean:663:8: declaration uses `sorry`
+2026-12-12T15:17:57.9732490Z warning: Challenge.lean:671:8: declaration uses `sorry`
+2026-12-12T15:17:57.9733167Z warning: Challenge.lean:681:8: declaration uses `sorry`
+2026-12-12T15:17:57.9734042Z warning: Challenge.lean:687:8: declaration uses `sorry`
+2026-12-12T15:17:57.9734706Z warning: Challenge.lean:694:8: declaration uses `sorry`
+2026-12-12T15:17:57.9735353Z warning: Challenge.lean:701:8: declaration uses `sorry`
+2026-12-12T15:17:57.9735992Z warning: Challenge.lean:707:8: declaration uses `sorry`
+2026-12-12T15:17:57.9736671Z warning: Challenge.lean:717:8: declaration uses `sorry`
+2026-12-12T15:17:57.9737290Z warning: Challenge.lean:728:8: declaration uses `sorry`
+2026-12-12T15:17:57.9737932Z warning: Challenge.lean:734:8: declaration uses `sorry`
+2026-12-12T15:17:57.9738584Z warning: Challenge.lean:743:8: declaration uses `sorry`
+2026-12-12T15:17:57.9739253Z warning: Challenge.lean:766:8: declaration uses `sorry`
+2026-12-12T15:17:57.9739923Z warning: Challenge.lean:771:8: declaration uses `sorry`
+2026-12-12T15:17:57.9740558Z warning: Challenge.lean:775:8: declaration uses `sorry`
+2026-12-12T15:17:57.9741205Z warning: Challenge.lean:784:8: declaration uses `sorry`
+2026-12-12T15:17:57.9741849Z warning: Challenge.lean:790:8: declaration uses `sorry`
+2026-12-12T15:17:57.9742531Z warning: Challenge.lean:799:8: declaration uses `sorry`
+2026-12-12T15:17:57.9743162Z warning: Challenge.lean:829:8: declaration uses `sorry`
+2026-12-12T15:17:57.9744035Z warning: Challenge.lean:832:8: declaration uses `sorry`
+2026-12-12T15:17:57.9744683Z warning: Challenge.lean:836:8: declaration uses `sorry`
+2026-12-12T15:17:57.9745375Z warning: Challenge.lean:844:8: declaration uses `sorry`
+2026-12-12T15:17:57.9746048Z warning: Challenge.lean:849:8: declaration uses `sorry`
+2026-12-12T15:17:57.9746669Z warning: Challenge.lean:854:8: declaration uses `sorry`
+2026-12-12T15:17:57.9747304Z warning: Challenge.lean:858:8: declaration uses `sorry`
+2026-12-12T15:17:57.9747943Z warning: Challenge.lean:863:8: declaration uses `sorry`
+2026-12-12T15:17:57.9748627Z warning: Challenge.lean:869:8: declaration uses `sorry`
+2026-12-12T15:17:57.9749249Z warning: Challenge.lean:878:8: declaration uses `sorry`
+2026-12-12T15:17:57.9749886Z warning: Challenge.lean:881:8: declaration uses `sorry`
+2026-12-12T15:17:58.4772104Z Build completed successfully (9052 jobs).
+2026-12-12T15:17:58.5180665Z ##[endgroup]
+2026-12-12T15:17:58.5180909Z 
+2026-12-12T15:17:58.5202175Z ##[end-action id=__leanprover_lean-action.build;outcome=success;conclusion=success;duration_ms=4336]
+2026-12-12T15:17:58.5208293Z ##[start-action display=test jtraverso/poisson-matchings;id=__leanprover_lean-action.test]
+2026-12-12T15:17:58.5214333Z ##[end-action id=__leanprover_lean-action.test;outcome=skipped;conclusion=skipped;duration_ms=0]
+2026-12-12T15:17:58.5217736Z ##[start-action display=lint jtraverso/poisson-matchings;id=__leanprover_lean-action.lint]
+2026-12-12T15:17:58.5222803Z ##[end-action id=__leanprover_lean-action.lint;outcome=skipped;conclusion=skipped;duration_ms=0]
+2026-12-12T15:17:58.5228580Z ##[start-action display=Run actions/cache/save@caa296126883cff596d87d8935842f9db880ef25;id=__leanprover_lean-action.__actions_cache]
+2026-12-12T15:17:58.6443122Z ##[group]Run actions/cache/save@caa296126883cff596d87d8935842f9db880ef25
+2026-12-12T15:17:58.6443877Z with:
+2026-12-12T15:17:58.6444165Z   path: formalization/.lake
+2026-12-12T15:17:58.6445528Z   key: lake-Linux-X64-a096d01d68dfad378552342c2e4e4b1c06d2e10a4e0eb7e48872f1711af7ee26-3a1bbd578b98031b56e9ec59da76c7f0c5d6ef1577f6b9d4654944931d6f9b8b-42025ff7c704440556e82a973fd85de2af0e09cb
+2026-12-12T15:17:58.6446958Z   enableCrossOsArchive: false
+2026-12-12T15:17:58.6447310Z ##[endgroup]
+2026-12-12T15:17:58.8040903Z [command]/usr/bin/tar --posix -cf cache.tzst --exclude cache.tzst -P -C /home/runner/work/poisson-matchings/poisson-matchings --files-from manifest.txt --use-compress-program zstdmt
+2026-12-12T15:18:20.9182176Z Sent 0 of 2091151382 (0.0%), 0.0 MBs/sec
+2026-12-12T15:18:21.9133832Z Sent 0 of 2091151382 (0.0%), 0.0 MBs/sec
+2026-12-12T15:18:22.9131039Z Sent 536870912 of 2091151382 (25.7%), 170.7 MBs/sec
+2026-12-12T15:18:23.9136947Z Sent 1073741824 of 2091151382 (51.3%), 255.9 MBs/sec
+2026-12-12T15:18:24.9165041Z Sent 1073741824 of 2091151382 (51.3%), 204.7 MBs/sec
+2026-12-12T15:18:25.9151416Z Sent 1610612736 of 2091151382 (77.0%), 255.9 MBs/sec
+2026-12-12T15:18:26.9147929Z Sent 2091151382 of 2091151382 (100.0%), 284.8 MBs/sec
+2026-12-12T15:18:27.3611027Z Cache saved with key: lake-Linux-X64-a096d01d68dfad378552342c2e4e4b1c06d2e10a4e0eb7e48872f1711af7ee26-3a1bbd578b98031b56e9ec59da76c7f0c5d6ef1577f6b9d4654944931d6f9b8b-42025ff7c704440556e82a973fd85de2af0e09cb
+2026-12-12T15:18:27.3742219Z ##[end-action id=__leanprover_lean-action.__actions_cache;outcome=success;conclusion=success;duration_ms=28851]
+2026-12-12T15:18:27.3748029Z ##[start-action display=check reservoir eligibility;id=__leanprover_lean-action.__run_4]
+2026-12-12T15:18:27.3759738Z ##[end-action id=__leanprover_lean-action.__run_4;outcome=skipped;conclusion=skipped;duration_ms=0]
+2026-12-12T15:18:27.3763036Z ##[start-action display=check environment with leanchecker;id=__leanprover_lean-action.__run_5]
+2026-12-12T15:18:27.3769503Z ##[end-action id=__leanprover_lean-action.__run_5;outcome=skipped;conclusion=skipped;duration_ms=0]
+2026-12-12T15:18:27.3772274Z ##[start-action display=check environment with nanoda;id=__leanprover_lean-action.nanoda]
+2026-12-12T15:18:27.3776581Z ##[end-action id=__leanprover_lean-action.nanoda;outcome=skipped;conclusion=skipped;duration_ms=0]
+2026-12-12T15:18:27.3779220Z ##[start-action display=audit axioms with axiom-audit;id=__leanprover_lean-action.axiom-audit]
+2026-12-12T15:18:27.3782570Z ##[end-action id=__leanprover_lean-action.axiom-audit;outcome=skipped;conclusion=skipped;duration_ms=0]
+2026-12-12T15:18:27.3845455Z ##[group]Run set -euo pipefail
+2026-12-12T15:18:27.3845811Z [36;1mset -euo pipefail[0m
+2026-12-12T15:18:27.3846077Z [36;1mcd formalization[0m
+2026-12-12T15:18:27.3846459Z [36;1mlake env lean AppendixAudit.lean > ../freeze-appendix-axioms.txt[0m
+2026-12-12T15:18:27.3847040Z [36;1mdiff -u verification/appendix-axioms.txt ../freeze-appendix-axioms.txt[0m
+2026-12-12T15:18:27.3847559Z [36;1mlake env lean Audit.lean > ../freeze-axioms.txt[0m
+2026-12-12T15:18:27.3848165Z [36;1mdiff -u verification/axioms.txt ../freeze-axioms.txt[0m
+2026-12-12T15:18:27.3848597Z [36;1msha256sum --check verification/sources.sha256[0m
+2026-12-12T15:18:27.3921071Z shell: /usr/bin/bash --noprofile --norc -e -o pipefail {0}
+2026-12-12T15:18:27.3921515Z ##[endgroup]
+2026-12-12T15:18:35.1799631Z AppendixAudit.lean: OK
+2026-12-12T15:18:35.1800291Z Audit.lean: OK
+2026-12-12T15:18:35.1803133Z Challenge.lean: OK
+2026-12-12T15:18:35.1805443Z Poisson.lean: OK
+2026-12-12T15:18:35.1807556Z Poisson/ActivityOptimization.lean: OK
+2026-12-12T15:18:35.1809110Z Poisson/Adaptive.lean: OK
+2026-12-12T15:18:35.1811353Z Poisson/Analytic.lean: OK
+2026-12-12T15:18:35.1815149Z Poisson/AsymmetricMass.lean: OK
+2026-12-12T15:18:35.1816484Z Poisson/AsymptoticOrder.lean: OK
+2026-12-12T15:18:35.1819124Z Poisson/AsymptoticProfile.lean: OK
+2026-12-12T15:18:35.1820600Z Poisson/AsymptoticSmallRank.lean: OK
+2026-12-12T15:18:35.1823200Z Poisson/AsymptoticUpper.lean: OK
+2026-12-12T15:18:35.1825551Z Poisson/BlockLaw.lean: OK
+2026-12-12T15:18:35.1827719Z Poisson/CertoArithmetic.lean: OK
+2026-12-12T15:18:35.1829623Z Poisson/Closure.lean: OK
+2026-12-12T15:18:35.1831786Z Poisson/ClosureStability.lean: OK
+2026-12-12T15:18:35.1833955Z Poisson/ClosureUpper.lean: OK
+2026-12-12T15:18:35.1836454Z Poisson/Contact.lean: OK
+2026-12-12T15:18:35.1838754Z Poisson/ContactTranscendence.lean: OK
+2026-12-12T15:18:35.1840670Z Poisson/DeficitMoment.lean: OK
+2026-12-12T15:18:35.1842373Z Poisson/Eight.lean: OK
+2026-12-12T15:18:35.1844363Z Poisson/EightMoments.lean: OK
+2026-12-12T15:18:35.1847888Z Poisson/Envelope.lean: OK
+2026-12-12T15:18:35.1851986Z Poisson/Equality.lean: OK
+2026-12-12T15:18:35.1853990Z Poisson/Equipartition.lean: OK
+2026-12-12T15:18:35.1856477Z Poisson/ExponentialTests.lean: OK
+2026-12-12T15:18:35.1858782Z Poisson/FactorialComposition.lean: OK
+2026-12-12T15:18:35.1861989Z Poisson/FinalConstruction.lean: OK
+2026-12-12T15:18:35.1864010Z Poisson/FinalMinimax.lean: OK
+2026-12-12T15:18:35.1866291Z Poisson/FinalNegative.lean: OK
+2026-12-12T15:18:35.1868231Z Poisson/FinalUpper.lean: OK
+2026-12-12T15:18:35.1870900Z Poisson/FixedEight.lean: OK
+2026-12-12T15:18:35.1872335Z Poisson/FourMass.lean: OK
+2026-12-12T15:18:35.1874793Z Poisson/GeneralContactAlgebra.lean: OK
+2026-12-12T15:18:35.1876782Z Poisson/GeneralMassCriterion.lean: OK
+2026-12-12T15:18:35.1878196Z Poisson/GeneralMassEquivalence.lean: OK
+2026-12-12T15:18:35.1881078Z Poisson/GeneralMassLaw.lean: OK
+2026-12-12T15:18:35.1882823Z Poisson/GeneralMassOptimum.lean: OK
+2026-12-12T15:18:35.1884966Z Poisson/GeneralMassProfile.lean: OK
+2026-12-12T15:18:35.1886772Z Poisson/GeneralMassRay.lean: OK
+2026-12-12T15:18:35.1889025Z Poisson/GeneralMassThreshold.lean: OK
+2026-12-12T15:18:35.1891397Z Poisson/HypothesisOptimization.lean: OK
+2026-12-12T15:18:35.1893889Z Poisson/K8Coverage.lean: OK
+2026-12-12T15:18:35.1895810Z Poisson/LawCriterion.lean: OK
+2026-12-12T15:18:35.1897717Z Poisson/LindemannAlgebraic.lean: OK
+2026-12-12T15:18:35.1899932Z Poisson/LindemannBasic.lean: OK
+2026-12-12T15:18:35.1901991Z Poisson/LindemannCompat.lean: OK
+2026-12-12T15:18:35.1904042Z Poisson/LowerEndpoint.lean: OK
+2026-12-12T15:18:35.1906011Z Poisson/MassConstruction.lean: OK
+2026-12-12T15:18:35.1907511Z Poisson/MassOptimization.lean: OK
+2026-12-12T15:18:35.1909029Z Poisson/MassSecant.lean: OK
+2026-12-12T15:18:35.1910743Z Poisson/MassThreshold.lean: OK
+2026-12-12T15:18:35.1912339Z Poisson/NoteBisection.lean: OK
+2026-12-12T15:18:35.1913910Z Poisson/NoteBranch.lean: OK
+2026-12-12T15:18:35.1915813Z Poisson/NoteTheorems.lean: OK
+2026-12-12T15:18:35.1918432Z Poisson/Odd.lean: OK
+2026-12-12T15:18:35.1919598Z Poisson/OptimalEight.lean: OK
+2026-12-12T15:18:35.1921596Z Poisson/PairSwitch.lean: OK
+2026-12-12T15:18:35.1922888Z Poisson/Pairings.lean: OK
+2026-12-12T15:18:35.1925011Z Poisson/PerfectMeans.lean: OK
+2026-12-12T15:18:35.1927232Z Poisson/PoissonSmoothing.lean: OK
+2026-12-12T15:18:35.1929934Z Poisson/PoissonWindow.lean: OK
+2026-12-12T15:18:35.1931722Z Poisson/Polynomial.lean: OK
+2026-12-12T15:18:35.1933978Z Poisson/Precision.lean: OK
+2026-12-12T15:18:35.1936625Z Poisson/ProfileCrossing.lean: OK
+2026-12-12T15:18:35.1938557Z Poisson/QuarterLower.lean: OK
+2026-12-12T15:18:35.1941107Z Poisson/Rank.lean: OK
+2026-12-12T15:18:35.1943339Z Poisson/RankOptimization.lean: OK
+2026-12-12T15:18:35.1945421Z Poisson/ReleaseMass.lean: OK
+2026-12-12T15:18:35.1947218Z Poisson/ResidualMass.lean: OK
+2026-12-12T15:18:35.1949256Z Poisson/ResidualProfile.lean: OK
+2026-12-12T15:18:35.1951010Z Poisson/ResidualShape.lean: OK
+2026-12-12T15:18:35.1952818Z Poisson/ResidualTuning.lean: OK
+2026-12-12T15:18:35.1954991Z Poisson/SharpObstruction.lean: OK
+2026-12-12T15:18:35.1956907Z Poisson/SixContact.lean: OK
+2026-12-12T15:18:35.1960293Z Poisson/SixCriterion.lean: OK
+2026-12-12T15:18:35.1962044Z Poisson/SixOptimum.lean: OK
+2026-12-12T15:18:35.1963634Z Poisson/SixRay.lean: OK
+2026-12-12T15:18:35.1965858Z Poisson/SparseTests.lean: OK
+2026-12-12T15:18:35.1967170Z Poisson/Stationary.lean: OK
+2026-12-12T15:18:35.1969256Z Poisson/ThinningSupport.lean: OK
+2026-12-12T15:18:35.1971022Z Poisson/Threshold.lean: OK
+2026-12-12T15:18:35.1973783Z Poisson/Transport.lean: OK
+2026-12-12T15:18:35.1975569Z Poisson/Transversal.lean: OK
+2026-12-12T15:18:35.1977413Z Poisson/UniformEight.lean: OK
+2026-12-12T15:18:35.1979731Z Poisson/UniformPartition.lean: OK
+2026-12-12T15:18:35.1981528Z Poisson/VarianceBridge.lean: OK
+2026-12-12T15:18:35.1985014Z Poisson/VarianceMass.lean: OK
+2026-12-12T15:18:35.1987103Z Solution.lean: OK
+2026-12-12T15:18:35.1989123Z Specification/Bisection.lean: OK
+2026-12-12T15:18:35.1991214Z Specification/LayerProfile.lean: OK
+2026-12-12T15:18:35.1992632Z Specification/Ray.lean: OK
+2026-12-12T15:18:35.1994884Z Specification/SixStationary.lean: OK
+2026-12-12T15:18:35.1997361Z certificates/certo/certs/eight_deficit_margin.json: OK
+2026-12-12T15:18:35.1999455Z certificates/certo/certs/eight_edge_chord.json: OK
+2026-12-12T15:18:35.2001298Z certificates/certo/certs/eight_linear.json: OK
+2026-12-12T15:18:35.2003305Z certificates/certo/certs/eight_residual_tuned.json: OK
+2026-12-12T15:18:35.2004931Z certificates/certo/certs/eight_two_secant_high.json: OK
+2026-12-12T15:18:35.2007009Z certificates/certo/certs/eight_two_secant_low.json: OK
+2026-12-12T15:18:35.2009474Z certificates/certo/certs/profile_secant.json: OK
+2026-12-12T15:18:35.2011579Z certificates/certo/certs/three_classes.json: OK
+2026-12-12T15:18:35.2013710Z certificates/certo/replay.py: OK
+2026-12-12T15:18:35.2015729Z certificates/certo/specs/eight_deficit_margin.py: OK
+2026-12-12T15:18:35.2018024Z certificates/certo/specs/eight_edge_chord.py: OK
+2026-12-12T15:18:35.2020110Z certificates/certo/specs/eight_obstruction.py: OK
+2026-12-12T15:18:35.2022346Z certificates/certo/specs/eight_residual_tuned.py: OK
+2026-12-12T15:18:35.2024715Z certificates/certo/specs/eight_two_secant_high.py: OK
+2026-12-12T15:18:35.2026347Z certificates/certo/specs/eight_two_secant_low.py: OK
+2026-12-12T15:18:35.2028095Z certificates/certo/specs/profile_secant.py: OK
+2026-12-12T15:18:35.2029626Z certificates/certo/specs/three_classes.py: OK
+2026-12-12T15:18:35.2031475Z comparator.json: OK
+2026-12-12T15:18:35.2036069Z formalization.yaml: OK
+2026-12-12T15:18:35.2036506Z lake-manifest.json: OK
+2026-12-12T15:18:35.2036785Z lakefile.toml: OK
+2026-12-12T15:18:35.2037053Z lean-toolchain: OK
+2026-12-12T15:18:35.2038032Z scripts/check-lean-sources.py: OK
+2026-12-12T15:18:35.2039873Z scripts/check_closure.py: OK
+2026-12-12T15:18:35.2041489Z scripts/check_exchange_table.py: OK
+2026-12-12T15:18:35.2043090Z scripts/check_final_round.py: OK
+2026-12-12T15:18:35.2044745Z scripts/check_note_bisection.py: OK
+2026-12-12T15:18:35.2046991Z scripts/check_sealed.py: OK
+2026-12-12T15:18:35.2048389Z scripts/offline-comparator-bwrap: OK
+2026-12-12T15:18:35.2050530Z scripts/verificar_optimizacion.py: OK
+2026-12-12T15:18:35.2052127Z scripts/verificar_umbrales.py: OK
+2026-12-12T15:18:35.2053662Z scripts/verify-comparator.sh: OK
+2026-12-12T15:18:35.2055482Z supplements/capped/verify.py: OK
+2026-12-12T15:18:35.2057549Z supplements/common-mean/bisect.py: OK
+2026-12-12T15:18:35.2059390Z supplements/common-mean/verify.py: OK
+2026-12-12T15:18:35.2061012Z supplements/k6/verify.py: OK
+2026-12-12T15:18:35.2105725Z ##[group]Run set -euo pipefail
+2026-12-12T15:18:35.2106122Z [36;1mset -euo pipefail[0m
+2026-12-12T15:18:35.2106441Z [36;1mcd formalization[0m
+2026-12-12T15:18:35.2106760Z [36;1mpython3 supplements/k6/verify.py[0m
+2026-12-12T15:18:35.2107207Z [36;1mpython3 supplements/common-mean/bisect.py --steps 8[0m
+2026-12-12T15:18:35.2107696Z [36;1mpython3 supplements/common-mean/verify.py[0m
+2026-12-12T15:18:35.2108101Z [36;1mpython3 scripts/check_sealed.py[0m
+2026-12-12T15:18:35.2108493Z [36;1mpython3 supplements/capped/verify.py[0m
+2026-12-12T15:18:35.2108943Z [36;1mpython3 -m pip install --user certo-math==0.40.0[0m
+2026-12-12T15:18:35.2109393Z [36;1mpython3 certificates/certo/replay.py[0m
+2026-12-12T15:18:35.2142683Z shell: /usr/bin/bash --noprofile --norc -e -o pipefail {0}
+2026-12-12T15:18:35.2143103Z ##[endgroup]
+2026-12-12T15:18:35.2685334Z Hit coefficients agree for all 76 matchings and all four degrees.
+2026-12-12T15:18:35.2687092Z Stationary quadratic has signs (-,+,-) at (0,1/2,3/5) throughout [2.264,2.265].
+2026-12-12T15:18:35.2688373Z Both endpoint comparisons have a certified rational margin greater than 10^(-40).
+2026-12-12T15:18:35.2689684Z 2.264506882751159879826397660778600671 < theta_3 < 2.264506882751159879826397660778600672
+2026-12-12T15:18:35.2690891Z 0.567078289836022917756530768538 < t_* < 0.567078289836022917756530768539
+2026-12-12T15:18:35.2692057Z 2.279240779943873556000368818522 < quadratic_bound < 2.279240779943873556000368818523
+2026-12-12T15:18:35.3687048Z lower = 833603390236341/256000000000000
+2026-12-12T15:18:35.3687592Z upper = 416801695118171/128000000000000
+2026-12-12T15:18:35.3688056Z width = 1/256000000000000
+2026-12-12T15:18:36.0695138Z PASS scalar Newton on [1.581,1.582]: increasing convex profile, quadratic error factor < 4, mass slope < 1/40
+2026-12-12T15:18:36.0696105Z PASS uniqueness on the Lean box: infinity norm of I-A*JF < 1/10
+2026-12-12T15:18:36.0697893Z 3256263243110708124369221482629113026424322478723144660593560541472726247568580844636942391508742977761046/10^105 < theta < 3256263243110708124369221482629113026424322478723144660593560541472726247568580844636942391508742977761047/10^105
+2026-12-12T15:18:36.0700613Z 1581109654157750614150658525788967852457624032567870317892261551229180158326647702234421127520456103104917/10^105 < t < 1581109654157750614150658525788967852457624032567870317892261551229180158326647702234421127520456103104918/10^105
+2026-12-12T15:18:36.1296534Z PASS contact: 18 Bernstein coefficients, 3 root intervals, strict small-root comparison, 64 rational bisections, opposite large-root comparisons at the 2 mass endpoints
+2026-12-12T15:18:36.1298321Z PASS switch: 50 forced-edge laws on n=2,4,6,8, 3184 switch images, 472 conditioned fibers
+2026-12-12T15:18:36.1299669Z PASS residual: activity 25/12, 2 rational endpoints, 210 perfect-test evaluations, both margins exceed 4/10^7
+2026-12-12T15:18:36.1301168Z PASS exterior: 764 partial matchings, 12+48 perfect tests, 28 edge incidences, exact exterior bound 652500/191419
+2026-12-12T15:18:36.1302373Z PASS stability ledger: 224 signed two-cycle decompositions at n=6,8,10
+2026-12-12T15:18:36.1515392Z PASS: 105 perfect tests; exact degree-14 Taylor bounds.
+2026-12-12T15:18:36.1516105Z At mass 3.460241 and activity 25/12, the gap exceeds 4/10^7.
+2026-12-12T15:18:36.8853930Z Collecting certo-math==0.40.0
+2026-12-12T15:18:37.4585268Z   Downloading certo_math-0.40.0-py3-none-any.whl.metadata (24 kB)
+2026-12-12T15:18:37.4954884Z Collecting z3-solver>=4.12 (from certo-math==0.40.0)
+2026-12-12T15:18:37.4982246Z   Downloading z3_solver-5.5.0.0-py3-none-manylinux_2_27_x86_64.whl.metadata (777 bytes)
+2026-12-12T15:18:37.5809523Z Collecting pulp!=4.0.1,<5,>=2.7 (from pulp[cbc]!=4.0.1,<5,>=2.7; python_version >= "3.12"->certo-math==0.40.0)
+2026-12-12T15:18:37.5851197Z   Downloading pulp-4.3.1-cp314-cp314-manylinux2014_x86_64.manylinux_2_17_x86_64.whl.metadata (16 kB)
+2026-12-12T15:18:37.7850462Z Collecting numpy (from certo-math==0.40.0)
+2026-12-12T15:18:37.7883972Z   Downloading numpy-2.5.5-cp314-cp314-manylinux_2_27_x86_64.manylinux_2_28_x86_64.whl.metadata (6.6 kB)
+2026-12-12T15:18:37.8037500Z Collecting orloge>=1.0.0 (from pulp!=4.0.1,<5,>=2.7->pulp[cbc]!=4.0.1,<5,>=2.7; python_version >= "3.12"->certo-math==0.40.0)
+2026-12-12T15:18:37.8078666Z   Downloading orloge-1.1.3-py3-none-any.whl.metadata (7.8 kB)
+2026-12-12T15:18:37.8237275Z Collecting cbcbox<2.931 (from pulp[cbc]!=4.0.1,<5,>=2.7; python_version >= "3.12"->certo-math==0.40.0)
+2026-12-12T15:18:37.8281651Z   Downloading cbcbox-2.929-py3-none-manylinux2014_x86_64.whl.metadata (32 kB)
+2026-12-12T15:18:37.8413026Z Collecting cpsat-logutils>=1.0.0 (from orloge>=1.0.0->pulp!=4.0.1,<5,>=2.7->pulp[cbc]!=4.0.1,<5,>=2.7; python_version >= "3.12"->certo-math==0.40.0)
+2026-12-12T15:18:37.8453264Z   Downloading cpsat_logutils-1.0.0-py3-none-any.whl.metadata (4.4 kB)
+2026-12-12T15:18:37.9408834Z Collecting pydantic>=2.10 (from cpsat-logutils>=1.0.0->orloge>=1.0.0->pulp!=4.0.1,<5,>=2.7->pulp[cbc]!=4.0.1,<5,>=2.7; python_version >= "3.12"->certo-math==0.40.0)
+2026-12-12T15:18:37.9439451Z   Downloading pydantic-2.14.4-py3-none-any.whl.metadata (143 kB)
+2026-12-12T15:18:37.9592750Z Collecting annotated-types>=0.6.0 (from pydantic>=2.10->cpsat-logutils>=1.0.0->orloge>=1.0.0->pulp!=4.0.1,<5,>=2.7->pulp[cbc]!=4.0.1,<5,>=2.7; python_version >= "3.12"->certo-math==0.40.0)
+2026-12-12T15:18:37.9620004Z   Downloading annotated_types-0.8.0-py3-none-any.whl.metadata (15 kB)
+2026-12-12T15:18:38.5792477Z Collecting pydantic-core==2.50.5 (from pydantic>=2.10->cpsat-logutils>=1.0.0->orloge>=1.0.0->pulp!=4.0.1,<5,>=2.7->pulp[cbc]!=4.0.1,<5,>=2.7; python_version >= "3.12"->certo-math==0.40.0)
+2026-12-12T15:18:38.5824533Z   Downloading pydantic_core-2.50.5-cp314-cp314-manylinux2014_x86_64.manylinux_2_17_x86_64.whl.metadata (6.6 kB)
+2026-12-12T15:18:38.5975789Z Collecting typing-extensions>=4.16.0 (from pydantic>=2.10->cpsat-logutils>=1.0.0->orloge>=1.0.0->pulp!=4.0.1,<5,>=2.7->pulp[cbc]!=4.0.1,<5,>=2.7; python_version >= "3.12"->certo-math==0.40.0)
+2026-12-12T15:18:38.6005640Z   Downloading typing_extensions-4.16.0-py3-none-any.whl.metadata (3.3 kB)
+2026-12-12T15:18:38.6104806Z Collecting typing-inspection>=0.4.4 (from pydantic>=2.10->cpsat-logutils>=1.0.0->orloge>=1.0.0->pulp!=4.0.1,<5,>=2.7->pulp[cbc]!=4.0.1,<5,>=2.7; python_version >= "3.12"->certo-math==0.40.0)
+2026-12-12T15:18:38.6134769Z   Downloading typing_inspection-0.4.5-py3-none-any.whl.metadata (2.6 kB)
+2026-12-12T15:18:38.9707732Z Downloading certo_math-0.40.0-py3-none-any.whl (1.0 MB)
+2026-12-12T15:18:39.0601404Z    ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━ 1.0/1.0 MB 9.6 MB/s eta 0:00:00
+2026-12-12T15:18:39.0642633Z Downloading pulp-4.3.1-cp314-cp314-manylinux2014_x86_64.manylinux_2_17_x86_64.whl (777 kB)
+2026-12-12T15:18:39.0710725Z    ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━ 777.5/777.5 kB 149.2 MB/s eta 0:00:00
+2026-12-12T15:18:39.1453701Z Downloading cbcbox-2.929-py3-none-manylinux2014_x86_64.whl (181.2 MB)
+2026-12-12T15:18:44.7599691Z    ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━ 181.2/181.2 MB 32.2 MB/s eta 0:00:00
+2026-12-12T15:18:44.7647619Z Downloading orloge-1.1.3-py3-none-any.whl (24 kB)
+2026-12-12T15:18:44.7705268Z Downloading cpsat_logutils-1.0.0-py3-none-any.whl (37 kB)
+2026-12-12T15:18:44.7748392Z Downloading pydantic-2.14.4-py3-none-any.whl (494 kB)
+2026-12-12T15:18:44.7801005Z Downloading pydantic_core-2.50.5-cp314-cp314-manylinux2014_x86_64.manylinux_2_17_x86_64.whl (2.3 MB)
+2026-12-12T15:18:44.8095956Z    ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━ 2.3/2.3 MB 79.5 MB/s eta 0:00:00
+2026-12-12T15:18:44.8126539Z Downloading annotated_types-0.8.0-py3-none-any.whl (13 kB)
+2026-12-12T15:18:44.8171593Z Downloading typing_extensions-4.16.0-py3-none-any.whl (45 kB)
+2026-12-12T15:18:44.8214610Z Downloading typing_inspection-0.4.5-py3-none-any.whl (14 kB)
+2026-12-12T15:18:44.8278321Z Downloading z3_solver-5.5.0.0-py3-none-manylinux_2_27_x86_64.whl (40.3 MB)
+2026-12-12T15:18:45.4960361Z    ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━ 40.3/40.3 MB 60.2 MB/s eta 0:00:00
+2026-12-12T15:18:45.4992262Z Downloading numpy-2.5.5-cp314-cp314-manylinux_2_27_x86_64.manylinux_2_28_x86_64.whl (15.7 MB)
+2026-12-12T15:18:45.6027194Z    ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━ 15.7/15.7 MB 154.8 MB/s eta 0:00:00
+2026-12-12T15:18:45.9720399Z Installing collected packages: z3-solver, typing-extensions, numpy, cbcbox, annotated-types, typing-inspection, pydantic-core, pydantic, cpsat-logutils, orloge, pulp, certo-math
+2026-12-12T15:18:51.2966305Z 
+2026-12-12T15:18:51.2985907Z Successfully installed annotated-types-0.8.0 cbcbox-2.929 certo-math-0.40.0 cpsat-logutils-1.0.0 numpy-2.5.5 orloge-1.1.3 pulp-4.3.1 pydantic-2.14.4 pydantic-core-2.50.5 typing-extensions-4.16.0 typing-inspection-0.4.5 z3-solver-5.5.0.0
+2026-12-12T15:18:57.8669467Z certo 0.40.0  (commit df0ec25, clean tree, built 2026-11-12, certificate schema 5)
+2026-12-12T15:18:57.8670941Z valid	complete	farkas	617876cad2239a53	/home/runner/work/poisson-matchings/poisson-matchings/formalization/certificates/certo/certs/eight_residual_tuned.json	2 rows combined; pure exact arithmetic
+2026-12-12T15:18:57.8672036Z regenerated eight_residual_tuned: 617876cad2239a53
+2026-12-12T15:18:57.8672455Z exact Lean export matched: certo_eight_residual_tuned
+2026-12-12T15:18:57.8673648Z valid	complete	farkas	0e6323ef251fc5f1	/home/runner/work/poisson-matchings/poisson-matchings/formalization/certificates/certo/certs/profile_secant.json	35 rows combined; pure exact arithmetic
+2026-12-12T15:18:57.8674652Z regenerated profile_secant: 0e6323ef251fc5f1
+2026-12-12T15:18:57.8675634Z valid	complete	farkas	3940f138ec151d75	/home/runner/work/poisson-matchings/poisson-matchings/formalization/certificates/certo/certs/eight_edge_chord.json	4 rows combined; pure exact arithmetic
+2026-12-12T15:18:57.8676623Z regenerated eight_edge_chord: 3940f138ec151d75
+2026-12-12T15:18:57.8677013Z exact Lean export matched: certo_eight_edge_chord
+2026-12-12T15:18:57.8678037Z valid	complete	farkas	b818e95705eebd6c	/home/runner/work/poisson-matchings/poisson-matchings/formalization/certificates/certo/certs/eight_two_secant_low.json	2 rows combined; pure exact arithmetic
+2026-12-12T15:18:57.8679144Z regenerated eight_two_secant_low: b818e95705eebd6c
+2026-12-12T15:18:57.8679584Z exact Lean export matched: certo_eight_two_secant_low
+2026-12-12T15:18:57.8680687Z valid	complete	farkas	2e0c0d2583e5e8c4	/home/runner/work/poisson-matchings/poisson-matchings/formalization/certificates/certo/certs/eight_two_secant_high.json	2 rows combined; pure exact arithmetic
+2026-12-12T15:18:57.8681796Z regenerated eight_two_secant_high: 2e0c0d2583e5e8c4
+2026-12-12T15:18:57.8682245Z exact Lean export matched: certo_eight_two_secant_high
+2026-12-12T15:18:57.8683343Z valid	complete	farkas	2d5ee3bb46d4954d	/home/runner/work/poisson-matchings/poisson-matchings/formalization/certificates/certo/certs/three_classes.json	12 rows combined; pure exact arithmetic
+2026-12-12T15:18:57.8684585Z regenerated three_classes: 2d5ee3bb46d4954d
+2026-12-12T15:18:57.8685631Z valid	complete	farkas	9c79ae46e7692426	/home/runner/work/poisson-matchings/poisson-matchings/formalization/certificates/certo/certs/eight_linear.json	2 rows combined; pure exact arithmetic
+2026-12-12T15:18:57.8686712Z regenerated eight_obstruction: 9c79ae46e7692426
+2026-12-12T15:18:57.8687132Z exact Lean export matched: certo_eight_obstruction
+2026-12-12T15:18:57.8688238Z valid	complete	farkas	390a0cd67622a239	/home/runner/work/poisson-matchings/poisson-matchings/formalization/certificates/certo/certs/eight_deficit_margin.json	3 rows combined; pure exact arithmetic
+2026-12-12T15:18:57.8689279Z regenerated eight_deficit_margin: 390a0cd67622a239
+2026-12-12T15:18:57.8689666Z exact Lean export matched: certo_eight_deficit_margin
+2026-12-12T15:18:57.8786269Z ##[group]Run set -euo pipefail
+2026-12-12T15:18:57.8786692Z [36;1mset -euo pipefail[0m
+2026-12-12T15:18:57.8787020Z [36;1mpython3 - <<'PY'[0m
+2026-12-12T15:18:57.8787349Z [36;1mfrom pathlib import Path[0m
+2026-12-12T15:18:57.8787787Z [36;1mfrom zipfile import ZipFile, ZipInfo, ZIP_DEFLATED[0m
+2026-12-12T15:18:57.8788404Z [36;1mimport hashlib[0m
+2026-12-12T15:18:57.8788724Z [36;1mroot=Path("formalization")[0m
+2026-12-12T15:18:57.8789067Z [36;1mout=Path("dist")[0m
+2026-12-12T15:18:57.8789359Z [36;1mout.mkdir(exist_ok=True)[0m
+2026-12-12T15:18:57.8789729Z [36;1mtarget=out/"poisson-matchings-proof.zip"[0m
+2026-12-12T15:18:57.8790517Z [36;1mpaths=sorted(p for p in root.rglob("*") if p.is_file() and ".lake" not in p.parts and "__pycache__" not in p.parts and ".git" not in p.parts)[0m
+2026-12-12T15:18:57.8791414Z [36;1mwith ZipFile(target,"w",compression=ZIP_DEFLATED,compresslevel=9) as z:[0m
+2026-12-12T15:18:57.8791924Z [36;1m    for p in paths:[0m
+2026-12-12T15:18:57.8792309Z [36;1m        name=p.relative_to(root).as_posix()[0m
+2026-12-12T15:18:57.8792747Z [36;1m        info=ZipInfo(name,date_time=(2026,12,7,0,0,0))[0m
+2026-12-12T15:18:57.8793187Z [36;1m        info.compress_type=ZIP_DEFLATED[0m
+2026-12-12T15:18:57.8793949Z [36;1m        info.external_attr=(0o100755 if p.stat().st_mode & 0o111 else 0o100644)<<16[0m
+2026-12-12T15:18:57.8794674Z [36;1m        z.writestr(info,p.read_bytes(),compress_type=ZIP_DEFLATED,compresslevel=9)[0m
+2026-12-12T15:18:57.8795242Z [36;1m    assert z.testzip() is None[0m
+2026-12-12T15:18:57.8795670Z [36;1mdigest=hashlib.sha256(target.read_bytes()).hexdigest()[0m
+2026-12-12T15:18:57.8796399Z [36;1m(out/"poisson-matchings-proof.zip.sha256").write_text(f"{digest}  poisson-matchings-proof.zip\n")[0m
+2026-12-12T15:18:57.8797119Z [36;1mprint(len(paths),"proof-source files; SHA-256",digest)[0m
+2026-12-12T15:18:57.8797534Z [36;1mPY[0m
+2026-12-12T15:18:57.8797816Z [36;1mcp freeze-appendix-axioms.txt dist/[0m
+2026-12-12T15:18:57.8798197Z [36;1mcp freeze-axioms.txt dist/[0m
+2026-12-12T15:18:57.8830983Z shell: /usr/bin/bash --noprofile --norc -e -o pipefail {0}
+2026-12-12T15:18:57.8831400Z ##[endgroup]
+2026-12-12T15:18:59.5838989Z 784 proof-source files; SHA-256 b828e73bc1a367d1913815a97d5dcc333100a05d34e8050ba50f1f1afbe22ea0
+2026-12-12T15:18:59.6002225Z ##[group]Run actions/upload-artifact@v4
+2026-12-12T15:18:59.6002561Z with:
+2026-12-12T15:18:59.6002816Z   name: poisson-matchings-proof-freeze
+2026-12-12T15:18:59.6003218Z   path: dist/
+freeze-appendix-axioms.txt
+freeze-axioms.txt
+
+2026-12-12T15:18:59.6003890Z   if-no-files-found: warn
+2026-12-12T15:18:59.6004165Z   retention-days: 30
+2026-12-12T15:18:59.6004444Z   compression-level: 6
+2026-12-12T15:18:59.6004699Z   overwrite: false
+2026-12-12T15:18:59.6004946Z   include-hidden-files: false
+2026-12-12T15:18:59.6005223Z ##[endgroup]
+2026-12-12T15:18:59.7757079Z (node:10633) [DEP0040] DeprecationWarning: The `punycode` module is deprecated. Please use a userland alternative instead.
+2026-12-12T15:18:59.7758420Z (Use `node --trace-deprecation ...` to show where the warning was created)
+2026-12-12T15:18:59.7845767Z Multiple search paths detected. Calculating the least common ancestor of all paths
+2026-12-12T15:18:59.7849664Z The least common ancestor is /home/runner/work/poisson-matchings/poisson-matchings. This will be the root directory of the artifact
+2026-12-12T15:18:59.7851704Z With the provided path, there will be 6 files uploaded
+2026-12-12T15:18:59.7855804Z Artifact name is valid!
+2026-12-12T15:18:59.7856662Z Root directory input is valid!
+2026-12-12T15:19:00.2984002Z Beginning upload of artifact content to blob storage
+2026-12-12T15:19:00.4670650Z (node:10633) [DEP0169] DeprecationWarning: `url.parse()` behavior is not standardized and prone to errors that have security implications. Use the WHATWG URL API instead. CVEs are not issued for `url.parse()` vulnerabilities.
+2026-12-12T15:19:01.2526707Z Uploaded bytes 4260561
+2026-12-12T15:19:01.3263085Z Finished uploading artifact content to blob storage!
+2026-12-12T15:19:01.3265201Z SHA256 digest of uploaded artifact zip is 4fa4e9c2365b71b974dc4b66e6668caf93c9b257454448529acce0b69a434c75
+2026-12-12T15:19:01.3266524Z Finalizing artifact upload
+2026-12-12T15:19:01.6946418Z Artifact poisson-matchings-proof-freeze.zip successfully finalized. Artifact ID 16623287382
+2026-12-12T15:19:01.6949308Z Artifact poisson-matchings-proof-freeze has been successfully uploaded! Final size is 4260561 bytes. Artifact ID is 16623287382
+2026-12-12T15:19:01.6952401Z Artifact download URL: https://github.com/jtraverso/poisson-matchings/actions/runs/48990423752/artifacts/16623287382
+2026-12-12T15:19:01.7184016Z Post job cleanup.
+2026-12-12T15:19:01.8075067Z [command]/usr/bin/git version
+2026-12-12T15:19:01.8124208Z git version 2.56.1
+2026-12-12T15:19:01.8167429Z Temporarily overriding HOME='/home/runner/work/_temp/ad643805-2589-44da-9bd8-0f08b8206c1e' before making global git config changes
+2026-12-12T15:19:01.8168817Z Adding repository directory to the temporary git global config as a safe directory
+2026-12-12T15:19:01.8173970Z [command]/usr/bin/git config --global --add safe.directory /home/runner/work/poisson-matchings/poisson-matchings
+2026-12-12T15:19:01.8218546Z [command]/usr/bin/git config --local --name-only --get-regexp core\.sshCommand
+2026-12-12T15:19:01.8257095Z [command]/usr/bin/git submodule foreach --recursive sh -c "git config --local --name-only --get-regexp 'core\.sshCommand' && git config --local --unset-all 'core.sshCommand' || :"
+2026-12-12T15:19:01.8619041Z [command]/usr/bin/git config --local --name-only --get-regexp http\.https\:\/\/github\.com\/\.extraheader
+2026-12-12T15:19:01.8654856Z http.https://github.com/.extraheader
+2026-12-12T15:19:01.8672820Z [command]/usr/bin/git config --local --unset-all http.https://github.com/.extraheader
+2026-12-12T15:19:01.8702278Z [command]/usr/bin/git submodule foreach --recursive sh -c "git config --local --name-only --get-regexp 'http\.https\:\/\/github\.com\/\.extraheader' && git config --local --unset-all 'http.https://github.com/.extraheader' || :"
+2026-12-12T15:19:01.9052589Z [command]/usr/bin/git config --local --name-only --get-regexp ^includeIf\.gitdir:
+2026-12-12T15:19:01.9111184Z [command]/usr/bin/git submodule foreach --recursive git config --local --show-origin --name-only --get-regexp remote.origin.url
+2026-12-12T15:19:01.9564504Z Cleaning up orphan processes
+2026-12-12T15:19:02.0018296Z ##[warning]Node.js 20 is deprecated. The following actions target Node.js 20 but are being forced to run on Node.js 24: actions/checkout@v4, actions/upload-artifact@v4. For more information see: https://github.blog/changelog/2025-09-19-deprecation-of-node-20-on-github-actions-runners/
