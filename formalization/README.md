@@ -20,7 +20,7 @@ Lean 4 companion to the preprint *Poisson bounds for marked matchings and the op
 | Perfect-test averages | `uniform_test_binomial_moment_partial`, `eight_common_test_mean`, `eight_common_mean_ray` |
 | Quartic criterion and optimizer on eight vertices | `eight_uniform_mass_criterion`, `eight_layer_poisson_iff`, `eight_common_mean_optimum_contact` |
 | Theorem 4.1 and Section 4.1, contact, transcendence and iteration | `eight_threshold_contact_transcendental`, `eight_common_mean_bisection`, `eight_rational_stationary_separation` |
-| Section 3.2, unequal means with cap p_e ≤ 1/7 (m < 3.460241) | `eight_capped_mass_residual_tuned` |
+| Section 3.2, unequal means with cap p_e ≤ 1/7 and every perfect test passed at t = 21/10 and t = 25/12 (m < 3.460241) | `eight_capped_mass_residual_tuned` |
 | Lemma 5.1, lower comparison | `perfect_weight_lower_laplace`, `perfect_weight_lower_chernoff`, `perfect_weight_zero_score_bound` |
 
 **Scope.** The manuscript proves uniqueness of the positive contact and transcendence for every r ≥ 3 in prose. Lean certifies those two conclusions at r = 3 and r = 4 only. The exact optimum on eight vertices with unequal test means is open. The precise hypotheses of each statement are summarized in [`formalization.yaml`](formalization.yaml).

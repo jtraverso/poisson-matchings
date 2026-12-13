@@ -30,7 +30,7 @@ Este artículo caracteriza cuándo un emparejamiento perfecto uniforme admite un
 | Optimal retained mass / Masa retenida óptima | With common perfect-test means, an optimal partial-matching law deletes at most one edge of a uniform perfect matching. On four vertices $\theta_2=3-\sqrt{3}$. |
 | Positive contact / Contacto positivo | For $r\ge3$, the written proof gives a unique positive point of tangency and transcendence of the optimum and contact. $\theta_3\approx2.2645068827512$, $\theta_4\approx3.2562632431107$. |
 | Asymptotic order / Orden asintótico | $\theta_r-(r-1)=\Theta(r^{-1/4})$. |
-| Heterogeneous means / Medias heterogéneas | On $K_8$ with edge marginal cap $1/7$, the expected size is strictly below $3.460241$; the exact heterogeneous optimum remains open. |
+| Heterogeneous means / Medias heterogéneas | On $K_8$, a law on matchings with every edge marginal at most $1/7$ that **also passes every perfect test at both activities $t=21/10$ and $t=25/12$** has expected size strictly below $3.460241$; the exact heterogeneous optimum remains open. |
 
 The manuscript also gives related rank criteria for partitions and transversals, and compares the results with established concentration bounds.
 
@@ -70,7 +70,11 @@ lake env lean Audit.lean.txt
 sha256sum -c verification/sources.sha256
 ```
 
-The repository root also carries `lakefile.toml`, `lean-toolchain` and `lake-manifest.json` (with `srcDir = "formalization"`), so the same Lean project builds from the root and other Lake packages can `require` it without a `subDir`. The Lean sources under `formalization/` are unchanged.
+The repository root also carries `lakefile.toml`, `lean-toolchain` and `lake-manifest.json` (with `srcDir = "formalization"`), so the same Lean project builds from the root and other Lake packages can `require` it without a `subDir`. These root files change no Lean source.
+
+**Provenance of the Lean sources / Procedencia.** The Lean development was imported byte for byte from the private freeze (combinatorics-graph-theory-papers @ a512910) in commit `46de2bb`; the Preprint 1.0 audit and the historical records in `publication/` cover that snapshot. Commit `19c91ce` then added the license header to every compiled `.lean` file, reduced `Challenge.lean` to the 32 statements of Appendix A, renamed the audit drivers to `.lean.txt` and refreshed `formalization/verification/sources.sha256` for that inventory. Commit `02ceb8e` moved the 44 Challenge definitions into the new module `Poisson/Spec.lean`, imported by the Challenge and by the proof modules (23 files changed; no statement changed), so `sources.sha256` no longer matches those 23 files. Palomar verifies the submitted commit, not the freeze.
+
+**Erratum to Preprint 1.0, Section 3.2.** The opening claim of Section 3.2 attributes the bound $m<3.460241$ on $K_8$ to the edge marginal cap $1/7$ alone. That is not enough: a uniform perfect matching of $K_8$ with one designated edge deleted whenever it occurs respects the cap and has expected size $27/7>3.460241$. The bound holds, and is proved in Lean (`eight_capped_mass_residual_tuned`), for laws that also pass every perfect test at both activities $t=21/10$ and $t=25/12$; the released manuscript is not modified.
 
 See the [release audit](publication/AUDIT.md), [provenance](publication/PROVENANCE.md), [release gate](publication/RELEASE_GATE.md) and [reproduction instructions](preprints/POISSON/03_reproducibility/README.md). The immutable v1.0 tag identifies the audited edition; subsequent changes to the repository landing page do not replace the released assets.
 
