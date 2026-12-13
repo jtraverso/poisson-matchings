@@ -70,6 +70,8 @@ lake env lean Audit.lean.txt
 sha256sum -c verification/sources.sha256
 ```
 
+The repository root also carries `lakefile.toml`, `lean-toolchain` and `lake-manifest.json` (with `srcDir = "formalization"`), so the same Lean project builds from the root and other Lake packages can `require` it without a `subDir`. The Lean sources under `formalization/` are unchanged.
+
 See the [release audit](publication/AUDIT.md), [provenance](publication/PROVENANCE.md), [release gate](publication/RELEASE_GATE.md) and [reproduction instructions](preprints/POISSON/03_reproducibility/README.md). The immutable v1.0 tag identifies the audited edition; subsequent changes to the repository landing page do not replace the released assets.
 
 ## Citation and licenses / Cita y licencias
